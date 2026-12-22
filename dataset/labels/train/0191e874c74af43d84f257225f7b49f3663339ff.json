@@ -1,0 +1,398 @@
+{
+  "image_file": "0191e874c74af43d84f257225f7b49f3663339ff.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "clean",
+  "tag_reason": "none",
+  "expected": {
+    "store_name": "TABOO",
+    "store_address": "GREYGOOSEBAR, 24FREDMANDRIVE, SANDTON",
+    "phone": "0117832200",
+    "date": "29November2017",
+    "time": "15:23",
+    "items": [
+      {
+        "name": "AceGold@R11200.00",
+        "quantity": "4",
+        "price": "R44800.00"
+      },
+      {
+        "name": "DomPBlanc@R5700.00",
+        "quantity": "7",
+        "price": "R39900.00"
+      },
+      {
+        "name": "MoetNectarM@R3800.00",
+        "quantity": "5",
+        "price": "R19000.00"
+      },
+      {
+        "name": "CristalBlan@R11200.00",
+        "quantity": "2",
+        "price": "R22400.00"
+      },
+      {
+        "name": "BTLCiroc@R1650.00",
+        "quantity": "7",
+        "price": "R11550.00"
+      },
+      {
+        "name": "LucBelaireR@R1500.00",
+        "quantity": "10",
+        "price": "R15000.00"
+      },
+      {
+        "name": "BTLJohnnieB@R9000.00",
+        "quantity": "4",
+        "price": "R36000.00"
+      },
+      {
+        "name": "VeuveRich@R2500.00",
+        "quantity": "5",
+        "price": "R12500.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "R201150.00"
+  },
+  "gt_boxes": [
+    {
+      "text": "TABOO",
+      "x": 38,
+      "y": 47,
+      "w": 59,
+      "h": 45,
+      "label": 1
+    },
+    {
+      "text": "GREYGOOSEBAR",
+      "x": 37,
+      "y": 93,
+      "w": 161,
+      "h": 34,
+      "label": 3
+    },
+    {
+      "text": "24FREDMANDRIVE",
+      "x": 37,
+      "y": 122,
+      "w": 183,
+      "h": 33,
+      "label": 3
+    },
+    {
+      "text": "SANDTON",
+      "x": 37,
+      "y": 151,
+      "w": 81,
+      "h": 26,
+      "label": 3
+    },
+    {
+      "text": "TEL:",
+      "x": 154,
+      "y": 159,
+      "w": 40,
+      "h": 22,
+      "label": 6
+    },
+    {
+      "text": "0117832200",
+      "x": 208,
+      "y": 160,
+      "w": 132,
+      "h": 23,
+      "label": 5
+    },
+    {
+      "text": "TaxDetails",
+      "x": 37,
+      "y": 179,
+      "w": 127,
+      "h": 28,
+      "label": 25
+    },
+    {
+      "text": "TaxInvNo:1",
+      "x": 38,
+      "y": 235,
+      "w": 168,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "Covers:1",
+      "x": 38,
+      "y": 265,
+      "w": 166,
+      "h": 26,
+      "label": 25
+    },
+    {
+      "text": "STAFF:Blade",
+      "x": 38,
+      "y": 293,
+      "w": 202,
+      "h": 45,
+      "label": 25
+    },
+    {
+      "text": "Table100",
+      "x": 40,
+      "y": 339,
+      "w": 101,
+      "h": 22,
+      "label": 25
+    },
+    {
+      "text": "29November2017",
+      "x": 38,
+      "y": 366,
+      "w": 178,
+      "h": 23,
+      "label": 7
+    },
+    {
+      "text": "4",
+      "x": 75,
+      "y": 422,
+      "w": 12,
+      "h": 20,
+      "label": 13
+    },
+    {
+      "text": "7",
+      "x": 75,
+      "y": 449,
+      "w": 10,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "5",
+      "x": 73,
+      "y": 476,
+      "w": 11,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "2",
+      "x": 73,
+      "y": 503,
+      "w": 11,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "7",
+      "x": 74,
+      "y": 531,
+      "w": 10,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "10",
+      "x": 64,
+      "y": 558,
+      "w": 20,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "4",
+      "x": 74,
+      "y": 584,
+      "w": 11,
+      "h": 20,
+      "label": 13
+    },
+    {
+      "text": "5",
+      "x": 74,
+      "y": 611,
+      "w": 10,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "AceGold@R11200.00",
+      "x": 96,
+      "y": 420,
+      "w": 207,
+      "h": 22,
+      "label": 11
+    },
+    {
+      "text": "DomPBlanc@R5700.00",
+      "x": 96,
+      "y": 448,
+      "w": 229,
+      "h": 20,
+      "label": 11
+    },
+    {
+      "text": "MoetNectarM@R3800.00",
+      "x": 95,
+      "y": 475,
+      "w": 250,
+      "h": 20,
+      "label": 11
+    },
+    {
+      "text": "CristalBlan@R11200.00",
+      "x": 95,
+      "y": 501,
+      "w": 250,
+      "h": 21,
+      "label": 11
+    },
+    {
+      "text": "BTLCiroc@R1650.00",
+      "x": 96,
+      "y": 527,
+      "w": 205,
+      "h": 22,
+      "label": 11
+    },
+    {
+      "text": "LucBelaireR@R1500.00",
+      "x": 96,
+      "y": 553,
+      "w": 248,
+      "h": 22,
+      "label": 11
+    },
+    {
+      "text": "BTLJohnnieB@R9000.00",
+      "x": 96,
+      "y": 578,
+      "w": 247,
+      "h": 24,
+      "label": 11
+    },
+    {
+      "text": "VeuveRich@R2500.00",
+      "x": 96,
+      "y": 604,
+      "w": 215,
+      "h": 26,
+      "label": 11
+    },
+    {
+      "text": "Total:",
+      "x": 92,
+      "y": 657,
+      "w": 146,
+      "h": 45,
+      "label": 24
+    },
+    {
+      "text": "R24702.63OutputTax",
+      "x": 41,
+      "y": 746,
+      "w": 280,
+      "h": 37,
+      "label": 25
+    },
+    {
+      "text": "R176447.38TotalExcl",
+      "x": 41,
+      "y": 795,
+      "w": 292,
+      "h": 41,
+      "label": 25
+    },
+    {
+      "text": "GRATUITY",
+      "x": 43,
+      "y": 860,
+      "w": 89,
+      "h": 27,
+      "label": 22
+    },
+    {
+      "text": "R44800.00",
+      "x": 380,
+      "y": 420,
+      "w": 101,
+      "h": 20,
+      "label": 15
+    },
+    {
+      "text": "R39900.00",
+      "x": 379,
+      "y": 447,
+      "w": 100,
+      "h": 21,
+      "label": 15
+    },
+    {
+      "text": "R19000.00",
+      "x": 378,
+      "y": 474,
+      "w": 100,
+      "h": 20,
+      "label": 15
+    },
+    {
+      "text": "R22400.00",
+      "x": 378,
+      "y": 501,
+      "w": 99,
+      "h": 20,
+      "label": 15
+    },
+    {
+      "text": "R11550.00",
+      "x": 378,
+      "y": 528,
+      "w": 98,
+      "h": 21,
+      "label": 15
+    },
+    {
+      "text": "R15000.00",
+      "x": 377,
+      "y": 553,
+      "w": 99,
+      "h": 21,
+      "label": 15
+    },
+    {
+      "text": "R36000.00",
+      "x": 377,
+      "y": 579,
+      "w": 99,
+      "h": 22,
+      "label": 15
+    },
+    {
+      "text": "R12500.00",
+      "x": 376,
+      "y": 605,
+      "w": 99,
+      "h": 22,
+      "label": 15
+    },
+    {
+      "text": "R201150.00",
+      "x": 264,
+      "y": 656,
+      "w": 215,
+      "h": 42,
+      "label": 23
+    },
+    {
+      "text": "15:23",
+      "x": 230,
+      "y": 367,
+      "w": 52,
+      "h": 22,
+      "label": 9
+    }
+  ]
+}

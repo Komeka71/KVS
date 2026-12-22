@@ -1,0 +1,389 @@
+{
+  "image_file": "dffb44e73c511f78dea03528a40841bfd9e71f11.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "difficult",
+  "tag_reason": "uneven_lighting",
+  "expected": {
+    "store_name": "WelcometoDunkinDonuts/BaskinRobbins HEYAMERICA!",
+    "store_address": "Sanford.FL",
+    "phone": null,
+    "date": "1/1/20161:06:41PM",
+    "time": null,
+    "items": [
+      {
+        "name": "HtCofMDOrigBlnd",
+        "quantity": "1",
+        "price": "1.99"
+      },
+      {
+        "name": "Muffin",
+        "quantity": "1",
+        "price": "1.59"
+      },
+      {
+        "name": "D708FreeMuffinw/p",
+        "quantity": "1",
+        "price": "(1.59)"
+      }
+    ],
+    "subtotal": "$1.99",
+    "tax": "$0.14",
+    "tips": null,
+    "total": "$2.13"
+  },
+  "gt_boxes": [
+    {
+      "text": "Franchisee:PleaseusePLU#201",
+      "x": 169,
+      "y": 938,
+      "w": 295,
+      "h": 24,
+      "label": 25
+    },
+    {
+      "text": "redemptionrestrictions.",
+      "x": 207,
+      "y": 917,
+      "w": 217,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "VisitDunkinDonuts.comfor",
+      "x": 198,
+      "y": 893,
+      "w": 240,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "Bringreceiptwithcodetoredeemoffer.",
+      "x": 135,
+      "y": 870,
+      "w": 363,
+      "h": 22,
+      "label": 25
+    },
+    {
+      "text": "EnterValidationCode:",
+      "x": 135,
+      "y": 847,
+      "w": 201,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "SurveyCode:",
+      "x": 145,
+      "y": 802,
+      "w": 109,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "76101-39744-1301-0164",
+      "x": 292,
+      "y": 799,
+      "w": 192,
+      "h": 22,
+      "label": 25
+    },
+    {
+      "text": "nuestraencuesta.",
+      "x": 238,
+      "y": 757,
+      "w": 151,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "Teinvitamosaparticiparen",
+      "x": 197,
+      "y": 734,
+      "w": 251,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "3daysandtellusaboutyourvisit.",
+      "x": 165,
+      "y": 692,
+      "w": 312,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "computerormobiledeviceinthenext",
+      "x": 159,
+      "y": 670,
+      "w": 320,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "Gotowww.telldunkin.comonyour",
+      "x": 188,
+      "y": 650,
+      "w": 273,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "MEDIUMORLARGERBEVERAGE?",
+      "x": 214,
+      "y": 630,
+      "w": 223,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "WANTAFREEDONUTWHENYOUPURCHASEA",
+      "x": 165,
+      "y": 609,
+      "w": 313,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "HEYAMERICA!",
+      "x": 274,
+      "y": 575,
+      "w": 101,
+      "h": 29,
+      "label": 1
+    },
+    {
+      "text": "CashExactDollar",
+      "x": 189,
+      "y": 518,
+      "w": 138,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "Change",
+      "x": 189,
+      "y": 500,
+      "w": 51,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "DiscountTotal:",
+      "x": 193,
+      "y": 463,
+      "w": 118,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "Total:",
+      "x": 194,
+      "y": 446,
+      "w": 47,
+      "h": 14,
+      "label": 24
+    },
+    {
+      "text": "Tax:",
+      "x": 196,
+      "y": 428,
+      "w": 30,
+      "h": 14,
+      "label": 20
+    },
+    {
+      "text": "Sub.Total:",
+      "x": 197,
+      "y": 409,
+      "w": 84,
+      "h": 15,
+      "label": 18
+    },
+    {
+      "text": "D708FreeMuffinw/p",
+      "x": 199,
+      "y": 372,
+      "w": 155,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "Muffin",
+      "x": 199,
+      "y": 357,
+      "w": 49,
+      "h": 15,
+      "label": 11
+    },
+    {
+      "text": "HtCofMDOrigBlnd",
+      "x": 200,
+      "y": 339,
+      "w": 141,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "1",
+      "x": 177,
+      "y": 376,
+      "w": 9,
+      "h": 14,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 177,
+      "y": 360,
+      "w": 10,
+      "h": 11,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 180,
+      "y": 342,
+      "w": 7,
+      "h": 15,
+      "label": 13
+    },
+    {
+      "text": "Cashier:KyleW.",
+      "x": 181,
+      "y": 306,
+      "w": 110,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "Register:1",
+      "x": 181,
+      "y": 290,
+      "w": 74,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "TranSeqNo:9761",
+      "x": 331,
+      "y": 280,
+      "w": 150,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "1.99",
+      "x": 454,
+      "y": 332,
+      "w": 32,
+      "h": 14,
+      "label": 15
+    },
+    {
+      "text": "1.59",
+      "x": 454,
+      "y": 349,
+      "w": 31,
+      "h": 15,
+      "label": 15
+    },
+    {
+      "text": "(1.59)",
+      "x": 441,
+      "y": 367,
+      "w": 41,
+      "h": 16,
+      "label": 15
+    },
+    {
+      "text": "$1.99",
+      "x": 445,
+      "y": 402,
+      "w": 41,
+      "h": 15,
+      "label": 17
+    },
+    {
+      "text": "$0.14",
+      "x": 446,
+      "y": 419,
+      "w": 41,
+      "h": 16,
+      "label": 19
+    },
+    {
+      "text": "$2.13",
+      "x": 446,
+      "y": 438,
+      "w": 41,
+      "h": 17,
+      "label": 23
+    },
+    {
+      "text": "($1.59)",
+      "x": 432,
+      "y": 458,
+      "w": 54,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "$0.00",
+      "x": 447,
+      "y": 493,
+      "w": 43,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "$2.13",
+      "x": 446,
+      "y": 510,
+      "w": 43,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "OrderNumber:761",
+      "x": 178,
+      "y": 230,
+      "w": 242,
+      "h": 37,
+      "label": 25
+    },
+    {
+      "text": "EatIn",
+      "x": 176,
+      "y": 202,
+      "w": 95,
+      "h": 30,
+      "label": 25
+    },
+    {
+      "text": "1/1/20161:06:41PM",
+      "x": 267,
+      "y": 176,
+      "w": 147,
+      "h": 21,
+      "label": 7
+    },
+    {
+      "text": "Sanford.FL",
+      "x": 279,
+      "y": 157,
+      "w": 88,
+      "h": 21,
+      "label": 3
+    },
+    {
+      "text": "WelcometoDunkinDonuts/BaskinRobbins",
+      "x": 170,
+      "y": 134,
+      "w": 305,
+      "h": 26,
+      "label": 1
+    }
+  ]
+}

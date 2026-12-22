@@ -1,0 +1,590 @@
+{
+  "image_file": "ba4c7f3e98913e0dc79747a06c542351e7b0ca38.jpeg",
+  "split": "train",
+  "source_label_file": "test.txt",
+  "tag": "noisy",
+  "tag_reason": "uneven_lighting",
+  "expected": {
+    "store_name": "Netto",
+    "store_address": "69115Heidlberg,RohrbacherStr.72",
+    "phone": "065221-601804",
+    "date": "05.11.13",
+    "time": "Datum05.11.1318:30Uhr",
+    "items": [
+      {
+        "name": "Wa.Stein.PizzaSal.320g",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "BioBioPizzaMK340g",
+        "quantity": null,
+        "price": "2,49"
+      },
+      {
+        "name": "Gurken",
+        "quantity": null,
+        "price": "2,49"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "0,45"
+      },
+      {
+        "name": "SBS-Medaill.natur300gQS RABATT",
+        "quantity": null,
+        "price": "2,99"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "-0,90"
+      },
+      {
+        "name": "SBSchinkenspeck300gQS",
+        "quantity": null,
+        "price": "2,29"
+      },
+      {
+        "name": "SBMGProsciuttoPar.70g",
+        "quantity": null,
+        "price": "1,69"
+      }
+    ],
+    "subtotal": "10,75",
+    "tax": "0,75",
+    "tips": null,
+    "total": "11,50"
+  },
+  "gt_boxes": [
+    {
+      "text": "Netto",
+      "x": 877,
+      "y": 390,
+      "w": 210,
+      "h": 140,
+      "label": 1
+    },
+    {
+      "text": "City",
+      "x": 1100,
+      "y": 493,
+      "w": 46,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "Marken-Discount",
+      "x": 814,
+      "y": 475,
+      "w": 317,
+      "h": 130,
+      "label": 25
+    },
+    {
+      "text": "69115Heidlberg,RohrbacherStr.72",
+      "x": 715,
+      "y": 538,
+      "w": 479,
+      "h": 150,
+      "label": 3
+    },
+    {
+      "text": "TEL.NR:",
+      "x": 685,
+      "y": 586,
+      "w": 109,
+      "h": 50,
+      "label": 6
+    },
+    {
+      "text": "065221-601804",
+      "x": 798,
+      "y": 605,
+      "w": 146,
+      "h": 81,
+      "label": 5
+    },
+    {
+      "text": "WWW.NIETTO-ONLINE.DE",
+      "x": 959,
+      "y": 658,
+      "w": 249,
+      "h": 75,
+      "label": 25
+    },
+    {
+      "text": "8195",
+      "x": 684,
+      "y": 646,
+      "w": 62,
+      "h": 40,
+      "label": 25
+    },
+    {
+      "text": "2",
+      "x": 937,
+      "y": 708,
+      "w": 18,
+      "h": 32,
+      "label": 25
+    },
+    {
+      "text": "05.11.13",
+      "x": 1083,
+      "y": 742,
+      "w": 110,
+      "h": 40,
+      "label": 7
+    },
+    {
+      "text": "EUR",
+      "x": 1135,
+      "y": 842,
+      "w": 44,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "Wa.Stein.PizzaSal.320g",
+      "x": 677,
+      "y": 814,
+      "w": 317,
+      "h": 101,
+      "label": 11
+    },
+    {
+      "text": "BioBioPizzaMK340g",
+      "x": 678,
+      "y": 870,
+      "w": 263,
+      "h": 86,
+      "label": 11
+    },
+    {
+      "text": "Gurken",
+      "x": 678,
+      "y": 928,
+      "w": 89,
+      "h": 42,
+      "label": 11
+    },
+    {
+      "text": "SBS-Medaill.natur300gQS",
+      "x": 678,
+      "y": 980,
+      "w": 306,
+      "h": 87,
+      "label": 11
+    },
+    {
+      "text": "RABATT",
+      "x": 678,
+      "y": 1035,
+      "w": 74,
+      "h": 43,
+      "label": 11
+    },
+    {
+      "text": "30,00%",
+      "x": 897,
+      "y": 1078,
+      "w": 73,
+      "h": 37,
+      "label": 25
+    },
+    {
+      "text": "SBSchinkenspeck300gQS",
+      "x": 677,
+      "y": 1092,
+      "w": 291,
+      "h": 76,
+      "label": 11
+    },
+    {
+      "text": "SBMGProsciuttoPar.70g",
+      "x": 674,
+      "y": 1147,
+      "w": 311,
+      "h": 69,
+      "label": 11
+    },
+    {
+      "text": "SUMME[6]",
+      "x": 664,
+      "y": 1204,
+      "w": 226,
+      "h": 60,
+      "label": 18
+    },
+    {
+      "text": "EC-KarteEUR",
+      "x": 647,
+      "y": 1253,
+      "w": 169,
+      "h": 52,
+      "label": 24
+    },
+    {
+      "text": "-K-U-N-D-E-N-B-E-L-E-G-",
+      "x": 632,
+      "y": 1357,
+      "w": 341,
+      "h": 54,
+      "label": 25
+    },
+    {
+      "text": "Terminal-ID:65434052",
+      "x": 627,
+      "y": 1459,
+      "w": 363,
+      "h": 50,
+      "label": 25
+    },
+    {
+      "text": "TA-Nr031864BNr9895",
+      "x": 621,
+      "y": 1510,
+      "w": 371,
+      "h": 48,
+      "label": 25
+    },
+    {
+      "text": "Kartenzahlung",
+      "x": 694,
+      "y": 1575,
+      "w": 203,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "OnlineLastschrift",
+      "x": 663,
+      "y": 1624,
+      "w": 282,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "EUR11,50",
+      "x": 648,
+      "y": 1673,
+      "w": 279,
+      "h": 38,
+      "label": 23
+    },
+    {
+      "text": "######2705",
+      "x": 836,
+      "y": 1723,
+      "w": 160,
+      "h": 32,
+      "label": 25
+    },
+    {
+      "text": "Karte1g\u00fciltigbis12/15",
+      "x": 612,
+      "y": 1775,
+      "w": 382,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": "Datum05.11.1318:30Uhr",
+      "x": 609,
+      "y": 1827,
+      "w": 387,
+      "h": 39,
+      "label": 9
+    },
+    {
+      "text": "Zahlungerfolgt",
+      "x": 670,
+      "y": 1879,
+      "w": 245,
+      "h": 42,
+      "label": 25
+    },
+    {
+      "text": "MWst",
+      "x": 763,
+      "y": 1985,
+      "w": 76,
+      "h": 44,
+      "label": 20
+    },
+    {
+      "text": "B",
+      "x": 600,
+      "y": 2044,
+      "w": 25,
+      "h": 39,
+      "label": 25
+    },
+    {
+      "text": "BeiBezahlungmit:cardNmoreerhaltenSie",
+      "x": 599,
+      "y": 2157,
+      "w": 681,
+      "h": 41,
+      "label": 25
+    },
+    {
+      "text": "12Punkt(e)",
+      "x": 788,
+      "y": 2215,
+      "w": 183,
+      "h": 35,
+      "label": 25
+    },
+    {
+      "text": "Infornationenunterwww.netTo-online.de",
+      "x": 596,
+      "y": 2272,
+      "w": 671,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": "*Stars,Style.Sparen*",
+      "x": 762,
+      "y": 2392,
+      "w": 357,
+      "h": 40,
+      "label": 25
+    },
+    {
+      "text": "AbjetztbeiNetto:god-DasStar-Magazin",
+      "x": 583,
+      "y": 2452,
+      "w": 711,
+      "h": 45,
+      "label": 25
+    },
+    {
+      "text": "VielenDankf\u00fcrIhrenEinkaut",
+      "x": 666,
+      "y": 2578,
+      "w": 522,
+      "h": 47,
+      "label": 25
+    },
+    {
+      "text": "Steuer-Mr.DE133822409",
+      "x": 739,
+      "y": 2644,
+      "w": 383,
+      "h": 48,
+      "label": 25
+    },
+    {
+      "text": "Unsere\u00f6ffnungszeiten",
+      "x": 738,
+      "y": 2774,
+      "w": 383,
+      "h": 45,
+      "label": 25
+    },
+    {
+      "text": "Montag-Samstag7:00-21:00Uhr",
+      "x": 660,
+      "y": 2832,
+      "w": 535,
+      "h": 55,
+      "label": 25
+    },
+    {
+      "text": "0674",
+      "x": 571,
+      "y": 2978,
+      "w": 70,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": "18:30",
+      "x": 908,
+      "y": 2967,
+      "w": 88,
+      "h": 42,
+      "label": 9
+    },
+    {
+      "text": "5212763",
+      "x": 1146,
+      "y": 2958,
+      "w": 129,
+      "h": 47,
+      "label": 25
+    },
+    {
+      "text": "2,49",
+      "x": 1114,
+      "y": 882,
+      "w": 65,
+      "h": 37,
+      "label": 15
+    },
+    {
+      "text": "B",
+      "x": 1190,
+      "y": 875,
+      "w": 16,
+      "h": 30,
+      "label": 25
+    },
+    {
+      "text": "2,49",
+      "x": 1116,
+      "y": 927,
+      "w": 59,
+      "h": 35,
+      "label": 15
+    },
+    {
+      "text": "B",
+      "x": 1192,
+      "y": 922,
+      "w": 16,
+      "h": 30,
+      "label": 25
+    },
+    {
+      "text": "0,45",
+      "x": 1118,
+      "y": 975,
+      "w": 60,
+      "h": 36,
+      "label": 15
+    },
+    {
+      "text": "2,99",
+      "x": 1119,
+      "y": 1027,
+      "w": 63,
+      "h": 34,
+      "label": 15
+    },
+    {
+      "text": "-0,90",
+      "x": 1109,
+      "y": 1076,
+      "w": 76,
+      "h": 35,
+      "label": 15
+    },
+    {
+      "text": "2,29",
+      "x": 1125,
+      "y": 1127,
+      "w": 62,
+      "h": 34,
+      "label": 15
+    },
+    {
+      "text": "B",
+      "x": 1200,
+      "y": 1124,
+      "w": 17,
+      "h": 28,
+      "label": 25
+    },
+    {
+      "text": "1,69",
+      "x": 1127,
+      "y": 1175,
+      "w": 62,
+      "h": 34,
+      "label": 15
+    },
+    {
+      "text": "B",
+      "x": 1202,
+      "y": 1172,
+      "w": 16,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "11,50",
+      "x": 1037,
+      "y": 1224,
+      "w": 149,
+      "h": 38,
+      "label": 17
+    },
+    {
+      "text": "11,50",
+      "x": 1115,
+      "y": 1274,
+      "w": 78,
+      "h": 34,
+      "label": 23
+    },
+    {
+      "text": "B",
+      "x": 1197,
+      "y": 1022,
+      "w": 14,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "B",
+      "x": 1195,
+      "y": 972,
+      "w": 15,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "BRUTTO",
+      "x": 900,
+      "y": 1983,
+      "w": 106,
+      "h": 39,
+      "label": 24
+    },
+    {
+      "text": "NETTO",
+      "x": 1134,
+      "y": 1980,
+      "w": 89,
+      "h": 45,
+      "label": 18
+    },
+    {
+      "text": "7,0%",
+      "x": 646,
+      "y": 2049,
+      "w": 73,
+      "h": 39,
+      "label": 25
+    },
+    {
+      "text": "0,75",
+      "x": 765,
+      "y": 2042,
+      "w": 70,
+      "h": 43,
+      "label": 19
+    },
+    {
+      "text": "11,50",
+      "x": 919,
+      "y": 2035,
+      "w": 86,
+      "h": 45,
+      "label": 23
+    },
+    {
+      "text": "10,75",
+      "x": 1139,
+      "y": 2035,
+      "w": 88,
+      "h": 46,
+      "label": 17
+    }
+  ]
+}

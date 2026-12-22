@@ -1,0 +1,2620 @@
+{
+  "mode": "balanced",
+  "summary": {
+    "without_preprocessing": {
+      "total_images": 11,
+      "crashed_images": 0,
+      "overall_accuracy_all": 0.4273,
+      "overall_accuracy_present_only": 0.3068,
+      "totals": {
+        "correct": 27,
+        "true_null": 20,
+        "missing": 30,
+        "wrong": 31,
+        "invented": 2,
+        "crashed": 0
+      },
+      "per_field": {
+        "store_name": {
+          "accuracy_all": 0.0,
+          "accuracy_present_only": 0.0,
+          "correct": 0,
+          "true_null": 0,
+          "missing": 0,
+          "wrong": 9,
+          "invented": 2,
+          "crashed": 0
+        },
+        "store_address": {
+          "accuracy_all": 0.1818,
+          "accuracy_present_only": 0.1,
+          "correct": 1,
+          "true_null": 1,
+          "missing": 3,
+          "wrong": 6,
+          "invented": 0,
+          "crashed": 0
+        },
+        "phone": {
+          "accuracy_all": 0.6364,
+          "accuracy_present_only": 0.4286,
+          "correct": 3,
+          "true_null": 4,
+          "missing": 2,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "date": {
+          "accuracy_all": 0.4545,
+          "accuracy_present_only": 0.4545,
+          "correct": 5,
+          "true_null": 0,
+          "missing": 2,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "time": {
+          "accuracy_all": 0.4545,
+          "accuracy_present_only": 0.4545,
+          "correct": 5,
+          "true_null": 0,
+          "missing": 5,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "subtotal": {
+          "accuracy_all": 0.7273,
+          "accuracy_present_only": 0.625,
+          "correct": 5,
+          "true_null": 3,
+          "missing": 3,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "tax": {
+          "accuracy_all": 0.3636,
+          "accuracy_present_only": 0.3,
+          "correct": 3,
+          "true_null": 1,
+          "missing": 6,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "tips": {
+          "accuracy_all": 0.9091,
+          "accuracy_present_only": 0.0,
+          "correct": 0,
+          "true_null": 10,
+          "missing": 1,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "total": {
+          "accuracy_all": 0.5455,
+          "accuracy_present_only": 0.5,
+          "correct": 5,
+          "true_null": 1,
+          "missing": 5,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "items": {
+          "accuracy_all": 0.0,
+          "accuracy_present_only": 0.0,
+          "correct": 0,
+          "true_null": 0,
+          "missing": 3,
+          "wrong": 8,
+          "invented": 0,
+          "crashed": 0
+        }
+      }
+    },
+    "with_preprocessing": {
+      "total_images": 11,
+      "crashed_images": 0,
+      "overall_accuracy_all": 0.4455,
+      "overall_accuracy_present_only": 0.3182,
+      "totals": {
+        "correct": 28,
+        "true_null": 21,
+        "missing": 28,
+        "wrong": 32,
+        "invented": 1,
+        "crashed": 0
+      },
+      "per_field": {
+        "store_name": {
+          "accuracy_all": 0.0909,
+          "accuracy_present_only": 0.0,
+          "correct": 0,
+          "true_null": 1,
+          "missing": 0,
+          "wrong": 9,
+          "invented": 1,
+          "crashed": 0
+        },
+        "store_address": {
+          "accuracy_all": 0.1818,
+          "accuracy_present_only": 0.1,
+          "correct": 1,
+          "true_null": 1,
+          "missing": 3,
+          "wrong": 6,
+          "invented": 0,
+          "crashed": 0
+        },
+        "phone": {
+          "accuracy_all": 0.7273,
+          "accuracy_present_only": 0.5714,
+          "correct": 4,
+          "true_null": 4,
+          "missing": 2,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "date": {
+          "accuracy_all": 0.4545,
+          "accuracy_present_only": 0.4545,
+          "correct": 5,
+          "true_null": 0,
+          "missing": 1,
+          "wrong": 5,
+          "invented": 0,
+          "crashed": 0
+        },
+        "time": {
+          "accuracy_all": 0.7273,
+          "accuracy_present_only": 0.7273,
+          "correct": 8,
+          "true_null": 0,
+          "missing": 1,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "subtotal": {
+          "accuracy_all": 0.6364,
+          "accuracy_present_only": 0.5,
+          "correct": 4,
+          "true_null": 3,
+          "missing": 4,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "tax": {
+          "accuracy_all": 0.2727,
+          "accuracy_present_only": 0.2,
+          "correct": 2,
+          "true_null": 1,
+          "missing": 6,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "tips": {
+          "accuracy_all": 0.9091,
+          "accuracy_present_only": 0.0,
+          "correct": 0,
+          "true_null": 10,
+          "missing": 1,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "total": {
+          "accuracy_all": 0.4545,
+          "accuracy_present_only": 0.4,
+          "correct": 4,
+          "true_null": 1,
+          "missing": 6,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "items": {
+          "accuracy_all": 0.0,
+          "accuracy_present_only": 0.0,
+          "correct": 0,
+          "true_null": 0,
+          "missing": 4,
+          "wrong": 7,
+          "invented": 0,
+          "crashed": 0
+        }
+      }
+    },
+    "accuracy_delta_all": 0.0182,
+    "accuracy_delta_present": 0.0114,
+    "gt_box_oracle": {
+      "total_images": 11,
+      "crashed_images": 0,
+      "overall_accuracy_all": 0.7364,
+      "overall_accuracy_present_only": 0.6932,
+      "totals": {
+        "correct": 61,
+        "true_null": 20,
+        "missing": 12,
+        "wrong": 15,
+        "invented": 2,
+        "crashed": 0
+      },
+      "per_field": {
+        "store_name": {
+          "accuracy_all": 0.6364,
+          "accuracy_present_only": 0.6667,
+          "correct": 6,
+          "true_null": 1,
+          "missing": 0,
+          "wrong": 3,
+          "invented": 1,
+          "crashed": 0
+        },
+        "store_address": {
+          "accuracy_all": 0.3636,
+          "accuracy_present_only": 0.3,
+          "correct": 3,
+          "true_null": 1,
+          "missing": 4,
+          "wrong": 3,
+          "invented": 0,
+          "crashed": 0
+        },
+        "phone": {
+          "accuracy_all": 1.0,
+          "accuracy_present_only": 1.0,
+          "correct": 7,
+          "true_null": 4,
+          "missing": 0,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "date": {
+          "accuracy_all": 0.8182,
+          "accuracy_present_only": 0.8182,
+          "correct": 9,
+          "true_null": 0,
+          "missing": 1,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "time": {
+          "accuracy_all": 1.0,
+          "accuracy_present_only": 1.0,
+          "correct": 11,
+          "true_null": 0,
+          "missing": 0,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "subtotal": {
+          "accuracy_all": 0.7273,
+          "accuracy_present_only": 0.75,
+          "correct": 6,
+          "true_null": 2,
+          "missing": 2,
+          "wrong": 0,
+          "invented": 1,
+          "crashed": 0
+        },
+        "tax": {
+          "accuracy_all": 0.6364,
+          "accuracy_present_only": 0.6,
+          "correct": 6,
+          "true_null": 1,
+          "missing": 3,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "tips": {
+          "accuracy_all": 0.9091,
+          "accuracy_present_only": 0.0,
+          "correct": 0,
+          "true_null": 10,
+          "missing": 1,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "total": {
+          "accuracy_all": 0.9091,
+          "accuracy_present_only": 0.9,
+          "correct": 9,
+          "true_null": 1,
+          "missing": 1,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "items": {
+          "accuracy_all": 0.3636,
+          "accuracy_present_only": 0.3636,
+          "correct": 4,
+          "true_null": 0,
+          "missing": 0,
+          "wrong": 7,
+          "invented": 0,
+          "crashed": 0
+        }
+      }
+    }
+  },
+  "images": [
+    {
+      "image_file": "155075556d30d0ccfcf04da13afa7dec8becc83d.jpeg",
+      "tag": "difficult",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "resize",
+        "deskew"
+      ],
+      "preprocessing_time_ms": 132.139,
+      "without_prep_ocr_ms": 554.979,
+      "with_prep_ocr_ms": 605.179,
+      "without_prep_predicted": {
+        "store_name": "wURTAT",
+        "store_address": "13097 8. Parker Rd. Unit B",
+        "phone": "303-841-7917",
+        "date": "2/4/2017",
+        "time": "1:34:58 pm",
+        "items": [
+          {
+            "name": "6\" Spicy Italian Sub",
+            "quantity": "1",
+            "price": "4.25"
+          }
+        ],
+        "subtotal": "8.50",
+        "tax": "0.68",
+        "tips": null,
+        "total": "9.18"
+      },
+      "with_prep_predicted": {
+        "store_name": "eUBWAY",
+        "store_address": "13097 S. Parker Rd, Unit B, Parker, CO, 80134",
+        "phone": "303-841-7917",
+        "date": "2/4/2017",
+        "time": "1:34:58 pm",
+        "items": [
+          {
+            "name": "6\" Spicy Italian Sub",
+            "quantity": "1",
+            "price": "4.25"
+          },
+          {
+            "name": "6\" Meatball Sub",
+            "quantity": "1",
+            "price": "4.25"
+          }
+        ],
+        "subtotal": "8.50",
+        "tax": "0.68",
+        "tips": null,
+        "total": "9.18"
+      },
+      "gt_oracle_predicted": {
+        "store_name": "TermID-Trans#1/A-98386",
+        "store_address": null,
+        "phone": "303-841-7917",
+        "date": "2/4/2017",
+        "time": "1:34:58pm",
+        "items": [
+          {
+            "name": "6\"SpicyItalianSub",
+            "quantity": "1",
+            "price": "4.25"
+          },
+          {
+            "name": "6\"MeatballSub",
+            "quantity": "1",
+            "price": "4.25"
+          }
+        ],
+        "subtotal": "8.50",
+        "tax": "0.68",
+        "tips": null,
+        "total": "9.18"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 5,
+          "true_null": 1,
+          "missing": 0,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.6,
+        "accuracy_present_only": 0.5556,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "correct",
+          "date": "correct",
+          "time": "wrong",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 2,
+          "pred_count": 1,
+          "missing": 2,
+          "invented": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 5,
+          "true_null": 1,
+          "missing": 0,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.6,
+        "accuracy_present_only": 0.5556,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "correct",
+          "date": "correct",
+          "time": "wrong",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 2,
+          "pred_count": 2,
+          "missing": 2,
+          "invented": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 7,
+          "true_null": 1,
+          "missing": 1,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.8,
+        "accuracy_present_only": 0.7778,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "missing",
+          "phone": "correct",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "correct"
+        },
+        "items_detail": {
+          "status": "correct",
+          "matched": 2,
+          "gt_count": 2,
+          "pred_count": 2,
+          "missing": 0,
+          "invented": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "image_file": "1d9b1fc7e0af78b4ed50a4ab0c853b98f2c2cd45.jpeg",
+      "tag": "difficult",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "resize",
+        "clahe"
+      ],
+      "preprocessing_time_ms": 102.219,
+      "without_prep_ocr_ms": 557.064,
+      "with_prep_ocr_ms": 669.146,
+      "without_prep_predicted": {
+        "store_name": "Lone Star Cafe",
+        "store_address": null,
+        "phone": null,
+        "date": "5/8/16",
+        "time": "4:45 PM",
+        "items": [
+          {
+            "name": "Fried 2 Bud Light",
+            "quantity": null,
+            "price": "4.28"
+          },
+          {
+            "name": "Pickles",
+            "quantity": null,
+            "price": "5.39"
+          },
+          {
+            "name": "D Chicken Wings",
+            "quantity": null,
+            "price": "9.99"
+          },
+          {
+            "name": "Bud Light Aluminum 16 o2",
+            "quantity": null,
+            "price": "5.00"
+          },
+          {
+            "name": "ud Light Alustrum 16 OF",
+            "quantity": null,
+            "price": "5.00"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "with_prep_predicted": {
+        "store_name": "Lone Star Cafe",
+        "store_address": null,
+        "phone": null,
+        "date": "6/3/16",
+        "time": "4:45 PM",
+        "items": [
+          {
+            "name": "Avion $1 ]ve",
+            "quantity": null,
+            "price": "9.50"
+          },
+          {
+            "name": "Fried Pickles",
+            "quantity": null,
+            "price": "4.25"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "gt_oracle_predicted": {
+        "store_name": "LoneStarCafe",
+        "store_address": null,
+        "phone": null,
+        "date": "6/3/16",
+        "time": "4:45PM",
+        "items": [
+          {
+            "name": "AvionSilver",
+            "quantity": null,
+            "price": "9.50"
+          },
+          {
+            "name": "12ozBudLight",
+            "quantity": null,
+            "price": "4.25"
+          },
+          {
+            "name": "FriedPickles",
+            "quantity": null,
+            "price": "6.99"
+          },
+          {
+            "name": "DonionRings",
+            "quantity": null,
+            "price": "8.99"
+          },
+          {
+            "name": "DChickenWings",
+            "quantity": null,
+            "price": "9.99"
+          },
+          {
+            "name": "BudLightAluminum16oz",
+            "quantity": null,
+            "price": "5.00"
+          },
+          {
+            "name": "BudLightAluminum16oz",
+            "quantity": null,
+            "price": "5.00"
+          },
+          {
+            "name": "Sub-Tota",
+            "quantity": null,
+            "price": "49.72"
+          }
+        ],
+        "subtotal": null,
+        "tax": "1.96",
+        "tips": null,
+        "total": "53.82"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 1,
+          "true_null": 1,
+          "missing": 5,
+          "wrong": 3,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.2,
+        "accuracy_present_only": 0.1111,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "wrong",
+          "time": "correct",
+          "subtotal": "missing",
+          "tax": "missing",
+          "tips": "missing",
+          "total": "missing",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 7,
+          "pred_count": 5,
+          "missing": 7,
+          "invented": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 2,
+          "true_null": 1,
+          "missing": 5,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.3,
+        "accuracy_present_only": 0.2222,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "missing",
+          "tax": "missing",
+          "tips": "missing",
+          "total": "missing",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 7,
+          "pred_count": 2,
+          "missing": 7,
+          "invented": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 5,
+          "true_null": 1,
+          "missing": 3,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.6,
+        "accuracy_present_only": 0.5556,
+        "per_field": {
+          "store_name": "correct",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "missing",
+          "tax": "correct",
+          "tips": "missing",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 7,
+          "gt_count": 7,
+          "pred_count": 8,
+          "missing": 0,
+          "invented": 1,
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1": 0.9333
+        }
+      }
+    },
+    {
+      "image_file": "2a0a5634b5d0638fa19f315acc5da9b65b8ff3f9.jpeg",
+      "tag": "clean",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "resize"
+      ],
+      "preprocessing_time_ms": 105.634,
+      "without_prep_ocr_ms": 484.146,
+      "with_prep_ocr_ms": 690.928,
+      "without_prep_predicted": {
+        "store_name": "Koho Restaurant",
+        "store_address": "Richmond,BC",
+        "phone": "(604)231-9383",
+        "date": "Mar 05, 2017",
+        "time": null,
+        "items": [
+          {
+            "name": "uxe Hamburger",
+            "quantity": null,
+            "price": "13.95"
+          },
+          {
+            "name": "Add Cheddar Cheese",
+            "quantity": null,
+            "price": "4.99"
+          },
+          {
+            "name": "Add Mushrooms",
+            "quantity": null,
+            "price": "4.39"
+          },
+          {
+            "name": "Add Bacon",
+            "quantity": null,
+            "price": "1.99"
+          }
+        ],
+        "subtotal": "19.92",
+        "tax": "1.00",
+        "tips": null,
+        "total": null
+      },
+      "with_prep_predicted": {
+        "store_name": "Koho Restaurant",
+        "store_address": "Richmond ,BC",
+        "phone": "(604)231-9383",
+        "date": "Mar 05, 2017",
+        "time": "08:40PM",
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "gt_oracle_predicted": {
+        "store_name": "KohoRestaurant",
+        "store_address": "Richmond,BC",
+        "phone": "(604)231-9383",
+        "date": "Mar05,2017",
+        "time": "08:40PM",
+        "items": [
+          {
+            "name": "DeluxeHamburger",
+            "quantity": "1",
+            "price": "13.95"
+          },
+          {
+            "name": "$AddCheddarCheese",
+            "quantity": "1",
+            "price": "1.99"
+          },
+          {
+            "name": "$AddMushrooms",
+            "quantity": "1",
+            "price": "1.99"
+          },
+          {
+            "name": "$AddBacon",
+            "quantity": "1",
+            "price": "1.99"
+          }
+        ],
+        "subtotal": "19.92",
+        "tax": "1.00",
+        "tips": null,
+        "total": "20.92"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 3,
+          "true_null": 1,
+          "missing": 2,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.4,
+        "accuracy_present_only": 0.3333,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "correct",
+          "date": "wrong",
+          "time": "missing",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 4,
+          "pred_count": 4,
+          "missing": 4,
+          "invented": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 2,
+          "true_null": 1,
+          "missing": 4,
+          "wrong": 3,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.3,
+        "accuracy_present_only": 0.2222,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "correct",
+          "date": "wrong",
+          "time": "correct",
+          "subtotal": "missing",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "missing"
+        },
+        "items_detail": {
+          "status": "missing",
+          "matched": 0,
+          "gt_count": 4,
+          "pred_count": 0,
+          "missing": 4,
+          "invented": 0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 8,
+          "true_null": 1,
+          "missing": 0,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.9,
+        "accuracy_present_only": 0.8889,
+        "per_field": {
+          "store_name": "correct",
+          "store_address": "wrong",
+          "phone": "correct",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "correct"
+        },
+        "items_detail": {
+          "status": "correct",
+          "matched": 4,
+          "gt_count": 4,
+          "pred_count": 4,
+          "missing": 0,
+          "invented": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "image_file": "4093.jpeg",
+      "tag": "clean",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale"
+      ],
+      "preprocessing_time_ms": 130.402,
+      "without_prep_ocr_ms": 959.265,
+      "with_prep_ocr_ms": 747.438,
+      "without_prep_predicted": {
+        "store_name": "New York Bagel",
+        "store_address": "226 Ironwood Ave",
+        "phone": null,
+        "date": "09/02/12",
+        "time": "09:54am",
+        "items": [
+          {
+            "name": "BAGEL",
+            "quantity": "2",
+            "price": "2.50"
+          },
+          {
+            "name": "W/ LOX & CC",
+            "quantity": null,
+            "price": "13.40"
+          },
+          {
+            "name": "12 0z. Coffee",
+            "quantity": "1",
+            "price": "1.50"
+          }
+        ],
+        "subtotal": "17.40",
+        "tax": "18.44",
+        "tips": null,
+        "total": "18.44"
+      },
+      "with_prep_predicted": {
+        "store_name": "New York Bagel",
+        "store_address": "226 Ironwood Ave",
+        "phone": null,
+        "date": "09/02/12",
+        "time": "09:54am",
+        "items": [
+          {
+            "name": "BAGEL",
+            "quantity": "2",
+            "price": "2.50"
+          },
+          {
+            "name": "W/ LOX & CC",
+            "quantity": null,
+            "price": "13.40"
+          },
+          {
+            "name": "12 Oz. Coffee",
+            "quantity": "1",
+            "price": "1.50"
+          }
+        ],
+        "subtotal": "17.40",
+        "tax": "18.44",
+        "tips": null,
+        "total": "18.44"
+      },
+      "gt_oracle_predicted": {
+        "store_name": "NewYorkBagel",
+        "store_address": "226IronwoodAve",
+        "phone": null,
+        "date": "09/02/12",
+        "time": "09:54am",
+        "items": [
+          {
+            "name": "BAGEL",
+            "quantity": "2",
+            "price": "2.50"
+          },
+          {
+            "name": "W/LOX&CC",
+            "quantity": null,
+            "price": "13.40"
+          },
+          {
+            "name": "112Oz.Coffee",
+            "quantity": "1",
+            "price": "1.50"
+          }
+        ],
+        "subtotal": "17.40",
+        "tax": "18.44",
+        "tips": null,
+        "total": "18.44"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 4,
+          "true_null": 2,
+          "missing": 0,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.6,
+        "accuracy_present_only": 0.5,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "true_null",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "wrong",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 2,
+          "gt_count": 3,
+          "pred_count": 3,
+          "missing": 1,
+          "invented": 1,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 4,
+          "true_null": 2,
+          "missing": 0,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.6,
+        "accuracy_present_only": 0.5,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "true_null",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "wrong",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 2,
+          "gt_count": 3,
+          "pred_count": 3,
+          "missing": 1,
+          "invented": 1,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 6,
+          "true_null": 2,
+          "missing": 0,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.8,
+        "accuracy_present_only": 0.75,
+        "per_field": {
+          "store_name": "correct",
+          "store_address": "wrong",
+          "phone": "true_null",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "wrong",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "correct"
+        },
+        "items_detail": {
+          "status": "correct",
+          "matched": 3,
+          "gt_count": 3,
+          "pred_count": 3,
+          "missing": 0,
+          "invented": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "image_file": "41048f9ffbbad643d93f95adea4e15e81be0e6fb.jpeg",
+      "tag": "noisy",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "resize",
+        "clahe"
+      ],
+      "preprocessing_time_ms": 167.239,
+      "without_prep_ocr_ms": 782.629,
+      "with_prep_ocr_ms": 1130.439,
+      "without_prep_predicted": {
+        "store_name": "Store #1291",
+        "store_address": "Everett, WA",
+        "phone": null,
+        "date": "3/16/2013",
+        "time": null,
+        "items": [
+          {
+            "name": "PEPPERCORN SHRIMP",
+            "quantity": null,
+            "price": "12.00"
+          }
+        ],
+        "subtotal": "151.00",
+        "tax": "13.89",
+        "tips": null,
+        "total": "164.89"
+      },
+      "with_prep_predicted": {
+        "store_name": "Store #1291",
+        "store_address": "Everett, WA",
+        "phone": "(425)710-0278",
+        "date": "9/16/2019",
+        "time": "3:41:24 PM",
+        "items": [
+          {
+            "name": "PARTY PK 18-22 +",
+            "quantity": "1",
+            "price": "189.00"
+          },
+          {
+            "name": "PEPPERCORN i",
+            "quantity": null,
+            "price": "12.00"
+          }
+        ],
+        "subtotal": "151.00",
+        "tax": "13.89",
+        "tips": null,
+        "total": "164.89"
+      },
+      "gt_oracle_predicted": {
+        "store_name": "Store#1291",
+        "store_address": "Everett,WA",
+        "phone": "(425)710-0278",
+        "date": "3/16/2013",
+        "time": "3:41:24PM",
+        "items": [
+          {
+            "name": "PEPPERCORNSHRIMP",
+            "quantity": null,
+            "price": "12.00"
+          }
+        ],
+        "subtotal": "151.00",
+        "tax": "13.89",
+        "tips": null,
+        "total": "164.89"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 5,
+          "true_null": 1,
+          "missing": 2,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.6,
+        "accuracy_present_only": 0.5556,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "correct",
+          "phone": "missing",
+          "date": "correct",
+          "time": "missing",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 7,
+          "pred_count": 1,
+          "missing": 7,
+          "invented": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 5,
+          "true_null": 1,
+          "missing": 0,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.6,
+        "accuracy_present_only": 0.5556,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "correct",
+          "phone": "correct",
+          "date": "wrong",
+          "time": "wrong",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 7,
+          "pred_count": 2,
+          "missing": 7,
+          "invented": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 7,
+          "true_null": 1,
+          "missing": 0,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.8,
+        "accuracy_present_only": 0.7778,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "correct",
+          "phone": "correct",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 1,
+          "gt_count": 7,
+          "pred_count": 1,
+          "missing": 6,
+          "invented": 0,
+          "precision": 1.0,
+          "recall": 0.1429,
+          "f1": 0.25
+        }
+      }
+    },
+    {
+      "image_file": "4121.jpeg",
+      "tag": "difficult",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "resize",
+        "deskew",
+        "clahe"
+      ],
+      "preprocessing_time_ms": 223.312,
+      "without_prep_ocr_ms": 939.241,
+      "with_prep_ocr_ms": 1204.569,
+      "without_prep_predicted": {
+        "store_name": "Oe OBR\u2019",
+        "store_address": "anbury, CT 06811",
+        "phone": "203-748-0426",
+        "date": null,
+        "time": null,
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "with_prep_predicted": {
+        "store_name": "Meee Ree inDUrY,, =",
+        "store_address": "2003 Wendy M",
+        "phone": null,
+        "date": "Nov15'14",
+        "time": "03:29PM",
+        "items": [
+          {
+            "name": "Pepper Jack",
+            "quantity": null,
+            "price": "6.99"
+          },
+          {
+            "name": "Bacon Jalapenos",
+            "quantity": null,
+            "price": "0.99"
+          },
+          {
+            "name": "Fountain Soda",
+            "quantity": "1",
+            "price": "2.99"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "gt_oracle_predicted": {
+        "store_name": null,
+        "store_address": "Danbury,CT06811",
+        "phone": "203-748-0426",
+        "date": null,
+        "time": "03:29PM",
+        "items": [
+          {
+            "name": "TheBurger",
+            "quantity": "1",
+            "price": "6.99"
+          },
+          {
+            "name": "PepperJack",
+            "quantity": null,
+            "price": "0.99"
+          },
+          {
+            "name": "Bacon",
+            "quantity": null,
+            "price": "0.99"
+          },
+          {
+            "name": "Jalapenos",
+            "quantity": null,
+            "price": "0.99"
+          },
+          {
+            "name": "FriedEgg",
+            "quantity": null,
+            "price": "1.49"
+          },
+          {
+            "name": "RegularFry",
+            "quantity": "1",
+            "price": "2.99"
+          },
+          {
+            "name": "FountainSoda",
+            "quantity": "1",
+            "price": "2.60"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 1,
+          "true_null": 4,
+          "missing": 3,
+          "wrong": 1,
+          "invented": 1,
+          "crashed": 0
+        },
+        "accuracy_all": 0.5,
+        "accuracy_present_only": 0.2,
+        "per_field": {
+          "store_name": "invented",
+          "store_address": "wrong",
+          "phone": "correct",
+          "date": "missing",
+          "time": "missing",
+          "subtotal": "true_null",
+          "tax": "true_null",
+          "tips": "true_null",
+          "total": "true_null",
+          "items": "missing"
+        },
+        "items_detail": {
+          "status": "missing",
+          "matched": 0,
+          "gt_count": 7,
+          "pred_count": 0,
+          "missing": 7,
+          "invented": 0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 1,
+          "true_null": 4,
+          "missing": 1,
+          "wrong": 3,
+          "invented": 1,
+          "crashed": 0
+        },
+        "accuracy_all": 0.5,
+        "accuracy_present_only": 0.2,
+        "per_field": {
+          "store_name": "invented",
+          "store_address": "wrong",
+          "phone": "missing",
+          "date": "wrong",
+          "time": "correct",
+          "subtotal": "true_null",
+          "tax": "true_null",
+          "tips": "true_null",
+          "total": "true_null",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 7,
+          "pred_count": 3,
+          "missing": 7,
+          "invented": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 4,
+          "true_null": 5,
+          "missing": 1,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.9,
+        "accuracy_present_only": 0.8,
+        "per_field": {
+          "store_name": "true_null",
+          "store_address": "correct",
+          "phone": "correct",
+          "date": "missing",
+          "time": "correct",
+          "subtotal": "true_null",
+          "tax": "true_null",
+          "tips": "true_null",
+          "total": "true_null",
+          "items": "correct"
+        },
+        "items_detail": {
+          "status": "correct",
+          "matched": 7,
+          "gt_count": 7,
+          "pred_count": 7,
+          "missing": 0,
+          "invented": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "image_file": "474a775bf107d1b756ecd7acca4a3f41d3d06280.jpeg",
+      "tag": "difficult",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "resize",
+        "deskew",
+        "clahe"
+      ],
+      "preprocessing_time_ms": 115.072,
+      "without_prep_ocr_ms": 711.669,
+      "with_prep_ocr_ms": 767.974,
+      "without_prep_predicted": {
+        "store_name": "THE ALLEY",
+        "store_address": null,
+        "phone": null,
+        "date": "07/06/15",
+        "time": "13:28",
+        "items": [
+          {
+            "name": "Cappuccino",
+            "quantity": "1",
+            "price": "10.50"
+          },
+          {
+            "name": "Cola",
+            "quantity": "3",
+            "price": "7.00"
+          },
+          {
+            "name": "Sourcy Blauw",
+            "quantity": "2",
+            "price": "10.90"
+          },
+          {
+            "name": "Norwegian",
+            "quantity": "1",
+            "price": "9.50"
+          },
+          {
+            "name": "English",
+            "quantity": "1",
+            "price": "17.90"
+          },
+          {
+            "name": "Celebrity Burger",
+            "quantity": "1",
+            "price": "17.90"
+          },
+          {
+            "name": "Celebrity Burger",
+            "quantity": "1",
+            "price": "18.90"
+          },
+          {
+            "name": "Btw keuken",
+            "quantity": null,
+            "price": "115.00"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "with_prep_predicted": {
+        "store_name": "THE ALLEY",
+        "store_address": null,
+        "phone": null,
+        "date": "07/06/15",
+        "time": "13:28",
+        "items": [
+          {
+            "name": "Cappuccino",
+            "quantity": "1",
+            "price": "4.50"
+          },
+          {
+            "name": "3x.Cola",
+            "quantity": null,
+            "price": "70.50"
+          },
+          {
+            "name": "\u00ae Sourcy Blauw",
+            "quantity": "2",
+            "price": "7.00"
+          },
+          {
+            "name": "Norwegian",
+            "quantity": "1",
+            "price": "10.90"
+          },
+          {
+            "name": "English",
+            "quantity": "1",
+            "price": "9.50"
+          },
+          {
+            "name": "Celebrity Burger",
+            "quantity": "1",
+            "price": "17.90"
+          },
+          {
+            "name": "Celebrity Burger",
+            "quantity": "1",
+            "price": "17.90"
+          },
+          {
+            "name": "American burger",
+            "quantity": "1",
+            "price": "18.90"
+          },
+          {
+            "name": "Totaal",
+            "quantity": null,
+            "price": "115.00"
+          },
+          {
+            "name": "Btw Jaag",
+            "quantity": null,
+            "price": "1.25"
+          },
+          {
+            "name": "Btw keuken",
+            "quantity": null,
+            "price": "5.20"
+          },
+          {
+            "name": "Contant",
+            "quantity": null,
+            "price": "115.00"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "gt_oracle_predicted": {
+        "store_name": "THEALLEY",
+        "store_address": null,
+        "phone": null,
+        "date": "07/06/15",
+        "time": "13:28",
+        "items": [
+          {
+            "name": "Cappuccino",
+            "quantity": "1",
+            "price": "10.50"
+          },
+          {
+            "name": "Cola",
+            "quantity": "3",
+            "price": "7.00"
+          },
+          {
+            "name": "SourcBlauw",
+            "quantity": "2",
+            "price": "10.90"
+          },
+          {
+            "name": "Norwegian",
+            "quantity": "1",
+            "price": "9.50"
+          },
+          {
+            "name": "English",
+            "quantity": "1",
+            "price": "17.90"
+          },
+          {
+            "name": "CelebrityBurger",
+            "quantity": "1",
+            "price": "17.90"
+          },
+          {
+            "name": "CelebrityBurger",
+            "quantity": "1",
+            "price": "17.90"
+          },
+          {
+            "name": "CelebrityBurger",
+            "quantity": "1",
+            "price": "18.90"
+          },
+          {
+            "name": "Totaal",
+            "quantity": null,
+            "price": "1.25"
+          },
+          {
+            "name": "Btwlaag",
+            "quantity": null,
+            "price": "5.26"
+          },
+          {
+            "name": "Btwkeuken",
+            "quantity": null,
+            "price": "115.00"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 2,
+          "true_null": 3,
+          "missing": 3,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.5,
+        "accuracy_present_only": 0.2857,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "true_null",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 3,
+          "gt_count": 9,
+          "pred_count": 8,
+          "missing": 6,
+          "invented": 5,
+          "precision": 0.375,
+          "recall": 0.3333,
+          "f1": 0.3529
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 2,
+          "true_null": 3,
+          "missing": 3,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.5,
+        "accuracy_present_only": 0.2857,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "true_null",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 1,
+          "gt_count": 9,
+          "pred_count": 12,
+          "missing": 8,
+          "invented": 11,
+          "precision": 0.0833,
+          "recall": 0.1111,
+          "f1": 0.0952
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 2,
+          "true_null": 3,
+          "missing": 3,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.5,
+        "accuracy_present_only": 0.2857,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "true_null",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 7,
+          "gt_count": 9,
+          "pred_count": 11,
+          "missing": 2,
+          "invented": 4,
+          "precision": 0.6364,
+          "recall": 0.7778,
+          "f1": 0.7
+        }
+      }
+    },
+    {
+      "image_file": "48a658a325e2879cc2e0856c653105f9fdab7645.jpeg",
+      "tag": "difficult",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "resize",
+        "deskew",
+        "clahe"
+      ],
+      "preprocessing_time_ms": 106.773,
+      "without_prep_ocr_ms": 594.379,
+      "with_prep_ocr_ms": 605.591,
+      "without_prep_predicted": {
+        "store_name": "Kinton Ranen 5",
+        "store_address": "$86 Church St, Toronto,0N, \u00a558 242",
+        "phone": "(416) 977-0889",
+        "date": "09/09/17",
+        "time": "21:19:31",
+        "items": [
+          {
+            "name": "_ Chicken Original 11,99",
+            "quantity": "1",
+            "price": "11.98"
+          },
+          {
+            "name": "Ix. Extra Pork 15,59",
+            "quantity": null,
+            "price": "15.59"
+          },
+          {
+            "name": "tx Hot Sake 5.90",
+            "quantity": null,
+            "price": "5.90"
+          },
+          {
+            "name": "x PINK CALPICO SAKE 7.00",
+            "quantity": null,
+            "price": "7.00"
+          }
+        ],
+        "subtotal": "40.48",
+        "tax": null,
+        "tips": null,
+        "total": "45.74"
+      },
+      "with_prep_predicted": {
+        "store_name": "Kinton Ramen 5",
+        "store_address": "AY 996 Church St, Toronto,0N, M5B 242",
+        "phone": "(416) 977-0999",
+        "date": "8/09/17",
+        "time": "21:19:31",
+        "items": [
+          {
+            "name": "Chicken Original 11,99",
+            "quantity": "1",
+            "price": "11.99"
+          },
+          {
+            "name": "1x. Extra\u2019 Pork 15.59",
+            "quantity": null,
+            "price": "16.59"
+          },
+          {
+            "name": "ix Hot Sake 5.90)",
+            "quantity": null,
+            "price": "5.90"
+          },
+          {
+            "name": "PINK CALPICO SAKE 7,00",
+            "quantity": "1",
+            "price": "7.00"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "gt_oracle_predicted": {
+        "store_name": "KintonRamen5",
+        "store_address": "396ChurchSt,Toronto,ON,M5B2A2",
+        "phone": "(416)977-0999",
+        "date": "03/09/17",
+        "time": "21:19:31",
+        "items": [
+          {
+            "name": "ChickenOriginal 11.99",
+            "quantity": "1",
+            "price": "11.99"
+          },
+          {
+            "name": "ExtraPork 15.59",
+            "quantity": "1",
+            "price": "15.59"
+          },
+          {
+            "name": "HotSake 5.90",
+            "quantity": "1",
+            "price": "5.90"
+          },
+          {
+            "name": "PINKCALPICOSAKE 7.00",
+            "quantity": "1",
+            "price": "7.00"
+          }
+        ],
+        "subtotal": "40.48",
+        "tax": null,
+        "tips": null,
+        "total": "45.74"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 3,
+          "true_null": 1,
+          "missing": 1,
+          "wrong": 5,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.4,
+        "accuracy_present_only": 0.3333,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "wrong",
+          "date": "wrong",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 4,
+          "pred_count": 4,
+          "missing": 4,
+          "invented": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 2,
+          "true_null": 1,
+          "missing": 3,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.3,
+        "accuracy_present_only": 0.2222,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "correct",
+          "date": "wrong",
+          "time": "correct",
+          "subtotal": "missing",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 4,
+          "pred_count": 4,
+          "missing": 4,
+          "invented": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 7,
+          "true_null": 1,
+          "missing": 1,
+          "wrong": 1,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.8,
+        "accuracy_present_only": 0.7778,
+        "per_field": {
+          "store_name": "correct",
+          "store_address": "correct",
+          "phone": "correct",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 4,
+          "pred_count": 4,
+          "missing": 4,
+          "invented": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "image_file": "5b72895500ae6d07d37191d7facbf3f51fa31835.jpeg",
+      "tag": "clean",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale"
+      ],
+      "preprocessing_time_ms": 122.423,
+      "without_prep_ocr_ms": 769.647,
+      "with_prep_ocr_ms": 703.455,
+      "without_prep_predicted": {
+        "store_name": "SHIMBASHI SOBA",
+        "store_address": "290 Orchard Road #B\\-4",
+        "phone": "67359883",
+        "date": "02/03/2011",
+        "time": "20:07",
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": "118.05"
+      },
+      "with_prep_predicted": {
+        "store_name": "SHIMBASHI SOBA",
+        "store_address": "290 Orchard Road #B\\-4)",
+        "phone": "67359883",
+        "date": "02/03/2011",
+        "time": "20:07",
+        "items": [],
+        "subtotal": "100.30",
+        "tax": "7.12",
+        "tips": null,
+        "total": "118.05"
+      },
+      "gt_oracle_predicted": {
+        "store_name": "SHIMBASHISOBA",
+        "store_address": "290OrchardRoad#B1-41",
+        "phone": "67359882",
+        "date": "02/03/2011",
+        "time": "20:07",
+        "items": [
+          {
+            "name": "Ocha",
+            "quantity": "3",
+            "price": "3.60"
+          },
+          {
+            "name": "Mugi-Cha",
+            "quantity": "1",
+            "price": "1.50"
+          },
+          {
+            "name": "ShoukadouBset(Udon)",
+            "quantity": "1",
+            "price": "26.80"
+          },
+          {
+            "name": "ShoukadouBset",
+            "quantity": "1",
+            "price": "26.80"
+          },
+          {
+            "name": "TemDonsobaset",
+            "quantity": "1",
+            "price": "21.80"
+          },
+          {
+            "name": "Valueset",
+            "quantity": "1",
+            "price": "19.80"
+          }
+        ],
+        "subtotal": "100.30",
+        "tax": "7.72",
+        "tips": null,
+        "total": "118.05"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 3,
+          "true_null": 1,
+          "missing": 3,
+          "wrong": 3,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.4,
+        "accuracy_present_only": 0.3333,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "wrong",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "missing",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "missing"
+        },
+        "items_detail": {
+          "status": "missing",
+          "matched": 0,
+          "gt_count": 7,
+          "pred_count": 0,
+          "missing": 7,
+          "invented": 0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 4,
+          "true_null": 1,
+          "missing": 1,
+          "wrong": 4,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.5,
+        "accuracy_present_only": 0.4444,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "wrong",
+          "phone": "wrong",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "wrong",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "missing"
+        },
+        "items_detail": {
+          "status": "missing",
+          "matched": 0,
+          "gt_count": 7,
+          "pred_count": 0,
+          "missing": 7,
+          "invented": 0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 7,
+          "true_null": 1,
+          "missing": 0,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.8,
+        "accuracy_present_only": 0.7778,
+        "per_field": {
+          "store_name": "correct",
+          "store_address": "wrong",
+          "phone": "correct",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "correct",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 6,
+          "gt_count": 7,
+          "pred_count": 6,
+          "missing": 1,
+          "invented": 0,
+          "precision": 1.0,
+          "recall": 0.8571,
+          "f1": 0.9231
+        }
+      }
+    },
+    {
+      "image_file": "7bab79f40cfe828ca941522fd86324822f25e091.jpeg",
+      "tag": "noisy",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "clahe"
+      ],
+      "preprocessing_time_ms": 547.084,
+      "without_prep_ocr_ms": 983.335,
+      "with_prep_ocr_ms": 1548.024,
+      "without_prep_predicted": {
+        "store_name": "The Pancake Parlour",
+        "store_address": null,
+        "phone": null,
+        "date": "MAY 08, 17",
+        "time": null,
+        "items": [
+          {
+            "name": "Bavarian Apple",
+            "quantity": null,
+            "price": "18.90"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "with_prep_predicted": {
+        "store_name": "The Pancake Par ]our",
+        "store_address": null,
+        "phone": null,
+        "date": "08 May 17",
+        "time": "01:46 PM",
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "gt_oracle_predicted": {
+        "store_name": "ThePancakeParlour",
+        "store_address": null,
+        "phone": null,
+        "date": "0.3.14",
+        "time": "13:46",
+        "items": [
+          {
+            "name": "BavarianApple",
+            "quantity": null,
+            "price": "18.90"
+          }
+        ],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": "43.80"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 0,
+          "true_null": 2,
+          "missing": 5,
+          "wrong": 3,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.2,
+        "accuracy_present_only": 0.0,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "wrong",
+          "time": "missing",
+          "subtotal": "missing",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 0,
+          "gt_count": 2,
+          "pred_count": 1,
+          "missing": 2,
+          "invented": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 1,
+          "true_null": 2,
+          "missing": 5,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.3,
+        "accuracy_present_only": 0.125,
+        "per_field": {
+          "store_name": "wrong",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "wrong",
+          "time": "correct",
+          "subtotal": "missing",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "missing"
+        },
+        "items_detail": {
+          "status": "missing",
+          "matched": 0,
+          "gt_count": 2,
+          "pred_count": 0,
+          "missing": 2,
+          "invented": 0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 3,
+          "true_null": 2,
+          "missing": 3,
+          "wrong": 2,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.5,
+        "accuracy_present_only": 0.375,
+        "per_field": {
+          "store_name": "correct",
+          "store_address": "missing",
+          "phone": "true_null",
+          "date": "wrong",
+          "time": "correct",
+          "subtotal": "missing",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 1,
+          "gt_count": 2,
+          "pred_count": 1,
+          "missing": 1,
+          "invented": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        }
+      }
+    },
+    {
+      "image_file": "8e2e4616f89ef8627951979bbc998debf9e7236c.jpeg",
+      "tag": "difficult",
+      "crashed": false,
+      "error": null,
+      "operations_applied": [
+        "grayscale",
+        "resize",
+        "deskew",
+        "clahe"
+      ],
+      "preprocessing_time_ms": 112.182,
+      "without_prep_ocr_ms": 461.728,
+      "with_prep_ocr_ms": 561.243,
+      "without_prep_predicted": {
+        "store_name": "psentation of the",
+        "store_address": null,
+        "phone": null,
+        "date": null,
+        "time": null,
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "with_prep_predicted": {
+        "store_name": null,
+        "store_address": null,
+        "phone": null,
+        "date": null,
+        "time": null,
+        "items": [],
+        "subtotal": null,
+        "tax": null,
+        "tips": null,
+        "total": null
+      },
+      "gt_oracle_predicted": {
+        "store_name": "QTY Amount",
+        "store_address": null,
+        "phone": "604-683-3806",
+        "date": "12/29/2014",
+        "time": "9:54:44PM",
+        "items": [
+          {
+            "name": "DEPOSIT10c",
+            "quantity": "1",
+            "price": "0.10"
+          }
+        ],
+        "subtotal": "34.90",
+        "tax": "3.00",
+        "tips": null,
+        "total": "34.90"
+      },
+      "without_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 0,
+          "true_null": 3,
+          "missing": 6,
+          "wrong": 0,
+          "invented": 1,
+          "crashed": 0
+        },
+        "accuracy_all": 0.3,
+        "accuracy_present_only": 0.0,
+        "per_field": {
+          "store_name": "invented",
+          "store_address": "true_null",
+          "phone": "missing",
+          "date": "missing",
+          "time": "missing",
+          "subtotal": "true_null",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "missing"
+        },
+        "items_detail": {
+          "status": "missing",
+          "matched": 0,
+          "gt_count": 5,
+          "pred_count": 0,
+          "missing": 5,
+          "invented": 0,
+          "f1": 0.0
+        }
+      },
+      "with_prep_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 0,
+          "true_null": 4,
+          "missing": 6,
+          "wrong": 0,
+          "invented": 0,
+          "crashed": 0
+        },
+        "accuracy_all": 0.4,
+        "accuracy_present_only": 0.0,
+        "per_field": {
+          "store_name": "true_null",
+          "store_address": "true_null",
+          "phone": "missing",
+          "date": "missing",
+          "time": "missing",
+          "subtotal": "true_null",
+          "tax": "missing",
+          "tips": "true_null",
+          "total": "missing",
+          "items": "missing"
+        },
+        "items_detail": {
+          "status": "missing",
+          "matched": 0,
+          "gt_count": 5,
+          "pred_count": 0,
+          "missing": 5,
+          "invented": 0,
+          "f1": 0.0
+        }
+      },
+      "gt_oracle_score": {
+        "total_fields": 10,
+        "counts": {
+          "correct": 5,
+          "true_null": 2,
+          "missing": 0,
+          "wrong": 1,
+          "invented": 2,
+          "crashed": 0
+        },
+        "accuracy_all": 0.7,
+        "accuracy_present_only": 0.8333,
+        "per_field": {
+          "store_name": "invented",
+          "store_address": "true_null",
+          "phone": "correct",
+          "date": "correct",
+          "time": "correct",
+          "subtotal": "invented",
+          "tax": "correct",
+          "tips": "true_null",
+          "total": "correct",
+          "items": "wrong"
+        },
+        "items_detail": {
+          "status": "wrong",
+          "matched": 1,
+          "gt_count": 5,
+          "pred_count": 1,
+          "missing": 4,
+          "invented": 0,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333
+        }
+      }
+    }
+  ]
+}

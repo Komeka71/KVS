@@ -1,0 +1,351 @@
+{
+  "image_file": "476e97bc3339bcc5a805b29157b7b85f060a9ea0.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "noisy",
+  "tag_reason": "uneven_lighting",
+  "expected": {
+    "store_name": "IKEA IKEANORTHLAKES",
+    "store_address": "3NorthLakesDrive,NorthLakes",
+    "phone": null,
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": "Meatballs/sml",
+        "quantity": "1",
+        "price": "1.49"
+      },
+      {
+        "name": "Cinnamonbun",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": "Garlicbread",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": "K\u00c4LLVATTENwater",
+        "quantity": "1",
+        "price": "2.99"
+      },
+      {
+        "name": "Coffee",
+        "quantity": "1",
+        "price": null
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "gt_boxes": [
+    {
+      "text": "IKEA",
+      "x": 142,
+      "y": 26,
+      "w": 90,
+      "h": 17,
+      "label": 1
+    },
+    {
+      "text": "IKEANORTHLAKES",
+      "x": 116,
+      "y": 87,
+      "w": 117,
+      "h": 13,
+      "label": 1
+    },
+    {
+      "text": "3NorthLakesDrive,NorthLakes",
+      "x": 60,
+      "y": 97,
+      "w": 230,
+      "h": 17,
+      "label": 3
+    },
+    {
+      "text": "ABN:84006270757",
+      "x": 155,
+      "y": 110,
+      "w": 114,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "Qty",
+      "x": 30,
+      "y": 168,
+      "w": 23,
+      "h": 13,
+      "label": 14
+    },
+    {
+      "text": "Name",
+      "x": 59,
+      "y": 166,
+      "w": 31,
+      "h": 14,
+      "label": 12
+    },
+    {
+      "text": "Price",
+      "x": 221,
+      "y": 163,
+      "w": 38,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "Total",
+      "x": 286,
+      "y": 160,
+      "w": 36,
+      "h": 12,
+      "label": 16
+    },
+    {
+      "text": "1",
+      "x": 30,
+      "y": 195,
+      "w": 7,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 30,
+      "y": 209,
+      "w": 7,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 31,
+      "y": 223,
+      "w": 7,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 31,
+      "y": 237,
+      "w": 7,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 31,
+      "y": 251,
+      "w": 6,
+      "h": 11,
+      "label": 13
+    },
+    {
+      "text": "Meatballs/sml",
+      "x": 59,
+      "y": 191,
+      "w": 95,
+      "h": 16,
+      "label": 11
+    },
+    {
+      "text": "Cinnamonbun",
+      "x": 60,
+      "y": 206,
+      "w": 90,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "Garlicbread",
+      "x": 60,
+      "y": 218,
+      "w": 90,
+      "h": 16,
+      "label": 11
+    },
+    {
+      "text": "K\u00c4LLVATTENwater",
+      "x": 59,
+      "y": 231,
+      "w": 121,
+      "h": 17,
+      "label": 11
+    },
+    {
+      "text": "Coffee",
+      "x": 60,
+      "y": 248,
+      "w": 45,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "3.69",
+      "x": 231,
+      "y": 187,
+      "w": 30,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "1.49",
+      "x": 231,
+      "y": 201,
+      "w": 30,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "2.00",
+      "x": 232,
+      "y": 215,
+      "w": 30,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "2.00",
+      "x": 232,
+      "y": 228,
+      "w": 32,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "2.99",
+      "x": 234,
+      "y": 242,
+      "w": 31,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "3.69",
+      "x": 296,
+      "y": 187,
+      "w": 30,
+      "h": 11,
+      "label": 15
+    },
+    {
+      "text": "1.49",
+      "x": 298,
+      "y": 200,
+      "w": 30,
+      "h": 13,
+      "label": 15
+    },
+    {
+      "text": "2.00",
+      "x": 299,
+      "y": 214,
+      "w": 30,
+      "h": 12,
+      "label": 15
+    },
+    {
+      "text": "2.00",
+      "x": 299,
+      "y": 226,
+      "w": 32,
+      "h": 13,
+      "label": 15
+    },
+    {
+      "text": "2.99",
+      "x": 300,
+      "y": 239,
+      "w": 31,
+      "h": 14,
+      "label": 15
+    },
+    {
+      "text": "12.17",
+      "x": 297,
+      "y": 266,
+      "w": 36,
+      "h": 14,
+      "label": 24
+    },
+    {
+      "text": "0.92",
+      "x": 303,
+      "y": 281,
+      "w": 32,
+      "h": 13,
+      "label": 20
+    },
+    {
+      "text": "11.25",
+      "x": 300,
+      "y": 308,
+      "w": 39,
+      "h": 15,
+      "label": 18
+    },
+    {
+      "text": "12.17",
+      "x": 303,
+      "y": 351,
+      "w": 40,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "Invoice332157#ORIGINAL",
+      "x": 25,
+      "y": 416,
+      "w": 194,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "EFT",
+      "x": 26,
+      "y": 359,
+      "w": 25,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "Received:",
+      "x": 27,
+      "y": 346,
+      "w": 69,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "NetSubTotal",
+      "x": 27,
+      "y": 316,
+      "w": 92,
+      "h": 16,
+      "label": 18
+    },
+    {
+      "text": "GST",
+      "x": 28,
+      "y": 291,
+      "w": 24,
+      "h": 13,
+      "label": 20
+    },
+    {
+      "text": "Total",
+      "x": 29,
+      "y": 276,
+      "w": 36,
+      "h": 14,
+      "label": 24
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "image_file": "d4cc218aef4575c0499aa3c93c290d87e268048d.jpeg",
+  "split": "train",
+  "source_label_file": "test.txt",
+  "tag": "difficult",
+  "tag_reason": "low_contrast,small_resolution",
+  "expected": {
+    "store_name": "RoyalHotel TaxInvoice",
+    "store_address": null,
+    "phone": null,
+    "date": "30-DEC-2016",
+    "time": "12:58PM",
+    "items": [
+      {
+        "name": "ChickAvocadoFoc",
+        "quantity": null,
+        "price": "$16.90"
+      },
+      {
+        "name": "VeggieBurger",
+        "quantity": null,
+        "price": "$14.90"
+      },
+      {
+        "name": "ChickenSupreme",
+        "quantity": null,
+        "price": "$25.90"
+      },
+      {
+        "name": "Chips+Salad",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "LunchSpecial2",
+        "quantity": null,
+        "price": "$11.90"
+      },
+      {
+        "name": "Chips+Salad",
+        "quantity": null,
+        "price": null
+      }
+    ],
+    "subtotal": "$69.60",
+    "tax": "$6.33",
+    "tips": null,
+    "total": "$69.60"
+  },
+  "gt_boxes": [
+    {
+      "text": "WelcomeToThe",
+      "x": 35,
+      "y": 38,
+      "w": 119,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "RoyalHotel",
+      "x": 44,
+      "y": 59,
+      "w": 102,
+      "h": 21,
+      "label": 1
+    },
+    {
+      "text": "TaxInvoice",
+      "x": 44,
+      "y": 81,
+      "w": 103,
+      "h": 16,
+      "label": 1
+    },
+    {
+      "text": "ABN:12097860887",
+      "x": 7,
+      "y": 96,
+      "w": 174,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "----Main----",
+      "x": 6,
+      "y": 152,
+      "w": 67,
+      "h": 10,
+      "label": 25
+    },
+    {
+      "text": "$69.60",
+      "x": 109,
+      "y": 154,
+      "w": 31,
+      "h": 9,
+      "label": 25
+    },
+    {
+      "text": "ChickAvocadoFoc",
+      "x": 46,
+      "y": 164,
+      "w": 83,
+      "h": 10,
+      "label": 11
+    },
+    {
+      "text": "$16.90",
+      "x": 144,
+      "y": 163,
+      "w": 31,
+      "h": 9,
+      "label": 15
+    },
+    {
+      "text": "$14.90",
+      "x": 146,
+      "y": 175,
+      "w": 29,
+      "h": 7,
+      "label": 15
+    },
+    {
+      "text": "$25.90",
+      "x": 145,
+      "y": 187,
+      "w": 30,
+      "h": 9,
+      "label": 15
+    },
+    {
+      "text": "VeggieBurger",
+      "x": 45,
+      "y": 176,
+      "w": 69,
+      "h": 9,
+      "label": 11
+    },
+    {
+      "text": "ChickenSupreme",
+      "x": 45,
+      "y": 187,
+      "w": 79,
+      "h": 10,
+      "label": 11
+    },
+    {
+      "text": "Chips+Salad",
+      "x": 51,
+      "y": 199,
+      "w": 69,
+      "h": 9,
+      "label": 11
+    },
+    {
+      "text": "LunchSpecial2",
+      "x": 45,
+      "y": 210,
+      "w": 80,
+      "h": 8,
+      "label": 11
+    },
+    {
+      "text": "$11.90",
+      "x": 144,
+      "y": 209,
+      "w": 31,
+      "h": 10,
+      "label": 15
+    },
+    {
+      "text": "Chips+Salad",
+      "x": 51,
+      "y": 221,
+      "w": 69,
+      "h": 9,
+      "label": 11
+    },
+    {
+      "text": "Subtotal",
+      "x": 45,
+      "y": 244,
+      "w": 42,
+      "h": 10,
+      "label": 18
+    },
+    {
+      "text": "$69.60",
+      "x": 145,
+      "y": 243,
+      "w": 32,
+      "h": 10,
+      "label": 17
+    },
+    {
+      "text": "$6.33",
+      "x": 150,
+      "y": 254,
+      "w": 27,
+      "h": 9,
+      "label": 19
+    },
+    {
+      "text": "$69.60",
+      "x": 146,
+      "y": 267,
+      "w": 30,
+      "h": 9,
+      "label": 23
+    },
+    {
+      "text": "$69.60",
+      "x": 146,
+      "y": 290,
+      "w": 31,
+      "h": 8,
+      "label": 25
+    },
+    {
+      "text": "$0.00",
+      "x": 151,
+      "y": 312,
+      "w": 26,
+      "h": 9,
+      "label": 25
+    },
+    {
+      "text": "GST",
+      "x": 45,
+      "y": 256,
+      "w": 16,
+      "h": 8,
+      "label": 20
+    },
+    {
+      "text": "Total",
+      "x": 45,
+      "y": 267,
+      "w": 26,
+      "h": 10,
+      "label": 24
+    },
+    {
+      "text": "Cash",
+      "x": 45,
+      "y": 293,
+      "w": 22,
+      "h": 8,
+      "label": 25
+    },
+    {
+      "text": "Change",
+      "x": 44,
+      "y": 316,
+      "w": 33,
+      "h": 9,
+      "label": 25
+    },
+    {
+      "text": "30-DEC-2016",
+      "x": 3,
+      "y": 360,
+      "w": 101,
+      "h": 23,
+      "label": 7
+    },
+    {
+      "text": "12:58PM",
+      "x": 115,
+      "y": 359,
+      "w": 61,
+      "h": 16,
+      "label": 9
+    },
+    {
+      "text": "ThankYou",
+      "x": 51,
+      "y": 382,
+      "w": 90,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "DocketNumber:32",
+      "x": 2,
+      "y": 401,
+      "w": 157,
+      "h": 27,
+      "label": 25
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "image_file": "1d9b1fc7e0af78b4ed50a4ab0c853b98f2c2cd45.jpeg",
+  "split": "test",
+  "source_label_file": "test.txt",
+  "tag": "difficult",
+  "tag_reason": "uneven_lighting,small_resolution",
+  "expected": {
+    "store_name": "LoneStarCafe",
+    "store_address": "237Losoya",
+    "phone": null,
+    "date": "6/3/16",
+    "time": "4:45PM",
+    "items": [
+      {
+        "name": "AvionSilver",
+        "quantity": null,
+        "price": "$9.50"
+      },
+      {
+        "name": "12ozBudLight",
+        "quantity": null,
+        "price": "$4.25"
+      },
+      {
+        "name": "FriedPickles",
+        "quantity": null,
+        "price": "$6.99"
+      },
+      {
+        "name": "DonionRings",
+        "quantity": null,
+        "price": "$8.99"
+      },
+      {
+        "name": "DChickenWings",
+        "quantity": null,
+        "price": "$9.99"
+      },
+      {
+        "name": "BudLightAluminum16oz",
+        "quantity": null,
+        "price": "$5.00"
+      },
+      {
+        "name": "BudLightAluminum16oz",
+        "quantity": null,
+        "price": "$5.00"
+      }
+    ],
+    "subtotal": "$49.72",
+    "tax": "$1.96",
+    "tips": "$67.28",
+    "total": "$53.82"
+  },
+  "gt_boxes": [
+    {
+      "text": "LoneStarCafe",
+      "x": 111,
+      "y": 9,
+      "w": 77,
+      "h": 18,
+      "label": 1
+    },
+    {
+      "text": "237Losoya",
+      "x": 121,
+      "y": 26,
+      "w": 55,
+      "h": 12,
+      "label": 3
+    },
+    {
+      "text": "6/3/16",
+      "x": 111,
+      "y": 39,
+      "w": 33,
+      "h": 10,
+      "label": 7
+    },
+    {
+      "text": "4:45PM",
+      "x": 149,
+      "y": 40,
+      "w": 38,
+      "h": 11,
+      "label": 9
+    },
+    {
+      "text": "IsabelDonTable:346Check:8829",
+      "x": 32,
+      "y": 48,
+      "w": 172,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "Guest:1Ticket:17469",
+      "x": 29,
+      "y": 73,
+      "w": 130,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "AvionSilver",
+      "x": 40,
+      "y": 87,
+      "w": 69,
+      "h": 12,
+      "label": 11
+    },
+    {
+      "text": "12ozBudLight",
+      "x": 41,
+      "y": 100,
+      "w": 78,
+      "h": 13,
+      "label": 11
+    },
+    {
+      "text": "FriedPickles",
+      "x": 39,
+      "y": 113,
+      "w": 74,
+      "h": 13,
+      "label": 11
+    },
+    {
+      "text": "DonionRings",
+      "x": 38,
+      "y": 126,
+      "w": 75,
+      "h": 15,
+      "label": 11
+    },
+    {
+      "text": "DChickenWings",
+      "x": 37,
+      "y": 139,
+      "w": 87,
+      "h": 15,
+      "label": 11
+    },
+    {
+      "text": "BudLightAluminum16oz",
+      "x": 36,
+      "y": 153,
+      "w": 138,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "BudLightAluminum16oz",
+      "x": 35,
+      "y": 167,
+      "w": 139,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "$9.50",
+      "x": 230,
+      "y": 94,
+      "w": 28,
+      "h": 11,
+      "label": 15
+    },
+    {
+      "text": "$4.25",
+      "x": 231,
+      "y": 107,
+      "w": 28,
+      "h": 9,
+      "label": 15
+    },
+    {
+      "text": "$6.99",
+      "x": 231,
+      "y": 120,
+      "w": 28,
+      "h": 9,
+      "label": 15
+    },
+    {
+      "text": "$8.99",
+      "x": 232,
+      "y": 132,
+      "w": 27,
+      "h": 11,
+      "label": 15
+    },
+    {
+      "text": "$9.99",
+      "x": 232,
+      "y": 145,
+      "w": 29,
+      "h": 10,
+      "label": 15
+    },
+    {
+      "text": "$5.00",
+      "x": 232,
+      "y": 157,
+      "w": 28,
+      "h": 10,
+      "label": 15
+    },
+    {
+      "text": "$5.00",
+      "x": 232,
+      "y": 170,
+      "w": 30,
+      "h": 10,
+      "label": 15
+    },
+    {
+      "text": "$49.72",
+      "x": 227,
+      "y": 197,
+      "w": 36,
+      "h": 11,
+      "label": 17
+    },
+    {
+      "text": "$49.72",
+      "x": 227,
+      "y": 226,
+      "w": 35,
+      "h": 11,
+      "label": 17
+    },
+    {
+      "text": "$2.14",
+      "x": 234,
+      "y": 240,
+      "w": 30,
+      "h": 11,
+      "label": 19
+    },
+    {
+      "text": "$1.96",
+      "x": 233,
+      "y": 254,
+      "w": 31,
+      "h": 13,
+      "label": 19
+    },
+    {
+      "text": "Sub-Tota",
+      "x": 70,
+      "y": 193,
+      "w": 46,
+      "h": 16,
+      "label": 18
+    },
+    {
+      "text": "Sub-Tota",
+      "x": 32,
+      "y": 223,
+      "w": 53,
+      "h": 12,
+      "label": 18
+    },
+    {
+      "text": "SalesTax",
+      "x": 31,
+      "y": 237,
+      "w": 55,
+      "h": 12,
+      "label": 20
+    },
+    {
+      "text": "LiguorSalesTax",
+      "x": 31,
+      "y": 252,
+      "w": 96,
+      "h": 13,
+      "label": 20
+    },
+    {
+      "text": "$53.82",
+      "x": 228,
+      "y": 283,
+      "w": 37,
+      "h": 21,
+      "label": 23
+    },
+    {
+      "text": "$53.82",
+      "x": 228,
+      "y": 308,
+      "w": 39,
+      "h": 22,
+      "label": 23
+    },
+    {
+      "text": "Total",
+      "x": 15,
+      "y": 280,
+      "w": 31,
+      "h": 23,
+      "label": 24
+    },
+    {
+      "text": "AmountDue",
+      "x": 12,
+      "y": 306,
+      "w": 65,
+      "h": 22,
+      "label": 25
+    },
+    {
+      "text": "TipGuide",
+      "x": 12,
+      "y": 344,
+      "w": 56,
+      "h": 13,
+      "label": 22
+    },
+    {
+      "text": "15%-",
+      "x": 12,
+      "y": 361,
+      "w": 23,
+      "h": 12,
+      "label": 25
+    },
+    {
+      "text": "+15%=",
+      "x": 10,
+      "y": 377,
+      "w": 31,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "20%-",
+      "x": 105,
+      "y": 362,
+      "w": 25,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "25%-",
+      "x": 204,
+      "y": 362,
+      "w": 26,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "+20%=",
+      "x": 104,
+      "y": 376,
+      "w": 32,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "+25%=",
+      "x": 199,
+      "y": 377,
+      "w": 31,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "ThankyoufordiningwithusatRiver",
+      "x": 18,
+      "y": 424,
+      "w": 239,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "Guest1",
+      "x": 20,
+      "y": 191,
+      "w": 44,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "$8.07",
+      "x": 35,
+      "y": 360,
+      "w": 32,
+      "h": 14,
+      "label": 21
+    },
+    {
+      "text": "$61.89",
+      "x": 41,
+      "y": 376,
+      "w": 39,
+      "h": 15,
+      "label": 21
+    },
+    {
+      "text": "$10.76",
+      "x": 131,
+      "y": 361,
+      "w": 38,
+      "h": 13,
+      "label": 21
+    },
+    {
+      "text": "$64.58",
+      "x": 135,
+      "y": 376,
+      "w": 40,
+      "h": 15,
+      "label": 21
+    },
+    {
+      "text": "$13.46",
+      "x": 230,
+      "y": 363,
+      "w": 39,
+      "h": 14,
+      "label": 21
+    },
+    {
+      "text": "$67.28",
+      "x": 231,
+      "y": 378,
+      "w": 38,
+      "h": 15,
+      "label": 21
+    }
+  ]
+}

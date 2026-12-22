@@ -1,0 +1,366 @@
+{
+  "image_file": "6991124a8243385547a1b9f9a9da310cfe1f3d04.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "difficult",
+  "tag_reason": "low_contrast,small_resolution",
+  "expected": {
+    "store_name": "SARIRATU",
+    "store_address": "20PahangStre, Singapore198617",
+    "phone": "62949983",
+    "date": "24/12/2014",
+    "time": "18:00",
+    "items": [
+      {
+        "name": "AlpokatJuice",
+        "quantity": "1",
+        "price": null
+      },
+      {
+        "name": "AyamKg.Panggang",
+        "quantity": "1",
+        "price": "5.00"
+      },
+      {
+        "name": "WHITERICE",
+        "quantity": "2",
+        "price": "5.00"
+      },
+      {
+        "name": "TelurDadar",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": "SambalGrg",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": "SambalHij/Merah",
+        "quantity": "1",
+        "price": "2.50"
+      },
+      {
+        "name": "SayurLodeh",
+        "quantity": "1",
+        "price": "1.50"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "2.50"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "20.50"
+  },
+  "gt_boxes": [
+    {
+      "text": "SARIRATU",
+      "x": 98,
+      "y": 34,
+      "w": 120,
+      "h": 18,
+      "label": 1
+    },
+    {
+      "text": "Restaurant&CateringPTELTD",
+      "x": 75,
+      "y": 46,
+      "w": 199,
+      "h": 24,
+      "label": 25
+    },
+    {
+      "text": "20PahangStre",
+      "x": 107,
+      "y": 59,
+      "w": 112,
+      "h": 21,
+      "label": 3
+    },
+    {
+      "text": "Singapore198617",
+      "x": 112,
+      "y": 75,
+      "w": 113,
+      "h": 21,
+      "label": 3
+    },
+    {
+      "text": "Tel:",
+      "x": 55,
+      "y": 86,
+      "w": 33,
+      "h": 13,
+      "label": 6
+    },
+    {
+      "text": "62949983",
+      "x": 96,
+      "y": 88,
+      "w": 59,
+      "h": 17,
+      "label": 5
+    },
+    {
+      "text": "Fax:62949913",
+      "x": 161,
+      "y": 94,
+      "w": 98,
+      "h": 22,
+      "label": 25
+    },
+    {
+      "text": "24/12/2014",
+      "x": 30,
+      "y": 99,
+      "w": 73,
+      "h": 17,
+      "label": 7
+    },
+    {
+      "text": "18:00",
+      "x": 111,
+      "y": 104,
+      "w": 35,
+      "h": 16,
+      "label": 9
+    },
+    {
+      "text": "Tm:T001Shift201412241",
+      "x": 153,
+      "y": 110,
+      "w": 146,
+      "h": 26,
+      "label": 25
+    },
+    {
+      "text": "TableSvr:Cashier001",
+      "x": 28,
+      "y": 117,
+      "w": 158,
+      "h": 25,
+      "label": 25
+    },
+    {
+      "text": "Bill:A076070",
+      "x": 53,
+      "y": 134,
+      "w": 90,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 36,
+      "y": 168,
+      "w": 5,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 33,
+      "y": 185,
+      "w": 4,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "2",
+      "x": 27,
+      "y": 204,
+      "w": 10,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 27,
+      "y": 223,
+      "w": 6,
+      "h": 14,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 24,
+      "y": 242,
+      "w": 6,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 22,
+      "y": 261,
+      "w": 6,
+      "h": 14,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 18,
+      "y": 282,
+      "w": 6,
+      "h": 14,
+      "label": 13
+    },
+    {
+      "text": "AlpokatJuice",
+      "x": 48,
+      "y": 168,
+      "w": 99,
+      "h": 21,
+      "label": 11
+    },
+    {
+      "text": "AyamKg.Panggang",
+      "x": 45,
+      "y": 185,
+      "w": 131,
+      "h": 25,
+      "label": 11
+    },
+    {
+      "text": "WHITERICE",
+      "x": 44,
+      "y": 204,
+      "w": 78,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "TelurDadar",
+      "x": 42,
+      "y": 222,
+      "w": 85,
+      "h": 20,
+      "label": 11
+    },
+    {
+      "text": "SambalGrg",
+      "x": 39,
+      "y": 243,
+      "w": 79,
+      "h": 20,
+      "label": 11
+    },
+    {
+      "text": "SambalHij/Merah",
+      "x": 36,
+      "y": 263,
+      "w": 129,
+      "h": 22,
+      "label": 11
+    },
+    {
+      "text": "SayurLodeh",
+      "x": 33,
+      "y": 283,
+      "w": 90,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "TOTAL",
+      "x": 30,
+      "y": 323,
+      "w": 79,
+      "h": 21,
+      "label": 24
+    },
+    {
+      "text": "VISA",
+      "x": 28,
+      "y": 344,
+      "w": 63,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "7093",
+      "x": 24,
+      "y": 365,
+      "w": 34,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "5.00",
+      "x": 273,
+      "y": 185,
+      "w": 30,
+      "h": 14,
+      "label": 15
+    },
+    {
+      "text": "5.00",
+      "x": 274,
+      "y": 201,
+      "w": 30,
+      "h": 15,
+      "label": 15
+    },
+    {
+      "text": "2.00",
+      "x": 274,
+      "y": 219,
+      "w": 31,
+      "h": 14,
+      "label": 15
+    },
+    {
+      "text": "2.00",
+      "x": 276,
+      "y": 237,
+      "w": 30,
+      "h": 16,
+      "label": 15
+    },
+    {
+      "text": "2.50",
+      "x": 276,
+      "y": 256,
+      "w": 31,
+      "h": 17,
+      "label": 15
+    },
+    {
+      "text": "1.50",
+      "x": 278,
+      "y": 276,
+      "w": 30,
+      "h": 16,
+      "label": 15
+    },
+    {
+      "text": "2.50",
+      "x": 277,
+      "y": 296,
+      "w": 31,
+      "h": 17,
+      "label": 15
+    },
+    {
+      "text": "20.50",
+      "x": 226,
+      "y": 335,
+      "w": 82,
+      "h": 19,
+      "label": 23
+    },
+    {
+      "text": "20.50",
+      "x": 226,
+      "y": 356,
+      "w": 82,
+      "h": 20,
+      "label": 25
+    }
+  ]
+}

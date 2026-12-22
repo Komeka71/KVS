@@ -1,0 +1,12 @@
+field,without_prep_acc_all,with_prep_acc_all,delta_all,without_prep_acc_present,with_prep_acc_present,oracle_acc_all,with_prep_missing,with_prep_wrong,with_prep_invented,with_prep_crashed
+store_name,0.4,0.6,0.2,0.5,0.75,0.6,0,1,1,0
+store_address,0.4,0.4,0.0,0.0,0.0,0.4,2,1,0,0
+phone,0.4,0.4,0.0,0.25,0.25,0.2,3,0,0,0
+date,0.8,0.6,-0.2,0.75,0.5,0.8,2,0,0,0
+time,0.8,0.8,0.0,0.75,0.75,1.0,0,1,0,0
+subtotal,0.6,0.6,0.0,0.5,0.5,1.0,2,0,0,0
+tax,0.4,0.4,0.0,0.0,0.0,0.8,2,0,1,0
+tips,1.0,1.0,0.0,1.0,1.0,1.0,0,0,0,0
+total,0.2,0.4,0.2,0.2,0.4,1.0,2,1,0,0
+items,0.0,0.0,0.0,0.0,0.0,0.2,2,3,0,0
+OVERALL,0.5,0.52,0.02,0.3429,0.3714,0.7,15,7,2,0

@@ -1,0 +1,315 @@
+{
+  "image_file": "e7d1a689a98a34874f53c3c531318665b6a8a6c8.jpeg",
+  "split": "train",
+  "source_label_file": "test.txt",
+  "tag": "noisy",
+  "tag_reason": "low_contrast",
+  "expected": {
+    "store_name": "McDonald'sRestaurart",
+    "store_address": "91-19QueenBlvd, Elmhurst, HY",
+    "phone": "7184780323",
+    "date": "Oct.10'15(Sat)",
+    "time": "11:01",
+    "items": [
+      {
+        "name": "2ApplePies",
+        "quantity": "2",
+        "price": "2.78"
+      }
+    ],
+    "subtotal": "2.78",
+    "tax": "0.25",
+    "tips": null,
+    "total": "3.03"
+  },
+  "gt_boxes": [
+    {
+      "text": "McDonald'sRestaurart",
+      "x": 828,
+      "y": 3535,
+      "w": 725,
+      "h": 84,
+      "label": 1
+    },
+    {
+      "text": "Change",
+      "x": 517,
+      "y": 3261,
+      "w": 224,
+      "h": 74,
+      "label": 25
+    },
+    {
+      "text": "CashTendered",
+      "x": 521,
+      "y": 3165,
+      "w": 455,
+      "h": 74,
+      "label": 25
+    },
+    {
+      "text": "Take-OutTotal",
+      "x": 538,
+      "y": 2981,
+      "w": 468,
+      "h": 78,
+      "label": 24
+    },
+    {
+      "text": "Tax",
+      "x": 615,
+      "y": 2811,
+      "w": 98,
+      "h": 72,
+      "label": 20
+    },
+    {
+      "text": "Subtotal",
+      "x": 544,
+      "y": 2723,
+      "w": 263,
+      "h": 70,
+      "label": 18
+    },
+    {
+      "text": "2ApplePies",
+      "x": 681,
+      "y": 2552,
+      "w": 399,
+      "h": 76,
+      "label": 11
+    },
+    {
+      "text": "2",
+      "x": 614,
+      "y": 2552,
+      "w": 47,
+      "h": 71,
+      "label": 13
+    },
+    {
+      "text": "QTY",
+      "x": 553,
+      "y": 2462,
+      "w": 99,
+      "h": 71,
+      "label": 14
+    },
+    {
+      "text": "ITEM",
+      "x": 682,
+      "y": 2471,
+      "w": 141,
+      "h": 66,
+      "label": 12
+    },
+    {
+      "text": "KVSOrder03",
+      "x": 588,
+      "y": 2299,
+      "w": 399,
+      "h": 77,
+      "label": 25
+    },
+    {
+      "text": "KS#3",
+      "x": 561,
+      "y": 2130,
+      "w": 172,
+      "h": 76,
+      "label": 25
+    },
+    {
+      "text": "Oct.10'15(Sat)",
+      "x": 1140,
+      "y": 2143,
+      "w": 490,
+      "h": 76,
+      "label": 7
+    },
+    {
+      "text": "11:01",
+      "x": 1658,
+      "y": 2149,
+      "w": 153,
+      "h": 75,
+      "label": 9
+    },
+    {
+      "text": "TOTAL",
+      "x": 1665,
+      "y": 2485,
+      "w": 156,
+      "h": 64,
+      "label": 16
+    },
+    {
+      "text": "2.78",
+      "x": 1693,
+      "y": 2567,
+      "w": 142,
+      "h": 67,
+      "label": 15
+    },
+    {
+      "text": "2.78",
+      "x": 1700,
+      "y": 2740,
+      "w": 139,
+      "h": 67,
+      "label": 17
+    },
+    {
+      "text": "0.25",
+      "x": 1704,
+      "y": 2826,
+      "w": 138,
+      "h": 70,
+      "label": 19
+    },
+    {
+      "text": "3.03",
+      "x": 1712,
+      "y": 3003,
+      "w": 135,
+      "h": 69,
+      "label": 23
+    },
+    {
+      "text": "3.03",
+      "x": 1712,
+      "y": 3184,
+      "w": 139,
+      "h": 66,
+      "label": 25
+    },
+    {
+      "text": "0.00",
+      "x": 1716,
+      "y": 3273,
+      "w": 138,
+      "h": 67,
+      "label": 25
+    },
+    {
+      "text": "TEL#",
+      "x": 706,
+      "y": 1896,
+      "w": 126,
+      "h": 69,
+      "label": 6
+    },
+    {
+      "text": "7184780323",
+      "x": 855,
+      "y": 1904,
+      "w": 395,
+      "h": 75,
+      "label": 5
+    },
+    {
+      "text": "!!!THANKYOU!!!",
+      "x": 858,
+      "y": 1822,
+      "w": 669,
+      "h": 78,
+      "label": 25
+    },
+    {
+      "text": "HY",
+      "x": 1149,
+      "y": 1672,
+      "w": 66,
+      "h": 62,
+      "label": 3
+    },
+    {
+      "text": "Elmhurst",
+      "x": 1048,
+      "y": 1594,
+      "w": 259,
+      "h": 63,
+      "label": 3
+    },
+    {
+      "text": "91-19QueenBlvd",
+      "x": 926,
+      "y": 1510,
+      "w": 508,
+      "h": 71,
+      "label": 3
+    },
+    {
+      "text": "ValidatparticpatingUSMcDonald's.",
+      "x": 610,
+      "y": 1421,
+      "w": 1159,
+      "h": 87,
+      "label": 25
+    },
+    {
+      "text": "Expires30daysafterreceiptdate.",
+      "x": 643,
+      "y": 1341,
+      "w": 1098,
+      "h": 93,
+      "label": 25
+    },
+    {
+      "text": "ValidationCode:",
+      "x": 709,
+      "y": 1271,
+      "w": 502,
+      "h": 80,
+      "label": 25
+    },
+    {
+      "text": "andtellusaboutyourvisit.",
+      "x": 744,
+      "y": 1200,
+      "w": 901,
+      "h": 75,
+      "label": 25
+    },
+    {
+      "text": "Gotowww.mcdvoice.comwithin7days",
+      "x": 617,
+      "y": 1109,
+      "w": 1123,
+      "h": 91,
+      "label": 25
+    },
+    {
+      "text": "W/CHEESEOREGGMCMUFFIN",
+      "x": 803,
+      "y": 1043,
+      "w": 752,
+      "h": 79,
+      "label": 25
+    },
+    {
+      "text": "BUYONEGETONEFREEQUARTERPOUNDER",
+      "x": 622,
+      "y": 960,
+      "w": 1117,
+      "h": 83,
+      "label": 25
+    },
+    {
+      "text": "303",
+      "x": 1046,
+      "y": 485,
+      "w": 477,
+      "h": 412,
+      "label": 25
+    },
+    {
+      "text": "Store#23149",
+      "x": 1268,
+      "y": 1903,
+      "w": 385,
+      "h": 78,
+      "label": 25
+    }
+  ]
+}

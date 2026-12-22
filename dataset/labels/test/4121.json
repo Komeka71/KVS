@@ -1,0 +1,297 @@
+{
+  "image_file": "4121.jpeg",
+  "split": "test",
+  "source_label_file": "train.txt",
+  "tag": "difficult",
+  "tag_reason": "uneven_lighting,small_resolution",
+  "expected": {
+    "store_name": null,
+    "store_address": "Danbury,CT06811",
+    "phone": "203-748-0426",
+    "date": "Nov15\u203214",
+    "time": "03:29PM",
+    "items": [
+      {
+        "name": "TheBurger",
+        "quantity": "1",
+        "price": "6.99"
+      },
+      {
+        "name": "$PepperJack",
+        "quantity": null,
+        "price": "0.99"
+      },
+      {
+        "name": "$Bacon",
+        "quantity": null,
+        "price": "0.99"
+      },
+      {
+        "name": "$Jalapenos",
+        "quantity": null,
+        "price": "0.99"
+      },
+      {
+        "name": "$FriedEgg",
+        "quantity": null,
+        "price": "1.49"
+      },
+      {
+        "name": "RegularFry",
+        "quantity": "1",
+        "price": "2.99"
+      },
+      {
+        "name": "FountainSoda",
+        "quantity": "1",
+        "price": "2.60"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "gt_boxes": [
+    {
+      "text": "Danbury,CT06811",
+      "x": 109,
+      "y": 7,
+      "w": 103,
+      "h": 18,
+      "label": 3
+    },
+    {
+      "text": "203-748-0426",
+      "x": 127,
+      "y": 18,
+      "w": 73,
+      "h": 19,
+      "label": 5
+    },
+    {
+      "text": "www.bgrtheburgerjoint.com",
+      "x": 84,
+      "y": 33,
+      "w": 155,
+      "h": 22,
+      "label": 25
+    },
+    {
+      "text": "9003WendyM",
+      "x": 47,
+      "y": 85,
+      "w": 74,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "Chk114",
+      "x": 39,
+      "y": 114,
+      "w": 45,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "39",
+      "x": 163,
+      "y": 113,
+      "w": 15,
+      "h": 12,
+      "label": 25
+    },
+    {
+      "text": "Gst0",
+      "x": 256,
+      "y": 105,
+      "w": 43,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "Nov15\u203214",
+      "x": 114,
+      "y": 128,
+      "w": 51,
+      "h": 14,
+      "label": 7
+    },
+    {
+      "text": "03:29PM",
+      "x": 171,
+      "y": 126,
+      "w": 45,
+      "h": 13,
+      "label": 9
+    },
+    {
+      "text": "DineIn",
+      "x": 61,
+      "y": 159,
+      "w": 90,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 47,
+      "y": 176,
+      "w": 6,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 44,
+      "y": 258,
+      "w": 4,
+      "h": 14,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 42,
+      "y": 277,
+      "w": 6,
+      "h": 11,
+      "label": 13
+    },
+    {
+      "text": "TheBurger",
+      "x": 59,
+      "y": 176,
+      "w": 67,
+      "h": 13,
+      "label": 11
+    },
+    {
+      "text": "$PepperJack",
+      "x": 69,
+      "y": 191,
+      "w": 84,
+      "h": 15,
+      "label": 11
+    },
+    {
+      "text": "$Bacon",
+      "x": 70,
+      "y": 208,
+      "w": 48,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "$Jalapenos",
+      "x": 70,
+      "y": 224,
+      "w": 74,
+      "h": 15,
+      "label": 11
+    },
+    {
+      "text": "$FriedEgg",
+      "x": 68,
+      "y": 240,
+      "w": 69,
+      "h": 17,
+      "label": 11
+    },
+    {
+      "text": "RegularFry",
+      "x": 53,
+      "y": 259,
+      "w": 78,
+      "h": 15,
+      "label": 11
+    },
+    {
+      "text": "FountainSoda",
+      "x": 54,
+      "y": 276,
+      "w": 90,
+      "h": 16,
+      "label": 11
+    },
+    {
+      "text": "XXXXXXXXXXXX2692",
+      "x": 46,
+      "y": 293,
+      "w": 114,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "Visa",
+      "x": 51,
+      "y": 311,
+      "w": 30,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "6.99",
+      "x": 252,
+      "y": 173,
+      "w": 28,
+      "h": 12,
+      "label": 15
+    },
+    {
+      "text": "0.99",
+      "x": 252,
+      "y": 190,
+      "w": 30,
+      "h": 13,
+      "label": 15
+    },
+    {
+      "text": "0.99",
+      "x": 252,
+      "y": 207,
+      "w": 30,
+      "h": 13,
+      "label": 15
+    },
+    {
+      "text": "0.99",
+      "x": 254,
+      "y": 223,
+      "w": 29,
+      "h": 15,
+      "label": 15
+    },
+    {
+      "text": "1.49",
+      "x": 256,
+      "y": 241,
+      "w": 28,
+      "h": 14,
+      "label": 15
+    },
+    {
+      "text": "2.99",
+      "x": 254,
+      "y": 258,
+      "w": 31,
+      "h": 15,
+      "label": 15
+    },
+    {
+      "text": "2.60",
+      "x": 256,
+      "y": 277,
+      "w": 30,
+      "h": 14,
+      "label": 15
+    },
+    {
+      "text": "18.12",
+      "x": 252,
+      "y": 314,
+      "w": 37,
+      "h": 16,
+      "label": 25
+    }
+  ]
+}

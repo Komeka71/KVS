@@ -1,0 +1,290 @@
+{
+  "image_file": "2a0a5634b5d0638fa19f315acc5da9b65b8ff3f9.jpeg",
+  "split": "test",
+  "source_label_file": "test.txt",
+  "tag": "clean",
+  "tag_reason": "none",
+  "expected": {
+    "store_name": "KohoRestaurant",
+    "store_address": "Level3,VancouverInt'1Airport, Richmond,BC",
+    "phone": "(604)231-9383",
+    "date": "Mar05,2017",
+    "time": "08:40PM",
+    "items": [
+      {
+        "name": "DeluxeHamburger",
+        "quantity": "1",
+        "price": "13.95"
+      },
+      {
+        "name": "$AddCheddarCheese",
+        "quantity": "1",
+        "price": "1.99"
+      },
+      {
+        "name": "$AddMushrooms",
+        "quantity": "1",
+        "price": "1.99"
+      },
+      {
+        "name": "$AddBacon",
+        "quantity": "1",
+        "price": "1.99"
+      }
+    ],
+    "subtotal": "19.92",
+    "tax": "1.00",
+    "tips": null,
+    "total": "20.92"
+  },
+  "gt_boxes": [
+    {
+      "text": "#22",
+      "x": 114,
+      "y": 32,
+      "w": 46,
+      "h": 12,
+      "label": 25
+    },
+    {
+      "text": "KohoRestaurant",
+      "x": 208,
+      "y": 49,
+      "w": 113,
+      "h": 15,
+      "label": 1
+    },
+    {
+      "text": "Level3,VancouverInt'1Airport",
+      "x": 148,
+      "y": 63,
+      "w": 242,
+      "h": 18,
+      "label": 3
+    },
+    {
+      "text": "Richmond,BC",
+      "x": 223,
+      "y": 84,
+      "w": 84,
+      "h": 15,
+      "label": 3
+    },
+    {
+      "text": "Phone",
+      "x": 192,
+      "y": 99,
+      "w": 39,
+      "h": 14,
+      "label": 6
+    },
+    {
+      "text": "(604)231-9383",
+      "x": 240,
+      "y": 100,
+      "w": 99,
+      "h": 15,
+      "label": 5
+    },
+    {
+      "text": "Date:",
+      "x": 104,
+      "y": 130,
+      "w": 38,
+      "h": 16,
+      "label": 8
+    },
+    {
+      "text": "Mar05,2017",
+      "x": 152,
+      "y": 132,
+      "w": 94,
+      "h": 15,
+      "label": 7
+    },
+    {
+      "text": "Time:",
+      "x": 292,
+      "y": 134,
+      "w": 38,
+      "h": 14,
+      "label": 10
+    },
+    {
+      "text": "08:40PM",
+      "x": 339,
+      "y": 133,
+      "w": 55,
+      "h": 16,
+      "label": 9
+    },
+    {
+      "text": "Server:Adela",
+      "x": 101,
+      "y": 150,
+      "w": 104,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "Bill:0140",
+      "x": 100,
+      "y": 167,
+      "w": 81,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "Table:22",
+      "x": 291,
+      "y": 169,
+      "w": 89,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 105,
+      "y": 203,
+      "w": 12,
+      "h": 17,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 104,
+      "y": 223,
+      "w": 12,
+      "h": 17,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 103,
+      "y": 244,
+      "w": 12,
+      "h": 16,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 100,
+      "y": 264,
+      "w": 12,
+      "h": 16,
+      "label": 13
+    },
+    {
+      "text": "DeluxeHamburger",
+      "x": 137,
+      "y": 204,
+      "w": 131,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "$AddCheddarCheese",
+      "x": 137,
+      "y": 226,
+      "w": 165,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "$AddMushrooms",
+      "x": 135,
+      "y": 244,
+      "w": 126,
+      "h": 17,
+      "label": 11
+    },
+    {
+      "text": "$AddBacon",
+      "x": 133,
+      "y": 265,
+      "w": 95,
+      "h": 17,
+      "label": 11
+    },
+    {
+      "text": "13.95",
+      "x": 398,
+      "y": 207,
+      "w": 41,
+      "h": 15,
+      "label": 15
+    },
+    {
+      "text": "1.99",
+      "x": 407,
+      "y": 228,
+      "w": 34,
+      "h": 14,
+      "label": 15
+    },
+    {
+      "text": "1.99",
+      "x": 408,
+      "y": 246,
+      "w": 35,
+      "h": 16,
+      "label": 15
+    },
+    {
+      "text": "1.99",
+      "x": 410,
+      "y": 265,
+      "w": 35,
+      "h": 17,
+      "label": 15
+    },
+    {
+      "text": "Subtotal",
+      "x": 165,
+      "y": 305,
+      "w": 69,
+      "h": 18,
+      "label": 18
+    },
+    {
+      "text": "Gst",
+      "x": 163,
+      "y": 327,
+      "w": 27,
+      "h": 18,
+      "label": 20
+    },
+    {
+      "text": "19.92",
+      "x": 405,
+      "y": 306,
+      "w": 45,
+      "h": 18,
+      "label": 17
+    },
+    {
+      "text": "1.00",
+      "x": 416,
+      "y": 329,
+      "w": 34,
+      "h": 17,
+      "label": 19
+    },
+    {
+      "text": "Total",
+      "x": 83,
+      "y": 372,
+      "w": 80,
+      "h": 16,
+      "label": 24
+    },
+    {
+      "text": "20.92",
+      "x": 366,
+      "y": 371,
+      "w": 87,
+      "h": 19,
+      "label": 23
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "image_file": "f297cb70cc2f3cb67dc9fed74da1634ebfa2036b.jpeg",
+  "split": "train",
+  "source_label_file": "test.txt",
+  "tag": "clean",
+  "tag_reason": "none",
+  "expected": {
+    "store_name": "HOMEHOUSE",
+    "store_address": "20PortmanSquare, LondonWlH9HF",
+    "phone": null,
+    "date": null,
+    "time": "22:55",
+    "items": [
+      {
+        "name": "HILDON",
+        "quantity": "1",
+        "price": "3.25"
+      },
+      {
+        "name": "ARTISOUP",
+        "quantity": "1",
+        "price": "5.95"
+      },
+      {
+        "name": "TIGERPRAWNS",
+        "quantity": "1",
+        "price": "12.50"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "0.00"
+      },
+      {
+        "name": "BREASTOFDUCK",
+        "quantity": "17.50",
+        "price": "17.50"
+      },
+      {
+        "name": "WELSHLAMB",
+        "quantity": null,
+        "price": "18.75"
+      },
+      {
+        "name": "DAUPHINOISE",
+        "quantity": null,
+        "price": "2.75"
+      },
+      {
+        "name": "ROASTPARSNIPS",
+        "quantity": null,
+        "price": "2.75"
+      },
+      {
+        "name": "HONOREDEBERTIC",
+        "quantity": null,
+        "price": "19.50"
+      },
+      {
+        "name": "PUDDINGTROLLEY",
+        "quantity": "2",
+        "price": "11.90"
+      },
+      {
+        "name": "MainAway",
+        "quantity": "1",
+        "price": "0.00"
+      },
+      {
+        "name": "CAPPUCCINO",
+        "quantity": "2",
+        "price": "5.90"
+      }
+    ],
+    "subtotal": "100.75",
+    "tax": "2.90",
+    "tips": null,
+    "total": "113.35"
+  },
+  "gt_boxes": [
+    {
+      "text": "HOMEHOUSE",
+      "x": 156,
+      "y": 52,
+      "w": 100,
+      "h": 20,
+      "label": 1
+    },
+    {
+      "text": "20PortmanSquare",
+      "x": 126,
+      "y": 77,
+      "w": 170,
+      "h": 21,
+      "label": 3
+    },
+    {
+      "text": "LondonWlH9HF",
+      "x": 137,
+      "y": 101,
+      "w": 149,
+      "h": 20,
+      "label": 3
+    },
+    {
+      "text": "THERESTAURANT",
+      "x": 137,
+      "y": 150,
+      "w": 139,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "80TABLE123/1",
+      "x": 115,
+      "y": 175,
+      "w": 160,
+      "h": 22,
+      "label": 25
+    },
+    {
+      "text": "TIME",
+      "x": 307,
+      "y": 177,
+      "w": 38,
+      "h": 18,
+      "label": 10
+    },
+    {
+      "text": "22:55",
+      "x": 356,
+      "y": 177,
+      "w": 50,
+      "h": 19,
+      "label": 9
+    },
+    {
+      "text": "SRV",
+      "x": 6,
+      "y": 174,
+      "w": 29,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 78,
+      "y": 225,
+      "w": 6,
+      "h": 18,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 78,
+      "y": 250,
+      "w": 6,
+      "h": 17,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 78,
+      "y": 274,
+      "w": 6,
+      "h": 17,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 78,
+      "y": 299,
+      "w": 5,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "17.50",
+      "x": 78,
+      "y": 323,
+      "w": 6,
+      "h": 16,
+      "label": 13
+    },
+    {
+      "text": "2",
+      "x": 76,
+      "y": 447,
+      "w": 8,
+      "h": 18,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 78,
+      "y": 471,
+      "w": 5,
+      "h": 18,
+      "label": 13
+    },
+    {
+      "text": "2",
+      "x": 75,
+      "y": 495,
+      "w": 10,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "HILDON",
+      "x": 96,
+      "y": 224,
+      "w": 60,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "ARTISOUP",
+      "x": 96,
+      "y": 250,
+      "w": 90,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "TIGERPRAWNS",
+      "x": 96,
+      "y": 274,
+      "w": 119,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "*********",
+      "x": 136,
+      "y": 301,
+      "w": 89,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "BREASTOFDUCK",
+      "x": 96,
+      "y": 322,
+      "w": 140,
+      "h": 20,
+      "label": 11
+    },
+    {
+      "text": "WELSHLAMB",
+      "x": 96,
+      "y": 347,
+      "w": 98,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "DAUPHINOISE",
+      "x": 96,
+      "y": 372,
+      "w": 110,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "ROASTPARSNIPS",
+      "x": 96,
+      "y": 397,
+      "w": 140,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "HONOREDEBERTIC",
+      "x": 96,
+      "y": 423,
+      "w": 160,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "PUDDINGTROLLEY",
+      "x": 95,
+      "y": 446,
+      "w": 150,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "MainAway",
+      "x": 96,
+      "y": 471,
+      "w": 89,
+      "h": 21,
+      "label": 11
+    },
+    {
+      "text": "CAPPUCCINO",
+      "x": 95,
+      "y": 496,
+      "w": 100,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "SERVICECHARGE",
+      "x": 125,
+      "y": 521,
+      "w": 140,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "3.25",
+      "x": 354,
+      "y": 226,
+      "w": 42,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "5.95",
+      "x": 356,
+      "y": 251,
+      "w": 41,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "12.50",
+      "x": 348,
+      "y": 276,
+      "w": 46,
+      "h": 18,
+      "label": 15
+    },
+    {
+      "text": "0.00",
+      "x": 355,
+      "y": 300,
+      "w": 40,
+      "h": 18,
+      "label": 15
+    },
+    {
+      "text": "17.50",
+      "x": 347,
+      "y": 324,
+      "w": 48,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "18.75",
+      "x": 348,
+      "y": 349,
+      "w": 47,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "2.75",
+      "x": 355,
+      "y": 373,
+      "w": 40,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "2.75",
+      "x": 354,
+      "y": 398,
+      "w": 41,
+      "h": 18,
+      "label": 15
+    },
+    {
+      "text": "19.50",
+      "x": 347,
+      "y": 422,
+      "w": 49,
+      "h": 20,
+      "label": 15
+    },
+    {
+      "text": "11.90",
+      "x": 347,
+      "y": 447,
+      "w": 48,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "0.00",
+      "x": 354,
+      "y": 472,
+      "w": 41,
+      "h": 18,
+      "label": 15
+    },
+    {
+      "text": "5.90",
+      "x": 355,
+      "y": 496,
+      "w": 40,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "12.60",
+      "x": 348,
+      "y": 521,
+      "w": 47,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "NETSALES",
+      "x": 5,
+      "y": 567,
+      "w": 90,
+      "h": 22,
+      "label": 18
+    },
+    {
+      "text": "THISISNOTAVATRECEIPT",
+      "x": 86,
+      "y": 618,
+      "w": 249,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "VATANALYSIS",
+      "x": 135,
+      "y": 668,
+      "w": 120,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "113.35",
+      "x": 338,
+      "y": 570,
+      "w": 57,
+      "h": 20,
+      "label": 23
+    },
+    {
+      "text": "RATE%",
+      "x": 25,
+      "y": 692,
+      "w": 60,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "NET",
+      "x": 146,
+      "y": 693,
+      "w": 28,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "TAX",
+      "x": 237,
+      "y": 693,
+      "w": 29,
+      "h": 19,
+      "label": 20
+    },
+    {
+      "text": "TOTAL",
+      "x": 326,
+      "y": 694,
+      "w": 49,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "17.500",
+      "x": 27,
+      "y": 717,
+      "w": 59,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "17.500",
+      "x": 27,
+      "y": 741,
+      "w": 59,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "17.500",
+      "x": 27,
+      "y": 767,
+      "w": 58,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "66.37",
+      "x": 125,
+      "y": 718,
+      "w": 49,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "2.77",
+      "x": 135,
+      "y": 743,
+      "w": 39,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "16.60",
+      "x": 128,
+      "y": 767,
+      "w": 47,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "11.63",
+      "x": 218,
+      "y": 719,
+      "w": 46,
+      "h": 17,
+      "label": 19
+    },
+    {
+      "text": "0.48",
+      "x": 225,
+      "y": 743,
+      "w": 41,
+      "h": 19,
+      "label": 19
+    },
+    {
+      "text": "2.90",
+      "x": 225,
+      "y": 768,
+      "w": 40,
+      "h": 19,
+      "label": 19
+    },
+    {
+      "text": "78.00",
+      "x": 326,
+      "y": 719,
+      "w": 49,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "3.25",
+      "x": 334,
+      "y": 743,
+      "w": 40,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "19.50",
+      "x": 328,
+      "y": 768,
+      "w": 47,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "SIGNATURE:",
+      "x": 25,
+      "y": 815,
+      "w": 98,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "PRINTNAME:",
+      "x": 25,
+      "y": 890,
+      "w": 109,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "MEMBERSHIPNo:",
+      "x": 24,
+      "y": 964,
+      "w": 138,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "ADISCRETIONARY12.5%SERVICECHARGE",
+      "x": 25,
+      "y": 1038,
+      "w": 360,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "HASBEENADDEDTOYOURACCOUNT",
+      "x": 54,
+      "y": 1063,
+      "w": 300,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "100.75",
+      "x": 125,
+      "y": 568,
+      "w": 63,
+      "h": 20,
+      "label": 17
+    },
+    {
+      "text": "GRANDTOTAL",
+      "x": 195,
+      "y": 569,
+      "w": 110,
+      "h": 19,
+      "label": 24
+    }
+  ]
+}

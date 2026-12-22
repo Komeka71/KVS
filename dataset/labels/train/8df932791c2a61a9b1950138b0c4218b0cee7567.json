@@ -1,0 +1,386 @@
+{
+  "image_file": "8df932791c2a61a9b1950138b0c4218b0cee7567.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "difficult",
+  "tag_reason": "uneven_lighting,small_resolution",
+  "expected": {
+    "store_name": null,
+    "store_address": null,
+    "phone": null,
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": "SODA--Coke SODA--Coke",
+        "quantity": "1",
+        "price": "3.45"
+      },
+      {
+        "name": "SODA--Coke CRABMAC.&CHEE",
+        "quantity": "1",
+        "price": "3.45"
+      },
+      {
+        "name": "PIZZABASIL CLAM8B",
+        "quantity": "2",
+        "price": "31.90"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "15.85"
+      }
+    ],
+    "subtotal": "84.15",
+    "tax": "7.66",
+    "tips": "$19.04",
+    "total": "95.18"
+  },
+  "gt_boxes": [
+    {
+      "text": "Tbl21/1",
+      "x": 73,
+      "y": 97,
+      "w": 33,
+      "h": 11,
+      "label": 25
+    },
+    {
+      "text": "Chk2418",
+      "x": 138,
+      "y": 104,
+      "w": 33,
+      "h": 8,
+      "label": 25
+    },
+    {
+      "text": "Gst4",
+      "x": 208,
+      "y": 107,
+      "w": 27,
+      "h": 8,
+      "label": 25
+    },
+    {
+      "text": "RESTAURANT",
+      "x": 88,
+      "y": 122,
+      "w": 82,
+      "h": 12,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 79,
+      "y": 129,
+      "w": 3,
+      "h": 6,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 79,
+      "y": 136,
+      "w": 4,
+      "h": 7,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 78,
+      "y": 143,
+      "w": 3,
+      "h": 8,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 78,
+      "y": 153,
+      "w": 3,
+      "h": 6,
+      "label": 13
+    },
+    {
+      "text": "2",
+      "x": 76,
+      "y": 161,
+      "w": 5,
+      "h": 7,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 76,
+      "y": 170,
+      "w": 3,
+      "h": 8,
+      "label": 13
+    },
+    {
+      "text": "SODA--Coke",
+      "x": 87,
+      "y": 129,
+      "w": 47,
+      "h": 11,
+      "label": 11
+    },
+    {
+      "text": "SODA--Coke",
+      "x": 86,
+      "y": 137,
+      "w": 49,
+      "h": 11,
+      "label": 11
+    },
+    {
+      "text": "SODA--Coke",
+      "x": 85,
+      "y": 146,
+      "w": 50,
+      "h": 10,
+      "label": 11
+    },
+    {
+      "text": "CRABMAC.&CHEE",
+      "x": 86,
+      "y": 152,
+      "w": 70,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "CLAM8B",
+      "x": 85,
+      "y": 162,
+      "w": 33,
+      "h": 9,
+      "label": 11
+    },
+    {
+      "text": "PIZZABASIL",
+      "x": 83,
+      "y": 170,
+      "w": 51,
+      "h": 12,
+      "label": 11
+    },
+    {
+      "text": "Subtotal",
+      "x": 83,
+      "y": 190,
+      "w": 38,
+      "h": 9,
+      "label": 18
+    },
+    {
+      "text": "Tax",
+      "x": 83,
+      "y": 199,
+      "w": 14,
+      "h": 9,
+      "label": 20
+    },
+    {
+      "text": "SFEmpMnds*",
+      "x": 82,
+      "y": 209,
+      "w": 58,
+      "h": 10,
+      "label": 25
+    },
+    {
+      "text": "TotalDue",
+      "x": 81,
+      "y": 219,
+      "w": 44,
+      "h": 11,
+      "label": 24
+    },
+    {
+      "text": "3.45",
+      "x": 208,
+      "y": 136,
+      "w": 17,
+      "h": 7,
+      "label": 15
+    },
+    {
+      "text": "3.45",
+      "x": 209,
+      "y": 144,
+      "w": 17,
+      "h": 6,
+      "label": 15
+    },
+    {
+      "text": "3.45",
+      "x": 210,
+      "y": 152,
+      "w": 17,
+      "h": 6,
+      "label": 15
+    },
+    {
+      "text": "25.95",
+      "x": 206,
+      "y": 160,
+      "w": 23,
+      "h": 7,
+      "label": 15
+    },
+    {
+      "text": "31.90",
+      "x": 207,
+      "y": 168,
+      "w": 22,
+      "h": 8,
+      "label": 15
+    },
+    {
+      "text": "15.85",
+      "x": 209,
+      "y": 176,
+      "w": 22,
+      "h": 8,
+      "label": 15
+    },
+    {
+      "text": "84.15",
+      "x": 210,
+      "y": 193,
+      "w": 24,
+      "h": 9,
+      "label": 17
+    },
+    {
+      "text": "7.66",
+      "x": 216,
+      "y": 204,
+      "w": 19,
+      "h": 7,
+      "label": 19
+    },
+    {
+      "text": "3.37",
+      "x": 217,
+      "y": 212,
+      "w": 18,
+      "h": 9,
+      "label": 25
+    },
+    {
+      "text": "95.18",
+      "x": 190,
+      "y": 221,
+      "w": 47,
+      "h": 9,
+      "label": 23
+    },
+    {
+      "text": "Foryourconvenienceweare",
+      "x": 88,
+      "y": 251,
+      "w": 135,
+      "h": 11,
+      "label": 25
+    },
+    {
+      "text": "providingthefollowing",
+      "x": 98,
+      "y": 263,
+      "w": 116,
+      "h": 12,
+      "label": 25
+    },
+    {
+      "text": "gratuitycalculations:",
+      "x": 98,
+      "y": 275,
+      "w": 111,
+      "h": 12,
+      "label": 25
+    },
+    {
+      "text": "15%is",
+      "x": 129,
+      "y": 298,
+      "w": 32,
+      "h": 11,
+      "label": 25
+    },
+    {
+      "text": "18%is",
+      "x": 130,
+      "y": 311,
+      "w": 32,
+      "h": 11,
+      "label": 25
+    },
+    {
+      "text": "20%is",
+      "x": 128,
+      "y": 325,
+      "w": 35,
+      "h": 10,
+      "label": 25
+    },
+    {
+      "text": "$14.28",
+      "x": 166,
+      "y": 299,
+      "w": 32,
+      "h": 10,
+      "label": 21
+    },
+    {
+      "text": "$17.13",
+      "x": 167,
+      "y": 311,
+      "w": 32,
+      "h": 11,
+      "label": 21
+    },
+    {
+      "text": "$19.04",
+      "x": 167,
+      "y": 324,
+      "w": 32,
+      "h": 11,
+      "label": 21
+    },
+    {
+      "text": "*InResponsetoSanFrancisco",
+      "x": 71,
+      "y": 337,
+      "w": 164,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "employermandates,a4%",
+      "x": 69,
+      "y": 353,
+      "w": 135,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "surchargehasbeenaddedtoall",
+      "x": 68,
+      "y": 365,
+      "w": 180,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "foodandbeveragesales.",
+      "x": 66,
+      "y": 382,
+      "w": 143,
+      "h": 15,
+      "label": 25
+    }
+  ]
+}

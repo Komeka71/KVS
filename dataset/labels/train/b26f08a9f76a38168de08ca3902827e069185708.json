@@ -1,0 +1,305 @@
+{
+  "image_file": "b26f08a9f76a38168de08ca3902827e069185708.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "clean",
+  "tag_reason": "none",
+  "expected": {
+    "store_name": null,
+    "store_address": null,
+    "phone": "03446920285",
+    "date": "31Jan'18",
+    "time": "20:57",
+    "items": [
+      {
+        "name": "RFEndlessChoic EndlessChoice@12.99",
+        "quantity": "9",
+        "price": "25.98"
+      },
+      {
+        "name": "12ozRibeye",
+        "quantity": "1",
+        "price": "0.00"
+      },
+      {
+        "name": "NYStrip",
+        "quantity": "1",
+        "price": "18.99"
+      },
+      {
+        "name": "SalLFBalsm",
+        "quantity": null,
+        "price": "16.99"
+      },
+      {
+        "name": "ULTLongISlT@8.60",
+        "quantity": "3",
+        "price": null
+      },
+      {
+        "name": "ULTMojitaLuk7@9.60",
+        "quantity": "2",
+        "price": "25.80"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "19.20"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "106.96"
+  },
+  "gt_boxes": [
+    {
+      "text": "03446920285",
+      "x": 205,
+      "y": 0,
+      "w": 95,
+      "h": 16,
+      "label": 5
+    },
+    {
+      "text": "10100THOMAS.D",
+      "x": 121,
+      "y": 29,
+      "w": 92,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "Tbl13/1",
+      "x": 104,
+      "y": 58,
+      "w": 53,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "Chk8377",
+      "x": 211,
+      "y": 60,
+      "w": 61,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "Gst4",
+      "x": 349,
+      "y": 65,
+      "w": 53,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "31Jan'18",
+      "x": 186,
+      "y": 77,
+      "w": 60,
+      "h": 16,
+      "label": 7
+    },
+    {
+      "text": "2",
+      "x": 105,
+      "y": 107,
+      "w": 10,
+      "h": 15,
+      "label": 13
+    },
+    {
+      "text": "EndlessChoice@12.99",
+      "x": 119,
+      "y": 109,
+      "w": 159,
+      "h": 22,
+      "label": 11
+    },
+    {
+      "text": "25.98",
+      "x": 325,
+      "y": 117,
+      "w": 44,
+      "h": 17,
+      "label": 15
+    },
+    {
+      "text": "9",
+      "x": 103,
+      "y": 125,
+      "w": 7,
+      "h": 12,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 98,
+      "y": 142,
+      "w": 8,
+      "h": 12,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 95,
+      "y": 159,
+      "w": 7,
+      "h": 12,
+      "label": 13
+    },
+    {
+      "text": "RFEndlessChoic",
+      "x": 115,
+      "y": 125,
+      "w": 111,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "12ozRibeye",
+      "x": 111,
+      "y": 143,
+      "w": 74,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "NYStrip",
+      "x": 105,
+      "y": 160,
+      "w": 56,
+      "h": 17,
+      "label": 11
+    },
+    {
+      "text": "SalLFBalsm",
+      "x": 112,
+      "y": 179,
+      "w": 89,
+      "h": 20,
+      "label": 11
+    },
+    {
+      "text": "0.00",
+      "x": 330,
+      "y": 136,
+      "w": 37,
+      "h": 16,
+      "label": 15
+    },
+    {
+      "text": "18.99",
+      "x": 320,
+      "y": 156,
+      "w": 44,
+      "h": 17,
+      "label": 15
+    },
+    {
+      "text": "16.99",
+      "x": 318,
+      "y": 176,
+      "w": 43,
+      "h": 16,
+      "label": 15
+    },
+    {
+      "text": "25.80",
+      "x": 309,
+      "y": 216,
+      "w": 45,
+      "h": 18,
+      "label": 15
+    },
+    {
+      "text": "19.20",
+      "x": 308,
+      "y": 237,
+      "w": 44,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "3",
+      "x": 83,
+      "y": 193,
+      "w": 9,
+      "h": 14,
+      "label": 13
+    },
+    {
+      "text": "ULTLongISlT@8.60",
+      "x": 96,
+      "y": 194,
+      "w": 147,
+      "h": 28,
+      "label": 11
+    },
+    {
+      "text": "2",
+      "x": 78,
+      "y": 211,
+      "w": 9,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "ULTMojitaLuk7@9.60",
+      "x": 92,
+      "y": 212,
+      "w": 163,
+      "h": 33,
+      "label": 11
+    },
+    {
+      "text": "20:57",
+      "x": 56,
+      "y": 244,
+      "w": 35,
+      "h": 19,
+      "label": 9
+    },
+    {
+      "text": "Balance",
+      "x": 95,
+      "y": 250,
+      "w": 52,
+      "h": 21,
+      "label": 24
+    },
+    {
+      "text": "106.96",
+      "x": 243,
+      "y": 272,
+      "w": 101,
+      "h": 30,
+      "label": 23
+    },
+    {
+      "text": "1932008377657",
+      "x": 106,
+      "y": 320,
+      "w": 161,
+      "h": 42,
+      "label": 0
+    },
+    {
+      "text": "*DOWNLOADTGIFRIDAYSUKAPP*",
+      "x": 48,
+      "y": 364,
+      "w": 268,
+      "h": 72,
+      "label": 25
+    },
+    {
+      "text": "18:45",
+      "x": 253,
+      "y": 76,
+      "w": 38,
+      "h": 19,
+      "label": 25
+    }
+  ]
+}

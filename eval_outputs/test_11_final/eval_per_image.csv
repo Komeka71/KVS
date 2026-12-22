@@ -1,0 +1,12 @@
+image_file,tag,crashed,without_prep_acc_all,with_prep_acc_all,delta_all,oracle_acc_all,prep_ms,without_prep_ocr_ms,with_prep_ocr_ms,operations_applied,error
+155075556d30d0ccfcf04da13afa7dec8becc83d.jpeg,difficult,False,0.6,0.6,0.0,0.8,132.139,554.979,605.179,grayscale;resize;deskew,
+1d9b1fc7e0af78b4ed50a4ab0c853b98f2c2cd45.jpeg,difficult,False,0.2,0.3,0.1,0.6,102.219,557.064,669.146,grayscale;resize;clahe,
+2a0a5634b5d0638fa19f315acc5da9b65b8ff3f9.jpeg,clean,False,0.4,0.3,-0.1,0.9,105.634,484.146,690.928,grayscale;resize,
+4093.jpeg,clean,False,0.6,0.6,0.0,0.8,130.402,959.265,747.438,grayscale,
+41048f9ffbbad643d93f95adea4e15e81be0e6fb.jpeg,noisy,False,0.6,0.6,0.0,0.8,167.239,782.629,1130.439,grayscale;resize;clahe,
+4121.jpeg,difficult,False,0.5,0.5,0.0,0.9,223.312,939.241,1204.569,grayscale;resize;deskew;clahe,
+474a775bf107d1b756ecd7acca4a3f41d3d06280.jpeg,difficult,False,0.5,0.5,0.0,0.5,115.072,711.669,767.974,grayscale;resize;deskew;clahe,
+48a658a325e2879cc2e0856c653105f9fdab7645.jpeg,difficult,False,0.4,0.3,-0.1,0.8,106.773,594.379,605.591,grayscale;resize;deskew;clahe,
+5b72895500ae6d07d37191d7facbf3f51fa31835.jpeg,clean,False,0.4,0.5,0.1,0.8,122.423,769.647,703.455,grayscale,
+7bab79f40cfe828ca941522fd86324822f25e091.jpeg,noisy,False,0.2,0.3,0.1,0.5,547.084,983.335,1548.024,grayscale;clahe,
+8e2e4616f89ef8627951979bbc998debf9e7236c.jpeg,difficult,False,0.3,0.4,0.1,0.7,112.182,461.728,561.243,grayscale;resize;deskew;clahe,

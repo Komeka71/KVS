@@ -1,0 +1,6 @@
+image_file,tag,crashed,without_prep_acc_all,with_prep_acc_all,delta_all,oracle_acc_all,prep_ms,without_prep_ocr_ms,with_prep_ocr_ms,operations_applied,error
+0191e874c74af43d84f257225f7b49f3663339ff.jpeg,clean,False,0.5,0.5,0.0,0.6,582.543,2889.832,593.239,grayscale;resize,
+10f3049a163b0b6a89f636f7ab97baed6d102c6f.jpeg,clean,False,0.7,0.8,0.1,0.8,86.661,714.72,823.56,grayscale;resize,
+123a5b197ed8c6286af15f27657c041d41a5cebb.jpeg,noisy,False,0.6,0.4,-0.2,0.8,186.566,863.262,792.089,grayscale;resize;deskew;clahe,
+206.jpeg,noisy,False,0.5,0.5,0.0,0.7,455.83,508.434,659.218,grayscale;resize;orientation_correction;deskew;clahe;adaptive_gaussian,
+283d5a3b89ad0a9e1da20bcc2631475005a8a9e5.jpeg,difficult,False,0.2,0.4,0.2,0.6,184.125,546.705,587.979,grayscale;resize;deskew;illumination_correction,

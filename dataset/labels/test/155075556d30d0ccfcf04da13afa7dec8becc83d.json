@@ -1,0 +1,256 @@
+{
+  "image_file": "155075556d30d0ccfcf04da13afa7dec8becc83d.jpeg",
+  "split": "test",
+  "source_label_file": "train.txt",
+  "tag": "difficult",
+  "tag_reason": "small_resolution",
+  "expected": {
+    "store_name": "Subway#24037-0",
+    "store_address": "13097S,ParkerRd.UnitB, Parker,CO,80134",
+    "phone": "303-841-7917",
+    "date": "2/4/2017",
+    "time": "1:34:58pm",
+    "items": [
+      {
+        "name": "6\"SpicyItalianSub",
+        "quantity": "1",
+        "price": "4.25"
+      },
+      {
+        "name": "6\"MeatballSub",
+        "quantity": "1",
+        "price": "4.25"
+      }
+    ],
+    "subtotal": "8.50",
+    "tax": "0.68",
+    "tips": null,
+    "total": "9.18"
+  },
+  "gt_boxes": [
+    {
+      "text": "Subway#24037-0",
+      "x": 55,
+      "y": 70,
+      "w": 101,
+      "h": 14,
+      "label": 1
+    },
+    {
+      "text": "303-841-7917",
+      "x": 200,
+      "y": 62,
+      "w": 85,
+      "h": 20,
+      "label": 5
+    },
+    {
+      "text": "13097S,ParkerRd.UnitB",
+      "x": 77,
+      "y": 84,
+      "w": 184,
+      "h": 16,
+      "label": 3
+    },
+    {
+      "text": "Parker,CO,80134",
+      "x": 114,
+      "y": 102,
+      "w": 116,
+      "h": 16,
+      "label": 3
+    },
+    {
+      "text": "Servedby:meagan",
+      "x": 43,
+      "y": 122,
+      "w": 118,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "2/4/2017",
+      "x": 168,
+      "y": 119,
+      "w": 55,
+      "h": 15,
+      "label": 7
+    },
+    {
+      "text": "1:34:58pm",
+      "x": 231,
+      "y": 116,
+      "w": 72,
+      "h": 14,
+      "label": 9
+    },
+    {
+      "text": "TermID-Trans#1/A-98386",
+      "x": 91,
+      "y": 134,
+      "w": 164,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "Qty",
+      "x": 20,
+      "y": 172,
+      "w": 23,
+      "h": 14,
+      "label": 14
+    },
+    {
+      "text": "Size",
+      "x": 50,
+      "y": 172,
+      "w": 30,
+      "h": 12,
+      "label": 25
+    },
+    {
+      "text": "Item",
+      "x": 87,
+      "y": 171,
+      "w": 28,
+      "h": 13,
+      "label": 12
+    },
+    {
+      "text": "Price",
+      "x": 269,
+      "y": 167,
+      "w": 37,
+      "h": 13,
+      "label": 16
+    },
+    {
+      "text": "1",
+      "x": 35,
+      "y": 204,
+      "w": 8,
+      "h": 14,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 35,
+      "y": 222,
+      "w": 10,
+      "h": 14,
+      "label": 13
+    },
+    {
+      "text": "6\"SpicyItalianSub",
+      "x": 65,
+      "y": 203,
+      "w": 141,
+      "h": 16,
+      "label": 11
+    },
+    {
+      "text": "6\"MeatballSub",
+      "x": 64,
+      "y": 221,
+      "w": 109,
+      "h": 13,
+      "label": 11
+    },
+    {
+      "text": "4.25",
+      "x": 278,
+      "y": 199,
+      "w": 31,
+      "h": 13,
+      "label": 15
+    },
+    {
+      "text": "4.25",
+      "x": 279,
+      "y": 217,
+      "w": 30,
+      "h": 13,
+      "label": 15
+    },
+    {
+      "text": "SubTotal",
+      "x": 16,
+      "y": 257,
+      "w": 67,
+      "h": 16,
+      "label": 18
+    },
+    {
+      "text": "salestax(8%)",
+      "x": 16,
+      "y": 276,
+      "w": 105,
+      "h": 16,
+      "label": 20
+    },
+    {
+      "text": "Total(EatIn)",
+      "x": 16,
+      "y": 294,
+      "w": 106,
+      "h": 17,
+      "label": 24
+    },
+    {
+      "text": "CreditCard",
+      "x": 13,
+      "y": 314,
+      "w": 86,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "8.50",
+      "x": 281,
+      "y": 254,
+      "w": 32,
+      "h": 14,
+      "label": 17
+    },
+    {
+      "text": "0.68",
+      "x": 283,
+      "y": 274,
+      "w": 31,
+      "h": 14,
+      "label": 19
+    },
+    {
+      "text": "9.18",
+      "x": 283,
+      "y": 292,
+      "w": 33,
+      "h": 15,
+      "label": 23
+    },
+    {
+      "text": "9.18",
+      "x": 285,
+      "y": 312,
+      "w": 32,
+      "h": 14,
+      "label": 23
+    },
+    {
+      "text": "0.00",
+      "x": 286,
+      "y": 332,
+      "w": 33,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "phone",
+      "x": 160,
+      "y": 70,
+      "w": 36,
+      "h": 14,
+      "label": 6
+    }
+  ]
+}

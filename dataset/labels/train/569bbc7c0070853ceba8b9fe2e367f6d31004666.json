@@ -1,0 +1,288 @@
+{
+  "image_file": "569bbc7c0070853ceba8b9fe2e367f6d31004666.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "clean",
+  "tag_reason": "none",
+  "expected": {
+    "store_name": "PIONNER",
+    "store_address": "822FRANKLINAVE., BROOKLYNNY.11225",
+    "phone": "TEL:718-773-8448",
+    "date": "02/18/2011",
+    "time": "6:47pm",
+    "items": [
+      {
+        "name": "LEFFEBEER",
+        "quantity": null,
+        "price": "12.99"
+      },
+      {
+        "name": "KELLOGGSSPECILAKCHO",
+        "quantity": null,
+        "price": "2.99"
+      }
+    ],
+    "subtotal": "15.98",
+    "tax": "1.15",
+    "tips": null,
+    "total": "17.13"
+  },
+  "gt_boxes": [
+    {
+      "text": "PIONNER",
+      "x": 187,
+      "y": 126,
+      "w": 149,
+      "h": 45,
+      "label": 1
+    },
+    {
+      "text": "822FRANKLINAVE.",
+      "x": 174,
+      "y": 193,
+      "w": 179,
+      "h": 26,
+      "label": 3
+    },
+    {
+      "text": "BROOKLYNNY.11225",
+      "x": 168,
+      "y": 216,
+      "w": 194,
+      "h": 24,
+      "label": 3
+    },
+    {
+      "text": "TEL:718-773-8448",
+      "x": 171,
+      "y": 243,
+      "w": 189,
+      "h": 27,
+      "label": 5
+    },
+    {
+      "text": "ShopAt\"PIONNERSUPERMARKT\"",
+      "x": 115,
+      "y": 289,
+      "w": 307,
+      "h": 37,
+      "label": 25
+    },
+    {
+      "text": "ForEveryday$$Savings$$",
+      "x": 129,
+      "y": 318,
+      "w": 274,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "02/18/2011",
+      "x": 45,
+      "y": 379,
+      "w": 106,
+      "h": 24,
+      "label": 7
+    },
+    {
+      "text": "6:47pm",
+      "x": 172,
+      "y": 374,
+      "w": 77,
+      "h": 23,
+      "label": 9
+    },
+    {
+      "text": "Store001Reg003",
+      "x": 267,
+      "y": 365,
+      "w": 190,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "Cashier991/TYANNATrx040260",
+      "x": 42,
+      "y": 396,
+      "w": 323,
+      "h": 33,
+      "label": 25
+    },
+    {
+      "text": "LEFFEBEER",
+      "x": 70,
+      "y": 455,
+      "w": 107,
+      "h": 25,
+      "label": 11
+    },
+    {
+      "text": "12.99",
+      "x": 376,
+      "y": 444,
+      "w": 54,
+      "h": 23,
+      "label": 15
+    },
+    {
+      "text": "T",
+      "x": 458,
+      "y": 442,
+      "w": 13,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "KELLOGGSSPECILAKCHO",
+      "x": 69,
+      "y": 476,
+      "w": 235,
+      "h": 28,
+      "label": 11
+    },
+    {
+      "text": "2.99",
+      "x": 384,
+      "y": 471,
+      "w": 43,
+      "h": 21,
+      "label": 15
+    },
+    {
+      "text": "F",
+      "x": 437,
+      "y": 468,
+      "w": 12,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "Subtotal",
+      "x": 52,
+      "y": 533,
+      "w": 83,
+      "h": 26,
+      "label": 18
+    },
+    {
+      "text": "15.98",
+      "x": 379,
+      "y": 521,
+      "w": 51,
+      "h": 23,
+      "label": 17
+    },
+    {
+      "text": "1.15",
+      "x": 389,
+      "y": 547,
+      "w": 43,
+      "h": 23,
+      "label": 19
+    },
+    {
+      "text": "Tax8.875%",
+      "x": 52,
+      "y": 557,
+      "w": 116,
+      "h": 26,
+      "label": 20
+    },
+    {
+      "text": "Total",
+      "x": 54,
+      "y": 611,
+      "w": 53,
+      "h": 22,
+      "label": 24
+    },
+    {
+      "text": "17.13",
+      "x": 380,
+      "y": 597,
+      "w": 52,
+      "h": 23,
+      "label": 23
+    },
+    {
+      "text": "20.13",
+      "x": 380,
+      "y": 623,
+      "w": 53,
+      "h": 24,
+      "label": 25
+    },
+    {
+      "text": "CASH",
+      "x": 54,
+      "y": 638,
+      "w": 44,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "ChangeDue",
+      "x": 56,
+      "y": 659,
+      "w": 209,
+      "h": 25,
+      "label": 25
+    },
+    {
+      "text": "3.00",
+      "x": 351,
+      "y": 649,
+      "w": 83,
+      "h": 24,
+      "label": 25
+    },
+    {
+      "text": "ItemCount:2",
+      "x": 60,
+      "y": 729,
+      "w": 275,
+      "h": 32,
+      "label": 25
+    },
+    {
+      "text": "Thankyouforshoppingat",
+      "x": 155,
+      "y": 778,
+      "w": 265,
+      "h": 32,
+      "label": 25
+    },
+    {
+      "text": "PIONNERSUPERMARKT",
+      "x": 185,
+      "y": 805,
+      "w": 192,
+      "h": 28,
+      "label": 25
+    },
+    {
+      "text": "Open8am-10pmeveryday",
+      "x": 169,
+      "y": 830,
+      "w": 251,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "100%SatisfactionGuarantee",
+      "x": 148,
+      "y": 855,
+      "w": 286,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "ThankYou!",
+      "x": 183,
+      "y": 935,
+      "w": 206,
+      "h": 45,
+      "label": 25
+    }
+  ]
+}

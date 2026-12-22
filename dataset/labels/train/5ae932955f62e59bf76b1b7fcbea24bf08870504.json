@@ -1,0 +1,282 @@
+{
+  "image_file": "5ae932955f62e59bf76b1b7fcbea24bf08870504.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "difficult",
+  "tag_reason": "small_resolution",
+  "expected": {
+    "store_name": "BlackDiamondCamWash",
+    "store_address": "1414HeclaWay, Louisville,CO80027",
+    "phone": "303-666-6696",
+    "date": "01/15/15.",
+    "time": "10:49AM",
+    "items": [
+      {
+        "name": "ExpressWaxWash",
+        "quantity": "1",
+        "price": "29.95"
+      },
+      {
+        "name": "Mini/SUV-ExpWaxWsh",
+        "quantity": "1",
+        "price": "3.00"
+      },
+      {
+        "name": "SeatsLthr/Vinyl",
+        "quantity": "1",
+        "price": "9.00"
+      },
+      {
+        "name": "Rims",
+        "quantity": "1",
+        "price": "6.00"
+      }
+    ],
+    "subtotal": "47.95",
+    "tax": "0.00",
+    "tips": null,
+    "total": "47.95"
+  },
+  "gt_boxes": [
+    {
+      "text": "BlackDiamondCamWash",
+      "x": 100,
+      "y": 9,
+      "w": 132,
+      "h": 12,
+      "label": 1
+    },
+    {
+      "text": "1414HeclaWay",
+      "x": 123,
+      "y": 21,
+      "w": 86,
+      "h": 11,
+      "label": 3
+    },
+    {
+      "text": "Louisville,CO80027",
+      "x": 104,
+      "y": 31,
+      "w": 125,
+      "h": 15,
+      "label": 3
+    },
+    {
+      "text": "303-666-6696",
+      "x": 127,
+      "y": 44,
+      "w": 78,
+      "h": 14,
+      "label": 5
+    },
+    {
+      "text": "WashCashier1.",
+      "x": 42,
+      "y": 77,
+      "w": 79,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "01/15/15.",
+      "x": 176,
+      "y": 71,
+      "w": 58,
+      "h": 13,
+      "label": 7
+    },
+    {
+      "text": "10:49AM",
+      "x": 241,
+      "y": 66,
+      "w": 55,
+      "h": 14,
+      "label": 9
+    },
+    {
+      "text": "Shift1.Empl1.",
+      "x": 41,
+      "y": 91,
+      "w": 98,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "Sale#52882706688",
+      "x": 176,
+      "y": 81,
+      "w": 122,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 76,
+      "y": 123,
+      "w": 8,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 76,
+      "y": 141,
+      "w": 6,
+      "h": 11,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 75,
+      "y": 156,
+      "w": 8,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 76,
+      "y": 173,
+      "w": 8,
+      "h": 11,
+      "label": 13
+    },
+    {
+      "text": "ExpressWaxWash",
+      "x": 88,
+      "y": 119,
+      "w": 103,
+      "h": 16,
+      "label": 11
+    },
+    {
+      "text": "Mini/SUV-ExpWaxWsh",
+      "x": 89,
+      "y": 134,
+      "w": 118,
+      "h": 17,
+      "label": 11
+    },
+    {
+      "text": "SeatsLthr/Vinyl",
+      "x": 90,
+      "y": 151,
+      "w": 101,
+      "h": 18,
+      "label": 11
+    },
+    {
+      "text": "Rims",
+      "x": 88,
+      "y": 171,
+      "w": 27,
+      "h": 12,
+      "label": 11
+    },
+    {
+      "text": "29.95",
+      "x": 259,
+      "y": 112,
+      "w": 35,
+      "h": 15,
+      "label": 15
+    },
+    {
+      "text": "3.00",
+      "x": 267,
+      "y": 129,
+      "w": 28,
+      "h": 15,
+      "label": 15
+    },
+    {
+      "text": "9.00",
+      "x": 267,
+      "y": 147,
+      "w": 30,
+      "h": 13,
+      "label": 15
+    },
+    {
+      "text": "6.00",
+      "x": 268,
+      "y": 163,
+      "w": 29,
+      "h": 14,
+      "label": 15
+    },
+    {
+      "text": "Subtotal",
+      "x": 168,
+      "y": 202,
+      "w": 53,
+      "h": 13,
+      "label": 18
+    },
+    {
+      "text": "47.95",
+      "x": 263,
+      "y": 199,
+      "w": 36,
+      "h": 14,
+      "label": 17
+    },
+    {
+      "text": "0.00",
+      "x": 270,
+      "y": 216,
+      "w": 29,
+      "h": 15,
+      "label": 19
+    },
+    {
+      "text": "SalesTax",
+      "x": 162,
+      "y": 218,
+      "w": 61,
+      "h": 14,
+      "label": 20
+    },
+    {
+      "text": "Total",
+      "x": 189,
+      "y": 236,
+      "w": 33,
+      "h": 12,
+      "label": 24
+    },
+    {
+      "text": "47.95",
+      "x": 264,
+      "y": 234,
+      "w": 35,
+      "h": 13,
+      "label": 23
+    },
+    {
+      "text": "47.95",
+      "x": 265,
+      "y": 266,
+      "w": 32,
+      "h": 13,
+      "label": 23
+    },
+    {
+      "text": "DISCOVER",
+      "x": 94,
+      "y": 268,
+      "w": 53,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "YourwashserviceadvisorwasOwner.#1.",
+      "x": 51,
+      "y": 310,
+      "w": 251,
+      "h": 17,
+      "label": 25
+    }
+  ]
+}

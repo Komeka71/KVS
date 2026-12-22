@@ -1,0 +1,57 @@
+[
+  {
+    "image_path": "dataset/test/155075556d30d0ccfcf04da13afa7dec8becc83d.jpeg",
+    "ground_truth_path": "dataset/labels/test/155075556d30d0ccfcf04da13afa7dec8becc83d.json",
+    "tag": "difficult"
+  },
+  {
+    "image_path": "dataset/test/1d9b1fc7e0af78b4ed50a4ab0c853b98f2c2cd45.jpeg",
+    "ground_truth_path": "dataset/labels/test/1d9b1fc7e0af78b4ed50a4ab0c853b98f2c2cd45.json",
+    "tag": "difficult"
+  },
+  {
+    "image_path": "dataset/test/2a0a5634b5d0638fa19f315acc5da9b65b8ff3f9.jpeg",
+    "ground_truth_path": "dataset/labels/test/2a0a5634b5d0638fa19f315acc5da9b65b8ff3f9.json",
+    "tag": "clean"
+  },
+  {
+    "image_path": "dataset/test/4093.jpeg",
+    "ground_truth_path": "dataset/labels/test/4093.json",
+    "tag": "clean"
+  },
+  {
+    "image_path": "dataset/test/41048f9ffbbad643d93f95adea4e15e81be0e6fb.jpeg",
+    "ground_truth_path": "dataset/labels/test/41048f9ffbbad643d93f95adea4e15e81be0e6fb.json",
+    "tag": "noisy"
+  },
+  {
+    "image_path": "dataset/test/4121.jpeg",
+    "ground_truth_path": "dataset/labels/test/4121.json",
+    "tag": "difficult"
+  },
+  {
+    "image_path": "dataset/test/474a775bf107d1b756ecd7acca4a3f41d3d06280.jpeg",
+    "ground_truth_path": "dataset/labels/test/474a775bf107d1b756ecd7acca4a3f41d3d06280.json",
+    "tag": "difficult"
+  },
+  {
+    "image_path": "dataset/test/48a658a325e2879cc2e0856c653105f9fdab7645.jpeg",
+    "ground_truth_path": "dataset/labels/test/48a658a325e2879cc2e0856c653105f9fdab7645.json",
+    "tag": "difficult"
+  },
+  {
+    "image_path": "dataset/test/5b72895500ae6d07d37191d7facbf3f51fa31835.jpeg",
+    "ground_truth_path": "dataset/labels/test/5b72895500ae6d07d37191d7facbf3f51fa31835.json",
+    "tag": "clean"
+  },
+  {
+    "image_path": "dataset/test/7bab79f40cfe828ca941522fd86324822f25e091.jpeg",
+    "ground_truth_path": "dataset/labels/test/7bab79f40cfe828ca941522fd86324822f25e091.json",
+    "tag": "noisy"
+  },
+  {
+    "image_path": "dataset/test/8e2e4616f89ef8627951979bbc998debf9e7236c.jpeg",
+    "ground_truth_path": "dataset/labels/test/8e2e4616f89ef8627951979bbc998debf9e7236c.json",
+    "tag": "difficult"
+  }
+]

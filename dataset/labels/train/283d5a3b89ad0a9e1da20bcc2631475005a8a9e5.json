@@ -1,0 +1,455 @@
+{
+  "image_file": "283d5a3b89ad0a9e1da20bcc2631475005a8a9e5.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "difficult",
+  "tag_reason": "uneven_lighting",
+  "expected": {
+    "store_name": "PandaExpress#2614",
+    "store_address": "Brooklyn,NY",
+    "phone": "(718)246-3898",
+    "date": "12/22/2017",
+    "time": "4:58:01PM",
+    "items": [
+      {
+        "name": "CHOWMEIN-1/2",
+        "quantity": null,
+        "price": "9.10"
+      },
+      {
+        "name": "CHOWMEIN-1/2",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "BROCCOLIBEEF",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "BEIJINGBEEF",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "CHOWMEIN-1/2",
+        "quantity": null,
+        "price": "9.10"
+      },
+      {
+        "name": "CHOWMEIN-1/2",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "CKNEGGROLL",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "KUNGPAOCKN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "XTRAENTREE",
+        "quantity": "1",
+        "price": "1.50"
+      },
+      {
+        "name": "XTRAENTREE GRILLTERIYAKICKN",
+        "quantity": "1",
+        "price": null
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "1.50"
+      },
+      {
+        "name": "PEPSI200Z",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "2.00"
+      }
+    ],
+    "subtotal": "25.20",
+    "tax": "2.24",
+    "tips": null,
+    "total": "27.44"
+  },
+  "gt_boxes": [
+    {
+      "text": "**PURCHASE**",
+      "x": 307,
+      "y": 33,
+      "w": 182,
+      "h": 58,
+      "label": 25
+    },
+    {
+      "text": "PandaExpress#2614",
+      "x": 259,
+      "y": 137,
+      "w": 237,
+      "h": 58,
+      "label": 1
+    },
+    {
+      "text": "Brooklyn,NY",
+      "x": 308,
+      "y": 186,
+      "w": 141,
+      "h": 25,
+      "label": 3
+    },
+    {
+      "text": "(718)246-3898",
+      "x": 295,
+      "y": 203,
+      "w": 149,
+      "h": 30,
+      "label": 5
+    },
+    {
+      "text": "12/22/2017",
+      "x": 102,
+      "y": 233,
+      "w": 125,
+      "h": 28,
+      "label": 7
+    },
+    {
+      "text": "4:58:01PM",
+      "x": 241,
+      "y": 245,
+      "w": 117,
+      "h": 28,
+      "label": 9
+    },
+    {
+      "text": "-TOGO-",
+      "x": 492,
+      "y": 269,
+      "w": 73,
+      "h": 23,
+      "label": 25
+    },
+    {
+      "text": "Order:196812",
+      "x": 100,
+      "y": 258,
+      "w": 162,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 139,
+      "y": 311,
+      "w": 14,
+      "h": 23,
+      "label": 13
+    },
+    {
+      "text": "9.10",
+      "x": 512,
+      "y": 339,
+      "w": 41,
+      "h": 19,
+      "label": 15
+    },
+    {
+      "text": "CHOWMEIN-1/2",
+      "x": 200,
+      "y": 337,
+      "w": 147,
+      "h": 27,
+      "label": 11
+    },
+    {
+      "text": "CHOWMEIN-1/2",
+      "x": 200,
+      "y": 360,
+      "w": 147,
+      "h": 27,
+      "label": 11
+    },
+    {
+      "text": "BROCCOLIBEEF",
+      "x": 199,
+      "y": 383,
+      "w": 146,
+      "h": 24,
+      "label": 11
+    },
+    {
+      "text": "BEIJINGBEEF",
+      "x": 197,
+      "y": 405,
+      "w": 137,
+      "h": 24,
+      "label": 11
+    },
+    {
+      "text": "1",
+      "x": 138,
+      "y": 427,
+      "w": 14,
+      "h": 18,
+      "label": 13
+    },
+    {
+      "text": "Plate",
+      "x": 162,
+      "y": 427,
+      "w": 59,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "9.10",
+      "x": 497,
+      "y": 444,
+      "w": 43,
+      "h": 18,
+      "label": 15
+    },
+    {
+      "text": "CHOWMEIN-1/2",
+      "x": 197,
+      "y": 451,
+      "w": 143,
+      "h": 22,
+      "label": 11
+    },
+    {
+      "text": "CHOWMEIN-1/2",
+      "x": 196,
+      "y": 474,
+      "w": 142,
+      "h": 20,
+      "label": 11
+    },
+    {
+      "text": "CKNEGGROLL",
+      "x": 197,
+      "y": 496,
+      "w": 129,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "KUNGPAOCKN",
+      "x": 195,
+      "y": 517,
+      "w": 132,
+      "h": 19,
+      "label": 11
+    },
+    {
+      "text": "1",
+      "x": 139,
+      "y": 535,
+      "w": 11,
+      "h": 15,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 139,
+      "y": 569,
+      "w": 10,
+      "h": 16,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 136,
+      "y": 602,
+      "w": 10,
+      "h": 18,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 134,
+      "y": 624,
+      "w": 11,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "XTRAENTREE",
+      "x": 161,
+      "y": 534,
+      "w": 121,
+      "h": 20,
+      "label": 11
+    },
+    {
+      "text": "GRILLTERIYAKICKN",
+      "x": 195,
+      "y": 553,
+      "w": 190,
+      "h": 25,
+      "label": 11
+    },
+    {
+      "text": "XTRAENTREE",
+      "x": 162,
+      "y": 568,
+      "w": 115,
+      "h": 24,
+      "label": 11
+    },
+    {
+      "text": "PEPSI200Z",
+      "x": 155,
+      "y": 625,
+      "w": 121,
+      "h": 22,
+      "label": 11
+    },
+    {
+      "text": "1.50",
+      "x": 487,
+      "y": 545,
+      "w": 40,
+      "h": 20,
+      "label": 15
+    },
+    {
+      "text": "1.50",
+      "x": 484,
+      "y": 586,
+      "w": 38,
+      "h": 17,
+      "label": 15
+    },
+    {
+      "text": "2.00",
+      "x": 484,
+      "y": 621,
+      "w": 41,
+      "h": 16,
+      "label": 15
+    },
+    {
+      "text": "2.00",
+      "x": 487,
+      "y": 640,
+      "w": 41,
+      "h": 17,
+      "label": 15
+    },
+    {
+      "text": "SubTotal",
+      "x": 273,
+      "y": 672,
+      "w": 84,
+      "h": 20,
+      "label": 18
+    },
+    {
+      "text": "TAX",
+      "x": 272,
+      "y": 694,
+      "w": 31,
+      "h": 21,
+      "label": 20
+    },
+    {
+      "text": "Total",
+      "x": 270,
+      "y": 719,
+      "w": 51,
+      "h": 39,
+      "label": 24
+    },
+    {
+      "text": "25.20",
+      "x": 479,
+      "y": 679,
+      "w": 54,
+      "h": 19,
+      "label": 17
+    },
+    {
+      "text": "2.24",
+      "x": 490,
+      "y": 701,
+      "w": 44,
+      "h": 20,
+      "label": 19
+    },
+    {
+      "text": "27.44",
+      "x": 479,
+      "y": 726,
+      "w": 53,
+      "h": 36,
+      "label": 23
+    },
+    {
+      "text": "Visa",
+      "x": 265,
+      "y": 811,
+      "w": 45,
+      "h": 39,
+      "label": 25
+    },
+    {
+      "text": "27.44",
+      "x": 478,
+      "y": 815,
+      "w": 55,
+      "h": 37,
+      "label": 23
+    },
+    {
+      "text": "Acct:XXXXXXXX0103",
+      "x": 263,
+      "y": 856,
+      "w": 194,
+      "h": 22,
+      "label": 25
+    },
+    {
+      "text": "AuthCode:02776A",
+      "x": 263,
+      "y": 880,
+      "w": 172,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "FREEENTREEITEM!",
+      "x": 222,
+      "y": 946,
+      "w": 192,
+      "h": 49,
+      "label": 25
+    },
+    {
+      "text": "Server:CheryfiaM",
+      "x": 365,
+      "y": 281,
+      "w": 198,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "Plate",
+      "x": 161,
+      "y": 312,
+      "w": 64,
+      "h": 23,
+      "label": 25
+    }
+  ]
+}

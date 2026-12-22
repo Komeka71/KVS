@@ -1,0 +1,263 @@
+{
+  "image_file": "eb21679384005f7369ac8c06744c38c4b3f2229c.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "clean",
+  "tag_reason": "none",
+  "expected": {
+    "store_name": "GOLDILOCKSBAKESHOP,INC. GOLDILOCKSBAKESHOP,INC.",
+    "store_address": "SMMALLCFASIABRANCH, SMMALLOFASIAUNIT103SMCBP, BAYBLVD, BAYBLVD.PASAYCITY",
+    "phone": null,
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": null,
+        "quantity": "1pcs@",
+        "price": "50.00"
+      },
+      {
+        "name": "CAKEROLLSLICE-DOUBLEDUTCH",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": null,
+        "quantity": "1pcs@",
+        "price": "46.00"
+      },
+      {
+        "name": "CAKEROLLSLICE-DOUBLEDUTCH",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": null,
+        "quantity": "1pcs@",
+        "price": "46.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "gt_boxes": [
+    {
+      "text": "GOLDILOCKSBAKESHOP,INC.",
+      "x": 269,
+      "y": 62,
+      "w": 402,
+      "h": 35,
+      "label": 1
+    },
+    {
+      "text": "GOLDILOCKSBAKESHOP,INC.",
+      "x": 266,
+      "y": 100,
+      "w": 407,
+      "h": 32,
+      "label": 1
+    },
+    {
+      "text": "VATREGTIN:000-054-207-106",
+      "x": 229,
+      "y": 135,
+      "w": 467,
+      "h": 33,
+      "label": 25
+    },
+    {
+      "text": "SMMALLCFASIABRANCH",
+      "x": 277,
+      "y": 174,
+      "w": 373,
+      "h": 33,
+      "label": 3
+    },
+    {
+      "text": "SMMALLOFASIAUNIT103SMCBP",
+      "x": 210,
+      "y": 209,
+      "w": 524,
+      "h": 36,
+      "label": 3
+    },
+    {
+      "text": "BAYBLVD",
+      "x": 395,
+      "y": 250,
+      "w": 139,
+      "h": 35,
+      "label": 3
+    },
+    {
+      "text": "BAYBLVD.PASAYCITY",
+      "x": 276,
+      "y": 290,
+      "w": 347,
+      "h": 33,
+      "label": 3
+    },
+    {
+      "text": "BIRPermit#:0912-116-134726-106",
+      "x": 186,
+      "y": 322,
+      "w": 577,
+      "h": 43,
+      "label": 25
+    },
+    {
+      "text": "ACCR.#116-000054207-000167-53681",
+      "x": 186,
+      "y": 366,
+      "w": 574,
+      "h": 41,
+      "label": 25
+    },
+    {
+      "text": "POS#3/SN:KSB63918",
+      "x": 271,
+      "y": 450,
+      "w": 392,
+      "h": 41,
+      "label": 25
+    },
+    {
+      "text": "TAKE-OUT",
+      "x": 395,
+      "y": 539,
+      "w": 145,
+      "h": 37,
+      "label": 25
+    },
+    {
+      "text": "3156420",
+      "x": 110,
+      "y": 686,
+      "w": 139,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "3560305",
+      "x": 107,
+      "y": 782,
+      "w": 135,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": "3560305",
+      "x": 102,
+      "y": 882,
+      "w": 138,
+      "h": 41,
+      "label": 25
+    },
+    {
+      "text": "DISC(ITEMFREE)",
+      "x": 169,
+      "y": 981,
+      "w": 301,
+      "h": 48,
+      "label": 25
+    },
+    {
+      "text": "1pcs@",
+      "x": 177,
+      "y": 934,
+      "w": 138,
+      "h": 48,
+      "label": 13
+    },
+    {
+      "text": "46.00",
+      "x": 334,
+      "y": 926,
+      "w": 100,
+      "h": 45,
+      "label": 25
+    },
+    {
+      "text": "1pcs@",
+      "x": 183,
+      "y": 827,
+      "w": 136,
+      "h": 42,
+      "label": 13
+    },
+    {
+      "text": "46.00",
+      "x": 337,
+      "y": 824,
+      "w": 99,
+      "h": 41,
+      "label": 25
+    },
+    {
+      "text": "1pcs@",
+      "x": 190,
+      "y": 730,
+      "w": 132,
+      "h": 38,
+      "label": 13
+    },
+    {
+      "text": "50.00",
+      "x": 337,
+      "y": 725,
+      "w": 99,
+      "h": 41,
+      "label": 25
+    },
+    {
+      "text": "CAKEROLLSLICE-DOUBLEDUTCH",
+      "x": 259,
+      "y": 766,
+      "w": 543,
+      "h": 45,
+      "label": 11
+    },
+    {
+      "text": "CAKEROLLSLICE-DOUBLEDUTCH",
+      "x": 256,
+      "y": 865,
+      "w": 554,
+      "h": 54,
+      "label": 11
+    },
+    {
+      "text": "50.00",
+      "x": 734,
+      "y": 717,
+      "w": 98,
+      "h": 38,
+      "label": 15
+    },
+    {
+      "text": "46.00",
+      "x": 744,
+      "y": 814,
+      "w": 98,
+      "h": 43,
+      "label": 15
+    },
+    {
+      "text": "46.00",
+      "x": 752,
+      "y": 917,
+      "w": 101,
+      "h": 43,
+      "label": 15
+    },
+    {
+      "text": "46.00",
+      "x": 757,
+      "y": 969,
+      "w": 99,
+      "h": 46,
+      "label": 25
+    }
+  ]
+}

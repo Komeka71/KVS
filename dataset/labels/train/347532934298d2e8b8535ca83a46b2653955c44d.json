@@ -1,0 +1,282 @@
+{
+  "image_file": "347532934298d2e8b8535ca83a46b2653955c44d.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "difficult",
+  "tag_reason": "uneven_lighting,small_resolution",
+  "expected": {
+    "store_name": "Caf\u00e9",
+    "store_address": "MallOfTheEmirates",
+    "phone": "No-04-3411671",
+    "date": "Jul17'15",
+    "time": "05:53PM",
+    "items": [
+      {
+        "name": "CrabCake",
+        "quantity": "1",
+        "price": "56.00"
+      },
+      {
+        "name": "Edamame",
+        "quantity": "1",
+        "price": "28.00"
+      },
+      {
+        "name": "StirFryChicken",
+        "quantity": "1",
+        "price": "52.00"
+      },
+      {
+        "name": "DeliveryCharges",
+        "quantity": "1",
+        "price": "5.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "141.00"
+  },
+  "gt_boxes": [
+    {
+      "text": "MallOfTheEmirates",
+      "x": 87,
+      "y": 71,
+      "w": 136,
+      "h": 17,
+      "label": 3
+    },
+    {
+      "text": "Tel",
+      "x": 88,
+      "y": 87,
+      "w": 18,
+      "h": 13,
+      "label": 6
+    },
+    {
+      "text": "No-04-3411671",
+      "x": 116,
+      "y": 87,
+      "w": 113,
+      "h": 17,
+      "label": 5
+    },
+    {
+      "text": "www.binhendi.com",
+      "x": 108,
+      "y": 104,
+      "w": 108,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "1028GAZZEL",
+      "x": 32,
+      "y": 137,
+      "w": 76,
+      "h": 13,
+      "label": 25
+    },
+    {
+      "text": "Chk6652",
+      "x": 21,
+      "y": 170,
+      "w": 58,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "Jul17'15",
+      "x": 142,
+      "y": 174,
+      "w": 53,
+      "h": 13,
+      "label": 7
+    },
+    {
+      "text": "05:53PM",
+      "x": 202,
+      "y": 175,
+      "w": 49,
+      "h": 13,
+      "label": 9
+    },
+    {
+      "text": "Gst1",
+      "x": 265,
+      "y": 173,
+      "w": 34,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "Delivery",
+      "x": 49,
+      "y": 206,
+      "w": 111,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 35,
+      "y": 224,
+      "w": 5,
+      "h": 12,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 35,
+      "y": 241,
+      "w": 4,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 35,
+      "y": 259,
+      "w": 4,
+      "h": 13,
+      "label": 13
+    },
+    {
+      "text": "1",
+      "x": 35,
+      "y": 276,
+      "w": 5,
+      "h": 12,
+      "label": 13
+    },
+    {
+      "text": "CrabCake",
+      "x": 49,
+      "y": 223,
+      "w": 64,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "Edamame",
+      "x": 49,
+      "y": 241,
+      "w": 51,
+      "h": 13,
+      "label": 11
+    },
+    {
+      "text": "StirFryChicken",
+      "x": 49,
+      "y": 258,
+      "w": 113,
+      "h": 15,
+      "label": 11
+    },
+    {
+      "text": "DeliveryCharges",
+      "x": 49,
+      "y": 275,
+      "w": 113,
+      "h": 14,
+      "label": 11
+    },
+    {
+      "text": "AmountDue",
+      "x": 50,
+      "y": 311,
+      "w": 70,
+      "h": 12,
+      "label": 24
+    },
+    {
+      "text": "56.00",
+      "x": 244,
+      "y": 225,
+      "w": 35,
+      "h": 12,
+      "label": 15
+    },
+    {
+      "text": "28.00",
+      "x": 243,
+      "y": 242,
+      "w": 36,
+      "h": 12,
+      "label": 15
+    },
+    {
+      "text": "52.00",
+      "x": 244,
+      "y": 259,
+      "w": 35,
+      "h": 12,
+      "label": 15
+    },
+    {
+      "text": "5.00",
+      "x": 251,
+      "y": 275,
+      "w": 28,
+      "h": 13,
+      "label": 15
+    },
+    {
+      "text": "141.00",
+      "x": 199,
+      "y": 309,
+      "w": 80,
+      "h": 13,
+      "label": 23
+    },
+    {
+      "text": "Thankyouforchoosingus,",
+      "x": 64,
+      "y": 343,
+      "w": 180,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "Lookingforwardtohappily",
+      "x": 65,
+      "y": 360,
+      "w": 180,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "serveyouagain",
+      "x": 107,
+      "y": 377,
+      "w": 104,
+      "h": 15,
+      "label": 25
+    },
+    {
+      "text": "\"IFIT'SNOTTHEBEST",
+      "x": 79,
+      "y": 412,
+      "w": 152,
+      "h": 14,
+      "label": 25
+    },
+    {
+      "text": "IT'SNOTFORUS.\"",
+      "x": 104,
+      "y": 428,
+      "w": 127,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "Caf\u00e9",
+      "x": 167,
+      "y": 38,
+      "w": 33,
+      "h": 16,
+      "label": 1
+    }
+  ]
+}

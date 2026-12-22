@@ -1,0 +1,409 @@
+{
+  "image_file": "123a5b197ed8c6286af15f27657c041d41a5cebb.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "noisy",
+  "tag_reason": "low_contrast",
+  "expected": {
+    "store_name": "ALDI",
+    "store_address": "2431W.MONTROSE,CHICAGO,IL",
+    "phone": null,
+    "date": "04/18/15",
+    "time": "05:47PM",
+    "items": [
+      {
+        "name": "OldFashionedOats",
+        "quantity": null,
+        "price": "2.29"
+      },
+      {
+        "name": "Raspberries",
+        "quantity": null,
+        "price": "1.39"
+      },
+      {
+        "name": "Blueberries",
+        "quantity": null,
+        "price": "1.89"
+      },
+      {
+        "name": "Strawberries",
+        "quantity": null,
+        "price": "1.19"
+      },
+      {
+        "name": "Avocados",
+        "quantity": null,
+        "price": "0.69"
+      },
+      {
+        "name": "ChiaSeeds",
+        "quantity": null,
+        "price": "2.99"
+      },
+      {
+        "name": "Dates",
+        "quantity": null,
+        "price": "1.89"
+      }
+    ],
+    "subtotal": "12.33",
+    "tax": "0.28",
+    "tips": null,
+    "total": "12.61"
+  },
+  "gt_boxes": [
+    {
+      "text": "ALDI",
+      "x": 299,
+      "y": 102,
+      "w": 128,
+      "h": 28,
+      "label": 1
+    },
+    {
+      "text": "Store#58",
+      "x": 282,
+      "y": 143,
+      "w": 149,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "2431W.MONTROSE,CHICAGO,IL",
+      "x": 115,
+      "y": 184,
+      "w": 500,
+      "h": 32,
+      "label": 3
+    },
+    {
+      "text": "www.ALDI.us",
+      "x": 267,
+      "y": 226,
+      "w": 181,
+      "h": 30,
+      "label": 25
+    },
+    {
+      "text": "YourcashiertodaywasMarquita",
+      "x": 33,
+      "y": 308,
+      "w": 515,
+      "h": 33,
+      "label": 25
+    },
+    {
+      "text": "OldFashionedOats",
+      "x": 32,
+      "y": 391,
+      "w": 300,
+      "h": 30,
+      "label": 11
+    },
+    {
+      "text": "Raspberries",
+      "x": 33,
+      "y": 431,
+      "w": 181,
+      "h": 34,
+      "label": 11
+    },
+    {
+      "text": "Blueberries",
+      "x": 33,
+      "y": 473,
+      "w": 182,
+      "h": 30,
+      "label": 11
+    },
+    {
+      "text": "Strawberries",
+      "x": 33,
+      "y": 513,
+      "w": 200,
+      "h": 31,
+      "label": 11
+    },
+    {
+      "text": "Avocados",
+      "x": 34,
+      "y": 557,
+      "w": 131,
+      "h": 30,
+      "label": 11
+    },
+    {
+      "text": "ChiaSeeds",
+      "x": 34,
+      "y": 597,
+      "w": 165,
+      "h": 31,
+      "label": 11
+    },
+    {
+      "text": "Dates",
+      "x": 34,
+      "y": 640,
+      "w": 81,
+      "h": 28,
+      "label": 11
+    },
+    {
+      "text": "2.29",
+      "x": 568,
+      "y": 390,
+      "w": 66,
+      "h": 29,
+      "label": 15
+    },
+    {
+      "text": "1.39",
+      "x": 571,
+      "y": 432,
+      "w": 62,
+      "h": 28,
+      "label": 15
+    },
+    {
+      "text": "1.89",
+      "x": 572,
+      "y": 473,
+      "w": 62,
+      "h": 29,
+      "label": 15
+    },
+    {
+      "text": "1.19",
+      "x": 572,
+      "y": 514,
+      "w": 62,
+      "h": 29,
+      "label": 15
+    },
+    {
+      "text": "0.69",
+      "x": 569,
+      "y": 555,
+      "w": 65,
+      "h": 28,
+      "label": 15
+    },
+    {
+      "text": "2.99",
+      "x": 570,
+      "y": 596,
+      "w": 64,
+      "h": 30,
+      "label": 15
+    },
+    {
+      "text": "1.89",
+      "x": 573,
+      "y": 638,
+      "w": 62,
+      "h": 29,
+      "label": 15
+    },
+    {
+      "text": "FB",
+      "x": 670,
+      "y": 390,
+      "w": 30,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "FB",
+      "x": 671,
+      "y": 431,
+      "w": 29,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "FB",
+      "x": 671,
+      "y": 471,
+      "w": 29,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "FB",
+      "x": 671,
+      "y": 514,
+      "w": 29,
+      "h": 28,
+      "label": 25
+    },
+    {
+      "text": "FB",
+      "x": 671,
+      "y": 555,
+      "w": 30,
+      "h": 28,
+      "label": 25
+    },
+    {
+      "text": "FB",
+      "x": 672,
+      "y": 596,
+      "w": 29,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "FB",
+      "x": 672,
+      "y": 638,
+      "w": 30,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "SUBTOTAL",
+      "x": 40,
+      "y": 714,
+      "w": 132,
+      "h": 30,
+      "label": 18
+    },
+    {
+      "text": "12.33",
+      "x": 42,
+      "y": 755,
+      "w": 78,
+      "h": 28,
+      "label": 17
+    },
+    {
+      "text": "B-Taxable@2.250%",
+      "x": 189,
+      "y": 758,
+      "w": 285,
+      "h": 33,
+      "label": 20
+    },
+    {
+      "text": "AMOUNTDUE",
+      "x": 38,
+      "y": 796,
+      "w": 166,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "TOTAL",
+      "x": 39,
+      "y": 837,
+      "w": 296,
+      "h": 34,
+      "label": 24
+    },
+    {
+      "text": "7ITEMS",
+      "x": 38,
+      "y": 879,
+      "w": 114,
+      "h": 29,
+      "label": 25
+    },
+    {
+      "text": "DebitCard",
+      "x": 36,
+      "y": 920,
+      "w": 166,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "*1493440/058/002/53",
+      "x": 19,
+      "y": 1004,
+      "w": 332,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "04/18/15",
+      "x": 370,
+      "y": 1008,
+      "w": 131,
+      "h": 35,
+      "label": 7
+    },
+    {
+      "text": "05:47PM",
+      "x": 520,
+      "y": 1012,
+      "w": 115,
+      "h": 32,
+      "label": 9
+    },
+    {
+      "text": "ALDItruth#12:",
+      "x": 117,
+      "y": 1128,
+      "w": 489,
+      "h": 39,
+      "label": 25
+    },
+    {
+      "text": "Wedon'tmatchotherstores'prices",
+      "x": 65,
+      "y": 1168,
+      "w": 584,
+      "h": 39,
+      "label": 25
+    },
+    {
+      "text": "becausethatwouldmeanraisingours.",
+      "x": 48,
+      "y": 1208,
+      "w": 613,
+      "h": 43,
+      "label": 25
+    },
+    {
+      "text": "12.33",
+      "x": 562,
+      "y": 724,
+      "w": 78,
+      "h": 29,
+      "label": 17
+    },
+    {
+      "text": "0.28",
+      "x": 574,
+      "y": 765,
+      "w": 65,
+      "h": 29,
+      "label": 19
+    },
+    {
+      "text": "12.61",
+      "x": 560,
+      "y": 805,
+      "w": 74,
+      "h": 30,
+      "label": 23
+    },
+    {
+      "text": "12.61",
+      "x": 546,
+      "y": 846,
+      "w": 148,
+      "h": 31,
+      "label": 23
+    },
+    {
+      "text": "12.61",
+      "x": 558,
+      "y": 930,
+      "w": 74,
+      "h": 28,
+      "label": 23
+    }
+  ]
+}

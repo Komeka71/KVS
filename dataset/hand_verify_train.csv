@@ -1,0 +1,33 @@
+split,image_file,auto_tag,tag_reason,source_label_file,store_name,date,num_items,subtotal,total
+train,0191e874c74af43d84f257225f7b49f3663339ff.jpeg,clean,none,train.txt,TABOO,29November2017,8,,R201150.00
+train,10f3049a163b0b6a89f636f7ab97baed6d102c6f.jpeg,clean,none,train.txt,Walmart,10/14/10,6,10.30,10.30
+train,123a5b197ed8c6286af15f27657c041d41a5cebb.jpeg,noisy,low_contrast,train.txt,ALDI,04/18/15,7,12.33,12.61
+train,161.jpeg,clean,none,train.txt,Berghotel GrosseScheidegg,30.07.2007/,4,,54.50
+train,206.jpeg,noisy,uneven_lighting,train.txt,,,7,2216.00,2216.00
+train,283d5a3b89ad0a9e1da20bcc2631475005a8a9e5.jpeg,difficult,uneven_lighting,train.txt,PandaExpress#2614,12/22/2017,13,25.20,27.44
+train,2913.jpeg,difficult,"blurry,uneven_lighting",MISSING_LABEL,,,,,
+train,31d79102f2f2aec863d9fc6391ed6a913cfecd89.jpeg,difficult,"uneven_lighting,small_resolution",train.txt,LEDOPIZZA#208,9/20/2014,4,15.98,$16.94
+train,347532934298d2e8b8535ca83a46b2653955c44d.jpeg,difficult,"uneven_lighting,small_resolution",train.txt,Café,Jul17'15,4,,141.00
+train,38dd978f311a6b6e373563bbc0559628af13aa7b.jpeg,noisy,"low_contrast,uneven_lighting",train.txt,WAL★MART,,0,,11.54
+train,476e97bc3339bcc5a805b29157b7b85f060a9ea0.jpeg,noisy,uneven_lighting,train.txt,IKEA IKEANORTHLAKES,,5,,
+train,4d0b6b4cff099990041480caeeeb5a70a0f49029.jpeg,noisy,low_contrast,train.txt,SAFEWAY,,8,,
+train,569bbc7c0070853ceba8b9fe2e367f6d31004666.jpeg,clean,none,train.txt,PIONNER,02/18/2011,2,15.98,17.13
+train,5ae932955f62e59bf76b1b7fcbea24bf08870504.jpeg,difficult,small_resolution,train.txt,BlackDiamondCamWash,01/15/15.,4,47.95,47.95
+train,6991124a8243385547a1b9f9a9da310cfe1f3d04.jpeg,difficult,"low_contrast,small_resolution",train.txt,SARIRATU,24/12/2014,8,,20.50
+train,76130fd098b750629e1d6f702a4b79cf53b68881.jpeg,noisy,uneven_lighting,train.txt,,02/02/2014,0,$1969.69,
+train,81208198f6e2113e62076b8af8109bc8051bf122.jpeg,difficult,"uneven_lighting,small_resolution",train.txt,TheNationalUnderground,4/13/2013,4,$24.00,$24.00
+train,8df932791c2a61a9b1950138b0c4218b0cee7567.jpeg,difficult,"uneven_lighting,small_resolution",train.txt,,,4,84.15,95.18
+train,9c66909aa45af7ba5aa5f8ab2aa79ff0677e8794.jpeg,difficult,"dark_image,uneven_lighting",train.txt,"DollarTreeStores,Inc.",,9,$9.00,$9.00
+train,a7dd6509a2d4d220e9492a6ee07547509c6987d1.jpeg,clean,none,train.txt,,,2,$7.64,$8.05
+train,b26f08a9f76a38168de08ca3902827e069185708.jpeg,clean,none,train.txt,,31Jan'18,7,,106.96
+train,ba4c7f3e98913e0dc79747a06c542351e7b0ca38.jpeg,noisy,uneven_lighting,test.txt,Netto,05.11.13,8,"10,75","11,50"
+train,c219fb1e58d5525b70ad95cdfb6aaabd74204930.jpeg,noisy,uneven_lighting,train.txt,,01/04/2016,8,$185.50,$218.33
+train,c76f8dffefe503f482a6afcfb8a7b5f16032dba6.jpeg,noisy,uneven_lighting,train.txt,,08/05/2013,1,,$16.85
+train,c77ac3b65a42e5e6ed1fba501b50bf2b5d626a5c.jpeg,noisy,uneven_lighting,train.txt,Berghotel GrosseScheidegg,30.07.2007/,4,,54.50
+train,d4cc218aef4575c0499aa3c93c290d87e268048d.jpeg,difficult,"low_contrast,small_resolution",test.txt,RoyalHotel TaxInvoice,30-DEC-2016,6,$69.60,$69.60
+train,d5938ee87b6f2cf8a84e703dfea48a4bb4f253a4.jpeg,difficult,small_resolution,MISSING_LABEL,,,,,
+train,d7c5c89a22cc766a46268d4d550fd916ed7800b3.jpeg,clean,none,train.txt,,07/01/2018,4,,￡57.38
+train,dffb44e73c511f78dea03528a40841bfd9e71f11.jpeg,difficult,uneven_lighting,train.txt,WelcometoDunkinDonuts/BaskinRobbins HEYAMERICA!,1/1/20161:06:41PM,3,$1.99,$2.13
+train,e7d1a689a98a34874f53c3c531318665b6a8a6c8.jpeg,noisy,low_contrast,test.txt,McDonald'sRestaurart,Oct.10'15(Sat),1,2.78,3.03
+train,eb21679384005f7369ac8c06744c38c4b3f2229c.jpeg,clean,none,train.txt,"GOLDILOCKSBAKESHOP,INC. GOLDILOCKSBAKESHOP,INC.",,5,,
+train,f297cb70cc2f3cb67dc9fed74da1634ebfa2036b.jpeg,clean,none,test.txt,HOMEHOUSE,,12,100.75,113.35

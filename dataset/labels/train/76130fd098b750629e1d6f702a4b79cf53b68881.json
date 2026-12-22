@@ -1,0 +1,229 @@
+{
+  "image_file": "76130fd098b750629e1d6f702a4b79cf53b68881.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "noisy",
+  "tag_reason": "uneven_lighting",
+  "expected": {
+    "store_name": null,
+    "store_address": null,
+    "phone": "(69)69696969",
+    "date": "02/02/2014",
+    "time": "11:11",
+    "items": [],
+    "subtotal": "$1969.69",
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "gt_boxes": [
+    {
+      "text": "(69)69696969",
+      "x": 222,
+      "y": 209,
+      "w": 119,
+      "h": 23,
+      "label": 5
+    },
+    {
+      "text": "DATE",
+      "x": 114,
+      "y": 262,
+      "w": 38,
+      "h": 20,
+      "label": 8
+    },
+    {
+      "text": "02/02/2014",
+      "x": 349,
+      "y": 265,
+      "w": 96,
+      "h": 17,
+      "label": 7
+    },
+    {
+      "text": "TIME",
+      "x": 114,
+      "y": 288,
+      "w": 41,
+      "h": 19,
+      "label": 10
+    },
+    {
+      "text": "11:11",
+      "x": 397,
+      "y": 290,
+      "w": 45,
+      "h": 21,
+      "label": 9
+    },
+    {
+      "text": "CARDTYPE",
+      "x": 113,
+      "y": 316,
+      "w": 92,
+      "h": 24,
+      "label": 25
+    },
+    {
+      "text": "ACCT",
+      "x": 113,
+      "y": 342,
+      "w": 38,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "TRANSKEY",
+      "x": 116,
+      "y": 372,
+      "w": 81,
+      "h": 20,
+      "label": 25
+    },
+    {
+      "text": "AUTHCODE",
+      "x": 112,
+      "y": 399,
+      "w": 85,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "EXPDATE",
+      "x": 112,
+      "y": 425,
+      "w": 80,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "CHECK",
+      "x": 112,
+      "y": 452,
+      "w": 49,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "TABLE",
+      "x": 113,
+      "y": 479,
+      "w": 46,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "SERVER",
+      "x": 111,
+      "y": 507,
+      "w": 55,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "Subtotal",
+      "x": 110,
+      "y": 563,
+      "w": 75,
+      "h": 17,
+      "label": 18
+    },
+    {
+      "text": "Gratuity",
+      "x": 109,
+      "y": 618,
+      "w": 75,
+      "h": 20,
+      "label": 22
+    },
+    {
+      "text": "Total",
+      "x": 108,
+      "y": 675,
+      "w": 47,
+      "h": 16,
+      "label": 24
+    },
+    {
+      "text": "Signature",
+      "x": 104,
+      "y": 760,
+      "w": 89,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "CustomerCopy",
+      "x": 209,
+      "y": 903,
+      "w": 123,
+      "h": 21,
+      "label": 25
+    },
+    {
+      "text": "$1969.69",
+      "x": 365,
+      "y": 564,
+      "w": 74,
+      "h": 19,
+      "label": 17
+    },
+    {
+      "text": "34MONIKA",
+      "x": 358,
+      "y": 511,
+      "w": 82,
+      "h": 16,
+      "label": 25
+    },
+    {
+      "text": "11/11",
+      "x": 396,
+      "y": 483,
+      "w": 45,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "1111",
+      "x": 404,
+      "y": 456,
+      "w": 36,
+      "h": 17,
+      "label": 25
+    },
+    {
+      "text": "XX/XX",
+      "x": 394,
+      "y": 428,
+      "w": 48,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "HYU8789798234",
+      "x": 321,
+      "y": 375,
+      "w": 121,
+      "h": 18,
+      "label": 25
+    },
+    {
+      "text": "XXXXXXXXXXXX1111",
+      "x": 265,
+      "y": 345,
+      "w": 177,
+      "h": 19,
+      "label": 25
+    },
+    {
+      "text": "MC",
+      "x": 422,
+      "y": 318,
+      "w": 21,
+      "h": 19,
+      "label": 25
+    }
+  ]
+}

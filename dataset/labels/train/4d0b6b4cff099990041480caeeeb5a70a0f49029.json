@@ -1,0 +1,454 @@
+{
+  "image_file": "4d0b6b4cff099990041480caeeeb5a70a0f49029.jpeg",
+  "split": "train",
+  "source_label_file": "train.txt",
+  "tag": "noisy",
+  "tag_reason": "low_contrast",
+  "expected": {
+    "store_name": "SAFEWAY",
+    "store_address": null,
+    "phone": "408-264-1523",
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": null,
+        "quantity": null,
+        "price": ".00"
+      },
+      {
+        "name": null,
+        "quantity": "2@",
+        "price": "3.98"
+      },
+      {
+        "name": null,
+        "quantity": "2@",
+        "price": "3.98"
+      },
+      {
+        "name": "LARGEAAEGGS",
+        "quantity": null,
+        "price": "1.99"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "1.25"
+      },
+      {
+        "name": null,
+        "quantity": "2@",
+        "price": "1.00"
+      },
+      {
+        "name": "MEDIUMCELERY",
+        "quantity": null,
+        "price": ".50"
+      },
+      {
+        "name": "GARLIC",
+        "quantity": null,
+        "price": ".50"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "gt_boxes": [
+    {
+      "text": "SAFEWAY",
+      "x": 143,
+      "y": 53,
+      "w": 458,
+      "h": 87,
+      "label": 1
+    },
+    {
+      "text": "TM",
+      "x": 737,
+      "y": 128,
+      "w": 29,
+      "h": 23,
+      "label": 25
+    },
+    {
+      "text": "408-264-1523",
+      "x": 578,
+      "y": 166,
+      "w": 205,
+      "h": 30,
+      "label": 5
+    },
+    {
+      "text": "THANKYOUFORSHOFPINGWITHUS!",
+      "x": 184,
+      "y": 196,
+      "w": 526,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "RepPrice3.49",
+      "x": 72,
+      "y": 422,
+      "w": 262,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": ".00",
+      "x": 740,
+      "y": 393,
+      "w": 56,
+      "h": 30,
+      "label": 15
+    },
+    {
+      "text": "Hfr.eCoupon",
+      "x": 71,
+      "y": 458,
+      "w": 245,
+      "h": 32,
+      "label": 25
+    },
+    {
+      "text": "Hfr.eCoupon",
+      "x": 74,
+      "y": 494,
+      "w": 243,
+      "h": 32,
+      "label": 25
+    },
+    {
+      "text": "Hfr.eCoupon",
+      "x": 71,
+      "y": 528,
+      "w": 243,
+      "h": 33,
+      "label": 25
+    },
+    {
+      "text": "2@",
+      "x": 69,
+      "y": 563,
+      "w": 40,
+      "h": 32,
+      "label": 13
+    },
+    {
+      "text": "RepRice8.93",
+      "x": 66,
+      "y": 594,
+      "w": 267,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": "Mfr,eCoupon",
+      "x": 66,
+      "y": 630,
+      "w": 250,
+      "h": 34,
+      "label": 25
+    },
+    {
+      "text": "2@",
+      "x": 67,
+      "y": 661,
+      "w": 38,
+      "h": 36,
+      "label": 13
+    },
+    {
+      "text": "RegRice7.58",
+      "x": 67,
+      "y": 694,
+      "w": 266,
+      "h": 40,
+      "label": 25
+    },
+    {
+      "text": "Mfr.eCoupon",
+      "x": 66,
+      "y": 734,
+      "w": 248,
+      "h": 35,
+      "label": 25
+    },
+    {
+      "text": "Mfr.eCoupon",
+      "x": 65,
+      "y": 768,
+      "w": 249,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "Mfr.eCoupon",
+      "x": 66,
+      "y": 798,
+      "w": 249,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": ".50-",
+      "x": 745,
+      "y": 457,
+      "w": 74,
+      "h": 30,
+      "label": 25
+    },
+    {
+      "text": ".50-",
+      "x": 749,
+      "y": 496,
+      "w": 72,
+      "h": 30,
+      "label": 25
+    },
+    {
+      "text": ".50-",
+      "x": 745,
+      "y": 530,
+      "w": 79,
+      "h": 31,
+      "label": 25
+    },
+    {
+      "text": "3.98",
+      "x": 727,
+      "y": 565,
+      "w": 74,
+      "h": 29,
+      "label": 15
+    },
+    {
+      "text": ".75-",
+      "x": 748,
+      "y": 635,
+      "w": 77,
+      "h": 27,
+      "label": 25
+    },
+    {
+      "text": "3.98",
+      "x": 725,
+      "y": 660,
+      "w": 80,
+      "h": 36,
+      "label": 15
+    },
+    {
+      "text": "1.00-",
+      "x": 727,
+      "y": 738,
+      "w": 103,
+      "h": 28,
+      "label": 25
+    },
+    {
+      "text": "1.00-",
+      "x": 727,
+      "y": 769,
+      "w": 103,
+      "h": 32,
+      "label": 25
+    },
+    {
+      "text": "1.00-",
+      "x": 734,
+      "y": 803,
+      "w": 98,
+      "h": 35,
+      "label": 25
+    },
+    {
+      "text": "REFRIG/FROZEN",
+      "x": 312,
+      "y": 878,
+      "w": 269,
+      "h": 33,
+      "label": 25
+    },
+    {
+      "text": "LARGEAAEGGS",
+      "x": 58,
+      "y": 947,
+      "w": 272,
+      "h": 35,
+      "label": 11
+    },
+    {
+      "text": "RegPrice2.439",
+      "x": 57,
+      "y": 982,
+      "w": 274,
+      "h": 33,
+      "label": 25
+    },
+    {
+      "text": "RegPrice1.99",
+      "x": 57,
+      "y": 1050,
+      "w": 273,
+      "h": 42,
+      "label": 25
+    },
+    {
+      "text": "Cardsav.50",
+      "x": 439,
+      "y": 978,
+      "w": 230,
+      "h": 44,
+      "label": 25
+    },
+    {
+      "text": "1.99",
+      "x": 736,
+      "y": 946,
+      "w": 81,
+      "h": 35,
+      "label": 15
+    },
+    {
+      "text": "1.25",
+      "x": 736,
+      "y": 1018,
+      "w": 83,
+      "h": 35,
+      "label": 15
+    },
+    {
+      "text": "2@",
+      "x": 53,
+      "y": 1199,
+      "w": 44,
+      "h": 38,
+      "label": 13
+    },
+    {
+      "text": "1.00",
+      "x": 744,
+      "y": 1207,
+      "w": 76,
+      "h": 32,
+      "label": 15
+    },
+    {
+      "text": ".50",
+      "x": 761,
+      "y": 1317,
+      "w": 68,
+      "h": 35,
+      "label": 15
+    },
+    {
+      "text": ".50",
+      "x": 769,
+      "y": 1431,
+      "w": 59,
+      "h": 33,
+      "label": 15
+    },
+    {
+      "text": "Regpice2.58",
+      "x": 52,
+      "y": 1239,
+      "w": 278,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "1@",
+      "x": 53,
+      "y": 1271,
+      "w": 42,
+      "h": 36,
+      "label": 13
+    },
+    {
+      "text": "MEDIUMCELERY",
+      "x": 51,
+      "y": 1310,
+      "w": 276,
+      "h": 38,
+      "label": 11
+    },
+    {
+      "text": "RegRice1.50",
+      "x": 46,
+      "y": 1348,
+      "w": 285,
+      "h": 39,
+      "label": 25
+    },
+    {
+      "text": "1@",
+      "x": 75,
+      "y": 1382,
+      "w": 60,
+      "h": 41,
+      "label": 13
+    },
+    {
+      "text": "GARLIC",
+      "x": 49,
+      "y": 1425,
+      "w": 126,
+      "h": 37,
+      "label": 11
+    },
+    {
+      "text": "CardSav1.00",
+      "x": 437,
+      "y": 1353,
+      "w": 262,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": "1.99",
+      "x": 111,
+      "y": 666,
+      "w": 76,
+      "h": 28,
+      "label": 25
+    },
+    {
+      "text": "1.99",
+      "x": 113,
+      "y": 560,
+      "w": 76,
+      "h": 34,
+      "label": 25
+    },
+    {
+      "text": ".50",
+      "x": 102,
+      "y": 1201,
+      "w": 56,
+      "h": 36,
+      "label": 25
+    },
+    {
+      "text": "2/1.00",
+      "x": 95,
+      "y": 1275,
+      "w": 126,
+      "h": 37,
+      "label": 25
+    },
+    {
+      "text": "2/1.00",
+      "x": 155,
+      "y": 1388,
+      "w": 129,
+      "h": 37,
+      "label": 25
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pytest cache
+.pytest_cache/
+
+# Local env / OS junk
+.env
+.DS_Store
+Thumbs.db
+

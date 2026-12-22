@@ -1,0 +1,313 @@
+{
+  "image_file": "41048f9ffbbad643d93f95adea4e15e81be0e6fb.jpeg",
+  "split": "test",
+  "source_label_file": "test.txt",
+  "tag": "noisy",
+  "tag_reason": "low_contrast",
+  "expected": {
+    "store_name": "PandaExpress",
+    "store_address": "Everett,WA",
+    "phone": "(425)710-0278",
+    "date": "3/16/2013",
+    "time": "3:41:24PM",
+    "items": [
+      {
+        "name": "PARTYPK18-22",
+        "quantity": "1",
+        "price": "139.00"
+      },
+      {
+        "name": "CHOWMEIN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "FRIEDRICE",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "FRIED/CMEIN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "ORANGECKN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "GRILLTERIYAKICKN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "PEPPERCORNSHRIMP",
+        "quantity": null,
+        "price": "12.00"
+      }
+    ],
+    "subtotal": "151.00",
+    "tax": "13.89",
+    "tips": null,
+    "total": "164.89"
+  },
+  "gt_boxes": [
+    {
+      "text": "Store#1291",
+      "x": 331,
+      "y": 115,
+      "w": 117,
+      "h": 44,
+      "label": 25
+    },
+    {
+      "text": "PandaExpress",
+      "x": 319,
+      "y": 156,
+      "w": 138,
+      "h": 43,
+      "label": 1
+    },
+    {
+      "text": "Everett,WA",
+      "x": 325,
+      "y": 191,
+      "w": 116,
+      "h": 27,
+      "label": 3
+    },
+    {
+      "text": "(425)710-0278",
+      "x": 323,
+      "y": 215,
+      "w": 133,
+      "h": 28,
+      "label": 5
+    },
+    {
+      "text": "3/16/2013",
+      "x": 150,
+      "y": 231,
+      "w": 99,
+      "h": 27,
+      "label": 7
+    },
+    {
+      "text": "3:41:24PM",
+      "x": 458,
+      "y": 251,
+      "w": 107,
+      "h": 22,
+      "label": 9
+    },
+    {
+      "text": "Order:177437",
+      "x": 147,
+      "y": 261,
+      "w": 143,
+      "h": 26,
+      "label": 25
+    },
+    {
+      "text": "Server:TamekaJ",
+      "x": 406,
+      "y": 277,
+      "w": 169,
+      "h": 25,
+      "label": 25
+    },
+    {
+      "text": "1",
+      "x": 183,
+      "y": 291,
+      "w": 8,
+      "h": 19,
+      "label": 13
+    },
+    {
+      "text": "PARTYPK18-22",
+      "x": 204,
+      "y": 291,
+      "w": 148,
+      "h": 27,
+      "label": 11
+    },
+    {
+      "text": "CHOWMEIN",
+      "x": 234,
+      "y": 320,
+      "w": 98,
+      "h": 24,
+      "label": 11
+    },
+    {
+      "text": "FRIEDRICE",
+      "x": 232,
+      "y": 349,
+      "w": 109,
+      "h": 22,
+      "label": 11
+    },
+    {
+      "text": "FRIED/CMEIN",
+      "x": 232,
+      "y": 375,
+      "w": 129,
+      "h": 23,
+      "label": 11
+    },
+    {
+      "text": "ORANGECKN",
+      "x": 229,
+      "y": 401,
+      "w": 111,
+      "h": 23,
+      "label": 11
+    },
+    {
+      "text": "GRILLTERIYAKICKN",
+      "x": 229,
+      "y": 428,
+      "w": 195,
+      "h": 27,
+      "label": 11
+    },
+    {
+      "text": "PEPPERCORNSHRIMP",
+      "x": 227,
+      "y": 455,
+      "w": 184,
+      "h": 26,
+      "label": 11
+    },
+    {
+      "text": "139.00",
+      "x": 510,
+      "y": 306,
+      "w": 63,
+      "h": 20,
+      "label": 15
+    },
+    {
+      "text": "12.00",
+      "x": 519,
+      "y": 468,
+      "w": 51,
+      "h": 20,
+      "label": 15
+    },
+    {
+      "text": "SubTotal",
+      "x": 314,
+      "y": 516,
+      "w": 82,
+      "h": 21,
+      "label": 18
+    },
+    {
+      "text": "151.00",
+      "x": 505,
+      "y": 522,
+      "w": 64,
+      "h": 19,
+      "label": 17
+    },
+    {
+      "text": "TAX",
+      "x": 313,
+      "y": 543,
+      "w": 33,
+      "h": 18,
+      "label": 20
+    },
+    {
+      "text": "13.89",
+      "x": 515,
+      "y": 549,
+      "w": 52,
+      "h": 20,
+      "label": 19
+    },
+    {
+      "text": "Total",
+      "x": 309,
+      "y": 571,
+      "w": 54,
+      "h": 35,
+      "label": 24
+    },
+    {
+      "text": "164.89",
+      "x": 502,
+      "y": 577,
+      "w": 64,
+      "h": 36,
+      "label": 23
+    },
+    {
+      "text": "Cash",
+      "x": 310,
+      "y": 638,
+      "w": 44,
+      "h": 35,
+      "label": 25
+    },
+    {
+      "text": "200.00",
+      "x": 502,
+      "y": 643,
+      "w": 65,
+      "h": 34,
+      "label": 25
+    },
+    {
+      "text": "Change",
+      "x": 307,
+      "y": 676,
+      "w": 67,
+      "h": 42,
+      "label": 25
+    },
+    {
+      "text": "35.11",
+      "x": 511,
+      "y": 681,
+      "w": 54,
+      "h": 38,
+      "label": 25
+    },
+    {
+      "text": "FREEENTREEITEM!",
+      "x": 275,
+      "y": 801,
+      "w": 186,
+      "h": 42,
+      "label": 25
+    },
+    {
+      "text": "WEVALVEYOUROPINTON!",
+      "x": 243,
+      "y": 843,
+      "w": 239,
+      "h": 41,
+      "label": 25
+    },
+    {
+      "text": "Call-888-51-PANDA(72632)or",
+      "x": 205,
+      "y": 912,
+      "w": 323,
+      "h": 24,
+      "label": 25
+    },
+    {
+      "text": "Visitpandaexpress.com/guest",
+      "x": 206,
+      "y": 943,
+      "w": 313,
+      "h": 24,
+      "label": 25
+    }
+  ]
+}
