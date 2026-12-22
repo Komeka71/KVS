@@ -1,0 +1,1181 @@
+[
+  {
+    "file": "train_01.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.864,
+    "num_lines": 22,
+    "fields": {
+      "merchant": "TABOO",
+      "date": "November 2017",
+      "subtotal": null,
+      "tax": 702.63,
+      "total": 201150.0,
+      "items": [
+        {
+          "qty": 4,
+          "name": "Ace Gold",
+          "price": 44800.0
+        },
+        {
+          "qty": 7,
+          "name": "Dom P Blanc",
+          "price": 39900.0
+        },
+        {
+          "qty": 5,
+          "name": "Moet Nectar M",
+          "price": 19000.0
+        },
+        {
+          "qty": 2,
+          "name": "Cristal Blan",
+          "price": 22400.0
+        },
+        {
+          "qty": 7,
+          "name": "BTL Cir0c",
+          "price": 11550.0
+        },
+        {
+          "qty": 10,
+          "name": "Luc Belaire R",
+          "price": 15000.0
+        },
+        {
+          "qty": 4,
+          "name": "BTL Johnnie B",
+          "price": 36000.0
+        },
+        {
+          "qty": 5,
+          "name": "Veuve Rich",
+          "price": 12500.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_02.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.819,
+    "num_lines": 30,
+    "fields": {
+      "merchant": "Walmart",
+      "date": "10/14/10",
+      "subtotal": 10.3,
+      "tax": null,
+      "total": 10.3,
+      "items": [
+        {
+          "qty": 1,
+          "name": "HALF HALF 060538818716F 1.68 0",
+          "price": 1.68
+        },
+        {
+          "qty": 1,
+          "name": "HALF HAL.F 060538818716F 1.68 0",
+          "price": 1.68
+        },
+        {
+          "qty": 1,
+          "name": "GU BRWN RICE 007874212222F 0.76 N",
+          "price": 0.76
+        },
+        {
+          "qty": 1,
+          "name": "GU LONG RICE 007874235205F 1.28 N",
+          "price": 1.28
+        },
+        {
+          "qty": 1,
+          "name": "6V 2 RF MLK 007874235187F 3.08 0",
+          "price": 3.08
+        },
+        {
+          "qty": 1,
+          "name": "RAMEN-BEEF12004178900232F 1.82 0",
+          "price": 1.82
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_03.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.776,
+    "num_lines": 23,
+    "fields": {
+      "merchant": "ALDI",
+      "date": null,
+      "subtotal": 12.33,
+      "tax": null,
+      "total": 12.61,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Old FashionedOats 2.29 FB",
+          "price": 2.29
+        },
+        {
+          "qty": 1,
+          "name": "Raspberries 1.39 FB",
+          "price": 1.39
+        },
+        {
+          "qty": 1,
+          "name": "Blueberries 1.89 FB",
+          "price": 1.89
+        },
+        {
+          "qty": 1,
+          "name": "Strawberries 1.19 FB",
+          "price": 1.19
+        },
+        {
+          "qty": 1,
+          "name": "Avocados 0.69 FB",
+          "price": 0.69
+        },
+        {
+          "qty": 1,
+          "name": "Chia Seeds 2.99 FB",
+          "price": 2.99
+        },
+        {
+          "qty": 1,
+          "name": "Dates 1.89 FB",
+          "price": 1.89
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_04.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.824,
+    "num_lines": 12,
+    "fields": {
+      "merchant": "The Old Spaghetti Faictory",
+      "date": "06/01/2015",
+      "subtotal": 16.5,
+      "tax": 1.3,
+      "total": 17.8,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Strawberry Lemonade",
+          "price": 3.25
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_05.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.768,
+    "num_lines": 18,
+    "fields": {
+      "merchant": "RoAding Fu11",
+      "date": null,
+      "subtotal": null,
+      "tax": 44.5,
+      "total": 344.77,
+      "items": [
+        {
+          "qty": 1,
+          "name": "YOUR TIME AND MILEAGE",
+          "price": 60.0
+        },
+        {
+          "qty": 1,
+          "name": "CUST FAC CHARGE 6.00/DY",
+          "price": 24.0
+        },
+        {
+          "qty": 1,
+          "name": "ENERGY RECOVERY 0.60/DY 40",
+          "price": 0.6
+        },
+        {
+          "qty": 1,
+          "name": "MTNC FAC FEE 1.19/DY",
+          "price": 4.76
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_06.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.823,
+    "num_lines": 27,
+    "fields": {
+      "merchant": "PURCHASE",
+      "date": "12/22/2017",
+      "subtotal": null,
+      "tax": 2.24,
+      "total": 27.44,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Plate",
+          "price": 9.1
+        },
+        {
+          "qty": 1,
+          "name": "Plate",
+          "price": 9.1
+        },
+        {
+          "qty": 1,
+          "name": "XTRA ENTREE KUNG PAO CKN",
+          "price": 1.5
+        },
+        {
+          "qty": 1,
+          "name": "XTRAENTREE",
+          "price": 1.5
+        },
+        {
+          "qty": 1,
+          "name": "PEPSI 20 02 GRILL TERIYAKI CKN",
+          "price": 2.0
+        },
+        {
+          "qty": 1,
+          "name": "PEPSI 20 0Z",
+          "price": 2.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_07.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.676,
+    "num_lines": 9,
+    "fields": {
+      "merchant": "PIZZR HOT",
+      "date": null,
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Time",
+          "price": 18.01
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_08.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.77,
+    "num_lines": 18,
+    "fields": {
+      "merchant": "LE00 PIZZA",
+      "date": "9/20/2014",
+      "subtotal": 15.38,
+      "tax": 0.0,
+      "total": 26.94,
+      "items": [
+        {
+          "qty": 1,
+          "name": "SOUP.SALAD BREADSTICXS",
+          "price": 7.99
+        },
+        {
+          "qty": 1,
+          "name": "SOUP,SALAD BREADSTICKS",
+          "price": 7.99
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_09.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.82,
+    "num_lines": 17,
+    "fields": {
+      "merchant": "Caf\u00e9",
+      "date": null,
+      "subtotal": null,
+      "tax": null,
+      "total": 141.0,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Crab Cake",
+          "price": 56.0
+        },
+        {
+          "qty": 1,
+          "name": "Edamame",
+          "price": 28.0
+        },
+        {
+          "qty": 1,
+          "name": "Stir Fry Chicken",
+          "price": 52.0
+        },
+        {
+          "qty": 1,
+          "name": "Delivery Charges",
+          "price": 5.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_10.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.673,
+    "num_lines": 24,
+    "fields": {
+      "merchant": "teobien so ontontro",
+      "date": "2/10/08",
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "qty": 1,
+          "name": "SOTOODE 005200033582 F",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "SUBTOTOL",
+          "price": 10.93
+        },
+        {
+          "qty": 1,
+          "name": "TOX 1 6.500 8",
+          "price": 0.71
+        },
+        {
+          "qty": 1,
+          "name": "TOTOL",
+          "price": 11.84
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_11.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.775,
+    "num_lines": 15,
+    "fields": {
+      "merchant": "IKEA NORTH LAKES",
+      "date": null,
+      "subtotal": 11.25,
+      "tax": 0.92,
+      "total": 12.17,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Meatbal is/sml 69",
+          "price": 3.69
+        },
+        {
+          "qty": 1,
+          "name": "Cinnamon bun 1.49",
+          "price": 1.49
+        },
+        {
+          "qty": 1,
+          "name": "Garlic bread 2.00",
+          "price": 2.0
+        },
+        {
+          "qty": 1,
+          "name": "KALLVATTEN Water 2.00",
+          "price": 2.0
+        },
+        {
+          "qty": 1,
+          "name": "Coffee 2.99",
+          "price": 2.99
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_12.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.761,
+    "num_lines": 32,
+    "fields": {
+      "merchant": "SAFEWAT",
+      "date": null,
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Re9Price 3.49 Cardsay 3..9",
+          "price": 3.49
+        },
+        {
+          "qty": 1,
+          "name": "Re9Price 8.98 Cardsay",
+          "price": 5.03
+        },
+        {
+          "qty": 1,
+          "name": "RegPrice 7.53 Cerdsay",
+          "price": 3.63
+        },
+        {
+          "qty": 1,
+          "name": "Mfr. ecouon 1.00",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "Afr. etcoupon 1.00",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "Mfr. ecoupon 1.00",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "LARGE AA EGGS",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "RegPrice 2.49 Cardsay .5",
+          "price": 2.49
+        },
+        {
+          "qty": 1,
+          "name": "ResPrice 1.99 Gardsay .75",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "Reg9Price 2.53 Cardsay 1.Eg",
+          "price": 2.53
+        },
+        {
+          "qty": 1,
+          "name": "RegPrice 1.50 Gardsay 1.t?",
+          "price": 1.5
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_13.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.833,
+    "num_lines": 21,
+    "fields": {
+      "merchant": "PIONNER",
+      "date": "02/18/2011",
+      "subtotal": 15.98,
+      "tax": 1.15,
+      "total": 17.13,
+      "items": [
+        {
+          "qty": 1,
+          "name": "LEFFE BEE",
+          "price": 12.99
+        },
+        {
+          "qty": 1,
+          "name": "KELLOGGS SPECILA K CHO 2.99 F",
+          "price": 2.99
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_14.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.798,
+    "num_lines": 15,
+    "fields": {
+      "merchant": "Black Oianond Car Hauh",
+      "date": "01/15/15",
+      "subtotal": 47.95,
+      "tax": 0.0,
+      "total": 47.95,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Express Wax wash",
+          "price": 29.95
+        },
+        {
+          "qty": 1,
+          "name": "Mini /SUV-ExpWaxWsh",
+          "price": 3.0
+        },
+        {
+          "qty": 1,
+          "name": "Seats Lthr/Vinyl",
+          "price": 9.0
+        },
+        {
+          "qty": 1,
+          "name": "Rims",
+          "price": 6.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_15.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.814,
+    "num_lines": 18,
+    "fields": {
+      "merchant": "SARI RATU",
+      "date": "24/12/2014",
+      "subtotal": null,
+      "tax": null,
+      "total": 20.5,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Aipokat Juice",
+          "price": 5.0
+        },
+        {
+          "qty": 1,
+          "name": "Ayam Kg. Panggang",
+          "price": 5.0
+        },
+        {
+          "qty": 2,
+          "name": "WHITE RICE",
+          "price": 2.0
+        },
+        {
+          "qty": 1,
+          "name": "Yelur Dadar",
+          "price": 2.0
+        },
+        {
+          "qty": 1,
+          "name": "Sambal Grg",
+          "price": 2.5
+        },
+        {
+          "qty": 1,
+          "name": "Sambal Hij/Merah",
+          "price": 1.5
+        },
+        {
+          "qty": 1,
+          "name": "Sayur Loden",
+          "price": 2.5
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_16.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.764,
+    "num_lines": 19,
+    "fields": {
+      "merchant": "CHEDIT CARD VOUOER..",
+      "date": "02/02/2014",
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "qty": 1,
+          "name": "TIME",
+          "price": 11.11
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_17.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.813,
+    "num_lines": 22,
+    "fields": {
+      "merchant": "The Nat ionai Underground",
+      "date": "4/13/2013",
+      "subtotal": 24.0,
+      "tax": null,
+      "total": 24.0,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Mtller Lite:B",
+          "price": 4.0
+        },
+        {
+          "qty": 1,
+          "name": "Yantlia",
+          "price": 8.0
+        },
+        {
+          "qty": 1,
+          "name": "Prep: Dable",
+          "price": 8.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_18.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.783,
+    "num_lines": 22,
+    "fields": {
+      "merchant": "ostro boin",
+      "date": null,
+      "subtotal": null,
+      "tax": 7.66,
+      "total": 95.18,
+      "items": [
+        {
+          "qty": 1,
+          "name": "SOCA --COKO RESTAURANT",
+          "price": 3.45
+        },
+        {
+          "qty": 1,
+          "name": "SOA --COKe SODA --COKe 3.45",
+          "price": 3.45
+        },
+        {
+          "qty": 2,
+          "name": "CLAM 88 CRAB MAC. & CHEE 25.95",
+          "price": 31.9
+        },
+        {
+          "qty": 1,
+          "name": "PIZZA BASIL",
+          "price": 15.85
+        },
+        {
+          "qty": 1,
+          "name": "Subtota!",
+          "price": 84.15
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_19.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.772,
+    "num_lines": 20,
+    "fields": {
+      "merchant": "Dollar Tree Stores, Inc.",
+      "date": null,
+      "subtotal": 9.0,
+      "tax": 0.0,
+      "total": 9.0,
+      "items": [
+        {
+          "qty": 1,
+          "name": "SALTED PEANUTS 1.00 1.00N",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "GROUND COFFEE 1.00 1.00N",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "SINFLOWR SEEDS 1.00 1.00N",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "PREI ZEI.S 1.00 1.00N",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "SWEET POIATO CHIPS 1.00 1.00N",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "GREEN TEA 80CT 1.00 1.00N",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "CHUNK CHICKEN 1.00 1.00N",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "CANNED TURKEY 1.00 1.00N",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "CHUNK LIGHT TUNA 1.00 1.00N",
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_20.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.852,
+    "num_lines": 23,
+    "fields": {
+      "merchant": "Served by",
+      "date": null,
+      "subtotal": 7.64,
+      "tax": 0.41,
+      "total": 8.05,
+      "items": [
+        {
+          "qty": 1,
+          "name": "6\" Egg & Cheese Bkfst Sub",
+          "price": 4.55
+        },
+        {
+          "qty": 1,
+          "name": "Bottled Juice $3.50",
+          "price": 3.5
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_21.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.805,
+    "num_lines": 16,
+    "fields": {
+      "merchant": "To1 33/1 Chk 8377 Gst",
+      "date": "31Jan 18",
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "qty": 2,
+          "name": "Endiess Choice",
+          "price": 25.98
+        },
+        {
+          "qty": 1,
+          "name": "1 12oz Ribeye",
+          "price": 18.99
+        },
+        {
+          "qty": 1,
+          "name": "NY Strip",
+          "price": 16.99
+        },
+        {
+          "qty": 2,
+          "name": "ULT Mojita Luk7",
+          "price": 19.2
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_22.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.818,
+    "num_lines": 22,
+    "fields": {
+      "merchant": "PORIUGAL WINE BAR & GRILL",
+      "date": "11/27/2016",
+      "subtotal": 57.3,
+      "tax": 4.03,
+      "total": 61.33,
+      "items": [
+        {
+          "qty": 1,
+          "name": "GRILL CHICKEN BREAST",
+          "price": 814.95
+        },
+        {
+          "qty": 1,
+          "name": "CALANARI (ARROZ)RICE STE 1 8",
+          "price": 15.95
+        },
+        {
+          "qty": 1,
+          "name": "COD FISH (BRAS) STYLE",
+          "price": 14.95
+        },
+        {
+          "qty": 1,
+          "name": "SERRADURA",
+          "price": 4.95
+        },
+        {
+          "qty": 1,
+          "name": "FLAN",
+          "price": 5.0
+        },
+        {
+          "qty": 1,
+          "name": "EXPRESSO",
+          "price": 1.5
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_23.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.824,
+    "num_lines": 22,
+    "fields": {
+      "merchant": "GS/ 3'Ciover Way",
+      "date": "01/04/2016",
+      "subtotal": 185.5,
+      "tax": 14.28,
+      "total": 218.33,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Cannona",
+          "price": 76.0
+        },
+        {
+          "qty": 1,
+          "name": "P. Pizza all aglio Panna cotta $12. 50",
+          "price": 12.5
+        },
+        {
+          "qty": 1,
+          "name": "PolloDiavola 1 Risotto Mushroom $25. 00",
+          "price": 21.5
+        },
+        {
+          "qty": 1,
+          "name": "S. 0. Meat Balls",
+          "price": 9.0
+        },
+        {
+          "qty": 1,
+          "name": "Tiramisu",
+          "price": 14.5
+        },
+        {
+          "qty": 1,
+          "name": "Vongole Soup",
+          "price": 14.5
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_24.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.821,
+    "num_lines": 16,
+    "fields": {
+      "merchant": "Sales Receipt",
+      "date": "08/07/13",
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "qty": 1,
+          "name": "QQ STORRS MANSFIELD CT",
+          "price": 16.85
+        },
+        {
+          "qty": 1,
+          "name": "Issue PVI",
+          "price": 16.85
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_25.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.82,
+    "num_lines": 21,
+    "fields": {
+      "merchant": "FIVE",
+      "date": "3/7/2017",
+      "subtotal": 11.08,
+      "tax": 0.87,
+      "total": 11.95,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Bacon Cheeseburger",
+          "price": 8.69
+        },
+        {
+          "qty": 1,
+          "name": "Regular Soda",
+          "price": 2.39
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_26.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.776,
+    "num_lines": 19,
+    "fields": {
+      "merchant": "Welcome To The",
+      "date": null,
+      "subtotal": 69.6,
+      "tax": null,
+      "total": 69.6,
+      "items": [
+        {
+          "qty": 1,
+          "name": "ChtckAvocado Foc",
+          "price": 16.9
+        },
+        {
+          "qty": 1,
+          "name": "Vepgie Burger",
+          "price": 14.9
+        },
+        {
+          "qty": 1,
+          "name": "Chickon Supreuas",
+          "price": 25.9
+        },
+        {
+          "qty": 1,
+          "name": "Lunch Special2",
+          "price": 11.9
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_27.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.74,
+    "num_lines": 8,
+    "fields": {
+      "merchant": "Musko900 .0k, 918-682-155i",
+      "date": null,
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": []
+    }
+  },
+  {
+    "file": "train_28.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.787,
+    "num_lines": 18,
+    "fields": {
+      "merchant": "VAT: 17A 9214 91",
+      "date": "07/01/2018",
+      "subtotal": 51.0,
+      "tax": null,
+      "total": 57.38,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Bill's Burger",
+          "price": 23.0
+        },
+        {
+          "qty": 1,
+          "name": "Lamb Burger",
+          "price": 14.95
+        },
+        {
+          "qty": 1,
+          "name": "Estrella",
+          "price": 13.05
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_29.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.838,
+    "num_lines": 32,
+    "fields": {
+      "merchant": "Welcome to Dukin Donuts/Baskin Robbins",
+      "date": "1/1/2016",
+      "subtotal": null,
+      "tax": 0.14,
+      "total": 2.13,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Ht Cof MD Origeind",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "Muffin",
+          "price": 1.59
+        },
+        {
+          "qty": 1,
+          "name": "D708 Free Muffin w/p (1.59)",
+          "price": 1.59
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_30.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.782,
+    "num_lines": 22,
+    "fields": {
+      "merchant": "BUY ONE GET ONE FIEE: CILLAF TEF POUNDER",
+      "date": null,
+      "subtotal": 2.78,
+      "tax": 0.25,
+      "total": 3.03,
+      "items": [
+        {
+          "qty": 1,
+          "name": "KS# 3 Ict:.1C: *15 (Sat)",
+          "price": 11.01
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_31.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.857,
+    "num_lines": 18,
+    "fields": {
+      "merchant": "GOLDILOCKS BAKESHOP,INC",
+      "date": null,
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "qty": 1,
+          "name": "pcs",
+          "price": 50.0
+        },
+        {
+          "qty": 1,
+          "name": "pcs",
+          "price": 46.0
+        },
+        {
+          "qty": 1,
+          "name": "pcs",
+          "price": 46.0
+        },
+        {
+          "qty": 1,
+          "name": "DISC (ITEMFREE)",
+          "price": 46.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "train_32.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.814,
+    "num_lines": 30,
+    "fields": {
+      "merchant": "HOME HOUSE",
+      "date": null,
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "qty": 1,
+          "name": "SRV 80 TABLE 123/1 TIME",
+          "price": 22.55
+        },
+        {
+          "qty": 1,
+          "name": "HILDON",
+          "price": 3.25
+        },
+        {
+          "qty": 1,
+          "name": "1ARTI SOUP",
+          "price": 5.95
+        },
+        {
+          "qty": 1,
+          "name": "TIGER PRAWNS",
+          "price": 12.5
+        },
+        {
+          "qty": 1,
+          "name": "1BREASTOFDUCK",
+          "price": 17.5
+        },
+        {
+          "qty": 1,
+          "name": "WELSH LAMBce",
+          "price": 18.75
+        },
+        {
+          "qty": 1,
+          "name": "DAUPHINOISE",
+          "price": 2.75
+        },
+        {
+          "qty": 1,
+          "name": "ROASIPARSNIPS",
+          "price": 2.75
+        },
+        {
+          "qty": 1,
+          "name": "1HONOREDE BERTIC",
+          "price": 19.5
+        },
+        {
+          "qty": 2,
+          "name": "PUDDING TROLLEY",
+          "price": 11.9
+        },
+        {
+          "qty": 1,
+          "name": "2CAPPUCCINO",
+          "price": 5.9
+        },
+        {
+          "qty": 1,
+          "name": "SERVICE CHARGE",
+          "price": 12.6
+        },
+        {
+          "qty": 1,
+          "name": "NET SALES 100.75GRAND T0TAL",
+          "price": 113.35
+        }
+      ]
+    }
+  }
+]
