@@ -1,0 +1,410 @@
+{
+  "test_01.jpeg": {
+    "store_name": "Lone Star Cafe",
+    "store_address": "237 Losoya",
+    "phone": null,
+    "date": "6/3/16",
+    "time": "4:45 PM",
+    "items": [
+      {
+        "name": "Avion Silver",
+        "quantity": null,
+        "price": 9.50
+      },
+      {
+        "name": "12oz Bud Light",
+        "quantity": null,
+        "price": 4.25
+      },
+      {
+        "name": "Fried Pickles",
+        "quantity": null,
+        "price": 6.99
+      },
+      {
+        "name": "D Onion Rings",
+        "quantity": null,
+        "price": 8.99
+      },
+      {
+        "name": "D Chicken Wings",
+        "quantity": null,
+        "price": 9.99
+      },
+      {
+        "name": "Bud Light Aluminum 16 oz",
+        "quantity": null,
+        "price": 5.00
+      },
+      {
+        "name": "Bud Light Aluminum 16 oz",
+        "quantity": null,
+        "price": 5.00
+      }
+    ],
+    "subtotal": 49.72,
+    "tax": 2.14,
+    "tips": null,
+    "total": 53.82
+  },
+  "test_02.jpeg": {
+    "store_name": "Subway#24037-0",
+    "store_address": "13097 S, Parker Rd. Unit B, Parker, CO, 80134",
+    "phone": "303-841-7917",
+    "date": "2/4/2017",
+    "time": "1:34:58 pm",
+    "items": [
+      {
+        "name": "6\" Spicy Italian Sub",
+        "quantity": 1,
+        "price": 4.25
+      },
+      {
+        "name": "6\" Meatball Sub",
+        "quantity": 1,
+        "price": 4.25
+      }
+    ],
+    "subtotal": 8.50,
+    "tax": 0.68,
+    "tips": null,
+    "total": 9.18
+  },
+  "test_03.jpeg": {
+    "store_name": "Koho Restaurant",
+    "store_address": "Level 3, Vancouver Int'l Airport, Richmond, BC",
+    "phone": "(604)231-9383",
+    "date": "Mar 05, 2017",
+    "time": "08:40PM",
+    "items": [
+      {
+        "name": "Deluxe Hamburger",
+        "quantity": "1",
+        "price": "13.95"
+      },
+      {
+        "name": "$ Add Cheddar Cheese",
+        "quantity": "1",
+        "price": "1.99"
+      },
+      {
+        "name": "$ Add Mushrooms",
+        "quantity": "1",
+        "price": "1.99"
+      },
+      {
+        "name": "$ Add Bacon",
+        "quantity": "1",
+        "price": "1.99"
+      }
+    ],
+    "subtotal": "19.92",
+    "tax": "1.00",
+    "tips": null,
+    "total": "20.92"
+  },
+  "test_04.jpeg": {
+    "store_name": "New York Bagel",
+    "store_address": "226 Ironwood Ave, Coeur d'Alene, Idaho 83814",
+    "phone": null,
+    "date": "09/02/12",
+    "time": "09:54am",
+    "items": [
+      {
+        "name": "BAGEL",
+        "quantity": "2",
+        "price": 2.50
+      },
+      {
+        "name": "W/ LOX & CC",
+        "quantity": null,
+        "price": 13.40
+      },
+      {
+        "name": "12 Oz. Coffee",
+        "quantity": "1",
+        "price": 1.50
+      }
+    ],
+    "subtotal": 17.40,
+    "tax": 1.04,
+    "tips": null,
+    "total": 18.44
+  },
+  "test_05.jpeg": {
+    "store_name": "Panda Express",
+    "store_address": "Everett, WA",
+    "phone": "(425)710-0278",
+    "date": "3/16/2013",
+    "time": "3:41:24 PM",
+    "items": [
+      {
+        "name": "PARTY PK 18-22",
+        "quantity": "1",
+        "price": 139.00
+      },
+      {
+        "name": "CHOW MEIN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "FRIED RICE",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "FRIED/C MEIN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "ORANGE CKN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "GRILL TERIYAKI KICKN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "PEPPERCORN SHRIMP",
+        "quantity": null,
+        "price": 12.00
+      }
+    ],
+    "subtotal": 151.00,
+    "tax": 13.89,
+    "tips": null,
+    "total": 164.89
+  },
+  "test_06.jpeg": {
+    "store_name": null,
+    "store_address": "7 Backus Ave, Danbury, CT 06811",
+    "phone": "203-748-0426",
+    "date": "Nov 15′14",
+    "time": "03:29PM",
+    "items": [
+      {
+        "name": "The Burger",
+        "quantity": "1",
+        "price": 6.99
+      },
+      {
+        "name": "$Pepper Jack",
+        "quantity": null,
+        "price": 0.99
+      },
+      {
+        "name": "$ Bacon",
+        "quantity": null,
+        "price": 0.99
+      },
+      {
+        "name": "$ Jalapenos",
+        "quantity": null,
+        "price": 0.99
+      },
+      {
+        "name": "$FriedEgg",
+        "quantity": null,
+        "price": 1.49
+      },
+      {
+        "name": "Regular Fry",
+        "quantity": "1",
+        "price": 2.99
+      },
+      {
+        "name": "Fountain Soda",
+        "quantity": "1",
+        "price": 2.60
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "test_07.jpeg": {
+    "store_name": "Vihar Vegetarian Restaurant",
+    "store_address": "Near Head Post Office, Panaji Goa",
+    "phone": null,
+    "date": "06/01/2018",
+    "time": "04:53 PM",
+    "items": [
+      {
+        "name": "Banana Dosa",
+        "quantity": "1",
+        "price": 65.00
+      },
+      {
+        "name": "Buns",
+        "quantity": 1,
+        "price": 15.00
+      },
+      {
+        "name": "Chapati Thali",
+        "quantity": 1,
+        "price": 110
+      },
+      {
+        "name": "Mineral Water 1 Ltr",
+        "quantity": 1,
+        "price": 25
+      },
+      {
+        "name": "Sheera",
+        "quantity": 1,
+        "price": 30
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": 245.00
+  },
+  "test_08.jpeg": {
+    "store_name": "Kinton Ramen 5",
+    "store_address": "396 Church St, Toronto,ON, M5B 2A2",
+    "phone": "(416)977-0999",
+    "date": "03/09/17",
+    "time": "21:19:31",
+    "items": [
+      {
+        "name": "Chicken Original",
+        "quantity": 1,
+        "price": 11.99
+      },
+      {
+        "name": "Extra Pork",
+        "quantity": 1,
+        "price": 15.59
+      },
+      {
+        "name": "Hot Sake",
+        "quantity": 1,
+        "price": 5.90
+      },
+      {
+        "name": "PINK CALPICO SAKE",
+        "quantity": 1,
+        "price": 7.00
+      }
+    ],
+    "subtotal": 40.48,
+    "tax": 5.26,
+    "tips": null,
+    "total": 45.74
+  },
+  "test_09.jpeg": {
+    "store_name": "SHIMBASHI SOBA",
+    "store_address": "290 Orchard Road #B1-41, Paragon S'pore 238859",
+    "phone": "67359882",
+    "date": "02/03/2011",
+    "time": "20:07",
+    "items": [
+      {
+        "name": "Ocha",
+        "quantity": 3,
+        "price": 3.60
+      },
+      {
+        "name": "Mugi-Cha",
+        "quantity": 1,
+        "price": 1.50
+      },
+      {
+        "name": "Pax (L)",
+        "quantity": 4,
+        "price": null
+      },
+      {
+        "name": "Shoukadou B Set (Udon)",
+        "quantity": 1,
+        "price": 26.80
+      },
+      {
+        "name": "Shoukadou B Set",
+        "quantity": 1,
+        "price": 26.80
+      },
+      {
+        "name": "TemDon soba set",
+        "quantity": 1,
+        "price": 21.80
+      },
+      {
+        "name": "Value set",
+        "quantity": 1,
+        "price": 19.80
+      }
+    ],
+    "subtotal": 100.30,
+    "tax": 7.72,
+    "tips": null,
+    "total": 118.05
+  },
+  "test_10.jpeg": {
+    "store_name": "The Pancake Parlour",
+    "store_address": "Bourke St",
+    "phone": null,
+    "date": "08 May 17",
+    "time": "01:46 PM",
+    "items": [
+      {
+        "name": "Bavarian Apple",
+        "quantity": null,
+        "price": 18.90
+      },
+      {
+        "name": "Chicken Tenders and Herb Fr",
+        "quantity": null,
+        "price": 24.90
+      }
+    ],
+    "subtotal": 43.80,
+    "tax": 3.98,
+    "tips": null,
+    "total": 43.80
+  },
+  "test_11.jpeg": {
+    "store_name": null,
+    "store_address": "900 Seymour St., Vancouver",
+    "phone": "604-683-3806",
+    "date": "12/29/2014",
+    "time": "9:54:44 PM",
+    "items": [
+      {
+        "name": "JT SELECT CAB SAUV",
+        "quantity": 1,
+        "price": 17.30
+      },
+      {
+        "name": "DEPOSIT 10c",
+        "quantity": 1,
+        "price": 0.10
+      },
+      {
+        "name": "SUMAC RIDGE MERLOT",
+        "quantity": 1,
+        "price": 17.30
+      },
+      {
+        "name": "DEPOSIT 10c",
+        "quantity": 1,
+        "price": 0.10
+      },
+      {
+        "name": "PLASTIC BAG",
+        "quantity": 1,
+        "price": 0.10
+      }
+    ],
+    "subtotal": 34.90,
+    "tax": 3.00,
+    "tips": null,
+    "total": 34.90
+  }
+}

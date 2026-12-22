@@ -1,0 +1,7 @@
+# Use Python 3.12 (rapidocr-onnxruntime needs Python below 3.13)
+opencv-python
+rapidocr-onnxruntime
+numpy
+pandas
+matplotlib
+jupyter
