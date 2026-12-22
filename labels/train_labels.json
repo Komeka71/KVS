@@ -1,0 +1,1013 @@
+{
+  "train_01.jpeg": {
+    "store_name": "TABOO",
+    "store_address": "GREYGOOSEBAR, 24FREDMANDRIVE, SANDTON",
+    "phone": "0117832200",
+    "date": "29November2017",
+    "time": "15:23",
+    "items": [
+      {
+        "name": "AceGold@R11200.00",
+        "quantity": "4",
+        "price": "R44800.00"
+      },
+      {
+        "name": "DomPBlanc@R5700.00",
+        "quantity": "7",
+        "price": "R39900.00"
+      },
+      {
+        "name": "MoetNectarM@R3800.00",
+        "quantity": "5",
+        "price": "R19000.00"
+      },
+      {
+        "name": "CristalBlan@R11200.00",
+        "quantity": "2",
+        "price": "R22400.00"
+      },
+      {
+        "name": "BTLCiroc@R1650.00",
+        "quantity": "7",
+        "price": "R11550.00"
+      },
+      {
+        "name": "LucBelaireR@R1500.00",
+        "quantity": "10",
+        "price": "R15000.00"
+      },
+      {
+        "name": "BTLJohnnieB@R9000.00",
+        "quantity": "4",
+        "price": "R36000.00"
+      },
+      {
+        "name": "VeuveRich@R2500.00",
+        "quantity": "5",
+        "price": "R12500.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "R201150.00"
+  },
+  "train_02.jpeg": {
+    "store_name": "Walmart",
+    "store_address": null,
+    "phone": "(360)532-7595",
+    "date": "10/14/10",
+    "time": "21:20:58",
+    "items": [
+      {
+        "name": "HALFHALF",
+        "quantity": null,
+        "price": "1.68"
+      },
+      {
+        "name": "HALFHALF",
+        "quantity": null,
+        "price": "1.68"
+      },
+      {
+        "name": "GVBRWNRICE",
+        "quantity": null,
+        "price": "0.76"
+      },
+      {
+        "name": "GVLONGRICE",
+        "quantity": null,
+        "price": "1.28"
+      },
+      {
+        "name": "GV2RFMLK",
+        "quantity": null,
+        "price": "3.08"
+      },
+      {
+        "name": "RAMEN-BEEF12",
+        "quantity": null,
+        "price": "1.82"
+      }
+    ],
+    "subtotal": "10.30",
+    "tax": null,
+    "tips": null,
+    "total": "10.30"
+  },
+  "train_03.jpeg": {
+    "store_name": "ALDI",
+    "store_address": "2431W.MONTROSE,CHICAGO,IL",
+    "phone": null,
+    "date": "04/18/15",
+    "time": "05:47PM",
+    "items": [
+      {
+        "name": "OldFashionedOats",
+        "quantity": null,
+        "price": "2.29"
+      },
+      {
+        "name": "Raspberries",
+        "quantity": null,
+        "price": "1.39"
+      },
+      {
+        "name": "Blueberries",
+        "quantity": null,
+        "price": "1.89"
+      },
+      {
+        "name": "Strawberries",
+        "quantity": null,
+        "price": "1.19"
+      },
+      {
+        "name": "Avocados",
+        "quantity": null,
+        "price": "0.69"
+      },
+      {
+        "name": "ChiaSeeds",
+        "quantity": null,
+        "price": "2.99"
+      },
+      {
+        "name": "Dates",
+        "quantity": null,
+        "price": "1.89"
+      }
+    ],
+    "subtotal": "12.33",
+    "tax": "0.28",
+    "tips": null,
+    "total": "12.61"
+  },
+  "train_06.jpeg": {
+    "store_name": "PandaExpress#2614",
+    "store_address": "Brooklyn,NY",
+    "phone": "(718)246-3898",
+    "date": "12/22/2017",
+    "time": "4:58:01PM",
+    "items": [
+      {
+        "name": "CHOWMEIN-1/2",
+        "quantity": null,
+        "price": "9.10"
+      },
+      {
+        "name": "CHOWMEIN-1/2",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "BROCCOLIBEEF",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "BEIJINGBEEF",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "CHOWMEIN-1/2",
+        "quantity": null,
+        "price": "9.10"
+      },
+      {
+        "name": "CHOWMEIN-1/2",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "CKNEGGROLL",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "KUNGPAOCKN",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "XTRAENTREE",
+        "quantity": "1",
+        "price": "1.50"
+      },
+      {
+        "name": "XTRAENTREE GRILLTERIYAKICKN",
+        "quantity": "1",
+        "price": null
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "1.50"
+      },
+      {
+        "name": "PEPSI200Z",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "2.00"
+      }
+    ],
+    "subtotal": "25.20",
+    "tax": "2.24",
+    "tips": null,
+    "total": "27.44"
+  },
+  "train_08.jpeg": {
+    "store_name": "LEDOPIZZA#208",
+    "store_address": "577JohnsvilleRoad, Eldersburg,MD21784",
+    "phone": "(410)552-4000",
+    "date": "9/20/2014",
+    "time": "11:52:42AM",
+    "items": [
+      {
+        "name": "SOUP,SALADBREADSTICXS",
+        "quantity": "1",
+        "price": "7.99"
+      },
+      {
+        "name": "SOD",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "SOUP,SALADBREADSTICKS",
+        "quantity": "1",
+        "price": "7.99"
+      },
+      {
+        "name": "ItalianWedding",
+        "quantity": null,
+        "price": null
+      }
+    ],
+    "subtotal": "15.98",
+    "tax": "0.00",
+    "tips": null,
+    "total": "$16.94"
+  },
+  "train_09.jpeg": {
+    "store_name": "Café",
+    "store_address": "MallOfTheEmirates",
+    "phone": "No-04-3411671",
+    "date": "Jul17'15",
+    "time": "05:53PM",
+    "items": [
+      {
+        "name": "CrabCake",
+        "quantity": "1",
+        "price": "56.00"
+      },
+      {
+        "name": "Edamame",
+        "quantity": "1",
+        "price": "28.00"
+      },
+      {
+        "name": "StirFryChicken",
+        "quantity": "1",
+        "price": "52.00"
+      },
+      {
+        "name": "DeliveryCharges",
+        "quantity": "1",
+        "price": "5.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "141.00"
+  },
+  "train_10.jpeg": {
+    "store_name": "WAL★MART",
+    "store_address": null,
+    "phone": null,
+    "date": null,
+    "time": null,
+    "items": [],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "11.54"
+  },
+  "train_11.jpeg": {
+    "store_name": "IKEA IKEANORTHLAKES",
+    "store_address": "3NorthLakesDrive,NorthLakes",
+    "phone": null,
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": "Meatballs/sml",
+        "quantity": "1",
+        "price": "1.49"
+      },
+      {
+        "name": "Cinnamonbun",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": "Garlicbread",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": "KÄLLVATTENwater",
+        "quantity": "1",
+        "price": "2.99"
+      },
+      {
+        "name": "Coffee",
+        "quantity": "1",
+        "price": null
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "train_12.jpeg": {
+    "store_name": "SAFEWAY",
+    "store_address": null,
+    "phone": "408-264-1523",
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": null,
+        "quantity": null,
+        "price": ".00"
+      },
+      {
+        "name": null,
+        "quantity": "2@",
+        "price": "3.98"
+      },
+      {
+        "name": null,
+        "quantity": "2@",
+        "price": "3.98"
+      },
+      {
+        "name": "LARGEAAEGGS",
+        "quantity": null,
+        "price": "1.99"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "1.25"
+      },
+      {
+        "name": null,
+        "quantity": "2@",
+        "price": "1.00"
+      },
+      {
+        "name": "MEDIUMCELERY",
+        "quantity": null,
+        "price": ".50"
+      },
+      {
+        "name": "GARLIC",
+        "quantity": null,
+        "price": ".50"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "train_13.jpeg": {
+    "store_name": "PIONNER",
+    "store_address": "822FRANKLINAVE., BROOKLYNNY.11225",
+    "phone": "TEL:718-773-8448",
+    "date": "02/18/2011",
+    "time": "6:47pm",
+    "items": [
+      {
+        "name": "LEFFEBEER",
+        "quantity": null,
+        "price": "12.99"
+      },
+      {
+        "name": "KELLOGGSSPECILAKCHO",
+        "quantity": null,
+        "price": "2.99"
+      }
+    ],
+    "subtotal": "15.98",
+    "tax": "1.15",
+    "tips": null,
+    "total": "17.13"
+  },
+  "train_14.jpeg": {
+    "store_name": "BlackDiamondCamWash",
+    "store_address": "1414HeclaWay, Louisville,CO80027",
+    "phone": "303-666-6696",
+    "date": "01/15/15.",
+    "time": "10:49AM",
+    "items": [
+      {
+        "name": "ExpressWaxWash",
+        "quantity": "1",
+        "price": "29.95"
+      },
+      {
+        "name": "Mini/SUV-ExpWaxWsh",
+        "quantity": "1",
+        "price": "3.00"
+      },
+      {
+        "name": "SeatsLthr/Vinyl",
+        "quantity": "1",
+        "price": "9.00"
+      },
+      {
+        "name": "Rims",
+        "quantity": "1",
+        "price": "6.00"
+      }
+    ],
+    "subtotal": "47.95",
+    "tax": "0.00",
+    "tips": null,
+    "total": "47.95"
+  },
+  "train_15.jpeg": {
+    "store_name": "SARIRATU",
+    "store_address": "20PahangStre, Singapore198617",
+    "phone": "62949983",
+    "date": "24/12/2014",
+    "time": "18:00",
+    "items": [
+      {
+        "name": "AlpokatJuice",
+        "quantity": "1",
+        "price": null
+      },
+      {
+        "name": "AyamKg.Panggang",
+        "quantity": "1",
+        "price": "5.00"
+      },
+      {
+        "name": "WHITERICE",
+        "quantity": "2",
+        "price": "5.00"
+      },
+      {
+        "name": "TelurDadar",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": "SambalGrg",
+        "quantity": "1",
+        "price": "2.00"
+      },
+      {
+        "name": "SambalHij/Merah",
+        "quantity": "1",
+        "price": "2.50"
+      },
+      {
+        "name": "SayurLodeh",
+        "quantity": "1",
+        "price": "1.50"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "2.50"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "20.50"
+  },
+  "train_16.jpeg": {
+    "store_name": null,
+    "store_address": null,
+    "phone": "(69)69696969",
+    "date": "02/02/2014",
+    "time": "11:11",
+    "items": [],
+    "subtotal": "$1969.69",
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "train_17.jpeg": {
+    "store_name": "TheNationalUnderground",
+    "store_address": "1058roadmaySte101, Nashvlle.TN37201",
+    "phone": "615-255-5522",
+    "date": "4/13/2013",
+    "time": "9:00:17PM",
+    "items": [
+      {
+        "name": null,
+        "quantity": "1",
+        "price": "$4.00"
+      },
+      {
+        "name": null,
+        "quantity": "1",
+        "price": "$4.00"
+      },
+      {
+        "name": null,
+        "quantity": "1",
+        "price": "$8.00"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "$8.00"
+      }
+    ],
+    "subtotal": "$24.00",
+    "tax": null,
+    "tips": null,
+    "total": "$24.00"
+  },
+  "train_18.jpeg": {
+    "store_name": null,
+    "store_address": null,
+    "phone": null,
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": "SODA--Coke SODA--Coke",
+        "quantity": "1",
+        "price": "3.45"
+      },
+      {
+        "name": "SODA--Coke CRABMAC.&CHEE",
+        "quantity": "1",
+        "price": "3.45"
+      },
+      {
+        "name": "PIZZABASIL CLAM8B",
+        "quantity": "2",
+        "price": "31.90"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "15.85"
+      }
+    ],
+    "subtotal": "84.15",
+    "tax": "7.66",
+    "tips": "$19.04",
+    "total": "95.18"
+  },
+  "train_19.jpeg": {
+    "store_name": "DollarTreeStores,Inc.",
+    "store_address": "EverettSt, 021341953, listonMA",
+    "phone": "(617)254-0153",
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": "SALTEDPEANUTS",
+        "quantity": "1",
+        "price": "1.00N"
+      },
+      {
+        "name": "GROUNDCOFFEE",
+        "quantity": "1",
+        "price": "1.00N"
+      },
+      {
+        "name": "SUNFLOWRSEEDS",
+        "quantity": "1",
+        "price": "1.00N"
+      },
+      {
+        "name": "PRETZELS",
+        "quantity": "1",
+        "price": "1.00N"
+      },
+      {
+        "name": "SWEETPOTATOCHIPS",
+        "quantity": "1",
+        "price": "1.00N"
+      },
+      {
+        "name": "GREENTEA80CT",
+        "quantity": "1",
+        "price": "1.00N"
+      },
+      {
+        "name": "CHUNKCHICKEN",
+        "quantity": "1",
+        "price": "1.00N"
+      },
+      {
+        "name": "CANNEDTURKEY",
+        "quantity": "1",
+        "price": "1.00N"
+      },
+      {
+        "name": "CHUNKLIGHTTUNA",
+        "quantity": "1",
+        "price": "1.00N"
+      }
+    ],
+    "subtotal": "$9.00",
+    "tax": "$0.00",
+    "tips": null,
+    "total": "$9.00"
+  },
+  "train_20.jpeg": {
+    "store_name": null,
+    "store_address": "CranbourneParkShoopingCentreHighStr, CRANBOURNE.VIC,3977",
+    "phone": null,
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": "6\"EggCheeseBkfstSub",
+        "quantity": "1",
+        "price": "$4.55"
+      },
+      {
+        "name": "BottledJuice",
+        "quantity": "1",
+        "price": "$3.50*"
+      }
+    ],
+    "subtotal": "$7.64",
+    "tax": "$0.41",
+    "tips": null,
+    "total": "$8.05"
+  },
+  "train_21.jpeg": {
+    "store_name": null,
+    "store_address": null,
+    "phone": "03446920285",
+    "date": "31Jan'18",
+    "time": "20:57",
+    "items": [
+      {
+        "name": "RFEndlessChoic EndlessChoice@12.99",
+        "quantity": "9",
+        "price": "25.98"
+      },
+      {
+        "name": "12ozRibeye",
+        "quantity": "1",
+        "price": "0.00"
+      },
+      {
+        "name": "NYStrip",
+        "quantity": "1",
+        "price": "18.99"
+      },
+      {
+        "name": "SalLFBalsm",
+        "quantity": null,
+        "price": "16.99"
+      },
+      {
+        "name": "ULTLongISlT@8.60",
+        "quantity": "3",
+        "price": null
+      },
+      {
+        "name": "ULTMojitaLuk7@9.60",
+        "quantity": "2",
+        "price": "25.80"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "19.20"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "106.96"
+  },
+  "train_23.jpeg": {
+    "store_name": null,
+    "store_address": "3CloverWay, Singapore579078",
+    "phone": "+6563533995",
+    "date": "01/04/2016",
+    "time": "19:25",
+    "items": [
+      {
+        "name": "Cannona",
+        "quantity": "1",
+        "price": "$76.00"
+      },
+      {
+        "name": "P.Pizzaallaglio",
+        "quantity": "1",
+        "price": "$12.50"
+      },
+      {
+        "name": "Pannacotta",
+        "quantity": "1",
+        "price": "$12.50"
+      },
+      {
+        "name": "PolloDiavola",
+        "quantity": "1",
+        "price": "$25.00"
+      },
+      {
+        "name": "RisottoMushroom",
+        "quantity": "1",
+        "price": "$21.50"
+      },
+      {
+        "name": "S.O.MeatBalls",
+        "quantity": "1",
+        "price": "$9.00"
+      },
+      {
+        "name": "Tiramisu",
+        "quantity": "1",
+        "price": "$14.50"
+      },
+      {
+        "name": "VongoleSoup",
+        "quantity": "1",
+        "price": "$14.50"
+      }
+    ],
+    "subtotal": "$185.50",
+    "tax": "$14.28",
+    "tips": null,
+    "total": "$218.33"
+  },
+  "train_24.jpeg": {
+    "store_name": null,
+    "store_address": null,
+    "phone": "3558250113-0096",
+    "date": "08/05/2013",
+    "time": "04:42:16PM",
+    "items": [
+      {
+        "name": "STORRSMANSFIELDCT",
+        "quantity": null,
+        "price": "$16.85"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "$16.85"
+  },
+  "train_26.jpeg": {
+    "store_name": "RoyalHotel TaxInvoice",
+    "store_address": null,
+    "phone": null,
+    "date": "30-DEC-2016",
+    "time": "12:58PM",
+    "items": [
+      {
+        "name": "ChickAvocadoFoc",
+        "quantity": null,
+        "price": "$16.90"
+      },
+      {
+        "name": "VeggieBurger",
+        "quantity": null,
+        "price": "$14.90"
+      },
+      {
+        "name": "ChickenSupreme",
+        "quantity": null,
+        "price": "$25.90"
+      },
+      {
+        "name": "Chips+Salad",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": "LunchSpecial2",
+        "quantity": null,
+        "price": "$11.90"
+      },
+      {
+        "name": "Chips+Salad",
+        "quantity": null,
+        "price": null
+      }
+    ],
+    "subtotal": "$69.60",
+    "tax": "$6.33",
+    "tips": null,
+    "total": "$69.60"
+  },
+  "train_28.jpeg": {
+    "store_name": null,
+    "store_address": null,
+    "phone": "02078388368",
+    "date": "07/01/2018",
+    "time": "13:04:09",
+    "items": [
+      {
+        "name": "Bill'sBurger",
+        "quantity": null,
+        "price": "23.00"
+      },
+      {
+        "name": "LambBurger",
+        "quantity": "1",
+        "price": "14.95"
+      },
+      {
+        "name": "Estrella",
+        "quantity": null,
+        "price": "13.05"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "51.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": "￡57.38"
+  },
+  "train_29.jpeg": {
+    "store_name": "WelcometoDunkinDonuts/BaskinRobbins HEYAMERICA!",
+    "store_address": "Sanford.FL",
+    "phone": null,
+    "date": "1/1/20161:06:41PM",
+    "time": null,
+    "items": [
+      {
+        "name": "HtCofMDOrigBlnd",
+        "quantity": "1",
+        "price": "1.99"
+      },
+      {
+        "name": "Muffin",
+        "quantity": "1",
+        "price": "1.59"
+      },
+      {
+        "name": "D708FreeMuffinw/p",
+        "quantity": "1",
+        "price": "(1.59)"
+      }
+    ],
+    "subtotal": "$1.99",
+    "tax": "$0.14",
+    "tips": null,
+    "total": "$2.13"
+  },
+  "train_30.jpeg": {
+    "store_name": "McDonald'sRestaurart",
+    "store_address": "91-19QueenBlvd, Elmhurst, HY",
+    "phone": "7184780323",
+    "date": "Oct.10'15(Sat)",
+    "time": "11:01",
+    "items": [
+      {
+        "name": "2ApplePies",
+        "quantity": "2",
+        "price": "2.78"
+      }
+    ],
+    "subtotal": "2.78",
+    "tax": "0.25",
+    "tips": null,
+    "total": "3.03"
+  },
+  "train_31.jpeg": {
+    "store_name": "GOLDILOCKSBAKESHOP,INC. GOLDILOCKSBAKESHOP,INC.",
+    "store_address": "SMMALLCFASIABRANCH, SMMALLOFASIAUNIT103SMCBP, BAYBLVD, BAYBLVD.PASAYCITY",
+    "phone": null,
+    "date": null,
+    "time": null,
+    "items": [
+      {
+        "name": null,
+        "quantity": "1pcs@",
+        "price": "50.00"
+      },
+      {
+        "name": "CAKEROLLSLICE-DOUBLEDUTCH",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": null,
+        "quantity": "1pcs@",
+        "price": "46.00"
+      },
+      {
+        "name": "CAKEROLLSLICE-DOUBLEDUTCH",
+        "quantity": null,
+        "price": null
+      },
+      {
+        "name": null,
+        "quantity": "1pcs@",
+        "price": "46.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "tips": null,
+    "total": null
+  },
+  "train_32.jpeg": {
+    "store_name": "HOMEHOUSE",
+    "store_address": "20PortmanSquare, LondonWlH9HF",
+    "phone": null,
+    "date": null,
+    "time": "22:55",
+    "items": [
+      {
+        "name": "HILDON",
+        "quantity": "1",
+        "price": "3.25"
+      },
+      {
+        "name": "ARTISOUP",
+        "quantity": "1",
+        "price": "5.95"
+      },
+      {
+        "name": "TIGERPRAWNS",
+        "quantity": "1",
+        "price": "12.50"
+      },
+      {
+        "name": null,
+        "quantity": null,
+        "price": "0.00"
+      },
+      {
+        "name": "BREASTOFDUCK",
+        "quantity": "17.50",
+        "price": "17.50"
+      },
+      {
+        "name": "WELSHLAMB",
+        "quantity": null,
+        "price": "18.75"
+      },
+      {
+        "name": "DAUPHINOISE",
+        "quantity": null,
+        "price": "2.75"
+      },
+      {
+        "name": "ROASTPARSNIPS",
+        "quantity": null,
+        "price": "2.75"
+      },
+      {
+        "name": "HONOREDEBERTIC",
+        "quantity": null,
+        "price": "19.50"
+      },
+      {
+        "name": "PUDDINGTROLLEY",
+        "quantity": "2",
+        "price": "11.90"
+      },
+      {
+        "name": "MainAway",
+        "quantity": "1",
+        "price": "0.00"
+      },
+      {
+        "name": "CAPPUCCINO",
+        "quantity": "2",
+        "price": "5.90"
+      }
+    ],
+    "subtotal": "100.75",
+    "tax": "2.90",
+    "tips": null,
+    "total": "113.35"
+  }
+}

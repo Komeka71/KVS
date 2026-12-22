@@ -5,10 +5,14 @@
     "avg_ocr_confidence": 0.789,
     "num_lines": 12,
     "fields": {
-      "merchant": "Served by: meagan 2/4/2017 1:34:58 pm",
+      "store_name": "Term ID-Trans",
+      "store_address": "13097 S. Parker Rd. Unit B",
+      "phone": null,
       "date": "2/4/2017",
+      "time": "1:34:58 pm",
       "subtotal": 8.5,
       "tax": 0.68,
+      "tips": null,
       "total": 9.18,
       "items": [
         {
@@ -30,10 +34,14 @@
     "avg_ocr_confidence": 0.833,
     "num_lines": 22,
     "fields": {
-      "merchant": "Lone Star Cafe",
+      "store_name": "Lone Star Cafe",
+      "store_address": null,
+      "phone": null,
       "date": "6/3/16",
+      "time": "4:45 PM",
       "subtotal": 49.72,
       "tax": 2.14,
+      "tips": null,
       "total": 53.82,
       "items": [
         {
@@ -80,10 +88,14 @@
     "avg_ocr_confidence": 0.817,
     "num_lines": 15,
     "fields": {
-      "merchant": "Koho Restaurant",
+      "store_name": "Koho Restaurant",
+      "store_address": "Richmond,BC",
+      "phone": "(604)231-9383",
       "date": "Mar 05, 2017",
+      "time": "08:40PM",
       "subtotal": 19.92,
       "tax": 1.0,
+      "tips": null,
       "total": 20.92,
       "items": [
         {
@@ -115,10 +127,14 @@
     "avg_ocr_confidence": 0.813,
     "num_lines": 15,
     "fields": {
-      "merchant": "New York Bage1",
+      "store_name": "New York Bage1",
+      "store_address": null,
+      "phone": null,
       "date": "09/02/12",
+      "time": "09:54am",
       "subtotal": 17.4,
       "tax": 1.04,
+      "tips": null,
       "total": 18.44,
       "items": [
         {
@@ -145,10 +161,14 @@
     "avg_ocr_confidence": 0.835,
     "num_lines": 22,
     "fields": {
-      "merchant": "Panda Express",
+      "store_name": "Panda Express",
+      "store_address": "Everett, wA",
+      "phone": "(425)710-0278",
       "date": "3/16/2013",
+      "time": "3:41:24 PM",
       "subtotal": 151.0,
       "tax": 13.89,
+      "tips": null,
       "total": 164.89,
       "items": [
         {
@@ -170,10 +190,14 @@
     "avg_ocr_confidence": 0.775,
     "num_lines": 16,
     "fields": {
-      "merchant": "9003 Wendy M",
+      "store_name": "9003 Wendy M",
+      "store_address": "Danbury. CI 06811 7 Backus",
+      "phone": "203-748-0426",
       "date": null,
+      "time": "03:29PM",
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": 18.12,
       "items": [
         {
@@ -220,10 +244,14 @@
     "avg_ocr_confidence": 0.785,
     "num_lines": 18,
     "fields": {
-      "merchant": "Vihar",
+      "store_name": "Vihar",
+      "store_address": null,
+      "phone": null,
       "date": "06/01/2018",
+      "time": "04:53 PM",
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": 245.0,
       "items": [
         {
@@ -260,30 +288,34 @@
     "avg_ocr_confidence": 0.786,
     "num_lines": 18,
     "fields": {
-      "merchant": "Kinton Ranen 5",
+      "store_name": "Kinton Ranen 5",
+      "store_address": "396 Church St, Toronto,ON, H5B 2A2",
+      "phone": "(416) 977-0999",
       "date": "03/09/17",
+      "time": "21:19:31",
       "subtotal": 40.48,
       "tax": 5.26,
+      "tips": null,
       "total": 45.74,
       "items": [
         {
           "qty": 1,
-          "name": "Chicken Original 11,99",
+          "name": "Chicken Original",
           "price": 11.99
         },
         {
           "qty": 1,
-          "name": "Extra Pork 15.59",
+          "name": "Extra Pork",
           "price": 15.59
         },
         {
           "qty": 1,
-          "name": "Hot Sake 5.90",
+          "name": "Hot Sake",
           "price": 5.9
         },
         {
           "qty": 1,
-          "name": "PINK CALPICO SAKE 7.00",
+          "name": "PINK CALPICO SAKE",
           "price": 7.0
         }
       ]
@@ -295,10 +327,14 @@
     "avg_ocr_confidence": 0.821,
     "num_lines": 20,
     "fields": {
-      "merchant": "SHIMBASHI SOBA",
+      "store_name": "SHIMBASHI SOBA",
+      "store_address": "290 0rchard Road #B1-41",
+      "phone": null,
       "date": "02/03/2011",
+      "time": "20:07",
       "subtotal": 100.3,
       "tax": 7.72,
+      "tips": null,
       "total": 118.05,
       "items": [
         {
@@ -340,10 +376,14 @@
     "avg_ocr_confidence": 0.817,
     "num_lines": 36,
     "fields": {
-      "merchant": "The Pancake Parlour",
+      "store_name": "The Pancake Parlour",
+      "store_address": null,
+      "phone": null,
       "date": "MAY08.17",
+      "time": "13:46",
       "subtotal": 43.8,
       "tax": 3.98,
+      "tips": null,
       "total": 43.8,
       "items": [
         {
@@ -365,10 +405,14 @@
     "avg_ocr_confidence": 0.749,
     "num_lines": 26,
     "fields": {
-      "merchant": "9oo Seyour Si..Vancaunar",
+      "store_name": "9oo Seyour Si..Vancaunar",
+      "store_address": null,
+      "phone": "604-683-3806",
       "date": "12/29/2014",
+      "time": "9:54:44",
       "subtotal": 34.9,
       "tax": 1.5,
+      "tips": null,
       "total": 34.9,
       "items": [
         {
@@ -378,7 +422,7 @@
         },
         {
           "qty": 1,
-          "name": "1DEPOSIT 10C",
+          "name": "DEPOSIT 10C",
           "price": 0.1
         },
         {

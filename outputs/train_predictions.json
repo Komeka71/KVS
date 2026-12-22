@@ -5,10 +5,14 @@
     "avg_ocr_confidence": 0.864,
     "num_lines": 22,
     "fields": {
-      "merchant": "TABOO",
+      "store_name": "TABOO",
+      "store_address": "24 FREDMAN DRIVE",
+      "phone": "011 783 2200",
       "date": "November 2017",
+      "time": "15:23",
       "subtotal": null,
       "tax": 702.63,
+      "tips": null,
       "total": 201150.0,
       "items": [
         {
@@ -60,40 +64,44 @@
     "avg_ocr_confidence": 0.819,
     "num_lines": 30,
     "fields": {
-      "merchant": "Walmart",
+      "store_name": "Walmart",
+      "store_address": null,
+      "phone": null,
       "date": "10/14/10",
+      "time": "21:20:50",
       "subtotal": 10.3,
       "tax": null,
+      "tips": null,
       "total": 10.3,
       "items": [
         {
           "qty": 1,
-          "name": "HALF HALF 060538818716F 1.68 0",
+          "name": "HALF HALF",
           "price": 1.68
         },
         {
           "qty": 1,
-          "name": "HALF HAL.F 060538818716F 1.68 0",
+          "name": "HALF HAL.F",
           "price": 1.68
         },
         {
           "qty": 1,
-          "name": "GU BRWN RICE 007874212222F 0.76 N",
+          "name": "GU BRWN RICE",
           "price": 0.76
         },
         {
           "qty": 1,
-          "name": "GU LONG RICE 007874235205F 1.28 N",
+          "name": "GU LONG RICE",
           "price": 1.28
         },
         {
           "qty": 1,
-          "name": "6V 2 RF MLK 007874235187F 3.08 0",
+          "name": "6V 2 RF MLK",
           "price": 3.08
         },
         {
           "qty": 1,
-          "name": "RAMEN-BEEF12004178900232F 1.82 0",
+          "name": "RAMEN-BEEF",
           "price": 1.82
         }
       ]
@@ -105,45 +113,49 @@
     "avg_ocr_confidence": 0.776,
     "num_lines": 23,
     "fields": {
-      "merchant": "ALDI",
+      "store_name": "ALDI",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": "05:47PM",
       "subtotal": 12.33,
       "tax": null,
+      "tips": null,
       "total": 12.61,
       "items": [
         {
           "qty": 1,
-          "name": "Old FashionedOats 2.29 FB",
+          "name": "Old FashionedOats",
           "price": 2.29
         },
         {
           "qty": 1,
-          "name": "Raspberries 1.39 FB",
+          "name": "Raspberries",
           "price": 1.39
         },
         {
           "qty": 1,
-          "name": "Blueberries 1.89 FB",
+          "name": "Blueberries",
           "price": 1.89
         },
         {
           "qty": 1,
-          "name": "Strawberries 1.19 FB",
+          "name": "Strawberries",
           "price": 1.19
         },
         {
           "qty": 1,
-          "name": "Avocados 0.69 FB",
+          "name": "Avocados",
           "price": 0.69
         },
         {
           "qty": 1,
-          "name": "Chia Seeds 2.99 FB",
+          "name": "Chia Seeds",
           "price": 2.99
         },
         {
           "qty": 1,
-          "name": "Dates 1.89 FB",
+          "name": "Dates",
           "price": 1.89
         }
       ]
@@ -155,10 +167,14 @@
     "avg_ocr_confidence": 0.824,
     "num_lines": 12,
     "fields": {
-      "merchant": "The Old Spaghetti Faictory",
+      "store_name": "The Old Spaghetti Faictory",
+      "store_address": null,
+      "phone": null,
       "date": "06/01/2015",
+      "time": "8:15 PM",
       "subtotal": 16.5,
       "tax": 1.3,
+      "tips": null,
       "total": 17.8,
       "items": [
         {
@@ -175,10 +191,14 @@
     "avg_ocr_confidence": 0.768,
     "num_lines": 18,
     "fields": {
-      "merchant": "RoAding Fu11",
+      "store_name": "RoAding Fu11",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": null,
       "subtotal": null,
       "tax": 44.5,
+      "tips": null,
       "total": 344.77,
       "items": [
         {
@@ -188,17 +208,17 @@
         },
         {
           "qty": 1,
-          "name": "CUST FAC CHARGE 6.00/DY",
+          "name": "CUST FAC CHARGE",
           "price": 24.0
         },
         {
           "qty": 1,
-          "name": "ENERGY RECOVERY 0.60/DY 40",
+          "name": "ENERGY RECOVERY",
           "price": 0.6
         },
         {
           "qty": 1,
-          "name": "MTNC FAC FEE 1.19/DY",
+          "name": "MTNC FAC FEE",
           "price": 4.76
         }
       ]
@@ -210,10 +230,14 @@
     "avg_ocr_confidence": 0.823,
     "num_lines": 27,
     "fields": {
-      "merchant": "PURCHASE",
+      "store_name": "Panda Express",
+      "store_address": "Brooklyn, Ny",
+      "phone": "(718)246-3898",
       "date": "12/22/2017",
+      "time": "4:58:01 PM",
       "subtotal": null,
       "tax": 2.24,
+      "tips": null,
       "total": 27.44,
       "items": [
         {
@@ -252,13 +276,17 @@
   {
     "file": "train_07.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.676,
+    "avg_ocr_confidence": 0.665,
     "num_lines": 9,
     "fields": {
-      "merchant": "PIZZR HOT",
+      "store_name": "PIZZR HOT",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": "7:18",
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": [
         {
@@ -275,10 +303,14 @@
     "avg_ocr_confidence": 0.77,
     "num_lines": 18,
     "fields": {
-      "merchant": "LE00 PIZZA",
+      "store_name": "LE00 PIZZA",
+      "store_address": "577Johnsviile Road, E1dersburg, MD 21784",
+      "phone": "(410)552-4000",
       "date": "9/20/2014",
+      "time": "11:52:42",
       "subtotal": 15.38,
       "tax": 0.0,
+      "tips": null,
       "total": 26.94,
       "items": [
         {
@@ -300,10 +332,14 @@
     "avg_ocr_confidence": 0.82,
     "num_lines": 17,
     "fields": {
-      "merchant": "Caf\u00e9",
+      "store_name": "Caf\u00e9",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": null,
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": 141.0,
       "items": [
         {
@@ -332,18 +368,22 @@
   {
     "file": "train_10.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.673,
+    "avg_ocr_confidence": 0.672,
     "num_lines": 24,
     "fields": {
-      "merchant": "teobien so ontontro",
+      "store_name": "teobien so ontontro",
+      "store_address": null,
+      "phone": "701)642.9086",
       "date": "2/10/08",
+      "time": "00:20",
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": [
         {
           "qty": 1,
-          "name": "SOTOODE 005200033582 F",
+          "name": "SOTOODE",
           "price": 1.99
         },
         {
@@ -370,10 +410,14 @@
     "avg_ocr_confidence": 0.775,
     "num_lines": 15,
     "fields": {
-      "merchant": "IKEA NORTH LAKES",
+      "store_name": "IKEA NORTH LAKES",
+      "store_address": "3 North Lakes Drive. North Lakes",
+      "phone": null,
       "date": null,
+      "time": null,
       "subtotal": 11.25,
       "tax": 0.92,
+      "tips": null,
       "total": 12.17,
       "items": [
         {
@@ -383,22 +427,22 @@
         },
         {
           "qty": 1,
-          "name": "Cinnamon bun 1.49",
+          "name": "Cinnamon bun",
           "price": 1.49
         },
         {
           "qty": 1,
-          "name": "Garlic bread 2.00",
+          "name": "Garlic bread",
           "price": 2.0
         },
         {
           "qty": 1,
-          "name": "KALLVATTEN Water 2.00",
+          "name": "KALLVATTEN Water",
           "price": 2.0
         },
         {
           "qty": 1,
-          "name": "Coffee 2.99",
+          "name": "Coffee",
           "price": 2.99
         }
       ]
@@ -410,40 +454,44 @@
     "avg_ocr_confidence": 0.761,
     "num_lines": 32,
     "fields": {
-      "merchant": "SAFEWAT",
+      "store_name": "SAFEWAT",
+      "store_address": null,
+      "phone": "408-264-1523",
       "date": null,
+      "time": null,
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": [
         {
           "qty": 1,
-          "name": "Re9Price 3.49 Cardsay 3..9",
+          "name": "Re9Price",
           "price": 3.49
         },
         {
           "qty": 1,
-          "name": "Re9Price 8.98 Cardsay",
+          "name": "Re9Price",
           "price": 5.03
         },
         {
           "qty": 1,
-          "name": "RegPrice 7.53 Cerdsay",
+          "name": "RegPrice",
           "price": 3.63
         },
         {
           "qty": 1,
-          "name": "Mfr. ecouon 1.00",
+          "name": "Mfr. ecouon",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "Afr. etcoupon 1.00",
+          "name": "Afr. etcoupon",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "Mfr. ecoupon 1.00",
+          "name": "Mfr. ecoupon",
           "price": 1.0
         },
         {
@@ -453,22 +501,22 @@
         },
         {
           "qty": 1,
-          "name": "RegPrice 2.49 Cardsay .5",
+          "name": "RegPrice",
           "price": 2.49
         },
         {
           "qty": 1,
-          "name": "ResPrice 1.99 Gardsay .75",
+          "name": "ResPrice",
           "price": 1.99
         },
         {
           "qty": 1,
-          "name": "Reg9Price 2.53 Cardsay 1.Eg",
+          "name": "Reg9Price",
           "price": 2.53
         },
         {
           "qty": 1,
-          "name": "RegPrice 1.50 Gardsay 1.t?",
+          "name": "RegPrice",
           "price": 1.5
         }
       ]
@@ -480,20 +528,24 @@
     "avg_ocr_confidence": 0.833,
     "num_lines": 21,
     "fields": {
-      "merchant": "PIONNER",
+      "store_name": "PIONNER",
+      "store_address": "822 FRANKLIN AVE., BR0OKLYN NY.11225",
+      "phone": "718-773-8448",
       "date": "02/18/2011",
+      "time": "6:47 pm",
       "subtotal": 15.98,
       "tax": 1.15,
+      "tips": null,
       "total": 17.13,
       "items": [
         {
           "qty": 1,
-          "name": "LEFFE BEE",
+          "name": "LEFFE BEER",
           "price": 12.99
         },
         {
           "qty": 1,
-          "name": "KELLOGGS SPECILA K CHO 2.99 F",
+          "name": "KELLOGGS SPECILA K CHO",
           "price": 2.99
         }
       ]
@@ -505,10 +557,14 @@
     "avg_ocr_confidence": 0.798,
     "num_lines": 15,
     "fields": {
-      "merchant": "Black Oianond Car Hauh",
+      "store_name": "Black Oianond Car Hauh",
+      "store_address": null,
+      "phone": "303-666-6696",
       "date": "01/15/15",
+      "time": "10:49 AM",
       "subtotal": 47.95,
       "tax": 0.0,
+      "tips": null,
       "total": 47.95,
       "items": [
         {
@@ -540,10 +596,14 @@
     "avg_ocr_confidence": 0.814,
     "num_lines": 18,
     "fields": {
-      "merchant": "SARI RATU",
+      "store_name": "SARI RATU",
+      "store_address": "20 Pahang Street",
+      "phone": null,
       "date": "24/12/2014",
+      "time": "18:00",
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": 20.5,
       "items": [
         {
@@ -590,10 +650,14 @@
     "avg_ocr_confidence": 0.764,
     "num_lines": 19,
     "fields": {
-      "merchant": "CHEDIT CARD VOUOER..",
+      "store_name": "CHEDIT CARD VOUOER..",
+      "store_address": null,
+      "phone": null,
       "date": "02/02/2014",
+      "time": null,
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": [
         {
@@ -610,10 +674,14 @@
     "avg_ocr_confidence": 0.813,
     "num_lines": 22,
     "fields": {
-      "merchant": "The Nat ionai Underground",
+      "store_name": "The Nat ionai Underground",
+      "store_address": "105 8roadway Ste 101, Nashv11le. TN 37201",
+      "phone": "615-255-5522",
       "date": "4/13/2013",
+      "time": "9:00:17",
       "subtotal": 24.0,
       "tax": null,
+      "tips": null,
       "total": 24.0,
       "items": [
         {
@@ -640,10 +708,14 @@
     "avg_ocr_confidence": 0.783,
     "num_lines": 22,
     "fields": {
-      "merchant": "ostro boin",
+      "store_name": "ostro boin",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": null,
       "subtotal": null,
       "tax": 7.66,
+      "tips": null,
       "total": 95.18,
       "items": [
         {
@@ -653,12 +725,12 @@
         },
         {
           "qty": 1,
-          "name": "SOA --COKe SODA --COKe 3.45",
+          "name": "SOA --COKe SODA --COKe",
           "price": 3.45
         },
         {
           "qty": 2,
-          "name": "CLAM 88 CRAB MAC. & CHEE 25.95",
+          "name": "CLAM 88 CRAB MAC. & CHEE",
           "price": 31.9
         },
         {
@@ -680,55 +752,59 @@
     "avg_ocr_confidence": 0.772,
     "num_lines": 20,
     "fields": {
-      "merchant": "Dollar Tree Stores, Inc.",
+      "store_name": "Dollar Tree Stores, Inc.",
+      "store_address": null,
+      "phone": "617)254-0153",
       "date": null,
+      "time": null,
       "subtotal": 9.0,
       "tax": 0.0,
+      "tips": null,
       "total": 9.0,
       "items": [
         {
           "qty": 1,
-          "name": "SALTED PEANUTS 1.00 1.00N",
+          "name": "SALTED PEANUTS",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "GROUND COFFEE 1.00 1.00N",
+          "name": "GROUND COFFEE",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "SINFLOWR SEEDS 1.00 1.00N",
+          "name": "SINFLOWR SEEDS",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "PREI ZEI.S 1.00 1.00N",
+          "name": "PREI ZEI.S",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "SWEET POIATO CHIPS 1.00 1.00N",
+          "name": "SWEET POIATO CHIPS",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "GREEN TEA 80CT 1.00 1.00N",
+          "name": "GREEN TEA 80CT",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "CHUNK CHICKEN 1.00 1.00N",
+          "name": "CHUNK CHICKEN",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "CANNED TURKEY 1.00 1.00N",
+          "name": "CANNED TURKEY",
           "price": 1.0
         },
         {
           "qty": 1,
-          "name": "CHUNK LIGHT TUNA 1.00 1.00N",
+          "name": "CHUNK LIGHT TUNA",
           "price": 1.0
         }
       ]
@@ -740,10 +816,14 @@
     "avg_ocr_confidence": 0.852,
     "num_lines": 23,
     "fields": {
-      "merchant": "Served by",
+      "store_name": "Served by",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": null,
       "subtotal": 7.64,
       "tax": 0.41,
+      "tips": null,
       "total": 8.05,
       "items": [
         {
@@ -753,7 +833,7 @@
         },
         {
           "qty": 1,
-          "name": "Bottled Juice $3.50",
+          "name": "Bottled Juice",
           "price": 3.5
         }
       ]
@@ -765,10 +845,14 @@
     "avg_ocr_confidence": 0.805,
     "num_lines": 16,
     "fields": {
-      "merchant": "To1 33/1 Chk 8377 Gst",
+      "store_name": "To1 33/1 Chk 8377 Gst",
+      "store_address": null,
+      "phone": null,
       "date": "31Jan 18",
+      "time": "18:45",
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": [
         {
@@ -800,10 +884,14 @@
     "avg_ocr_confidence": 0.818,
     "num_lines": 22,
     "fields": {
-      "merchant": "PORIUGAL WINE BAR & GRILL",
+      "store_name": "PORIUGAL WINE BAR & GRILL",
+      "store_address": "Palm Coast, FL 32137",
+      "phone": "(386) 447-3872",
       "date": "11/27/2016",
+      "time": "15:06:57",
       "subtotal": 57.3,
       "tax": 4.03,
+      "tips": null,
       "total": 61.33,
       "items": [
         {
@@ -845,10 +933,14 @@
     "avg_ocr_confidence": 0.824,
     "num_lines": 22,
     "fields": {
-      "merchant": "GS/ 3'Ciover Way",
+      "store_name": "GS/ 3'Ciover Way",
+      "store_address": null,
+      "phone": null,
       "date": "01/04/2016",
+      "time": "19:25",
       "subtotal": 185.5,
       "tax": 14.28,
+      "tips": null,
       "total": 218.33,
       "items": [
         {
@@ -858,12 +950,12 @@
         },
         {
           "qty": 1,
-          "name": "P. Pizza all aglio Panna cotta $12. 50",
+          "name": "P. Pizza all aglio Panna cotta",
           "price": 12.5
         },
         {
           "qty": 1,
-          "name": "PolloDiavola 1 Risotto Mushroom $25. 00",
+          "name": "PolloDiavola 1 Risotto Mushroom",
           "price": 21.5
         },
         {
@@ -890,10 +982,14 @@
     "avg_ocr_confidence": 0.821,
     "num_lines": 16,
     "fields": {
-      "merchant": "Sales Receipt",
+      "store_name": "Sales Receipt",
+      "store_address": null,
+      "phone": "250113-0096",
       "date": "08/07/13",
+      "time": null,
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": [
         {
@@ -915,10 +1011,14 @@
     "avg_ocr_confidence": 0.82,
     "num_lines": 21,
     "fields": {
-      "merchant": "FIVE",
+      "store_name": "FIVE",
+      "store_address": "Minneapolis MN 55414",
+      "phone": null,
       "date": "3/7/2017",
+      "time": "11:34:32 AM",
       "subtotal": 11.08,
       "tax": 0.87,
+      "tips": null,
       "total": 11.95,
       "items": [
         {
@@ -940,10 +1040,14 @@
     "avg_ocr_confidence": 0.776,
     "num_lines": 19,
     "fields": {
-      "merchant": "Welcome To The",
+      "store_name": "Royal Hotel",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": "0:00",
       "subtotal": 69.6,
       "tax": null,
+      "tips": null,
       "total": 69.6,
       "items": [
         {
@@ -975,10 +1079,14 @@
     "avg_ocr_confidence": 0.74,
     "num_lines": 8,
     "fields": {
-      "merchant": "Musko900 .0k, 918-682-155i",
+      "store_name": "Musko900 .0k, 918-682-155i",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": null,
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": []
     }
@@ -989,10 +1097,14 @@
     "avg_ocr_confidence": 0.787,
     "num_lines": 18,
     "fields": {
-      "merchant": "VAT: 17A 9214 91",
+      "store_name": "VAT: 17A 9214 91",
+      "store_address": null,
+      "phone": null,
       "date": "07/01/2018",
+      "time": "1:02",
       "subtotal": 51.0,
       "tax": null,
+      "tips": null,
       "total": 57.38,
       "items": [
         {
@@ -1019,10 +1131,14 @@
     "avg_ocr_confidence": 0.838,
     "num_lines": 32,
     "fields": {
-      "merchant": "Welcome to Dukin Donuts/Baskin Robbins",
+      "store_name": "Sanford. FL",
+      "store_address": null,
+      "phone": null,
       "date": "1/1/2016",
+      "time": "1:06:41PM",
       "subtotal": null,
       "tax": 0.14,
+      "tips": null,
       "total": 2.13,
       "items": [
         {
@@ -1037,7 +1153,7 @@
         },
         {
           "qty": 1,
-          "name": "D708 Free Muffin w/p (1.59)",
+          "name": "D708 Free Muffin w/p (",
           "price": 1.59
         }
       ]
@@ -1049,10 +1165,14 @@
     "avg_ocr_confidence": 0.782,
     "num_lines": 22,
     "fields": {
-      "merchant": "BUY ONE GET ONE FIEE: CILLAF TEF POUNDER",
+      "store_name": "BUY ONE GET ONE FIEE: CILLAF TEF POUNDER",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": "11:01",
       "subtotal": 2.78,
       "tax": 0.25,
+      "tips": null,
       "total": 3.03,
       "items": [
         {
@@ -1069,10 +1189,14 @@
     "avg_ocr_confidence": 0.857,
     "num_lines": 18,
     "fields": {
-      "merchant": "GOLDILOCKS BAKESHOP,INC",
+      "store_name": "GOLDILOCKS BAKESHOP,INC",
+      "store_address": null,
+      "phone": "912-116-1347",
       "date": null,
+      "time": null,
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": [
         {
@@ -1104,10 +1228,14 @@
     "avg_ocr_confidence": 0.814,
     "num_lines": 30,
     "fields": {
-      "merchant": "HOME HOUSE",
+      "store_name": "HOME HOUSE",
+      "store_address": null,
+      "phone": null,
       "date": null,
+      "time": "22:55",
       "subtotal": null,
       "tax": null,
+      "tips": null,
       "total": null,
       "items": [
         {
@@ -1122,7 +1250,7 @@
         },
         {
           "qty": 1,
-          "name": "1ARTI SOUP",
+          "name": "ARTI SOUP",
           "price": 5.95
         },
         {
@@ -1132,7 +1260,7 @@
         },
         {
           "qty": 1,
-          "name": "1BREASTOFDUCK",
+          "name": "BREASTOFDUCK",
           "price": 17.5
         },
         {
@@ -1152,7 +1280,7 @@
         },
         {
           "qty": 1,
-          "name": "1HONOREDE BERTIC",
+          "name": "HONOREDE BERTIC",
           "price": 19.5
         },
         {
@@ -1161,8 +1289,8 @@
           "price": 11.9
         },
         {
-          "qty": 1,
-          "name": "2CAPPUCCINO",
+          "qty": 2,
+          "name": "CAPPUCCINO",
           "price": 5.9
         },
         {
@@ -1172,7 +1300,7 @@
         },
         {
           "qty": 1,
-          "name": "NET SALES 100.75GRAND T0TAL",
+          "name": "NET SALES",
           "price": 113.35
         }
       ]
