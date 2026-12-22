@@ -1,0 +1,397 @@
+[
+  {
+    "file": "test_01.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.789,
+    "num_lines": 12,
+    "fields": {
+      "merchant": "Served by: meagan 2/4/2017 1:34:58 pm",
+      "date": "2/4/2017",
+      "subtotal": 8.5,
+      "tax": 0.68,
+      "total": 9.18,
+      "items": [
+        {
+          "qty": 1,
+          "name": "6\" Spicy Italian Sub",
+          "price": 4.25
+        },
+        {
+          "qty": 1,
+          "name": "6\" Meatbal1 Sub",
+          "price": 4.25
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_02.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.833,
+    "num_lines": 22,
+    "fields": {
+      "merchant": "Lone Star Cafe",
+      "date": "6/3/16",
+      "subtotal": 49.72,
+      "tax": 2.14,
+      "total": 53.82,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Avion Silver",
+          "price": 9.5
+        },
+        {
+          "qty": 1,
+          "name": "1202 Bud L1ght",
+          "price": 4.25
+        },
+        {
+          "qty": 1,
+          "name": "Fried Pickies",
+          "price": 6.99
+        },
+        {
+          "qty": 1,
+          "name": "D Onion Rings",
+          "price": 8.99
+        },
+        {
+          "qty": 1,
+          "name": "D Chicken Wings",
+          "price": 9.99
+        },
+        {
+          "qty": 1,
+          "name": "Bud L1ght Alum1num16 02",
+          "price": 5.0
+        },
+        {
+          "qty": 1,
+          "name": "Bud Light Alun irm16 oz",
+          "price": 5.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_03.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.817,
+    "num_lines": 15,
+    "fields": {
+      "merchant": "Koho Restaurant",
+      "date": "Mar 05, 2017",
+      "subtotal": 19.92,
+      "tax": 1.0,
+      "total": 20.92,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Deluxe Hamburger",
+          "price": 13.95
+        },
+        {
+          "qty": 1,
+          "name": "Add Cheddar Cheese",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "Add Mushrooms",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "Add Bacon",
+          "price": 1.99
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_04.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.813,
+    "num_lines": 15,
+    "fields": {
+      "merchant": "New York Bage1",
+      "date": "09/02/12",
+      "subtotal": 17.4,
+      "tax": 1.04,
+      "total": 18.44,
+      "items": [
+        {
+          "qty": 2,
+          "name": "BAGEL",
+          "price": 2.5
+        },
+        {
+          "qty": 1,
+          "name": "W/ LOX & CC",
+          "price": 13.4
+        },
+        {
+          "qty": 1,
+          "name": "1 12 0z. Coffee",
+          "price": 1.5
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_05.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.835,
+    "num_lines": 22,
+    "fields": {
+      "merchant": "Panda Express",
+      "date": "3/16/2013",
+      "subtotal": 151.0,
+      "tax": 13.89,
+      "total": 164.89,
+      "items": [
+        {
+          "qty": 1,
+          "name": "PARTY PK 18-22",
+          "price": 139.0
+        },
+        {
+          "qty": 1,
+          "name": "PEPPERCORN SHRIMP",
+          "price": 12.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_06.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.775,
+    "num_lines": 16,
+    "fields": {
+      "merchant": "9003 Wendy M",
+      "date": null,
+      "subtotal": null,
+      "tax": null,
+      "total": 18.12,
+      "items": [
+        {
+          "qty": 1,
+          "name": "The Burger",
+          "price": 6.99
+        },
+        {
+          "qty": 1,
+          "name": "sPepper Jack",
+          "price": 0.99
+        },
+        {
+          "qty": 1,
+          "name": "Bacon",
+          "price": 0.99
+        },
+        {
+          "qty": 1,
+          "name": "Jalapenos",
+          "price": 0.99
+        },
+        {
+          "qty": 1,
+          "name": "Fried Egg",
+          "price": 1.49
+        },
+        {
+          "qty": 1,
+          "name": "Regular Fry",
+          "price": 2.99
+        },
+        {
+          "qty": 1,
+          "name": "Fountain Soda",
+          "price": 2.6
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_07.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.785,
+    "num_lines": 18,
+    "fields": {
+      "merchant": "Vihar",
+      "date": "06/01/2018",
+      "subtotal": null,
+      "tax": null,
+      "total": 245.0,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Banana Dosa 65",
+          "price": 65.0
+        },
+        {
+          "qty": 1,
+          "name": "Buns 15",
+          "price": 15.0
+        },
+        {
+          "qty": 1,
+          "name": "Chapati Thali 110",
+          "price": 110.0
+        },
+        {
+          "qty": 1,
+          "name": "Mineral Water 1 Ltr 25",
+          "price": 25.0
+        },
+        {
+          "qty": 1,
+          "name": "Sheera 30",
+          "price": 30.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_08.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.786,
+    "num_lines": 18,
+    "fields": {
+      "merchant": "Kinton Ranen 5",
+      "date": "03/09/17",
+      "subtotal": 40.48,
+      "tax": 5.26,
+      "total": 45.74,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Chicken Original 11,99",
+          "price": 11.99
+        },
+        {
+          "qty": 1,
+          "name": "Extra Pork 15.59",
+          "price": 15.59
+        },
+        {
+          "qty": 1,
+          "name": "Hot Sake 5.90",
+          "price": 5.9
+        },
+        {
+          "qty": 1,
+          "name": "PINK CALPICO SAKE 7.00",
+          "price": 7.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_09.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.821,
+    "num_lines": 20,
+    "fields": {
+      "merchant": "SHIMBASHI SOBA",
+      "date": "02/03/2011",
+      "subtotal": 100.3,
+      "tax": 7.72,
+      "total": 118.05,
+      "items": [
+        {
+          "qty": 3,
+          "name": "Ocha",
+          "price": 3.6
+        },
+        {
+          "qty": 1,
+          "name": "Mugi-Cha",
+          "price": 1.5
+        },
+        {
+          "qty": 1,
+          "name": "Shoukadou B set (Udon)",
+          "price": 26.8
+        },
+        {
+          "qty": 1,
+          "name": "Shoukadou B set",
+          "price": 26.8
+        },
+        {
+          "qty": 1,
+          "name": "TemDon soba set",
+          "price": 21.8
+        },
+        {
+          "qty": 1,
+          "name": "1' Value set",
+          "price": 19.8
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_10.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.817,
+    "num_lines": 36,
+    "fields": {
+      "merchant": "The Pancake Parlour",
+      "date": "MAY08.17",
+      "subtotal": 43.8,
+      "tax": 3.98,
+      "total": 43.8,
+      "items": [
+        {
+          "qty": 1,
+          "name": "Bavarian Apple",
+          "price": 18.9
+        },
+        {
+          "qty": 1,
+          "name": "\u00d7 Chicken Tenders and Herb Fr",
+          "price": 24.9
+        }
+      ]
+    }
+  },
+  {
+    "file": "test_11.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.749,
+    "num_lines": 26,
+    "fields": {
+      "merchant": "9oo Seyour Si..Vancaunar",
+      "date": "12/29/2014",
+      "subtotal": 34.9,
+      "tax": 1.5,
+      "total": 34.9,
+      "items": [
+        {
+          "qty": 1,
+          "name": "JI SELECI CAB SAUV",
+          "price": 17.3
+        },
+        {
+          "qty": 1,
+          "name": "1DEPOSIT 10C",
+          "price": 0.1
+        },
+        {
+          "qty": 1,
+          "name": "DEPOSIT 1OG",
+          "price": 0.1
+        },
+        {
+          "qty": 1,
+          "name": "1.PLASTIC-BAG",
+          "price": 10.1
+        }
+      ]
+    }
+  }
+]
