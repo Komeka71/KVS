@@ -1,7 +1,7 @@
-# Use Python 3.12 (rapidocr-onnxruntime needs Python below 3.13)
-opencv-python
-rapidocr-onnxruntime
-numpy
-pandas
-matplotlib
+# Verified with Python 3.14 (also compatible with Python 3.12+)
+opencv-python==5.1.0.95
+rapidocr-onnxruntime==1.2.3
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
 jupyter

@@ -2,440 +2,3235 @@
   {
     "file": "test_01.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.833,
-    "num_lines": 22,
+    "avg_ocr_confidence": 0.782,
+    "num_lines": 18,
+    "math_check": "tax_inclusive",
     "fields": {
-      "store_name": "Lone Star Cafe",
+      "store_name": "POTAMOS",
       "store_address": null,
-      "phone": null,
-      "date": "6/3/16",
-      "time": "4:45 PM",
-      "subtotal": 49.72,
-      "tax": 2.14,
-      "tips": null,
-      "total": 53.82,
+      "phone": "89658243",
+      "date": "05/04/2015",
+      "time": "13:33:23",
+      "server": null,
+      "table": "54",
+      "subtotal": 42.4,
+      "discount": 0.0,
+      "tax": 3.5,
+      "total": 42.4,
       "items": [
         {
-          "qty": 1,
-          "name": "Avion Silver",
-          "price": 9.5
+          "quantity": 1,
+          "name": "FreshFish250g",
+          "price": 14.5
         },
         {
-          "qty": 1,
-          "name": "1202 Bud L1ght",
-          "price": 4.25
+          "quantity": 1,
+          "name": "Fresh Kalamart La",
+          "price": 15.9
         },
         {
-          "qty": 1,
-          "name": "Fried Pickies",
-          "price": 6.99
+          "quantity": 1,
+          "name": "Cyprlot Villages",
+          "price": 6.5
         },
         {
-          "qty": 1,
-          "name": "D Onion Rings",
-          "price": 8.99
+          "quantity": 1,
+          "name": "Tahini",
+          "price": 2.0
         },
         {
-          "qty": 1,
-          "name": "D Chicken Wings",
-          "price": 9.99
-        },
-        {
-          "qty": 1,
-          "name": "Bud L1ght Alum1num16 02",
-          "price": 5.0
-        },
-        {
-          "qty": 1,
-          "name": "Bud Light Alun irm16 oz",
-          "price": 5.0
+          "quantity": 1,
+          "name": "Keo63cl",
+          "price": 3.5
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.808,
+      "store_address": null,
+      "phone": 0.79,
+      "date": 0.848,
+      "time": 0.848,
+      "server": null,
+      "table": 0.8,
+      "subtotal": 0.817,
+      "discount": 0.802,
+      "tax": 0.825,
+      "total": 0.781
+    },
+    "evidence": {
+      "store_name": "POTAMOS",
+      "store_address": null,
+      "phone": "POTAMO5L10PETR10Y-TEL:89658243",
+      "date": "Date 05/04/2015 13:33:23Ttcket:0",
+      "time": "Date 05/04/2015 13:33:23Ttcket:0",
+      "server": null,
+      "table": "TABLE:54",
+      "subtotal": "Grciss Amount: 42.40",
+      "discount": "Discount Anount: 0.00",
+      "tax": "VATAmountIne.3.50",
+      "total": "TOTALAMOUNT 42.40"
     }
   },
   {
     "file": "test_02.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.789,
-    "num_lines": 12,
+    "avg_ocr_confidence": 0.839,
+    "num_lines": 29,
+    "math_check": "ok",
     "fields": {
-      "store_name": "Term ID-Trans",
-      "store_address": "13097 S. Parker Rd. Unit B",
-      "phone": null,
-      "date": "2/4/2017",
-      "time": "1:34:58 pm",
-      "subtotal": 8.5,
-      "tax": 0.68,
-      "tips": null,
-      "total": 9.18,
+      "store_name": "Haveli Restaurant",
+      "store_address": "Sacramento,CA, United States, 95815",
+      "phone": "916-333-1186",
+      "date": "July 9, 2016",
+      "time": "9:43 PM",
+      "server": "Adil",
+      "table": null,
+      "subtotal": 99.91,
+      "discount": null,
+      "tax": 8.49,
+      "total": 108.4,
       "items": [
         {
-          "qty": 1,
-          "name": "6\" Spicy Italian Sub",
-          "price": 4.25
+          "quantity": 1,
+          "name": "Lassi",
+          "price": 2.99
         },
         {
-          "qty": 1,
-          "name": "6\" Meatbal1 Sub",
-          "price": 4.25
+          "quantity": 1,
+          "name": "Soda",
+          "price": 1.99
+        },
+        {
+          "quantity": 1,
+          "name": "Tandoori Paraiha",
+          "price": 2.99
+        },
+        {
+          "quantity": 2,
+          "name": "Bulter Tandoori Naan",
+          "price": 3.0
+        },
+        {
+          "quantity": 2,
+          "name": "Chicken Tikka Masala",
+          "price": 19.98
+        },
+        {
+          "quantity": 1,
+          "name": "Chicken Karahi",
+          "price": 18.99
+        },
+        {
+          "quantity": 1,
+          "name": "Soda Refill",
+          "price": 0.99
+        },
+        {
+          "quantity": 2,
+          "name": "Paan +",
+          "price": 4.0
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.842,
+      "store_address": 0.835,
+      "phone": 0.903,
+      "date": 0.893,
+      "time": 0.893,
+      "server": 0.881,
+      "table": null,
+      "subtotal": 0.857,
+      "discount": null,
+      "tax": 0.857,
+      "total": 0.853
+    },
+    "evidence": {
+      "store_name": "Haveli Restaurant",
+      "store_address": "Sacramento,CA",
+      "phone": "Tel:916-333-1186",
+      "date": "Printed July 9, 2016 at 9:43 PM",
+      "time": "Printed July 9, 2016 at 9:43 PM",
+      "server": "Table: F3 (Family), , 6 guests Waiter: Adil",
+      "table": null,
+      "subtotal": "Food Total $99.91",
+      "discount": null,
+      "tax": "Sales Tax $8.49",
+      "total": "Total $108.40"
     }
   },
   {
     "file": "test_03.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.817,
+    "avg_ocr_confidence": 0.729,
+    "num_lines": 22,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "NOOLEHOUSE",
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": "05:01",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Lrg.Nasaon",
+          "price": 68.0
+        },
+        {
+          "quantity": 1,
+          "name": "Sa Ton Yan Soup",
+          "price": 70.0
+        },
+        {
+          "quantity": 1,
+          "name": "Seabas",
+          "price": 180.0
+        },
+        {
+          "quantity": 1,
+          "name": "Veg SpingRolls",
+          "price": 32.0
+        },
+        {
+          "quantity": 1,
+          "name": "San Peile",
+          "price": 18.0
+        },
+        {
+          "quantity": 1,
+          "name": "Coke Diet can",
+          "price": 15.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.751,
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": 0.692,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    },
+    "evidence": {
+      "store_name": "NOOLEHOUSE",
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": "0c:23\u00b016.05:01P8",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    }
+  },
+  {
+    "file": "test_04.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.823,
+    "num_lines": 17,
+    "math_check": "mismatch (sub 52.0 + tax 4.3 - disc 0.0 != total 65.66)",
+    "fields": {
+      "store_name": "Asia Bay",
+      "store_address": "1007 Kane Concourse",
+      "phone": "305 861-2222",
+      "date": "12/09/12",
+      "time": "07:56 PM",
+      "server": "SUNNY",
+      "table": null,
+      "subtotal": 52.0,
+      "discount": null,
+      "tax": 4.3,
+      "total": 65.66,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Spiey Tuna Rock",
+          "price": 14.0
+        },
+        {
+          "quantity": 1,
+          "name": "Rainbow roll",
+          "price": 11.0
+        },
+        {
+          "quantity": 1,
+          "name": "Spider Rol1",
+          "price": 11.0
+        },
+        {
+          "quantity": 1,
+          "name": "beef",
+          "price": 16.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.826,
+      "store_address": 0.915,
+      "phone": 0.841,
+      "date": 0.834,
+      "time": 0.834,
+      "server": 0.88,
+      "table": null,
+      "subtotal": 0.805,
+      "discount": null,
+      "tax": 0.831,
+      "total": 0.891
+    },
+    "evidence": {
+      "store_name": "Asia Bay",
+      "store_address": "1007 Kane Concourse",
+      "phone": "305 861-2222",
+      "date": "07:56 PM Date 12/09/12",
+      "time": "07:56 PM Date 12/09/12",
+      "server": "Server : SUNNY",
+      "table": null,
+      "subtotal": "Sub Total 52.00",
+      "discount": null,
+      "tax": "Sales Tax 4.30",
+      "total": "Check Total :65.66"
+    }
+  },
+  {
+    "file": "test_05.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.769,
+    "num_lines": 29,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "OLDCASTLE PUB",
+      "store_address": "160 SATH STREET",
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": "5party1",
+      "subtotal": 24.0,
+      "discount": null,
+      "tax": 2.13,
+      "total": null,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Domstic Oraft",
+          "price": 12.0
+        },
+        {
+          "quantity": 1,
+          "name": "FEPPERONI PIZLA.9",
+          "price": 12.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.746,
+      "store_address": 0.758,
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": 0.75,
+      "subtotal": 0.726,
+      "discount": null,
+      "tax": 0.677,
+      "total": null
+    },
+    "evidence": {
+      "store_name": "OLDCASTLE PUB",
+      "store_address": "160 SATH STREET",
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": "0125 TABLE 5party1",
+      "subtotal": "Suh Yotal: 24.00",
+      "discount": null,
+      "tax": "Tax: 2.13",
+      "total": null
+    }
+  },
+  {
+    "file": "test_06.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.794,
+    "num_lines": 22,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "Crowne plaza Oundalk",
+      "store_address": "Green Park",
+      "phone": null,
+      "date": "27Apr13",
+      "time": "17:51",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Guirness Pie",
+          "price": 14.5
+        },
+        {
+          "quantity": 1,
+          "name": "f Blue Ch Burger",
+          "price": 12.0
+        },
+        {
+          "quantity": 1,
+          "name": "Cappuccino",
+          "price": 2.8
+        },
+        {
+          "quantity": 2,
+          "name": "PT Carlsberg",
+          "price": 9.4
+        },
+        {
+          "quantity": 1,
+          "name": "Seirnoff",
+          "price": 4.5
+        },
+        {
+          "quantity": 1,
+          "name": "& Ot coke",
+          "price": 2.65
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.85,
+      "store_address": 0.846,
+      "phone": null,
+      "date": 0.878,
+      "time": 0.878,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    },
+    "evidence": {
+      "store_name": "Crowne plaza Oundalk",
+      "store_address": "Green Park",
+      "phone": null,
+      "date": "27Apr1317:51",
+      "time": "27Apr1317:51",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    }
+  },
+  {
+    "file": "test_07.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.816,
     "num_lines": 15,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "Dreamland Aqua Park",
+      "store_address": "P.0. Box 655",
+      "phone": "(+971)6 7681 886",
+      "date": "24/04/2014",
+      "time": "16:15",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": 85.0,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Fonte Orange",
+          "price": 10.0
+        },
+        {
+          "quantity": 1,
+          "name": "Chicken Nuggets  Fries",
+          "price": 30.0
+        },
+        {
+          "quantity": 1,
+          "name": "rilled Fish Fillet",
+          "price": 45.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.884,
+      "store_address": 0.864,
+      "phone": 0.812,
+      "date": 0.892,
+      "time": 0.892,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": 0.759
+    },
+    "evidence": {
+      "store_name": "Dreamland Aqua Park",
+      "store_address": "P.0. Box 655",
+      "phone": "Te7:(+971)6 7681 886",
+      "date": "TIME:16:15DATE:24/04/2014 101:046729107",
+      "time": "TIME:16:15DATE:24/04/2014 101:046729107",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": "TOTAL 85.00"
+    }
+  },
+  {
+    "file": "test_08.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.832,
+    "num_lines": 14,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "Mission Beach Cafe",
+      "store_address": "198 Guerrero Street, San Francisco, CA 94132",
+      "phone": "(415) 861-0198",
+      "date": "2/19/2017",
+      "time": "12:12:40 PM",
+      "server": null,
+      "table": "B 4",
+      "subtotal": 28.0,
+      "discount": null,
+      "tax": 3.85,
+      "total": 31.85,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Huge Mimosa",
+          "price": 12.0
+        },
+        {
+          "quantity": 1,
+          "name": "Hash",
+          "price": 16.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.866,
+      "store_address": 0.91,
+      "phone": 0.856,
+      "date": 0.928,
+      "time": 0.928,
+      "server": null,
+      "table": 0.818,
+      "subtotal": 0.84,
+      "discount": null,
+      "tax": 0.798,
+      "total": 0.801
+    },
+    "evidence": {
+      "store_name": "Mission Beach Cafe",
+      "store_address": "198 Guerrero Street",
+      "phone": "(415) 861-0198",
+      "date": "2/19/2017 12:12:40 PM",
+      "time": "2/19/2017 12:12:40 PM",
+      "server": null,
+      "table": "Table: B 4 Guests: 1",
+      "subtotal": "SUB TOTAL : 28.00",
+      "discount": null,
+      "tax": "Tax and sF Surcharge: 3.85",
+      "total": "TOTAL : $31.85"
+    }
+  },
+  {
+    "file": "test_09.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.815,
+    "num_lines": 15,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "Main Street Restaurant",
+      "store_address": "6332 Business Drive, Suite 528",
+      "phone": "575-1628095",
+      "date": "04/07/2017",
+      "time": "3:57 PM",
+      "server": null,
+      "table": null,
+      "subtotal": 12.0,
+      "discount": null,
+      "tax": null,
+      "total": 12.0,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Chocolate Chip Cooki",
+          "price": 5.0
+        },
+        {
+          "quantity": 1,
+          "name": "Apple Pie",
+          "price": 3.0
+        },
+        {
+          "quantity": 1,
+          "name": "Lava Cake",
+          "price": 4.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.91,
+      "store_address": 0.89,
+      "phone": 0.782,
+      "date": 0.879,
+      "time": 0.879,
+      "server": null,
+      "table": null,
+      "subtotal": 0.8,
+      "discount": null,
+      "tax": null,
+      "total": 0.854
+    },
+    "evidence": {
+      "store_name": "Main Street Restaurant",
+      "store_address": "6332 Business Drive",
+      "phone": "575-1628095",
+      "date": "Fri 04/07/2017 3:57 PM",
+      "time": "Fri 04/07/2017 3:57 PM",
+      "server": null,
+      "table": null,
+      "subtotal": "Sub Total USD$ 12.00",
+      "discount": null,
+      "tax": null,
+      "total": "Grand Total : $12.00"
+    }
+  },
+  {
+    "file": "test_10.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.811,
+    "num_lines": 18,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "FUJI SUSHI & HIBACHI",
+      "store_address": "16IODEMING WAY, MIDDLETON. WI 53562",
+      "phone": "608-827-8898",
+      "date": "07-03-2016",
+      "time": "6:04PM",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "SU / SACombo",
+          "price": 29.95
+        },
+        {
+          "quantity": 1,
+          "name": "Miso Soup",
+          "price": 2.5
+        },
+        {
+          "quantity": 1,
+          "name": "Garden Salad",
+          "price": 3.0
+        },
+        {
+          "quantity": 1,
+          "name": "KJ Cabernet--Bottle",
+          "price": 36.0
+        },
+        {
+          "quantity": 1,
+          "name": "A6 Gyoza",
+          "price": 5.95
+        },
+        {
+          "quantity": 1,
+          "name": "A15 Grilled Salnon",
+          "price": 8.5
+        },
+        {
+          "quantity": null,
+          "name": "MEDIUM RARE",
+          "price": null
+        },
+        {
+          "quantity": 1,
+          "name": "Amount",
+          "price": 85.9
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.9,
+      "store_address": 0.75,
+      "phone": 0.858,
+      "date": 0.831,
+      "time": 0.831,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    },
+    "evidence": {
+      "store_name": "FUJI SUSHI & HIBACHI",
+      "store_address": "16IODEMING WAY",
+      "phone": "TEL:608-827-8898",
+      "date": "Date: 07-03-2016 Time: 6:04PM # 33",
+      "time": "Date: 07-03-2016 Time: 6:04PM # 33",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    }
+  },
+  {
+    "file": "test_11.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.83,
+    "num_lines": 21,
+    "math_check": "mismatch (sub 132.0 + tax 0.0 - disc 0.0 != total 161.04)",
+    "fields": {
+      "store_name": "FrigaleBay",
+      "store_address": "Zenway Blvd",
+      "phone": "869-466-0166",
+      "date": "November8,2015",
+      "time": "8:33PM",
+      "server": null,
+      "table": null,
+      "subtotal": 132.0,
+      "discount": null,
+      "tax": null,
+      "total": 161.04,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Samosa ECS",
+          "price": 16.0
+        },
+        {
+          "quantity": 1,
+          "name": "Chicken Tikka ECS",
+          "price": 28.0
+        },
+        {
+          "quantity": 1,
+          "name": "ShrimpCoconut EC",
+          "price": 50.0
+        },
+        {
+          "quantity": 1,
+          "name": "Vegetable Makhanwala EC",
+          "price": 28.0
+        },
+        {
+          "quantity": 1,
+          "name": "GarlicNaan EC",
+          "price": 10.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.85,
+      "store_address": 0.848,
+      "phone": 0.848,
+      "date": 0.859,
+      "time": 0.859,
+      "server": null,
+      "table": null,
+      "subtotal": 0.819,
+      "discount": null,
+      "tax": null,
+      "total": 0.778
+    },
+    "evidence": {
+      "store_name": "FrigaleBay",
+      "store_address": "Zenway Blvd",
+      "phone": "Tel:869-466-0166",
+      "date": "November8,2015at8:33PM Order#:15301",
+      "time": "November8,2015at8:33PM Order#:15301",
+      "server": null,
+      "table": null,
+      "subtotal": "Food Total ECS132.00",
+      "discount": null,
+      "tax": null,
+      "total": "Total ECS161.04"
+    }
+  },
+  {
+    "file": "test_12.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.811,
+    "num_lines": 22,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "Lone Star Cafe",
+      "store_address": null,
+      "phone": null,
+      "date": "6/3/16",
+      "time": "4:45PM",
+      "server": null,
+      "table": "346",
+      "subtotal": 49.72,
+      "discount": null,
+      "tax": 4.1,
+      "total": 53.82,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Avion Silver",
+          "price": 9.5
+        },
+        {
+          "quantity": 1,
+          "name": "1202 Bud L1ght",
+          "price": 4.25
+        },
+        {
+          "quantity": 1,
+          "name": "Fried Pickies",
+          "price": 6.99
+        },
+        {
+          "quantity": 1,
+          "name": "BudL1ghtAluminum1602",
+          "price": 5.0
+        },
+        {
+          "quantity": 1,
+          "name": "Bud Light Aluminum16 oz",
+          "price": 5.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.843,
+      "store_address": null,
+      "phone": null,
+      "date": 0.858,
+      "time": 0.858,
+      "server": null,
+      "table": 0.87,
+      "subtotal": 0.838,
+      "discount": null,
+      "tax": 0.812,
+      "total": 0.774
+    },
+    "evidence": {
+      "store_name": "Lone Star Cafe",
+      "store_address": null,
+      "phone": null,
+      "date": "6/3/164:45PM",
+      "time": "6/3/164:45PM",
+      "server": null,
+      "table": "Isabel Don Table:346 Check:8829",
+      "subtotal": "Guest 1 Sub-Total $49.72",
+      "discount": null,
+      "tax": "Sales Tax $2.14",
+      "total": "Total $53.82"
+    }
+  },
+  {
+    "file": "test_13.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.796,
+    "num_lines": 13,
+    "math_check": "ok",
+    "fields": {
+      "store_name": null,
+      "store_address": "13097 S.Parker Rd.Unit B, Parker, CO, 80134",
+      "phone": "303-841-7917",
+      "date": "2/4/2017",
+      "time": "1:34:58 pm",
+      "server": "meagan",
+      "table": null,
+      "subtotal": 8.5,
+      "discount": null,
+      "tax": 0.68,
+      "total": 9.18,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "6\"Spicy Italian Sub",
+          "price": 4.25
+        },
+        {
+          "quantity": 6,
+          "name": "Meatball Sub",
+          "price": 4.25
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": null,
+      "store_address": 0.897,
+      "phone": 0.882,
+      "date": 0.893,
+      "time": 0.893,
+      "server": 0.893,
+      "table": null,
+      "subtotal": 0.784,
+      "discount": null,
+      "tax": 0.816,
+      "total": 0.743
+    },
+    "evidence": {
+      "store_name": null,
+      "store_address": "13097 S.Parker Rd.Unit B",
+      "phone": "Subway#24037-0 Phone 303-841-7917",
+      "date": "Served by: meagan 2/4/20171:34:58 pm",
+      "time": "Served by: meagan 2/4/20171:34:58 pm",
+      "server": "Served by: meagan 2/4/20171:34:58 pm",
+      "table": null,
+      "subtotal": "Sub Total 8.50",
+      "discount": null,
+      "tax": "salestax(8%) 0.68",
+      "total": "Credit Card 9.18"
+    }
+  },
+  {
+    "file": "test_14.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.803,
+    "num_lines": 15,
+    "math_check": "ok",
     "fields": {
       "store_name": "Koho Restaurant",
       "store_address": "Richmond,BC",
       "phone": "(604)231-9383",
       "date": "Mar 05, 2017",
       "time": "08:40PM",
+      "server": "Adela",
+      "table": "22",
       "subtotal": 19.92,
+      "discount": null,
       "tax": 1.0,
-      "tips": null,
       "total": 20.92,
       "items": [
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Deluxe Hamburger",
           "price": 13.95
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Add Cheddar Cheese",
           "price": 1.99
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Add Mushrooms",
           "price": 1.99
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Add Bacon",
           "price": 1.99
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.88,
+      "store_address": 0.868,
+      "phone": 0.88,
+      "date": 0.867,
+      "time": 0.867,
+      "server": 0.874,
+      "table": 0.78,
+      "subtotal": 0.756,
+      "discount": null,
+      "tax": 0.74,
+      "total": 0.787
+    },
+    "evidence": {
+      "store_name": "Koho Restaurant",
+      "store_address": "Richmond,BC",
+      "phone": "Phone (604)231-9383",
+      "date": "Date: Mar 05, 2017 Time: 08:40PM",
+      "time": "Date: Mar 05, 2017 Time: 08:40PM",
+      "server": "Server: Adela",
+      "table": "B111: 0140 Table 22",
+      "subtotal": "Subtotal 19.92",
+      "discount": null,
+      "tax": "Gst 1.00",
+      "total": "Total 20.92"
     }
   },
   {
-    "file": "test_04.jpeg",
+    "file": "test_15.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.813,
+    "avg_ocr_confidence": 0.81,
     "num_lines": 15,
+    "math_check": "ok",
     "fields": {
-      "store_name": "New York Bage1",
+      "store_name": "New York Bagel",
       "store_address": null,
       "phone": null,
       "date": "09/02/12",
       "time": "09:54am",
+      "server": "Katie B",
+      "table": null,
       "subtotal": 17.4,
+      "discount": null,
       "tax": 1.04,
-      "tips": null,
       "total": 18.44,
       "items": [
         {
-          "qty": 2,
+          "quantity": 2,
           "name": "BAGEL",
           "price": 2.5
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "W/ LOX & CC",
           "price": 13.4
         },
         {
-          "qty": 1,
-          "name": "1 12 0z. Coffee",
+          "quantity": 1,
+          "name": "12 0z. Coffee",
           "price": 1.5
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.837,
+      "store_address": null,
+      "phone": null,
+      "date": 0.875,
+      "time": 0.875,
+      "server": 0.896,
+      "table": null,
+      "subtotal": 0.798,
+      "discount": null,
+      "tax": 0.819,
+      "total": 0.819
+    },
+    "evidence": {
+      "store_name": "New York Bagel",
+      "store_address": null,
+      "phone": null,
+      "date": "09/02/12 09:54am",
+      "time": "09/02/12 09:54am",
+      "server": "Server:Katie B",
+      "table": null,
+      "subtotal": "Subtotal: $17.40",
+      "discount": null,
+      "tax": "FOOD TAX: $1.04",
+      "total": "Total: $18.44"
     }
   },
   {
-    "file": "test_05.jpeg",
+    "file": "test_16.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.835,
-    "num_lines": 22,
+    "avg_ocr_confidence": 0.821,
+    "num_lines": 23,
+    "math_check": "ok",
     "fields": {
       "store_name": "Panda Express",
       "store_address": "Everett, wA",
-      "phone": "(425)710-0278",
+      "phone": "425)710-0278",
       "date": "3/16/2013",
-      "time": "3:41:24 PM",
+      "time": "3:41:24PM",
+      "server": "TamekaJ",
+      "table": null,
       "subtotal": 151.0,
+      "discount": null,
       "tax": 13.89,
-      "tips": null,
       "total": 164.89,
       "items": [
         {
-          "qty": 1,
-          "name": "PARTY PK 18-22",
+          "quantity": 1,
+          "name": "PARTYPK18-22",
           "price": 139.0
         },
         {
-          "qty": 1,
+          "quantity": null,
+          "name": "CHOW MEIN",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "FRIED RICE",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "FRIED/C MEIN",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "ORANGE CKN",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "GRILL TERIYAKI CKN",
+          "price": null
+        },
+        {
+          "quantity": 1,
           "name": "PEPPERCORN SHRIMP",
           "price": 12.0
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.888,
+      "store_address": 0.789,
+      "phone": 0.829,
+      "date": 0.842,
+      "time": 0.842,
+      "server": 0.84,
+      "table": null,
+      "subtotal": 0.846,
+      "discount": null,
+      "tax": 0.772,
+      "total": 0.808
+    },
+    "evidence": {
+      "store_name": "Panda Express",
+      "store_address": "Everett, wA",
+      "phone": "\uff08425)710-0278",
+      "date": "3/16/2013 3:41:24PM",
+      "time": "3/16/2013 3:41:24PM",
+      "server": "Order:177437 Server:TamekaJ",
+      "table": null,
+      "subtotal": "SubTotal 151.00",
+      "discount": null,
+      "tax": "TAX 13.89",
+      "total": "Total 164.89"
     }
   },
   {
-    "file": "test_06.jpeg",
+    "file": "test_17.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.775,
-    "num_lines": 16,
-    "fields": {
-      "store_name": "9003 Wendy M",
-      "store_address": "Danbury. CI 06811 7 Backus",
-      "phone": "203-748-0426",
-      "date": null,
-      "time": "03:29PM",
-      "subtotal": null,
-      "tax": null,
-      "tips": null,
-      "total": 18.12,
-      "items": [
-        {
-          "qty": 1,
-          "name": "The Burger",
-          "price": 6.99
-        },
-        {
-          "qty": 1,
-          "name": "sPepper Jack",
-          "price": 0.99
-        },
-        {
-          "qty": 1,
-          "name": "Bacon",
-          "price": 0.99
-        },
-        {
-          "qty": 1,
-          "name": "Jalapenos",
-          "price": 0.99
-        },
-        {
-          "qty": 1,
-          "name": "Fried Egg",
-          "price": 1.49
-        },
-        {
-          "qty": 1,
-          "name": "Regular Fry",
-          "price": 2.99
-        },
-        {
-          "qty": 1,
-          "name": "Fountain Soda",
-          "price": 2.6
-        }
-      ]
-    }
-  },
-  {
-    "file": "test_07.jpeg",
-    "preprocessed": true,
-    "avg_ocr_confidence": 0.785,
+    "avg_ocr_confidence": 0.784,
     "num_lines": 18,
+    "math_check": "ok",
     "fields": {
       "store_name": "Vihar",
-      "store_address": null,
+      "store_address": "Near Head Post Office",
       "phone": null,
       "date": "06/01/2018",
       "time": "04:53 PM",
-      "subtotal": null,
+      "server": null,
+      "table": "5",
+      "subtotal": 245.0,
+      "discount": null,
       "tax": null,
-      "tips": null,
       "total": 245.0,
       "items": [
         {
-          "qty": 1,
-          "name": "Banana Dosa 65",
+          "quantity": 1,
+          "name": "Banana Dosa",
           "price": 65.0
         },
         {
-          "qty": 1,
-          "name": "Buns 15",
+          "quantity": 1,
+          "name": "Buns",
           "price": 15.0
         },
         {
-          "qty": 1,
-          "name": "Chapati Thali 110",
+          "quantity": 1,
+          "name": "Chapati Thali",
           "price": 110.0
         },
         {
-          "qty": 1,
-          "name": "Mineral Water 1 Ltr 25",
+          "quantity": 1,
+          "name": "Mineral Water 1Ltr",
           "price": 25.0
         },
         {
-          "qty": 1,
-          "name": "Sheera 30",
+          "quantity": 1,
+          "name": "Sheera",
           "price": 30.0
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.786,
+      "store_address": 0.921,
+      "phone": null,
+      "date": 0.827,
+      "time": 0.658,
+      "server": null,
+      "table": 0.789,
+      "subtotal": 0.753,
+      "discount": null,
+      "tax": null,
+      "total": 0.789
+    },
+    "evidence": {
+      "store_name": "Vihar",
+      "store_address": "Near Head Post Office",
+      "phone": null,
+      "date": "06/01/2018 RNo: TNo: VWNo: Bill No:",
+      "time": "04:53 PM 59 71",
+      "server": null,
+      "table": "5/5 Grand Total 245.00",
+      "subtotal": "Food Total 245.00",
+      "discount": null,
+      "tax": null,
+      "total": "5/5 Grand Total 245.00"
     }
   },
   {
-    "file": "test_08.jpeg",
+    "file": "test_18.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.786,
+    "avg_ocr_confidence": 0.788,
     "num_lines": 18,
+    "math_check": "ok",
     "fields": {
       "store_name": "Kinton Ranen 5",
-      "store_address": "396 Church St, Toronto,ON, H5B 2A2",
+      "store_address": "396 Church St, Toronto,0N, H5B 2A2",
       "phone": "(416) 977-0999",
       "date": "03/09/17",
       "time": "21:19:31",
+      "server": "Christina",
+      "table": null,
       "subtotal": 40.48,
+      "discount": null,
       "tax": 5.26,
-      "tips": null,
       "total": 45.74,
       "items": [
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Chicken Original",
           "price": 11.99
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Extra Pork",
           "price": 15.59
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Hot Sake",
           "price": 5.9
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "PINK CALPICO SAKE",
           "price": 7.0
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.897,
+      "store_address": 0.852,
+      "phone": 0.894,
+      "date": 0.853,
+      "time": 0.853,
+      "server": 0.839,
+      "table": null,
+      "subtotal": 0.809,
+      "discount": null,
+      "tax": 0.73,
+      "total": 0.784
+    },
+    "evidence": {
+      "store_name": "Kinton Ranen 5",
+      "store_address": "396 Church St, Toronto,0N, H5B 2A2",
+      "phone": "Tel:(416) 977-0999",
+      "date": "DATE/TIME: 03/09/17 21:19:31",
+      "time": "DATE/TIME: 03/09/17 21:19:31",
+      "server": "STATION #:05-1 Server: Christina",
+      "table": null,
+      "subtotal": "SubTotal $40.48",
+      "discount": null,
+      "tax": "HST $5.26",
+      "total": "TOTAL $45.74"
     }
   },
   {
-    "file": "test_09.jpeg",
+    "file": "test_19.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.821,
+    "avg_ocr_confidence": 0.822,
     "num_lines": 20,
+    "math_check": "mismatch (sub 100.3 + tax 7.72 - disc 0.0 != total 118.05)",
     "fields": {
-      "store_name": "SHIMBASHI SOBA",
+      "store_name": "SHIMBASHISOBA",
       "store_address": "290 0rchard Road #B1-41",
-      "phone": null,
+      "phone": "67359883",
       "date": "02/03/2011",
       "time": "20:07",
+      "server": null,
+      "table": null,
       "subtotal": 100.3,
+      "discount": null,
       "tax": 7.72,
-      "tips": null,
       "total": 118.05,
       "items": [
         {
-          "qty": 3,
+          "quantity": 3,
           "name": "Ocha",
           "price": 3.6
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Mugi-Cha",
           "price": 1.5
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Shoukadou B set (Udon)",
           "price": 26.8
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Shoukadou B set",
           "price": 26.8
         },
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "TemDon soba set",
           "price": 21.8
         },
         {
-          "qty": 1,
-          "name": "1' Value set",
+          "quantity": 1,
+          "name": "Value set",
           "price": 19.8
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.897,
+      "store_address": 0.844,
+      "phone": 0.872,
+      "date": 0.869,
+      "time": 0.869,
+      "server": null,
+      "table": null,
+      "subtotal": 0.772,
+      "discount": null,
+      "tax": 0.774,
+      "total": 0.774
+    },
+    "evidence": {
+      "store_name": "SHIMBASHISOBA",
+      "store_address": "290 0rchard Road #B1-41",
+      "phone": "Tel:67359882Fax:67359883",
+      "date": "02/03/2011 20:07 T001 Shift:201103021",
+      "time": "02/03/2011 20:07 T001 Shift:201103021",
+      "server": null,
+      "table": null,
+      "subtotal": "SUBTOTAL 100.30",
+      "discount": null,
+      "tax": "7%GST 7.72",
+      "total": "TOTAL 118.05"
     }
   },
   {
-    "file": "test_10.jpeg",
+    "file": "test_20.jpeg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.817,
+    "avg_ocr_confidence": 0.814,
     "num_lines": 36,
+    "math_check": "tax_inclusive",
     "fields": {
       "store_name": "The Pancake Parlour",
       "store_address": null,
       "phone": null,
-      "date": "MAY08.17",
-      "time": "13:46",
+      "date": "MAY 08, 17",
+      "time": "01:46PM",
+      "server": null,
+      "table": null,
       "subtotal": 43.8,
+      "discount": null,
       "tax": 3.98,
-      "tips": null,
       "total": 43.8,
       "items": [
         {
-          "qty": 1,
+          "quantity": 1,
           "name": "Bavarian Apple",
           "price": 18.9
         },
         {
-          "qty": 1,
-          "name": "\u00d7 Chicken Tenders and Herb Fr",
+          "quantity": 1,
+          "name": "Chicken Tenders and Herb Fr",
           "price": 24.9
+        },
+        {
+          "quantity": null,
+          "name": "PANCAKEPARLOUR BSM",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "MELBOURNE AU",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "ACCOUNT TYPE CREDIT",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "PLEASERETAINRECEIPT",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "FOR YOUR RECORDS",
+          "price": null
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.851,
+      "store_address": null,
+      "phone": null,
+      "date": 0.758,
+      "time": 0.727,
+      "server": null,
+      "table": null,
+      "subtotal": 0.853,
+      "discount": null,
+      "tax": 0.767,
+      "total": 0.813
+    },
+    "evidence": {
+      "store_name": "The Pancake Parlour",
+      "store_address": null,
+      "phone": null,
+      "date": "MAY 08, 17 13:46",
+      "time": "5472 98 RM 08May1701:46PM",
+      "server": null,
+      "table": null,
+      "subtotal": "SUBTOTAL 43. 80",
+      "discount": null,
+      "tax": "$3. 98",
+      "total": "TOTAL $43. 80 43.80"
     }
   },
   {
-    "file": "test_11.jpeg",
+    "file": "test_21.jpg",
     "preprocessed": true,
-    "avg_ocr_confidence": 0.749,
-    "num_lines": 26,
+    "avg_ocr_confidence": 0.824,
+    "num_lines": 22,
+    "math_check": "ok",
     "fields": {
-      "store_name": "9oo Seyour Si..Vancaunar",
-      "store_address": null,
-      "phone": "604-683-3806",
-      "date": "12/29/2014",
-      "time": "9:54:44",
-      "subtotal": 34.9,
-      "tax": 1.5,
-      "tips": null,
-      "total": 34.9,
+      "store_name": "QUICKLUBEEXPRESS",
+      "store_address": "567ServiceRoad",
+      "phone": null,
+      "date": "03/18/2026",
+      "time": "10:52:41PM",
+      "server": null,
+      "table": null,
+      "subtotal": 82.93,
+      "discount": null,
+      "tax": 5.81,
+      "total": 88.74,
       "items": [
         {
-          "qty": 1,
-          "name": "JI SELECI CAB SAUV",
-          "price": 17.3
+          "quantity": 5,
+          "name": "SYNTHETIC 0IL 5W-30",
+          "price": 49.95
         },
         {
-          "qty": 1,
-          "name": "DEPOSIT 10C",
-          "price": 0.1
+          "quantity": 1,
+          "name": "OIL FILTER",
+          "price": 12.99
         },
         {
-          "qty": 1,
-          "name": "DEPOSIT 1OG",
-          "price": 0.1
-        },
-        {
-          "qty": 1,
-          "name": "1.PLASTIC-BAG",
-          "price": 10.1
+          "quantity": 1,
+          "name": "LABOR",
+          "price": 19.99
         }
       ]
+    },
+    "field_confidence": {
+      "store_name": 0.884,
+      "store_address": 0.847,
+      "phone": null,
+      "date": 0.874,
+      "time": 0.874,
+      "server": null,
+      "table": null,
+      "subtotal": 0.812,
+      "discount": null,
+      "tax": 0.735,
+      "total": 0.826
+    },
+    "evidence": {
+      "store_name": "QUICKLUBEEXPRESS",
+      "store_address": "567ServiceRoad",
+      "phone": null,
+      "date": "DATE:03/18/2026 TIME:10:52:41PM",
+      "time": "DATE:03/18/2026 TIME:10:52:41PM",
+      "server": null,
+      "table": null,
+      "subtotal": "SUBTOTAL $82.93",
+      "discount": null,
+      "tax": "TAX (7%) $5.81",
+      "total": "TOTAL $88.74"
+    }
+  },
+  {
+    "file": "test_22.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.842,
+    "num_lines": 22,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "TABOO",
+      "store_address": "24 FREDMAN DRIVE",
+      "phone": "0117832200",
+      "date": "29 November 2017",
+      "time": "15:23",
+      "server": null,
+      "table": "100",
+      "subtotal": 176447.38,
+      "discount": null,
+      "tax": 24702.63,
+      "total": 201150.0,
+      "items": [
+        {
+          "quantity": 4,
+          "name": "AceGold",
+          "price": 44800.0
+        },
+        {
+          "quantity": 7,
+          "name": "DomPB1anc",
+          "price": 39900.0
+        },
+        {
+          "quantity": 5,
+          "name": "Moet Nectar M",
+          "price": 19000.0
+        },
+        {
+          "quantity": 2,
+          "name": "Cristal Blan",
+          "price": 22400.0
+        },
+        {
+          "quantity": 7,
+          "name": "BTLCir0c",
+          "price": 11550.0
+        },
+        {
+          "quantity": 10,
+          "name": "Luc Belaire R",
+          "price": 15000.0
+        },
+        {
+          "quantity": 4,
+          "name": "BTL Johnnie B",
+          "price": 36000.0
+        },
+        {
+          "quantity": 5,
+          "name": "VeuveRich",
+          "price": 12500.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.696,
+      "store_address": 0.869,
+      "phone": 0.86,
+      "date": 0.858,
+      "time": 0.858,
+      "server": null,
+      "table": 0.854,
+      "subtotal": 0.855,
+      "discount": null,
+      "tax": 0.831,
+      "total": 0.923
+    },
+    "evidence": {
+      "store_name": "TABOO",
+      "store_address": "24 FREDMAN DRIVE",
+      "phone": "SANDTONTEL:0117832200",
+      "date": "29 November 2017 15:23",
+      "time": "29 November 2017 15:23",
+      "server": null,
+      "table": "Table 100",
+      "subtotal": "R176447.38 Total Excl",
+      "discount": null,
+      "tax": "R24 702.63 0utput Tax",
+      "total": "Total:R201150.00"
+    }
+  },
+  {
+    "file": "test_23.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.779,
+    "num_lines": 23,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "ALDI",
+      "store_address": "2431W.MONTROSE,CHICAGO,IL, WWW.ALDI.US",
+      "phone": null,
+      "date": null,
+      "time": "05:47PM",
+      "server": "today was Marquita",
+      "table": null,
+      "subtotal": 12.33,
+      "discount": null,
+      "tax": 0.28,
+      "total": 12.61,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "OldFashionedOats",
+          "price": 2.29
+        },
+        {
+          "quantity": 1,
+          "name": "Raspberries",
+          "price": 1.39
+        },
+        {
+          "quantity": 1,
+          "name": "Blueberries",
+          "price": 1.89
+        },
+        {
+          "quantity": 1,
+          "name": "Strawberries",
+          "price": 1.19
+        },
+        {
+          "quantity": 1,
+          "name": "Avocados",
+          "price": 0.69
+        },
+        {
+          "quantity": 1,
+          "name": "Chia Seeds",
+          "price": 2.99
+        },
+        {
+          "quantity": 1,
+          "name": "Dates",
+          "price": 1.89
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.794,
+      "store_address": 0.866,
+      "phone": null,
+      "date": null,
+      "time": 0.882,
+      "server": 0.881,
+      "table": null,
+      "subtotal": 0.833,
+      "discount": null,
+      "tax": 0.764,
+      "total": 0.854
+    },
+    "evidence": {
+      "store_name": "ALDI",
+      "store_address": "2431W.MONTROSE,CHICAGO,IL",
+      "phone": null,
+      "date": null,
+      "time": "*1493440/058/002/5304/18/1505:47PM",
+      "server": "Your cashier today was Marquita",
+      "table": null,
+      "subtotal": "SUBTOTAL 12.33",
+      "discount": null,
+      "tax": "12.332\u65e5 B-Taxable@2.250% 0.28",
+      "total": "AMOUNT DUE 12.61"
+    }
+  },
+  {
+    "file": "test_24.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.81,
+    "num_lines": 12,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "The old Spaghetti Factory",
+      "store_address": null,
+      "phone": "801-521-0424",
+      "date": "06/01/2015",
+      "time": "8:15PM",
+      "server": null,
+      "table": null,
+      "subtotal": 16.5,
+      "discount": null,
+      "tax": 1.3,
+      "total": 17.8,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "#3 Neat Lover's Treat",
+          "price": 13.25
+        },
+        {
+          "quantity": 1,
+          "name": "Strawberry Lemonade",
+          "price": 3.25
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.887,
+      "store_address": null,
+      "phone": 0.862,
+      "date": 0.862,
+      "time": 0.845,
+      "server": null,
+      "table": null,
+      "subtotal": 0.731,
+      "discount": null,
+      "tax": 0.724,
+      "total": 0.76
+    },
+    "evidence": {
+      "store_name": "The old Spaghetti Factory",
+      "store_address": null,
+      "phone": "801-521-0424 saltlake:@osf.com",
+      "date": "Server: Travis M. 06/01/2015",
+      "time": "Table144/5 8:15PM",
+      "server": null,
+      "table": null,
+      "subtotal": "Subtotal 16.50",
+      "discount": null,
+      "tax": "Tax 1.30",
+      "total": "Total 17.80"
+    }
+  },
+  {
+    "file": "test_25.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.823,
+    "num_lines": 27,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "Panda Express",
+      "store_address": "Brooklyn, Ny",
+      "phone": "(718)246-3898",
+      "date": "12/22/2017",
+      "time": "4:58:01 PM",
+      "server": "Cheryfia M",
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": 2.24,
+      "total": 27.44,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Plate CHOW MEIN-1/2",
+          "price": 9.1
+        },
+        {
+          "quantity": null,
+          "name": "CHOW MEIN-1/2",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "BROCCOLI BEEF",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "BEIJING BEEF",
+          "price": null
+        },
+        {
+          "quantity": 1,
+          "name": "Plate",
+          "price": 9.1
+        },
+        {
+          "quantity": null,
+          "name": "CHOW MEIN-1/2",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "CHOW MEIN-1/2",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "CKN EGG ROLL",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "KUNG PAO CKN",
+          "price": null
+        },
+        {
+          "quantity": 1,
+          "name": "TRA ENTREE GRILL TERIYAKI CKN",
+          "price": 1.5
+        },
+        {
+          "quantity": 1,
+          "name": "TRA ENTREE GRILL TERIYAKI CKN",
+          "price": 1.5
+        },
+        {
+          "quantity": 1,
+          "name": "PEPSI 20 02",
+          "price": 2.0
+        },
+        {
+          "quantity": 1,
+          "name": "PEPSI 20 OZ",
+          "price": 2.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.901,
+      "store_address": 0.866,
+      "phone": 0.857,
+      "date": 0.856,
+      "time": 0.856,
+      "server": 0.92,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": 0.769,
+      "total": 0.786
+    },
+    "evidence": {
+      "store_name": "Panda Express #2614",
+      "store_address": "Brooklyn, Ny",
+      "phone": "(718)246-3898",
+      "date": "12/22/2017 4:58:01 PM",
+      "time": "12/22/2017 4:58:01 PM",
+      "server": "Server: Cheryfia M",
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": "TAX 2.24",
+      "total": "Total 27.44"
+    }
+  },
+  {
+    "file": "test_26.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.764,
+    "num_lines": 18,
+    "math_check": "mismatch (sub 15.88 + tax 0.0 - disc 0.0 != total 26.94)",
+    "fields": {
+      "store_name": "LE00 PIZZA",
+      "store_address": "577Johnsviile Road, Eldersburg, MD 21784",
+      "phone": "(410) 552-4000",
+      "date": null,
+      "time": "11:52:42",
+      "server": null,
+      "table": "A4",
+      "subtotal": 15.88,
+      "discount": null,
+      "tax": null,
+      "total": 26.94,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "SOUP,SALAD BREADSTICKS",
+          "price": 7.99
+        },
+        {
+          "quantity": null,
+          "name": "SOD",
+          "price": null
+        },
+        {
+          "quantity": null,
+          "name": "1 SOUPSALAD BREADSTICKS",
+          "price": null
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.816,
+      "store_address": 0.864,
+      "phone": 0.872,
+      "date": null,
+      "time": 0.826,
+      "server": null,
+      "table": 0.742,
+      "subtotal": 0.715,
+      "discount": null,
+      "tax": null,
+      "total": 0.747
+    },
+    "evidence": {
+      "store_name": "LE00 PIZZA #208",
+      "store_address": "577Johnsviile Road",
+      "phone": "(410) 552-4000",
+      "date": null,
+      "time": "\u65e5/20/2014 11:52:42AN",
+      "server": null,
+      "table": "Table: A4 Guests:1",
+      "subtotal": "SUB TOTAL: 15.88",
+      "discount": null,
+      "tax": null,
+      "total": "TOTAL: $26.94"
+    }
+  },
+  {
+    "file": "test_27.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.817,
+    "num_lines": 17,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "Cafe",
+      "store_address": "Mall Of The Emirates",
+      "phone": "04-3411671",
+      "date": null,
+      "time": "05:53",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Crab Cake",
+          "price": 56.8
+        },
+        {
+          "quantity": 1,
+          "name": "Edamame",
+          "price": 28.0
+        },
+        {
+          "quantity": 1,
+          "name": "Stir Fry Chicken",
+          "price": 52.0
+        },
+        {
+          "quantity": 1,
+          "name": "Delivery Charges",
+          "price": 5.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.746,
+      "store_address": 0.825,
+      "phone": 0.887,
+      "date": null,
+      "time": 0.8,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    },
+    "evidence": {
+      "store_name": "Cafe",
+      "store_address": "Mall Of The Emirates",
+      "phone": "TelNo-04-3411671",
+      "date": null,
+      "time": "Chk6652 Ju1171505:53PMGst1",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    }
+  },
+  {
+    "file": "test_28.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.778,
+    "num_lines": 15,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "IKEA NORTH LAKES",
+      "store_address": "3 North Lakes Drive. North Lakes",
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": 11.25,
+      "discount": null,
+      "tax": 0.92,
+      "total": 12.17,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Meatbal is/sm) 69/",
+          "price": 3.69
+        },
+        {
+          "quantity": 1,
+          "name": "Cinnamon bun",
+          "price": 1.49
+        },
+        {
+          "quantity": 1,
+          "name": "Gariic bread",
+          "price": 2.0
+        },
+        {
+          "quantity": 1,
+          "name": "KALLVATTEN Water",
+          "price": 2.0
+        },
+        {
+          "quantity": 1,
+          "name": "Coffee",
+          "price": 2.99
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.871,
+      "store_address": 0.863,
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": 0.819,
+      "discount": null,
+      "tax": 0.713,
+      "total": 0.724
+    },
+    "evidence": {
+      "store_name": "IKEA NORTH LAKES",
+      "store_address": "3 North Lakes Drive. North Lakes",
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": "Net SubTotal 11.25",
+      "discount": null,
+      "tax": "GST 0.92",
+      "total": "Total 12.17"
+    }
+  },
+  {
+    "file": "test_29.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.843,
+    "num_lines": 21,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "PIONNER",
+      "store_address": "822FRANKLINAVE., BR0OKLYN NY. 11225",
+      "phone": "718-773-8448",
+      "date": "02/18/2011",
+      "time": "6:47 pm",
+      "server": null,
+      "table": null,
+      "subtotal": 15.98,
+      "discount": null,
+      "tax": 1.15,
+      "total": 17.13,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "KELLOGGS SPECILA K CHO",
+          "price": 2.99
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.847,
+      "store_address": 0.901,
+      "phone": 0.868,
+      "date": 0.898,
+      "time": 0.898,
+      "server": null,
+      "table": null,
+      "subtotal": 0.828,
+      "discount": null,
+      "tax": 0.801,
+      "total": 0.78
+    },
+    "evidence": {
+      "store_name": "PIONNER",
+      "store_address": "822FRANKLINAVE.",
+      "phone": "TEL:718-773-8448",
+      "date": "02/18/2011 6:47 pm Store 001 Reg 003",
+      "time": "02/18/2011 6:47 pm Store 001 Reg 003",
+      "server": null,
+      "table": null,
+      "subtotal": "Subtotal 15.98",
+      "discount": null,
+      "tax": "Tax 8.875 % 1.15",
+      "total": "Total 17.13"
+    }
+  },
+  {
+    "file": "test_30.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.822,
+    "num_lines": 15,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "Black Oiamond Car Yuth",
+      "store_address": "1414 He0la Way",
+      "phone": "303-666-6696",
+      "date": "01/15/15",
+      "time": "10:49AM",
+      "server": null,
+      "table": null,
+      "subtotal": 47.95,
+      "discount": null,
+      "tax": 0.0,
+      "total": 47.95,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Express Wax wash",
+          "price": 29.95
+        },
+        {
+          "quantity": 1,
+          "name": "Mini/SUV-Expwaxwsh",
+          "price": 3.0
+        },
+        {
+          "quantity": 1,
+          "name": "Seats Lthr/Vinyl",
+          "price": 9.0
+        },
+        {
+          "quantity": 1,
+          "name": "Rims",
+          "price": 6.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.798,
+      "store_address": 0.771,
+      "phone": 0.867,
+      "date": 0.867,
+      "time": 0.867,
+      "server": null,
+      "table": null,
+      "subtotal": 0.753,
+      "discount": null,
+      "tax": 0.839,
+      "total": 0.808
+    },
+    "evidence": {
+      "store_name": "Black Oiamond Car Yuth",
+      "store_address": "1414 He0la Way",
+      "phone": "303-666-6696",
+      "date": "WashCashier1. 01/15/15.10:49AM",
+      "time": "WashCashier1. 01/15/15.10:49AM",
+      "server": null,
+      "table": null,
+      "subtotal": "Subtotal 47.95",
+      "discount": null,
+      "tax": "Sales Tax 0.00",
+      "total": "Total 47.95"
+    }
+  },
+  {
+    "file": "test_31.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.794,
+    "num_lines": 18,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "SARIRATU",
+      "store_address": "20 Pahang street",
+      "phone": "62949913",
+      "date": "24/12/2014",
+      "time": "18:00",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": 20.5,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Aipokat Juice",
+          "price": 5.0
+        },
+        {
+          "quantity": 1,
+          "name": "Ayam Kg.Panggang",
+          "price": 5.0
+        },
+        {
+          "quantity": 2,
+          "name": "HITE RICE",
+          "price": 2.0
+        },
+        {
+          "quantity": 1,
+          "name": "Yelur Dadar",
+          "price": 2.0
+        },
+        {
+          "quantity": 1,
+          "name": "Sambai Grg",
+          "price": 2.5
+        },
+        {
+          "quantity": 1,
+          "name": "SambalHij/Merah",
+          "price": 1.5
+        },
+        {
+          "quantity": 1,
+          "name": "SayurLoden",
+          "price": 2.5
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.842,
+      "store_address": 0.81,
+      "phone": 0.867,
+      "date": 0.912,
+      "time": 0.912,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": 0.802
+    },
+    "evidence": {
+      "store_name": "SARIRATU",
+      "store_address": "20 Pahang street",
+      "phone": "Tel:62949983Fax\uff1a62949913",
+      "date": "24/12/201418:00Tm:T001Shift201412241",
+      "time": "24/12/201418:00Tm:T001Shift201412241",
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": "TOTAL 20.50"
+    }
+  },
+  {
+    "file": "test_32.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.803,
+    "num_lines": 22,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "The National Underground",
+      "store_address": "105 Broadway Ste 101, Nashv11le. TN 37201",
+      "phone": "615-255-5622",
+      "date": "4/13/2013",
+      "time": "9:00:17 PM",
+      "server": "Davtd R",
+      "table": "Inside 9 - 1",
+      "subtotal": 24.0,
+      "discount": null,
+      "tax": null,
+      "total": 24.0,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "MillerLite:B",
+          "price": 4.0
+        },
+        {
+          "quantity": 1,
+          "name": "Bud Ltght: B",
+          "price": 4.0
+        },
+        {
+          "quantity": 1,
+          "name": "Vantia",
+          "price": 8.0
+        },
+        {
+          "quantity": 1,
+          "name": "Preg: Dable",
+          "price": 8.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.893,
+      "store_address": 0.884,
+      "phone": 0.898,
+      "date": 0.882,
+      "time": 0.882,
+      "server": 0.898,
+      "table": 0.806,
+      "subtotal": 0.833,
+      "discount": null,
+      "tax": null,
+      "total": 0.771
+    },
+    "evidence": {
+      "store_name": "The National Underground",
+      "store_address": "105 Broadway Ste 101",
+      "phone": "ph 615-255-5622",
+      "date": "4/13/2013 9:00:17 PM",
+      "time": "4/13/2013 9:00:17 PM",
+      "server": "Your Server was Davtd R",
+      "table": "TABLE: Inside 9 - 1 Guest",
+      "subtotal": "Subtotal $24.00",
+      "discount": null,
+      "tax": null,
+      "total": "Grand Total $24.00"
+    }
+  },
+  {
+    "file": "test_33.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.749,
+    "num_lines": 22,
+    "math_check": "mismatch (sub 84.15 + tax 7.66 - disc 0.0 != total 95.18)",
+    "fields": {
+      "store_name": "alstro todin",
+      "store_address": "San Franciaco.CA 4130 Lbo Jottertoh ettot",
+      "phone": null,
+      "date": null,
+      "time": "01:56",
+      "server": null,
+      "table": null,
+      "subtotal": 84.15,
+      "discount": null,
+      "tax": 7.66,
+      "total": 95.18,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "SOOA --COKO RESTAURANT",
+          "price": 3.45
+        },
+        {
+          "quantity": 1,
+          "name": "SOOA --COKE SODA --COKE 3:45",
+          "price": 3.45
+        },
+        {
+          "quantity": 2,
+          "name": "CLAM 88",
+          "price": 25.85
+        },
+        {
+          "quantity": 1,
+          "name": "CRAB MAC. & CHEE",
+          "price": null
+        },
+        {
+          "quantity": 1,
+          "name": "PIZIA BASIL",
+          "price": 15.85
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.536,
+      "store_address": 0.58,
+      "phone": null,
+      "date": null,
+      "time": 0.536,
+      "server": null,
+      "table": null,
+      "subtotal": 0.716,
+      "discount": null,
+      "tax": 0.716,
+      "total": 0.768
+    },
+    "evidence": {
+      "store_name": "alstro todin",
+      "store_address": "San Franciaco.CA 4130 Lbo Jottertoh ettot",
+      "phone": null,
+      "date": null,
+      "time": "AL0238801:56P",
+      "server": null,
+      "table": null,
+      "subtotal": "Tax Subtota! 84.15 7.66",
+      "discount": null,
+      "tax": "Tax Subtota! 84.15 7.66",
+      "total": "Total Due 95.18"
+    }
+  },
+  {
+    "file": "test_34.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.762,
+    "num_lines": 20,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "DollaR TRee SToRes, Inc.",
+      "store_address": null,
+      "phone": "617)254-0153",
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": 9.0,
+      "discount": null,
+      "tax": 0.0,
+      "total": 9.0,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "SALTED PEANUTS",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "GROUND COFFEE",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "SUNFLOWR SEEDS",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "PREIZELS",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "SWEET POIATO CHIPS 1:00",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "GREEN TEA 8OCT",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "CHUNK CHICKEN",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "CANNED TURKEY",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "CHUNKLIGHT TUNA",
+          "price": 1.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.765,
+      "store_address": null,
+      "phone": 0.79,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": 0.762,
+      "discount": null,
+      "tax": 0.734,
+      "total": 0.827
+    },
+    "evidence": {
+      "store_name": "DollaR TRee SToRes, Inc.",
+      "store_address": null,
+      "phone": "pro# 3456 r(<617)254-0153",
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": "Sub Total $9.00",
+      "discount": null,
+      "tax": "FOOU) TAX $0.00",
+      "total": "Total $9.00"
+    }
+  },
+  {
+    "file": "test_35.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.845,
+    "num_lines": 23,
+    "math_check": "ok",
+    "fields": {
+      "store_name": null,
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": 7.64,
+      "discount": null,
+      "tax": 0.41,
+      "total": 8.05,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "6\" \" Egg & Cheese Bkfst Sub",
+          "price": 4.55
+        },
+        {
+          "quantity": 1,
+          "name": "Bottled Juice",
+          "price": 3.5
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": null,
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": 0.837,
+      "discount": null,
+      "tax": 0.837,
+      "total": 0.8
+    },
+    "evidence": {
+      "store_name": null,
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": "Sub Total $7.64",
+      "discount": null,
+      "tax": "GST (10%) $0.41",
+      "total": "Total (Eat In) $8.05"
+    }
+  },
+  {
+    "file": "test_36.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.811,
+    "num_lines": 16,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": null,
+      "store_address": null,
+      "phone": "03446920285",
+      "date": "31Jan'18",
+      "time": "18:45",
+      "server": "THOMAS D",
+      "table": "33/1",
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": 106.96,
+      "items": [
+        {
+          "quantity": 2,
+          "name": "Endless Choice",
+          "price": 25.98
+        },
+        {
+          "quantity": 1,
+          "name": "12oz Ribeye",
+          "price": 18.99
+        },
+        {
+          "quantity": 1,
+          "name": "NY Strip",
+          "price": 16.99
+        },
+        {
+          "quantity": 3,
+          "name": "UlT LongIs1 T",
+          "price": 25.8
+        },
+        {
+          "quantity": 2,
+          "name": "ULT Mojita Luk7",
+          "price": 19.2
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": null,
+      "store_address": null,
+      "phone": 0.904,
+      "date": 0.826,
+      "time": 0.826,
+      "server": 0.796,
+      "table": 0.794,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": 0.762
+    },
+    "evidence": {
+      "store_name": null,
+      "store_address": null,
+      "phone": "03446920285",
+      "date": "31Jan'1818:45",
+      "time": "31Jan'1818:45",
+      "server": "10100THOMAS.D",
+      "table": "To1 33/1 Chk 8377",
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": "106.96"
+    }
+  },
+  {
+    "file": "test_37.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.824,
+    "num_lines": 22,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "PORTUGAL WINE BAR & GRILL",
+      "store_address": "15 Palm Harbor Viliage Way A, Palm Coast,FL 32137",
+      "phone": "(386)447-3872",
+      "date": "11/27/2016",
+      "time": "15:06:57",
+      "server": "JASON GOMES",
+      "table": "9",
+      "subtotal": 57.3,
+      "discount": null,
+      "tax": 4.03,
+      "total": 61.33,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "GRILL CHICKEN BREAST",
+          "price": 814.95
+        },
+        {
+          "quantity": 1,
+          "name": "CALAMARI (ARROZ)RICE STE 1 8",
+          "price": 15.95
+        },
+        {
+          "quantity": 1,
+          "name": "COD FISH (BRAS) STYLE",
+          "price": 14.95
+        },
+        {
+          "quantity": 1,
+          "name": "SERRADURA",
+          "price": 4.95
+        },
+        {
+          "quantity": 1,
+          "name": "FLAN",
+          "price": 5.0
+        },
+        {
+          "quantity": 1,
+          "name": "EXPRESSO",
+          "price": 1.5
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.887,
+      "store_address": 0.914,
+      "phone": 0.915,
+      "date": 0.898,
+      "time": 0.898,
+      "server": 0.888,
+      "table": 0.784,
+      "subtotal": 0.785,
+      "discount": null,
+      "tax": 0.748,
+      "total": 0.764
+    },
+    "evidence": {
+      "store_name": "PORTUGAL WINE BAR & GRILL",
+      "store_address": "15 Palm Harbor Viliage Way A",
+      "phone": "(386)447-3872",
+      "date": "Table opened 11/27/2016 15:06:57",
+      "time": "Table opened 11/27/2016 15:06:57",
+      "server": "Server: JASON GOMES",
+      "table": "Table : 9",
+      "subtotal": "Sub Total: 57. 30",
+      "discount": null,
+      "tax": "Tax: 4.03",
+      "total": "TOTAL: 61. 33"
+    }
+  },
+  {
+    "file": "test_38.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.826,
+    "num_lines": 21,
+    "math_check": "mismatch (sub 185.5 + tax 14.28 - disc 0.0 != total 218.33)",
+    "fields": {
+      "store_name": null,
+      "store_address": "GS1 3'CloverWay",
+      "phone": "+65 6353 3995",
+      "date": "01/04/2016",
+      "time": "19:25",
+      "server": "Xiao Wei Fabio",
+      "table": "14",
+      "subtotal": 185.5,
+      "discount": null,
+      "tax": 14.28,
+      "total": 218.33,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Cannona",
+          "price": 76.0
+        },
+        {
+          "quantity": 1,
+          "name": "P. Pizza all aglio Panna cotta",
+          "price": 12.5
+        },
+        {
+          "quantity": 1,
+          "name": "Pollo Diavola",
+          "price": 21.5
+        },
+        {
+          "quantity": 1,
+          "name": "Risotto Mushroom",
+          "price": null
+        },
+        {
+          "quantity": 1,
+          "name": "S. 0. Meat Bal ls",
+          "price": 9.0
+        },
+        {
+          "quantity": 1,
+          "name": "Vongole Soup Tiramisu",
+          "price": 14.5
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": null,
+      "store_address": 0.624,
+      "phone": 0.921,
+      "date": 0.871,
+      "time": 0.871,
+      "server": 0.808,
+      "table": 0.822,
+      "subtotal": 0.864,
+      "discount": null,
+      "tax": 0.825,
+      "total": 0.781
+    },
+    "evidence": {
+      "store_name": null,
+      "store_address": "GS1 3'CloverWay",
+      "phone": "Phone: +65 6353 3995",
+      "date": "Rcpt#:A16000000737 01/04/2016 19:25",
+      "time": "Rcpt#:A16000000737 01/04/2016 19:25",
+      "server": "Pax :3 OP:Xiao Wei Fabio",
+      "table": "TABLE: 14",
+      "subtotal": "SUBTOTAL $185.50",
+      "discount": null,
+      "tax": "7% GST $14. 28",
+      "total": "TOTAL $218.33"
+    }
+  },
+  {
+    "file": "test_39.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.824,
+    "num_lines": 21,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "FIVE GUYS",
+      "store_address": "1413 Fourth st SE, Minneapolis MN 55414",
+      "phone": "(612) 355-5600",
+      "date": "3/7/2017",
+      "time": "11:34:32 AM",
+      "server": "Desia D",
+      "table": null,
+      "subtotal": 11.08,
+      "discount": null,
+      "tax": 0.87,
+      "total": 11.95,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Bacon Cheeseburger",
+          "price": 8.69
+        },
+        {
+          "quantity": 1,
+          "name": "Regular Soda",
+          "price": 2.39
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.741,
+      "store_address": 0.885,
+      "phone": 0.816,
+      "date": 0.798,
+      "time": 0.798,
+      "server": 0.935,
+      "table": null,
+      "subtotal": 0.873,
+      "discount": null,
+      "tax": 0.815,
+      "total": 0.845
+    },
+    "evidence": {
+      "store_name": "FIVE GUYS",
+      "store_address": "1413 Fourth st SE",
+      "phone": "Phgne (612) 355-5600",
+      "date": "3/7/2017 11:34:32 AM",
+      "time": "3/7/2017 11:34:32 AM",
+      "server": "Employee: Desia D",
+      "table": null,
+      "subtotal": "Sub Total $11.08",
+      "discount": null,
+      "tax": "Sales Tax $0.87",
+      "total": "Order Total $11.95"
+    }
+  },
+  {
+    "file": "test_40.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.726,
+    "num_lines": 19,
+    "math_check": "mismatch (sub 369.6 + tax 0.0 - disc 0.0 != total 569.6)",
+    "fields": {
+      "store_name": "Welrome To The",
+      "store_address": null,
+      "phone": "097 860 887",
+      "date": "30-DEC-2016",
+      "time": "12:58",
+      "server": null,
+      "table": null,
+      "subtotal": 369.6,
+      "discount": null,
+      "tax": null,
+      "total": 569.6,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Hain",
+          "price": 1569.6
+        },
+        {
+          "quantity": 1,
+          "name": "ChickAvocado Fot",
+          "price": 316.9
+        },
+        {
+          "quantity": 1,
+          "name": "Vepgie. Burger",
+          "price": 14.9
+        },
+        {
+          "quantity": 1,
+          "name": "Chickon suprern",
+          "price": 525.9
+        },
+        {
+          "quantity": 1,
+          "name": "Lunch Speciai2",
+          "price": 11.9
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.901,
+      "store_address": null,
+      "phone": 0.723,
+      "date": 0.915,
+      "time": 0.915,
+      "server": null,
+      "table": null,
+      "subtotal": 0.735,
+      "discount": null,
+      "tax": null,
+      "total": 0.746
+    },
+    "evidence": {
+      "store_name": "Welrome To The",
+      "store_address": null,
+      "phone": "ABNE 12 097 860 887",
+      "date": "30-DEC-2016 12:58FM",
+      "time": "30-DEC-2016 12:58FM",
+      "server": null,
+      "table": null,
+      "subtotal": "Subtotal 369.60",
+      "discount": null,
+      "tax": null,
+      "total": "Total 569.60"
+    }
+  },
+  {
+    "file": "test_41.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.76,
+    "num_lines": 6,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "FAMILYSDDLLAR",
+      "store_address": null,
+      "phone": "918-682-1551",
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null,
+      "items": []
+    },
+    "field_confidence": {
+      "store_name": 0.812,
+      "store_address": null,
+      "phone": 0.748,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    },
+    "evidence": {
+      "store_name": "FAMILYSDDLLAR",
+      "store_address": null,
+      "phone": "Huskoge8.0k,918-682-1551",
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": null,
+      "tax": null,
+      "total": null
+    }
+  },
+  {
+    "file": "test_42.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.807,
+    "num_lines": 31,
+    "math_check": "mismatch (sub 113.35 + tax 0.0 - disc 0.0 != total 78.0)",
+    "fields": {
+      "store_name": "HOME HOUSE",
+      "store_address": "20 Portman Square, London W1H 9HF",
+      "phone": null,
+      "date": null,
+      "time": "22:55",
+      "server": null,
+      "table": null,
+      "subtotal": 113.35,
+      "discount": null,
+      "tax": null,
+      "total": 78.0,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "SRV 80 TABLE 123/1 TIME",
+          "price": 22.55
+        },
+        {
+          "quantity": 1,
+          "name": "HILDON",
+          "price": 3.25
+        },
+        {
+          "quantity": 1,
+          "name": "ARTI SOUP",
+          "price": 5.95
+        },
+        {
+          "quantity": 1,
+          "name": "TIGER PRAWNS",
+          "price": 12.5
+        },
+        {
+          "quantity": 1,
+          "name": "BREASTOF DUCK",
+          "price": 17.5
+        },
+        {
+          "quantity": 1,
+          "name": "WELSH LAMBre",
+          "price": 18.75
+        },
+        {
+          "quantity": 1,
+          "name": "DAUPHINOISE",
+          "price": 2.75
+        },
+        {
+          "quantity": 1,
+          "name": "ROASIPARSNIPS",
+          "price": 2.75
+        },
+        {
+          "quantity": 1,
+          "name": "HONORE DEBERTIC",
+          "price": 19.5
+        },
+        {
+          "quantity": 2,
+          "name": "PUDDINGTROLLEY",
+          "price": 11.9
+        },
+        {
+          "quantity": 2,
+          "name": "CAPPUCCINO",
+          "price": 5.9
+        },
+        {
+          "quantity": 1,
+          "name": "SERVICE CHARGE",
+          "price": 12.6
+        },
+        {
+          "quantity": 1,
+          "name": "NETSALES",
+          "price": 113.35
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.868,
+      "store_address": 0.903,
+      "phone": null,
+      "date": null,
+      "time": 0.811,
+      "server": null,
+      "table": null,
+      "subtotal": 0.835,
+      "discount": null,
+      "tax": null,
+      "total": 0.788
+    },
+    "evidence": {
+      "store_name": "HOME HOUSE",
+      "store_address": "20 Portman Square",
+      "phone": null,
+      "date": null,
+      "time": "SRV 80 TABLE 123/1 TIME22:55",
+      "server": null,
+      "table": null,
+      "subtotal": "NETSALES 100.75 GRAND T0TAL 113.35",
+      "discount": null,
+      "tax": null,
+      "total": "17.500 66.37 11.63 78.00"
+    }
+  },
+  {
+    "file": "test_43.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.838,
+    "num_lines": 28,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "0Order Number : 761",
+      "store_address": "Sanford.FL",
+      "phone": null,
+      "date": "1/1/2016",
+      "time": "1:06:41PM",
+      "server": "Kyle w",
+      "table": null,
+      "subtotal": 1.99,
+      "discount": 1.59,
+      "tax": 0.14,
+      "total": null,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "Ht Cof MD Origeind",
+          "price": 1.59
+        },
+        {
+          "quantity": 1,
+          "name": "D708 Free Muffin w/p Muffin (",
+          "price": 1.59
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.848,
+      "store_address": 0.836,
+      "phone": null,
+      "date": 0.915,
+      "time": 0.915,
+      "server": 0.772,
+      "table": null,
+      "subtotal": 0.815,
+      "discount": 0.815,
+      "tax": 0.769,
+      "total": null
+    },
+    "evidence": {
+      "store_name": "0Order Number : 761",
+      "store_address": "Sanford.FL",
+      "phone": null,
+      "date": "1/1/20161:06:41PM",
+      "time": "1/1/20161:06:41PM",
+      "server": "Cashier :Kyle w",
+      "table": null,
+      "subtotal": "Sub. Total: $1. 99",
+      "discount": "Discount Total: Total : ($1.59)",
+      "tax": "Tax: $2. 13 $O. 14",
+      "total": null
+    }
+  },
+  {
+    "file": "test_44.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.787,
+    "num_lines": 22,
+    "math_check": "ok",
+    "fields": {
+      "store_name": "W/CHEESE OF EGG MICMUFFIN",
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": "11:01",
+      "server": null,
+      "table": null,
+      "subtotal": 2.78,
+      "discount": null,
+      "tax": 0.25,
+      "total": 3.03,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "KS#3 lct.1c15\uff08Sat)",
+          "price": 11.01
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.884,
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": 0.783,
+      "server": null,
+      "table": null,
+      "subtotal": 0.794,
+      "discount": null,
+      "tax": 0.724,
+      "total": 0.737
+    },
+    "evidence": {
+      "store_name": "W/CHEESE OF EGG MICMUFFIN",
+      "store_address": null,
+      "phone": null,
+      "date": null,
+      "time": "KS#3 lct.1c15\uff08Sat)11:01",
+      "server": null,
+      "table": null,
+      "subtotal": "Subtotal 2.78",
+      "discount": null,
+      "tax": "Tax 0.25",
+      "total": "Take-Cut Total 3.03"
+    }
+  },
+  {
+    "file": "test_45.jpeg",
+    "preprocessed": true,
+    "avg_ocr_confidence": 0.849,
+    "num_lines": 18,
+    "math_check": "incomplete",
+    "fields": {
+      "store_name": "GOLDILOCKS BAKESHOP,INC",
+      "store_address": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP",
+      "phone": "0912-116-1347",
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": 46.0,
+      "tax": null,
+      "total": null,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "1 pcs",
+          "price": 50.0
+        },
+        {
+          "quantity": 1,
+          "name": "1 pcs",
+          "price": 46.0
+        },
+        {
+          "quantity": 1,
+          "name": "1 pcs",
+          "price": 46.0
+        }
+      ]
+    },
+    "field_confidence": {
+      "store_name": 0.895,
+      "store_address": 0.875,
+      "phone": 0.858,
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": 0.817,
+      "tax": null,
+      "total": null
+    },
+    "evidence": {
+      "store_name": "GOLDILOCKS BAKESHOP,INC",
+      "store_address": "SM MALL OF ASIA BRANCH",
+      "phone": "BIR Permit #:0912-116-134726-106",
+      "date": null,
+      "time": null,
+      "server": null,
+      "table": null,
+      "subtotal": null,
+      "discount": "DISC (ITEMFREE) 46.00",
+      "tax": null,
+      "total": null
     }
   }
 ]
