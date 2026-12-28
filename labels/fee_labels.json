@@ -1,0 +1,195 @@
+{
+  "fee_1.pdf": {
+    "college_name": "MIT World Peace University, Pune",
+    "student_name": "Chaudhari Sanika Rajendra",
+    "roll_number": "1272240381",
+    "receipt_no": "957",
+    "date": "20/06/2024",
+    "total_amount": 100000.0
+  },
+  "fee_2.pdf": {
+    "college_name": "Modern College Of Arts, Science And Commerce",
+    "student_name": "JADHAV PRASAD VALMIK",
+    "roll_number": "2400046317",
+    "receipt_no": "2915014",
+    "date": "13/08/2024",
+    "total_amount": 40919.0
+  },
+  "fee_3.pdf": {
+    "college_name": "BHONSALA MILITARY COLLEGE",
+    "student_name": "TIDAME TEJAS ANIL",
+    "roll_number": "17139",
+    "receipt_no": "266",
+    "date": "12/09/2024",
+    "total_amount": 4585.0
+  },
+  "fee_4.pdf": {
+    "college_name": "SINHGAD TECHNICAL EDUCATION SOCIETY",
+    "student_name": "Patil Kalyani Sunil",
+    "roll_number": "2425/NSIM/02969",
+    "receipt_no": "NSIM2425/00949",
+    "date": "3-9-2024",
+    "total_amount": 21852.0
+  },
+  "fee_5.pdf": {
+    "college_name": "R.H. Sapat College Of Engineering",
+    "student_name": "Abhishek Maroti Sanrit",
+    "roll_number": null,
+    "receipt_no": "073664-9-2024-841",
+    "date": "10/09/2024",
+    "total_amount": 30000.0
+  },
+  "fee_6.pdf": {
+    "college_name": "Dr. Moonje Institute Of Management & Computer Studies",
+    "student_name": "Shinde Shruti Sachin",
+    "roll_number": "STMIOM24157",
+    "receipt_no": "403",
+    "date": "25th Aug, 2024",
+    "total_amount": 15201.0
+  },
+  "fee_7.pdf": {
+    "college_name": "IGNOU",
+    "student_name": "GARUD VAIBHAVI ANIL",
+    "roll_number": "24704619955",
+    "receipt_no": null,
+    "date": "2024-08-01",
+    "total_amount": 13200.0
+  },
+  "fee_8.pdf": {
+    "college_name": "SAVITRIBAI PHULE PUNE UNIVERSITY",
+    "student_name": "SONAWANE ARPANA SUNIL",
+    "roll_number": null,
+    "receipt_no": "3819",
+    "date": "13/11/2022",
+    "total_amount": 7620.0
+  },
+  "fee_9.pdf": {
+    "college_name": "Symbiosis Law School, Pune",
+    "student_name": "PURVA HANUMANT MANDALE",
+    "roll_number": "225300016",
+    "receipt_no": "SLS/Receipt/Batch22-23/0005",
+    "date": "02/07/2022",
+    "total_amount": 152000.0
+  },
+  "fee_10.pdf": {
+    "college_name": "SINHGAD TECHNICAL EDUCATION SOCIETY, PUNE",
+    "student_name": "Phand Rohan Hanumant",
+    "roll_number": "2223/ASIM/06244",
+    "receipt_no": "ASIM/2022/434382",
+    "date": "15-11-2022",
+    "total_amount": 89930.0
+  },
+  "fee_11.pdf": {
+    "college_name": "SAVITRIBAI PHULE PUNE UNIVERSITY",
+    "student_name": "KARNAWAT SWAPNIL SANTOSH",
+    "roll_number": null,
+    "receipt_no": "4863",
+    "date": "14/11/2022",
+    "total_amount": 7620.0
+  },
+  "fee_12.pdf": {
+    "college_name": "INSTITUTE OF DISTANCE EDUCATION - UNIVERSITY OF MADRAS",
+    "student_name": "JAYASRI.V",
+    "roll_number": "C20101PBF6108",
+    "receipt_no": null,
+    "date": "08/02/2021",
+    "total_amount": 21100.0
+  },
+  "fee_13.pdf": {
+    "college_name": "TATA INSTITUTE OF SOCIAL SCIENCES",
+    "student_name": "Pawar Surabhi Sandeep Smita",
+    "roll_number": "MM2020PSY003",
+    "receipt_no": "MM2020PSY003_92925",
+    "date": "March 18, 2021",
+    "total_amount": 18300.0
+  },
+  "fee_14.pdf": {
+    "college_name": "Durham College",
+    "student_name": "Prachi Shah",
+    "roll_number": "100840755",
+    "receipt_no": null,
+    "date": "2021/07/22",
+    "total_amount": 19318.88
+  },
+  "fee_15.pdf": {
+    "college_name": "S.N.D.T. Women's University",
+    "student_name": "SAYYED NAHID ANJUM ABBAS",
+    "roll_number": null,
+    "receipt_no": "801549/2021",
+    "date": "26 August, 2020",
+    "total_amount": 2913.0
+  },
+  "fee_16.pdf": {
+    "college_name": "Institute of Distance and Open Learning, University of Mumbai",
+    "student_name": "QURESHI ZEENAT IMTIYAZ MINAZ",
+    "roll_number": null,
+    "receipt_no": "61194",
+    "date": "23/12/2021",
+    "total_amount": 6815.0
+  },
+  "fee_17.pdf": {
+    "college_name": "GUJARAT TECHNOLOGICAL UNIVERSITY",
+    "student_name": "Punjani Nazmeen Mehboobbhai",
+    "roll_number": "207290592200",
+    "receipt_no": "2020-21/MF/0082308",
+    "date": "03/03/2021",
+    "total_amount": 150.0
+  },
+  "fee_18.pdf": {
+    "college_name": "Maniben Nanavati Women's College",
+    "student_name": "DHRUVIKA AMIT VORA",
+    "roll_number": null,
+    "receipt_no": "5013",
+    "date": "23-09-2021",
+    "total_amount": 35000.0
+  },
+  "fee_19.pdf": {
+    "college_name": "Dr. Bhanuben Nanavati Career Development Centre",
+    "student_name": "RISHITA VINAY JAIN",
+    "roll_number": null,
+    "receipt_no": "20",
+    "date": "19-05-2023",
+    "total_amount": 55000.0
+  },
+  "fee_20.pdf": {
+    "college_name": "SHIVAJI UNIVERSITY, KOLHAPUR",
+    "student_name": "THORWAT SANJIVANI DNYANDEV",
+    "roll_number": null,
+    "receipt_no": "145446",
+    "date": "26-09-2023",
+    "total_amount": 24525.0
+  },
+  "fee_21.pdf": {
+    "college_name": "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY, MUMBAI",
+    "student_name": "Arindam Das",
+    "roll_number": "22N0151",
+    "receipt_no": "2022/1/2242010213",
+    "date": "2022-08-11",
+    "total_amount": 40450.0
+  },
+  "fee_22.pdf": {
+    "college_name": "National Institute of Technology Goa",
+    "student_name": "THIRUMALASETTY SAI ALEKHYA",
+    "roll_number": "22ECE1035",
+    "receipt_no": "aa0acb1ac8b7fa98fdf1",
+    "date": "03/01/2025",
+    "total_amount": 36750.0
+  },
+  "fee_23.pdf": {
+    "college_name": "FERGUSSON COLLEGE (AUTONOMOUS)",
+    "student_name": "AHIRE MAYUR PRALHAD",
+    "roll_number": "795692",
+    "receipt_no": "FCP B21/SFC/BA/24-25/3084",
+    "date": "30/07/2024",
+    "total_amount": 88146.0
+  },
+  "fee_24.pdf": {
+    "college_name": "Dr. DY Patil College Of Pharmacy",
+    "student_name": "Shrutika Mahavir Kambhale",
+    "roll_number": "512",
+    "receipt_no": "DYP-M.Pharm/2024-2025/30",
+    "date": "29/08/2024",
+    "total_amount": 151059.0
+  }
+}
+

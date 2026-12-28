@@ -1,191 +1,88 @@
-# GENESIS 2.0 / NEBULA — Week 1: Core Receipt Extraction Engine
+# Nebula — Week 2 Intelligence & Verification Engine (Genesis 2.0)
 
-A simple, modular receipt extraction pipeline built with OpenCV, Tesseract OCR, and transparent regex/layout rules (no model training):
+Modular, concurrent, streaming extraction and verification engine supporting **receipt images** and **PDF documents** (digital embedded text + OCR fallback for scanned pages).
+
+## Architecture
 
 ```text
-Receipt image -> preprocessing -> OCR (with box positions) -> field extraction -> structured JSON
+src/nebula/
+├── schemas.py                 # Shared TextLine, DocumentChunk, ExtractionPass models
+├── preprocess.py              # Adaptive OpenCV preprocessing & quality metrics
+├── ocr.py                     # Thread-safe RapidOCR wrapper, auto-rotation & row grouping
+├── rules.py                   # Receipt & PDF notice extractors (explicit null_reasons)
+├── confidence.py              # Measurable per-field confidence scoring
+├── validation.py              # Independent schema, math & logical validation engine
+├── conflicts.py               # Cross-attempt (raw vs adaptive) & validation conflict detector
+├── extractors/
+│   ├── base.py                # BaseExtractor interface (plug in audio/DOCX/CSV later)
+│   ├── image_extractor.py     # Receipt image handler
+│   ├── pdf_extractor.py       # Chunked PDF handler (embedded text + concurrent OCR fallback)
+│   └── __init__.py            # Dynamic extension registry
+├── pipeline.py                # Concurrent ThreadPoolExecutor + streaming JSONL generator
+└── evaluate.py                # Baseline (raw) vs Adaptive evaluation + high-conf error report
+run.py                         # Executable CLI entry point
+tests/                         # Repeatable pytest suite
 ```
 
-See [PROBLEM_STATEMENT.md](PROBLEM_STATEMENT.md) for the Week 1 scope and rules.
+## Setup & Run
 
----
-
-## 1. Setup
-
-**Requirements:**
-- Python `3.14.2` (virtual environment in `.venv`)
-- **Tesseract OCR** installed on your machine (auto-detected on `PATH` or `C:\Program Files\Tesseract-OCR\tesseract.exe`)
-  - *Note:* PaddlePaddle does not ship prebuilt wheels for Python 3.14, so this project uses **Tesseract** as its single free OCR engine.
-
-**Install dependencies:**
 ```powershell
-python -m venv .venv
-.venv\Scripts\activate
 pip install -r requirements.txt
+
+# Stream-process all images + PDFs in dataset/test and compare Raw vs Adaptive
+py -3.14 run.py --input dataset/test --labels labels/test_labels.json --compare-raw
+
+# Process a single file (image or PDF)
+py -3.14 run.py --input "dataset/test/test_17.jpeg"
+
+# Run automated tests
+py -3.14 -m pytest -v
 ```
 
----
+Outputs are streamed live to `outputs/results_stream.jsonl` and saved as `outputs/enriched_results.json` + `outputs/evaluation_report.json`.
 
-## 2. Architecture
+## Confidence Formula (`confidence.py`)
+
+For every non-null extracted field:
 
 ```text
-d:\Users\komudi\Nebula\
-├── PROBLEM_STATEMENT.md
-├── requirements.txt
-├── .gitignore
-├── README.md
-├── src/
-│   ├── dataset_converter.py      # Converts WildReceipt train/test txt labels to JSON + CSV
-│   ├── input_handler.py          # Single-pass loader (image today; PDF/audio hooks ready)
-│   ├── ocr_engine.py             # Single-call Tesseract OCR returning TextBox (x, y, w, h)
-│   ├── information_extractor.py  # Shared 10-field receipt regex + row-layout rules
-│   ├── evaluator.py              # With/without preprocessing, GT-box oracle, JSON + CSV reports
-│   ├── pipeline.py               # End-to-end single-pass DocumentPipeline
-│   └── preprocessing/
-│       ├── quality_assessment.py # Validation, EXIF fix, blur/noise/contrast/lighting stats
-│       ├── geometric_correction.py # Resize, grayscale, doc detection, perspective, orientation, deskew
-│       ├── enhancement.py        # CLAHE, morphological background illumination, gamma
-│       ├── denoising.py          # Gaussian, Median, Bilateral, morphological denoise
-│       ├── thresholding.py       # Global, inverse, Otsu, adaptive mean, adaptive Gaussian
-│       ├── morphology.py         # Configurable erode/dilate/open/close
-│       └── preprocessing_pipeline.py # FAST / BALANCED (default) / ACCURACY conditional engine
-└── tests/
-    ├── test_preprocessing.py     # Unit & integration tests for all preprocessing modules
-    └── test_receipt_pipeline.py  # Receipt input, OCR boxes, extractor, evaluator, error cases
+confidence = round(
+    0.40 * source_ocr_score       # RapidOCR line confidence (1.0 for embedded PDF text)
+  + 0.25 * format_match_score     # Regex / type check for dates, money, phones, emails, IDs, names
+  + 0.20 * multi_pass_agreement   # Agreement between adaptive & raw extraction passes
+  + 0.15 * input_quality_score,   # Contrast, lighting evenness, resolution & sharpness
+    3
+)
 ```
 
-Original images are **never modified**.
+Every output record now includes both `confidence` (float map) and `confidence_breakdown` (Pydantic `ConfidenceBreakdown` per field showing `source_ocr`, `format_match`, `multi_pass_agreement`, `input_quality`, `final_score`, `is_uncertain`, and plain-English `reason`).
 
----
+Fields below `0.72` are listed in `uncertain_fields`. Confidence is **never** proof of correctness — validation runs independently and can still return `FAILED` on a high-confidence output.
 
-## 3. Run Commands
+## Week 2 PDF Fee Receipt Support (`dataset/fee/`, 24 PDFs)
 
-**Run all tests:**
-```powershell
-.venv\Scripts\python.exe -m pytest -v -p no:cacheprovider
-```
+- **Backend flexibility:** `pdf_extractor.py` uses `pymupdf` when installed and automatically falls back to `pypdf` (coordinate-sorted text lines for digital PDFs + embedded image extraction + `RapidOCR` fallback for scanned PDFs).
+- **Auto-routing:** Automatically separates `fee_receipt` PDFs from college `notice` PDFs (`24/24` fee receipts and `18/18` existing notices routed accurately).
+- **Pydantic v2 schemas (`schemas.py`):** Added `FeeItem`, `FeeReceiptFields`, `PDFNoticeFields`, and `ConfidenceBreakdown`.
+- **Independent fee validation (`validation.py`):** Checks required fields, non-negative/non-zero amounts, `total_matches_fee_sum`, `gross_matches_total_plus_charges`, future dates, and phone/email format.
+- **Cross-document conflicts (`conflicts.py`):** Added `detect_cross_document_conflicts()` alongside `validation_rule` and `cross_attempt` conflict detection.
+- **Verified results on 24 fee PDFs (`labels/fee_labels.json`, `outputs/fee_evaluation_report.json`):**
+  - Overall accuracy (6 key fields): **95.8% (`138/144`)** — `receipt_no` **24/24**, `date` **24/24**, `student_name` **23/24**, `roll_number` **23/24**, `college_name` **22/24**, `total_amount` **22/24**.
+  - Math check (`total == sum(fee_items)`): **19/24 `ok`**, **4/24 `mismatch`**, **1/24 `incomplete`**.
+  - Validation status: **19 `PASSED`**, **1 `WARNING`**, **4 `FAILED`**.
+  - High-confidence errors: **2** (both on `fee_4.pdf`, where a stamp partially obscured the total — read as `2185.0` vs fee sum `21,852.00` — and independent validation **caught it** with `status=FAILED`, `total_matches_fee_sum`).
+  - Known limitation: `fee_14.pdf` has an interleaved two-column PDF text stream (`Student Name Tuition Fee Prachi Shah $16,156.09`), accounting for the 4 missing fields.
+  - Note on Python environments: `pypdf` and `rapidocr-onnxruntime` are installed in the user Python (`C:\Users\SHREE\AppData\Local\Python\bin\python.exe`), while `pytest` is installed in `.venv\Scripts\python.exe`.
 
-**Run the pipeline on one image (Python):**
-```powershell
-.venv\Scripts\python.exe -c "import json; from src.pipeline import DocumentPipeline; print(json.dumps(DocumentPipeline().run('path/to/receipt.jpg'), indent=2))"
-```
+## Validation Rules (`validation.py`)
 
-**Convert WildReceipt labels (creates filtered txt, per-image JSONs, manifests, and train hand-verify CSV):**
-```powershell
-.venv\Scripts\python.exe -m src.dataset_converter
-```
+- **Schema & type:** Flags missing `store_name` / `total`; rejects non-numeric or negative money values.
+- **Mathematical:** `subtotal + tax - discount == total` (±0.05 tolerance), detects `tax_inclusive` and `service_charge_present`, rejects `total < subtotal` (no discount), flags `tax > 40% of subtotal`, checks `item_sum vs subtotal`.
+- **Logical:** Rejects future dates (> current year + 1), flags unusual phone digit counts.
+- **Cross-attempt conflicts (`conflicts.py`):** Preserves both `adaptive` and `raw` values with source evidence when passes disagree.
 
-**Run evaluation (with AND without preprocessing + optional GT text-box oracle):**
-```powershell
-.venv\Scripts\python.exe -m src.evaluator --manifest dataset/train_manifest.json --output eval_outputs/train_30_tuned --mode balanced
-.venv\Scripts\python.exe -m src.evaluator --manifest dataset/test_manifest.json --output eval_outputs/test_11_final --mode balanced
-```
-Each entry in `manifest.json` looks like:
-```json
-[
-  {
-    "image_path": "data/wildreceipt/train/img_001.png",
-    "ground_truth_path": "data/wildreceipt/expected/img_001.json"
-  }
-]
-```
-Outputs written to `eval_outputs/`:
-- `eval_report.json` — full per-image predictions, scores, errors, timings, and applied ops
-- `eval_summary.csv` — per-field and `OVERALL` accuracy comparison table
-- `eval_per_image.csv` — image-by-image results, tags, crash status, and timings
+## Adding a New Input Type (e.g., Audio in Week 3)
 
----
-
-## 4. Shared Output Schema & Matching Rules
-
-Every receipt outputs the same 10 fields (`null` when not found; never invented):
-`store_name`, `store_address`, `phone`, `date`, `time`, `items` (`[{name, quantity, price}]`), `subtotal`, `tax`, `tips`, `total`.
-
-**Normalization rules used in evaluation ([src/evaluator.py](src/evaluator.py)):**
-| Field Type | Matching Rule |
-|---|---|
-| `store_name`, `store_address` | Lowercase, replace non-alphanumeric punctuation with spaces, collapse whitespace, exact match. |
-| `phone` | Digits only; drops a leading `1` on 11-digit US numbers, exact digit match. |
-| `date` | Parses common formats (`YYYY-MM-DD`, `MM/DD/YYYY`, `MM/DD/YY`, `DD/MM/YYYY`, `Mon DD, YYYY`) to `YYYY-MM-DD`; falls back to lowercased string. |
-| `time` | Parses 12-hour/24-hour times (with optional seconds) to 24-hour `HH:MM`. |
-| `subtotal`, `tax`, `tips`, `total` | Strips currency symbols/commas/spaces and compares as 2-decimal `Decimal` (e.g. `$12.5` == `12.50`). |
-| `items` | Order-independent 1-to-1 greedy match where normalized `name`, `price`, and `quantity` all match. Also reports `precision`, `recall`, and `f1`. |
-
-**Error accounting:**
-- `correct`: Ground truth present and predicted value matches.
-- `true_null`: Ground truth absent (`null`/`[]`) and predicted value is absent.
-- `missing`: Ground truth present, predicted `null` (**error**).
-- `wrong`: Ground truth present, predicted value differs (**error**).
-- `invented`: Ground truth absent (`null`/`[]`), predicted value is non-null (**error**).
-- `crashed`: Image failed to load or OCR failed — **all 10 fields count as errors**.
-- Both `accuracy_all` and `accuracy_present_only` are reported.
-
----
-
-## 5. Evaluation Results Table (Real Runs — Zero Fabricated Numbers)
-
-### Dataset Split Summary (`dataset/`)
-- **Train folder**: 32 images total -> **30 labeled** (26 from `train.txt`, 4 from `test.txt`), **2 unlabeled** (`2913.jpeg`, `d5938ee87b6f2cf8a84e703dfea48a4bb4f253a4.jpeg`). Tags: `9 clean`, `11 noisy`, `10 difficult`.
-- **Test folder**: 11 images total -> **11 labeled** (7 from `test.txt`, 4 from `train.txt`), **0 unlabeled**. Tags: `3 clean`, `2 noisy`, `6 difficult`.
-- Original `train.txt` and `test.txt` were never modified; filtered lists are in `dataset/train_filtered.txt` and `dataset/test_filtered.txt`.
-
-### Train Set Tuning Progression (30 Labeled Images)
-| Run | Without Prep (All / Present) | With Prep (All / Present) | GT-Box Oracle (All / Present) | Crashed |
-|---|---:|---:|---:|---:|
-| Baseline (`v1` rules, `adaptive_gaussian` on) | 43.00% / 16.49% | 44.33% / 21.65% | 62.33% / 47.42% | 0 |
-| `v2` rules (`adaptive_gaussian` on) | 46.33% / 22.16% | 46.00% / 24.74% | 74.33% / 67.01% | 0 |
-| **`v2` rules (`balanced`, binarization disabled)** | **46.33% / 22.16%** | **46.33% / 24.74%** | **74.33% / 67.01%** | **0** |
-
-### Preprocessing Ablation (30 Train Images, `v2` Rules)
-| Config | Without Prep (All) | With Prep (All) | Delta (All) | With Prep (Present) |
-|---|---:|---:|---:|---:|
-| `gray_resize_only` | 46.33% | 45.33% | -1.00% | 21.13% |
-| `gray_resize_no_adapt_no_deskew` | 46.33% | 45.33% | -1.00% | 22.16% |
-| `gray_resize_illum_only_no_bin` | 46.33% | **46.67%** | **+0.34%** | 23.71% |
-| `balanced_no_binarization` *(default)* | 46.33% | 46.33% | +0.00% | **24.74%** |
-| `balanced_default` *(adaptive_gaussian on)* | 46.33% | 46.00% | -0.33% | 24.74% |
-
-Adaptive binarization was disabled by default in `BALANCED` mode because it dropped overall accuracy (`46.33% -> 46.00%`) without improving present-only accuracy.
-
-### Final Test Set Results (11 Untouched Images, `mode=balanced`, 0 Crashes)
-| Field | Without Prep (All) | With Prep (All) | Delta | Without Prep (Present) | With Prep (Present) | GT-Box Oracle (All) | Missing / Wrong / Invented |
-|---|---:|---:|---:|---:|---:|---:|---|
-| `store_name` | 0.0% | 9.1% | +9.1% | 0.0% | 0.0% | 63.6% | 0 / 9 / 1 |
-| `store_address` | 18.2% | 18.2% | 0.0% | 10.0% | 10.0% | 36.4% | 3 / 6 / 0 |
-| `phone` | 63.6% | 72.7% | +9.1% | 42.9% | 57.1% | 100.0% | 2 / 1 / 0 |
-| `date` | 45.5% | 45.5% | 0.0% | 45.5% | 45.5% | 81.8% | 1 / 5 / 0 |
-| `time` | 45.5% | 72.7% | +27.3% | 45.5% | 72.7% | 100.0% | 1 / 2 / 0 |
-| `subtotal` | 72.7% | 63.6% | -9.1% | 62.5% | 50.0% | 72.7% | 4 / 0 / 0 |
-| `tax` | 36.4% | 27.3% | -9.1% | 30.0% | 20.0% | 63.6% | 6 / 2 / 0 |
-| `tips` | 90.9% | 90.9% | 0.0% | 0.0% | 0.0% | 90.9% | 1 / 0 / 0 |
-| `total` | 54.5% | 45.5% | -9.1% | 50.0% | 40.0% | 90.9% | 6 / 0 / 0 |
-| `items` | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 36.4% | 4 / 7 / 0 |
-| **OVERALL** | **42.73%** | **44.55%** | **+1.82%** | **30.68%** | **31.82%** | **73.64%** | **28 / 32 / 1** |
-
-- **Image outcomes on test**: 4 improved (`+0.10` each), 2 regressed (`-0.10` each), 5 unchanged, 0 crashed.
-- **Reports**: `eval_outputs/train_30_tuned/` and `eval_outputs/test_11_final/` (`eval_report.json`, `eval_summary.csv`, `eval_per_image.csv`).
-- **Automated tests**: `18 passed in 2.96s` (`.venv\Scripts\python.exe -m pytest -v -p no:cacheprovider`).
-
----
-
-## 6. Limitations
-- **Handwritten text & faint thermal receipts**: Stock Tesseract struggles with handwriting, severe creases, or faded thermal print.
-- **Simple regex/layout rules**: Unusual multi-line item descriptions, non-US address formats, or ambiguous `DD/MM` vs `MM/DD` dates may miss or misparse fields until tuned on the 30 WildReceipt training images.
-- **No model training**: Rule accuracy ceiling depends on consistent visual layout; the GT-box oracle cleanly separates OCR mistakes from rule mistakes.
-- **PDF and audio inputs**: Stubbed cleanly in `src/input_handler.py` for future weeks; only image files run today.
-- **Python 3.14**: PaddleOCR/PaddlePaddle lacks prebuilt `cp314` wheels; switching to PaddleOCR later requires Python 3.11–3.13.
-
----
-
-## 7. Buddy-Check List (For a Teammate)
-1. Clone the repo, create `.venv`, install `requirements.txt`, and confirm Tesseract is installed (`tesseract --version`).
-2. Run `.venv\Scripts\python.exe -m pytest -v -p no:cacheprovider` — confirm all tests pass.
-3. Confirm `.gitignore` excludes `.venv/`, `__pycache__/`, and `.pytest_cache/`.
-4. Inspect `data/wildreceipt/` label conversion JSONs — spot-check 5 receipts by hand against the original images (`store_name`, `date`, `items`, `subtotal`, `tax`, `total`).
-5. Confirm **no test image names, store names, or answers** are hard-coded in `src/`.
-6. Run `python -m src.evaluator` on the 30 train images and the 10 test images; confirm `eval_report.json`, `eval_summary.csv`, and `eval_per_image.csv` match the results table above.
-7. Compare `with_preprocessing` vs `without_preprocessing` honestly — verify any step that lowers accuracy is disabled or explained.
-8. Compare `gt_box_oracle` vs OCR results to verify whether remaining errors come from OCR or extraction rules.
-9. Test error cases: missing file, empty file, corrupted image, and unsupported extension (`.xyz`) all return clear error messages without crashing.
-10. Verify original receipt images remain unchanged after running the pipeline.
-
+1. Subclass `BaseExtractor` in `src/nebula/extractors/audio_extractor.py`.
+2. Call `register_extractor(AudioExtractor())` in `src/nebula/extractors/__init__.py`.
+3. `pipeline.py` and `run.py` pick it up automatically — zero pipeline rewrites.
