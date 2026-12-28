@@ -1,0 +1,171 @@
+"""Evaluation harness: Baseline (Raw) vs Adaptive Preprocessed + high-confidence error report."""
+
+from __future__ import annotations
+
+import json
+import re
+from difflib import SequenceMatcher
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+import pandas as pd
+
+from .rules import MONEY_FIELDS, RECEIPT_FIELDS
+
+
+def clean_text(val: Any) -> str:
+    return re.sub(r"[^a-z0-9]", "", str(val or "").lower())
+
+
+def is_match(field: str, pred: Any, truth: Any) -> bool:
+    if pred is None and truth is None:
+        return True
+    if pred is None or truth is None:
+        return False
+    if field in MONEY_FIELDS:
+        truth_num = re.sub(r"[^0-9.]", "", str(truth).replace(",", "."))
+        return abs(float(pred) - float(truth_num)) <= 0.02
+    p, t = clean_text(pred), clean_text(truth)
+    if p == t or t in p or p in t:
+        return True
+    if field == "date":
+        d1 = pd.to_datetime(str(pred).replace("'", " ").replace(".", " "), errors="coerce")
+        d2 = pd.to_datetime(str(truth).replace("'", " ").replace(".", " "), errors="coerce")
+        return bool(pd.notna(d1) and pd.notna(d2) and d1.date() == d2.date())
+    if field == "time":
+        t1 = pd.to_datetime(str(pred), errors="coerce")
+        t2 = pd.to_datetime(str(truth), errors="coerce")
+        return bool(pd.notna(t1) and pd.notna(t2) and t1.time().replace(second=0) == t2.time().replace(second=0))
+    return SequenceMatcher(None, p, t).ratio() >= 0.80
+
+
+def item_matches(pred_item: dict[str, Any], true_item: dict[str, Any]) -> bool:
+    pp, tp = pred_item.get("price"), true_item.get("price")
+    if pp is None and tp is None:
+        pass
+    else:
+        try:
+            p_price = float(pp)
+            t_price = float(re.sub(r"[^0-9.]", "", str(tp).replace(",", ".")))
+        except (TypeError, ValueError):
+            return False
+        if abs(p_price - t_price) > 0.02:
+            return False
+    pn, tn = clean_text(pred_item.get("name")), clean_text(true_item.get("name"))
+    return bool(pn and tn and (pn == tn or tn in pn or pn in tn or SequenceMatcher(None, pn, tn).ratio() >= 0.80))
+
+
+def count_items(pred_items: list[dict[str, Any]], true_items: list[dict[str, Any]]) -> int:
+    remaining = list(true_items)
+    correct = 0
+    for item in pred_items:
+        for i, truth_item in enumerate(remaining):
+            if item_matches(item, truth_item):
+                remaining.pop(i)
+                correct += 1
+                break
+    return correct
+
+
+def evaluate_results(results: list[dict[str, Any]], labels_path: str | Path, label_name: str = "adaptive") -> dict[str, Any]:
+    """Score receipt predictions against ground-truth JSON labels and surface high-conf errors."""
+    labels = json.loads(Path(labels_path).read_text(encoding="utf-8"))
+    correct = {f: 0 for f in RECEIPT_FIELDS}
+    scored = items_ok = items_total = docs_scored = 0
+    high_conf_errors: list[dict[str, Any]] = []
+    val_counts = {"PASSED": 0, "WARNING": 0, "FAILED": 0}
+    total_conflicts = 0
+    source_confs = []
+
+    for r in results:
+        if r.get("status") == "ERROR" or r.get("input_type") != "receipt_image":
+            continue
+        truth = labels.get(r["file"])
+        if not truth:
+            continue
+        docs_scored += 1
+        source_confs.append(float(r.get("avg_source_confidence", 0.0)))
+        val_status = (r.get("validation") or {}).get("status")
+        if val_status in val_counts:
+            val_counts[val_status] += 1
+        total_conflicts += len(r.get("conflicts") or [])
+
+        for f in RECEIPT_FIELDS:
+            if f not in truth:
+                continue
+            pred_val = r["fields"].get(f)
+            true_val = truth[f]
+            ok = is_match(f, pred_val, true_val)
+            correct[f] += int(ok)
+            scored += 1
+            conf = (r.get("confidence") or {}).get(f)
+            if not ok and conf is not None and conf >= 0.80:
+                high_conf_errors.append(
+                    {
+                        "file": r["file"],
+                        "field": f,
+                        "pred": pred_val,
+                        "true": true_val,
+                        "confidence": conf,
+                        "validation_status": val_status,
+                    }
+                )
+
+        items_ok += count_items(r["fields"].get("items") or [], truth.get("items") or [])
+        items_total += len(truth.get("items") or [])
+
+    acc = round(sum(correct.values()) / scored * 100, 1) if scored else 0.0
+    return {
+        "mode": label_name,
+        "docs_scored": docs_scored,
+        "avg_source_conf": round(float(np.mean(source_confs)), 3) if source_confs else 0.0,
+        "field_accuracy_%": acc,
+        "fields_correct": f"{sum(correct.values())}/{scored}",
+        "items_correct": f"{items_ok}/{items_total}",
+        "items_accuracy_%": round(items_ok / items_total * 100, 1) if items_total else 0.0,
+        "validation_counts": val_counts,
+        "total_conflicts": total_conflicts,
+        "high_conf_errors_count": len(high_conf_errors),
+        "high_conf_errors_sample": high_conf_errors[:15],
+    }
+
+
+PDF_FIELDS = ["college_name", "subject", "date", "content"]
+
+
+def evaluate_pdf_results(results: list[dict[str, Any]], labels_path: str | Path) -> dict[str, Any]:
+    """Score PDF notice extractions against ground-truth JSON labels."""
+    labels = json.loads(Path(labels_path).read_text(encoding="utf-8"))
+    correct = {f: 0 for f in PDF_FIELDS}
+    totals = {f: 0 for f in PDF_FIELDS}
+    scored = docs_scored = 0
+    mismatches: list[dict[str, Any]] = []
+
+    for r in results:
+        if r.get("status") == "ERROR" or r.get("input_type") != "pdf_document":
+            continue
+        truth = labels.get(r["file"])
+        if not truth:
+            continue
+        docs_scored += 1
+        for f in PDF_FIELDS:
+            if f not in truth:
+                continue
+            pred_val = r["fields"].get(f)
+            true_val = truth[f]
+            ok = is_match(f, pred_val, true_val)
+            correct[f] += int(ok)
+            totals[f] += 1
+            scored += 1
+            if not ok:
+                mismatches.append({"file": r["file"], "field": f, "pred": pred_val, "true": true_val})
+
+    return {
+        "mode": "pdf_notice",
+        "docs_scored": docs_scored,
+        "field_accuracy_%": round(sum(correct.values()) / scored * 100, 1) if scored else 0.0,
+        "fields_correct": f"{sum(correct.values())}/{scored}",
+        "per_field": {f: f"{correct[f]}/{totals[f]}" for f in PDF_FIELDS},
+        "mismatches_sample": mismatches[:15],
+    }

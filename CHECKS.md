@@ -1,0 +1,14 @@
+# CHECKS.md — Week 2 Verification & Buddy Checks
+
+| Checker | Date | Module | Input | Expected Result | Actual Result | Fix / Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Automated (`pytest`) | 2026-12-27 | `validation.py` | Receipt with wrong total (`sub=10, tax=1, total=50`) | `status == FAILED`, `total_matches_subtotal_plus_tax` even with high confidence | PASS (`tests/test_validation.py`) | Independent of confidence |
+| Automated (`pytest`) | 2026-12-27 | `validation.py` | Negative price (`subtotal=-10.0`) | `status == FAILED`, `subtotal_negative` | PASS (`tests/test_validation.py`) | |
+| Automated (`pytest`) | 2026-12-27 | `confidence.py` | Multi-pass disagreement on `total` (`10.0` vs `12.0`) | Lower `agreement_score`, lower overall confidence | PASS (`tests/test_confidence.py`) | |
+| Automated (`pytest`) | 2026-12-27 | `conflicts.py` | Cross-attempt disagreement on `total` (`10.0` vs `12.0`) | Conflict record keeping both values + evidence | PASS (`tests/test_conflicts.py`) | |
+| Automated (`pytest`) | 2026-12-27 | `extractors/` | Empty (0-byte), corrupted PDF, missing, unsupported files | Clean `FileNotFoundError` / `ValueError`, no crash | PASS (`tests/test_error_handling.py`) | |
+| Automated (`pytest`) | 2026-12-27 | `pdf_extractor.py` | Digital (`pdf_04.pdf`), scanned (`pdf_01.pdf`), multi-page (`pdf_17.pdf`) | Chunked per page; embedded text fast path + OCR fallback | PASS (`tests/test_pdf_extractor.py`) | 22/22 + 9 pattern tests = **31 passed** |
+| Automated (`pytest`) | 2026-12-27 | `rules.py` | Glued words, stacked table label, `10100 THOMASD` / `Tb1 33/1`, initial normalization, merged summary line, tender−change total, VAT analysis tax, promo headline skip, rate-column stripping | All pattern assertions pass | PASS (`tests/test_extraction_patterns.py`, `tests/test_rules.py`) | |
+| Full benchmark (`run.py`) | 2026-12-27 | `pipeline.py` | 63 files in `dataset/test` (45 receipt images + 18 PDFs), 4 workers, `--compare-raw` | Concurrent streaming JSONL + adaptive ≥ raw | PASS — **63/63 processed, 0 errors**, streaming JSONL = 63 lines | **Adaptive: 92.7% (459/495)**, items **81.3% (183/225)**, high-conf errors **5**; **Raw: 83.2% (412/495)**, items **60.4% (136/225)**, high-conf errors **23** |
+| Full benchmark (`run.py`) | 2026-12-27 | `pdf_extractor.py` | 18 PDFs in `dataset/test` | Digital PDFs skip OCR; scanned PDFs run adaptive OCR | PASS — **7 `embedded_pdf`** (`prep=[none]`, ~21–350 ms) and **11 `adaptive_pdf_ocr`** | Multi-page PDF processed per page (`num_pages=2`) |
+| Full benchmark (`run.py`) | 2026-12-27 | `preprocess.py` | 45 receipt images | Only quality-justified steps applied | PASS — 26 distinct preprocessing recipes across 45 images (quality 0.643–0.932; mean 0.791) | Switched `fitz` → `pymupdf` to clear deprecation warning |

@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nebula: Document Extraction and Verification</title>
+  <meta name="description" content="Upload a receipt image or PDF to extract structured fields, verify math and confidence, and download verified JSON.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="#top">Nebula</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#fields-section">Fields</a>
+        <a href="#text-section">Text</a>
+        <a href="#json-section">JSON</a>
+        <a href="#eval-section">Evaluation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="stage">
+      <div class="wrap stage-grid">
+        <div class="stage-head">
+          <h1>Extract and verify any document.</h1>
+          <p class="lede">Upload a receipt image or PDF to inspect every extracted field, check validation and conflicts, and download clean JSON.</p>
+
+          <form id="extract-form">
+            <label class="dropzone" id="dropzone" for="file-input">
+              <input id="file-input" name="file" type="file" accept=".jpg,.jpeg,.png,.bmp,.webp,.pdf">
+              <span class="drop-title">Drop an image or PDF here, or click to choose</span>
+              <span class="drop-hint">Supported: {{ extensions | join(', ') }} up to 20 MB</span>
+              <span class="file-chosen" id="file-chosen"></span>
+            </label>
+
+            <div class="sample-row">
+              <div>
+                <label class="field-label" for="sample-img">Or test a receipt image</label>
+                <select id="sample-img">
+                  <option value="">Choose image sample</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="sample-pdf">Or test a PDF notice</label>
+                <select id="sample-pdf">
+                  <option value="">Choose PDF sample</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="options-row">
+              <label class="toggle">
+                <input type="checkbox" id="opt-prep" checked>
+                <span>Adaptive preprocessing</span>
+              </label>
+              <label class="toggle">
+                <input type="checkbox" id="opt-multipass" checked>
+                <span>Multi-pass conflict check</span>
+              </label>
+            </div>
+
+            <div class="actions-row">
+              <button type="submit" class="btn btn--primary" id="btn-extract">Extract JSON</button>
+              <button type="button" class="btn" id="btn-download-top" disabled>Download JSON</button>
+            </div>
+            <p class="status-line" id="status-line" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <section class="panel-surface" aria-label="Extraction inspector">
+          <div class="panel-head">
+            <h2 class="panel-title" id="inspector-file">Inspector ready</h2>
+            <span class="chip chip--cool" id="inspector-status">waiting</span>
+          </div>
+          <div class="metrics-strip">
+            <div class="metric-cell">
+              <span class="metric-label">Mode</span>
+              <span class="metric-value" id="m-mode">--</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Avg OCR</span>
+              <span class="metric-value" id="m-conf">--</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Lines</span>
+              <span class="metric-value" id="m-lines">--</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Time</span>
+              <span class="metric-value" id="m-time">--</span>
+            </div>
+          </div>
+          <div class="prep-list" id="prep-list">
+            <span>Preprocessing steps appear here after extraction.</span>
+          </div>
+          <div id="hero-summary" class="empty-state">
+            Select a receipt image, a PDF document, or upload your own file to run extraction and inspect validation results.
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section-block" id="fields-section">
+      <div class="wrap">
+        <h2>Extracted fields and evidence</h2>
+        <p class="section-sub">Every non-null field reports its measured confidence score and the exact line it came from. Missing fields remain null with an explicit reason.</p>
+        <div class="panel-surface">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Field</th>
+                  <th>Value</th>
+                  <th>Confidence</th>
+                  <th>Evidence</th>
+                </tr>
+              </thead>
+              <tbody id="fields-tbody">
+                <tr>
+                  <td colspan="4" class="empty-state">No document processed yet.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="items-wrap" class="hidden" style="margin-top: var(--space-lg);">
+          <h2 style="font-size: 1.375rem;">Line items</h2>
+          <p class="section-sub">Detected item names, quantities, and unit or line prices.</p>
+          <div class="panel-surface">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Qty</th>
+                    <th>Item</th>
+                    <th>Price</th>
+                  </tr>
+                </thead>
+                <tbody id="items-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="conflicts-wrap" class="hidden" style="margin-top: var(--space-lg);">
+          <h2 style="font-size: 1.375rem;">Validation messages and conflicts</h2>
+          <div class="panel-surface">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Type</th>
+                    <th>Field or rule</th>
+                    <th>Details</th>
+                  </tr>
+                </thead>
+                <tbody id="conflicts-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="text-section">
+      <div class="wrap">
+        <div class="panel-surface">
+          <div class="panel-head">
+            <h2 class="panel-title">Detected text</h2>
+            <button type="button" class="btn" id="btn-copy-text" disabled>Copy text</button>
+          </div>
+          <pre class="code-pane" id="full-text-out">Full extracted text appears here after running a PDF or image.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="json-section">
+      <div class="wrap">
+        <div class="panel-surface">
+          <div class="panel-head">
+            <h2 class="panel-title">Verified JSON output</h2>
+            <div style="display:flex; gap: var(--space-xs); flex-wrap: wrap;">
+              <button type="button" class="btn" id="btn-copy-json" disabled>Copy JSON</button>
+              <button type="button" class="btn btn--primary" id="btn-download-json" disabled>Download JSON</button>
+            </div>
+          </div>
+          <pre class="code-pane" id="json-out">{}</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="eval-section">
+      <div class="wrap">
+        <h2>Benchmark summary</h2>
+        <p class="section-sub">Latest recorded run from outputs/evaluation_report.json comparing raw and adaptive pipelines plus PDF notices.</p>
+        <div class="panel-surface">
+          <pre class="code-pane" id="eval-out">Loading evaluation report...</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Nebula Document Extraction Engine</span>
+      <span>Local Flask server running src/nebula pipeline</span>
+    </div>
+  </footer>
+
+  <script>
+    const fileInput = document.getElementById("file-input");
+    const dropzone = document.getElementById("dropzone");
+    const fileChosen = document.getElementById("file-chosen");
+    const sampleImg = document.getElementById("sample-img");
+    const samplePdf = document.getElementById("sample-pdf");
+    const optPrep = document.getElementById("opt-prep");
+    const optMulti = document.getElementById("opt-multipass");
+    const statusLine = document.getElementById("status-line");
+    const btnExtract = document.getElementById("btn-extract");
+    const btnDownloadTop = document.getElementById("btn-download-top");
+    const btnDownloadJson = document.getElementById("btn-download-json");
+    const btnCopyJson = document.getElementById("btn-copy-json");
+    const btnCopyText = document.getElementById("btn-copy-text");
+
+    let lastResult = null;
+    let lastFullText = "";
+
+    function setStatus(msg, kind = "") {
+      statusLine.textContent = msg;
+      statusLine.className = "status-line" + (kind ? ` is-${kind}` : "");
+    }
+
+    function escapeHtml(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function statusChipClass(stat) {
+      if (stat === "PASSED") return "chip chip--ok";
+      if (stat === "FAILED") return "chip chip--bad";
+      if (stat === "WARNING") return "chip chip--warn";
+      return "chip chip--cool";
+    }
+
+    function renderResult(data) {
+      lastResult = data;
+      const vstat = data.validation?.status || "UNKNOWN";
+      document.getElementById("inspector-file").textContent = data.file || "result";
+      const st = document.getElementById("inspector-status");
+      st.textContent = vstat;
+      st.className = statusChipClass(vstat);
+
+      document.getElementById("m-mode").textContent = data.mode || "--";
+      document.getElementById("m-conf").textContent =
+        typeof data.avg_source_confidence === "number" ? data.avg_source_confidence.toFixed(3) : "--";
+      document.getElementById("m-lines").textContent = data.num_lines ?? "--";
+      document.getElementById("m-time").textContent =
+        typeof data.elapsed_ms === "number" ? `${Math.round(data.elapsed_ms)} ms` : "--";
+
+      const prepEl = document.getElementById("prep-list");
+      const steps = data.preprocessing_applied || [];
+      prepEl.innerHTML = steps.length
+        ? `<span>Preprocessing:</span>` + steps.map((s) => `<span class="prep-tag">${escapeHtml(s)}</span>`).join("")
+        : `<span>Preprocessing: none</span>`;
+
+      const uncertain = data.uncertain_fields || [];
+      const nConf = (data.conflicts || []).length;
+      const heroSum = document.getElementById("hero-summary");
+      heroSum.className = "";
+      heroSum.style.padding = "var(--space-md)";
+      const previewText =
+        data.fields?.store_name ||
+        data.fields?.document_title ||
+        data.file ||
+        "Document processed";
+      heroSum.innerHTML = `
+        <div style="font-size:1.125rem; font-weight:500; color:var(--color-ink); margin-bottom:var(--space-xs);">${escapeHtml(previewText)}</div>
+        <div style="color:var(--color-muted); font-size:0.9rem;">
+          ${data.num_pages || 1} page(s). ${uncertain.length} uncertain field(s). ${nConf} conflict(s) detected.
+        </div>`;
+
+      // Fields table
+      const tbody = document.getElementById("fields-tbody");
+      const fields = data.fields || {};
+      const confMap = data.confidence || {};
+      const evMap = data.evidence || {};
+      const nullMap = data.null_reasons || {};
+      const rows = [];
+
+      for (const [k, v] of Object.entries(fields)) {
+        if (k === "items" || k === "full_text" || k === "full_text_preview" || k === "page_sources") continue;
+        const conf = confMap[k];
+        const isUncertain = uncertain.includes(k);
+        const cls = isUncertain ? "row--warn" : "";
+        const displayVal = Array.isArray(v)
+          ? (v.length ? v.join(", ") : "[]")
+          : (v === null || v === undefined ? `null (${nullMap[k] || "missing"})` : String(v));
+        const ev = evMap[k];
+        const evText = ev ? `p${ev.page}: ${ev.source_text}` : "--";
+        rows.push(`
+          <tr class="${cls}">
+            <td class="td-field">${escapeHtml(k)}</td>
+            <td class="td-measured">${escapeHtml(displayVal)}</td>
+            <td class="td-measured">${typeof conf === "number" ? conf.toFixed(3) : "--"}</td>
+            <td class="td-evidence">${escapeHtml(evText)}</td>
+          </tr>`);
+      }
+      tbody.innerHTML = rows.join("") || `<tr><td colspan="4" class="empty-state">No fields extracted.</td></tr>`;
+
+      // Items table
+      const itemsWrap = document.getElementById("items-wrap");
+      const items = fields.items || [];
+      if (items.length) {
+        itemsWrap.classList.remove("hidden");
+        document.getElementById("items-tbody").innerHTML = items.map((it) => `
+          <tr>
+            <td class="td-measured">${escapeHtml(it.quantity ?? 1)}</td>
+            <td class="td-measured">${escapeHtml(it.name || "")}</td>
+            <td class="td-measured">${it.price !== null && it.price !== undefined ? Number(it.price).toFixed(2) : "--"}</td>
+          </tr>`).join("");
+      } else {
+        itemsWrap.classList.add("hidden");
+      }
+
+      // Conflicts / validation messages
+      const confWrap = document.getElementById("conflicts-wrap");
+      const cRows = [];
+      for (const msg of (data.validation?.messages || [])) {
+        cRows.push(`<tr class="row--${vstat === 'FAILED' ? 'bad' : 'warn'}">
+          <td class="td-field">validation</td>
+          <td class="td-measured">${escapeHtml(vstat)}</td>
+          <td class="td-evidence">${escapeHtml(msg)}</td>
+        </tr>`);
+      }
+      for (const c of (data.conflicts || [])) {
+        cRows.push(`<tr class="row--warn">
+          <td class="td-field">${escapeHtml(c.type)}</td>
+          <td class="td-measured">${escapeHtml(c.field)}</td>
+          <td class="td-evidence">${escapeHtml(c.explanation || JSON.stringify(c.values))}</td>
+        </tr>`);
+      }
+      if (cRows.length) {
+        confWrap.classList.remove("hidden");
+        document.getElementById("conflicts-tbody").innerHTML = cRows.join("");
+      } else {
+        confWrap.classList.add("hidden");
+      }
+
+      // Detected text (full text for PDFs, evidence lines for receipts)
+      if (fields.full_text) {
+        lastFullText = fields.full_text;
+      } else {
+        const seen = new Set();
+        const evLines = [];
+        for (const ev of Object.values(evMap)) {
+          if (ev && ev.source_text && !seen.has(ev.source_text)) {
+            seen.add(ev.source_text);
+            evLines.push(ev.source_text);
+          }
+        }
+        lastFullText = evLines.join("\n") || "No text lines captured.";
+      }
+      document.getElementById("full-text-out").textContent = lastFullText;
+
+      // Raw JSON
+      document.getElementById("json-out").textContent = JSON.stringify(data, null, 2);
+
+      btnDownloadTop.disabled = false;
+      btnDownloadJson.disabled = false;
+      btnCopyJson.disabled = false;
+      btnCopyText.disabled = false;
+    }
+
+    function downloadJson() {
+      if (!lastResult) return;
+      const blob = new Blob([JSON.stringify(lastResult, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      const stem = (lastResult.file || "nebula_result").replace(/\.[^.]+$/, "");
+      a.href = url;
+      a.download = `${stem}.extracted.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    btnDownloadTop.addEventListener("click", downloadJson);
+    btnDownloadJson.addEventListener("click", downloadJson);
+    btnCopyJson.addEventListener("click", async () => {
+      if (!lastResult) return;
+      await navigator.clipboard.writeText(JSON.stringify(lastResult, null, 2));
+      setStatus("Copied JSON to clipboard.", "ok");
+    });
+    btnCopyText.addEventListener("click", async () => {
+      if (!lastFullText) return;
+      await navigator.clipboard.writeText(lastFullText);
+      setStatus("Copied detected text to clipboard.", "ok");
+    });
+
+    fileInput.addEventListener("change", () => {
+      const f = fileInput.files[0];
+      if (f) {
+        sampleImg.value = "";
+        samplePdf.value = "";
+        fileChosen.textContent = `${f.name} (${(f.size / 1024).toFixed(1)} KB)`;
+      }
+    });
+    sampleImg.addEventListener("change", () => {
+      if (sampleImg.value) {
+        fileInput.value = "";
+        samplePdf.value = "";
+        fileChosen.textContent = `sample: img/${sampleImg.value}`;
+      }
+    });
+    samplePdf.addEventListener("change", () => {
+      if (samplePdf.value) {
+        fileInput.value = "";
+        sampleImg.value = "";
+        fileChosen.textContent = `sample: pdf/${samplePdf.value}`;
+      }
+    });
+
+    ["dragover", "dragenter"].forEach((ev) =>
+      dropzone.addEventListener(ev, (e) => {
+        e.preventDefault();
+        dropzone.classList.add("is-dragover");
+      })
+    );
+    ["dragleave", "drop"].forEach((ev) =>
+      dropzone.addEventListener(ev, () => dropzone.classList.remove("is-dragover"))
+    );
+
+    document.getElementById("extract-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!fileInput.files[0] && !sampleImg.value && !samplePdf.value) {
+        setStatus("Choose a file or sample first.", "error");
+        return;
+      }
+
+      btnExtract.disabled = true;
+      const t0 = performance.now();
+      const timeEl = document.getElementById("m-time");
+      const timerId = setInterval(() => {
+        timeEl.textContent = `${((performance.now() - t0) / 1000).toFixed(1)} s`;
+      }, 100);
+      setStatus("Running extraction...");
+
+      try {
+        let resp;
+        if (fileInput.files[0]) {
+          const fd = new FormData();
+          fd.append("file", fileInput.files[0]);
+          fd.append("use_preprocessing", optPrep.checked ? "1" : "0");
+          fd.append("multi_pass", optMulti.checked ? "1" : "0");
+          resp = await fetch("/api/extract", { method: "POST", body: fd });
+        } else {
+          const kind = sampleImg.value ? "img" : "pdf";
+          const name = sampleImg.value || samplePdf.value;
+          resp = await fetch("/api/extract-sample", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              kind,
+              name,
+              use_preprocessing: optPrep.checked,
+              multi_pass: optMulti.checked,
+            }),
+          });
+        }
+
+        const data = await resp.json();
+        if (!resp.ok) {
+          setStatus(data.error || "Extraction failed.", "error");
+          return;
+        }
+        renderResult(data);
+        const totalMs = Math.round(performance.now() - t0);
+        const serverMs = Math.round(data.elapsed_ms || 0);
+        timeEl.textContent = `${(totalMs / 1000).toFixed(2)} s`;
+        setStatus(
+          `Done in ${(totalMs / 1000).toFixed(2)} s total (pipeline: ${serverMs} ms, ${data.validation?.status}).`,
+          "ok"
+        );
+      } catch (err) {
+        setStatus(`Request failed: ${err.message}`, "error");
+      } finally {
+        clearInterval(timerId);
+        btnExtract.disabled = false;
+      }
+    });
+
+    async function loadInitial() {
+      try {
+        const s = await fetch("/api/samples").then((r) => r.json());
+        (s.img || []).forEach((n) => {
+          const o = document.createElement("option");
+          o.value = n;
+          o.textContent = n;
+          sampleImg.appendChild(o);
+        });
+        (s.pdf || []).forEach((n) => {
+          const o = document.createElement("option");
+          o.value = n;
+          o.textContent = n;
+          samplePdf.appendChild(o);
+        });
+      } catch (_) {}
+
+      try {
+        const rep = await fetch("/api/report").then((r) => r.json());
+        document.getElementById("eval-out").textContent = rep.available
+          ? JSON.stringify(rep.report, null, 2)
+          : "No evaluation_report.json found yet. Run: py -3.14 run.py --compare-raw";
+      } catch (_) {
+        document.getElementById("eval-out").textContent = "Could not load evaluation report.";
+      }
+    }
+    loadInitial();
+  </script>
+</body>
+</html>
