@@ -21,6 +21,18 @@ def _clean(val: Any) -> str:
     return re.sub(r"[^a-z0-9]", "", str(val or "").lower())
 
 
+EXACT_MATCH_FIELDS = {
+    "roll_number",
+    "receipt_no",
+    "transaction_id",
+    "reference_no",
+    "phone",
+    "date",
+    "time",
+    "academic_year",
+}
+
+
 def _values_conflict(field: str, a: Any, b: Any) -> bool:
     if a is None or b is None:
         return a != b
@@ -30,6 +42,8 @@ def _values_conflict(field: str, a: Any, b: Any) -> bool:
         except (TypeError, ValueError):
             return str(a) != str(b)
     ca, cb = _clean(a), _clean(b)
+    if field in EXACT_MATCH_FIELDS:
+        return ca != cb
     if ca == cb or ca in cb or cb in ca:
         return False
     return SequenceMatcher(None, ca, cb).ratio() < 0.85

@@ -79,28 +79,12 @@ def format_score(field: str, value: Any) -> float:
         if has_bad_digits:
             return 0.35
         return 1.0 if 1 <= len(words) <= 6 and len(s) >= 3 else 0.55
-    if field in ("receipt_no", "roll_number", "transaction_id", "reference_no", "application_no", "cheque_no"):
+    if field in ("receipt_no", "roll_number", "reference_no"):
         has_alnum = sum(c.isalnum() for c in s) >= 2
         has_digit = any(c.isdigit() for c in s)
         if has_alnum and has_digit and len(s) <= 45:
             return 1.0
         return 0.5 if has_alnum else 0.2
-    if field == "gst_no":
-        return 1.0 if re.match(r"^\d{2}[A-Z]{5}\d{4}[A-Z][1-9A-Z]Z[0-9A-Z]$", s.upper()) else 0.55
-    if field == "website":
-        return 1.0 if re.search(r"(?:https?://|www\.)\S+\.\S+", s, re.I) else 0.5
-    if field == "cheque_date":
-        return (
-            1.0
-            if re.search(
-                r"(\d{1,4}[/\-.]\d{1,2}[/\-.]\d{1,4}|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[\s.,'\-]*\d{1,2})",
-                s,
-                re.I,
-            )
-            else 0.4
-        )
-    if field in ("college_address", "department", "fee_category", "bank_name", "payment_status", "semester", "division"):
-        return 1.0 if len(s) >= 2 else 0.5
     if field == "academic_year":
         return 1.0 if re.search(r"\b20\d{2}\s*[-/]\s*(?:20)?\d{2}\b", s) else 0.5
     if field == "payment_mode":

@@ -167,26 +167,25 @@ def validate_notice(fields: dict[str, Any]) -> dict[str, Any]:
 def validate_fee_receipt(fields: dict[str, Any]) -> dict[str, Any]:
     """Independent rule-based validation for institutional fee receipts (PDFs).
 
-    Checks schema/type, non-negative amounts, mathematical fee-sum consistency,
-    gross-amount reconciliation, logical date sanity, and contact formats.
-    Never trusts confidence scores.
+    Checks schema/type, non-negative/non-zero amounts, mathematical fee-sum consistency,
+    and logical date sanity. Never trusts confidence scores.
     """
     failed: list[str] = []
     warnings: list[str] = []
     messages: list[str] = []
 
-    # 1. Required fields check
+    # 1. Required common fields check
     for req in ("college_name", "student_name", "total_amount"):
         if fields.get(req) is None:
             warnings.append(f"{req}_missing")
             messages.append(f"{req} is missing.")
 
-    if not (fields.get("receipt_no") or fields.get("transaction_id")):
-        warnings.append("receipt_identifier_missing")
-        messages.append("Neither receipt_no nor transaction_id was found.")
+    if not fields.get("receipt_no"):
+        warnings.append("receipt_no_missing")
+        messages.append("receipt_no is missing.")
 
     # 2. Type & non-negative money checks
-    for fname in ("total_amount", "fee_sum", "transaction_charges", "gross_amount", "pending_amount"):
+    for fname in ("total_amount", "fee_sum"):
         val = fields.get(fname)
         if val is None:
             continue
@@ -232,41 +231,11 @@ def validate_fee_receipt(fields: dict[str, Any]) -> dict[str, Any]:
                 f"Total {total:,.2f} does not match sum of individual fees ({fee_sum:,.2f})."
             )
 
-    # 4. Mathematical rule: gross_amount == total_amount + transaction_charges
-    charges = fields.get("transaction_charges")
-    gross = fields.get("gross_amount")
-    if (
-        isinstance(total, (int, float))
-        and isinstance(charges, (int, float))
-        and isinstance(gross, (int, float))
-    ):
-        expected_gross = round(total + charges, 2)
-        if abs(expected_gross - gross) > 0.05:
-            failed.append("gross_matches_total_plus_charges")
-            messages.append(
-                f"Gross amount {gross:,.2f} does not match total {total:,.2f} + charges {charges:,.2f} ({expected_gross:,.2f})."
-            )
-        elif math_status == "incomplete":
-            math_status = "ok"
-
-    # 5. Logical date check (not in future)
+    # 4. Logical date check (not in future)
     dt = _parse_date(fields.get("date"))
     if dt is not None and dt.year > datetime.now().year + 1:
         failed.append("date_in_future")
         messages.append(f"Fee receipt date {fields.get('date')!r} is in the future.")
-
-    # 6. Logical contact format checks
-    phone = fields.get("phone")
-    if phone is not None:
-        digits = re.sub(r"\D", "", str(phone))
-        if not (7 <= len(digits) <= 13):
-            warnings.append("phone_unusual_length")
-            messages.append(f"Phone {phone!r} has unusual digit count ({len(digits)}).")
-
-    email = fields.get("email")
-    if email is not None and not re.match(r"^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$", str(email)):
-        warnings.append("email_invalid_format")
-        messages.append(f"Email {email!r} has an invalid format.")
 
     status = "FAILED" if failed else ("WARNING" if warnings else "PASSED")
     return {

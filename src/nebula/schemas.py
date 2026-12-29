@@ -106,47 +106,27 @@ class FeeItem(BaseModel):
 
 
 class FeeReceiptFields(BaseModel):
-    """Typed Pydantic v2 schema for college/university fee receipts (PDF)."""
+    """Typed Pydantic v2 schema for the most common college/university fee receipt fields."""
 
     model_config = ConfigDict(extra="allow")
 
     document_type: str = "fee_receipt"
     college_name: Optional[str] = None
-    college_address: Optional[str] = None
     student_name: Optional[str] = None
     roll_number: Optional[str] = None
-    application_no: Optional[str] = None
     receipt_no: Optional[str] = None
     date: Optional[str] = None
     academic_year: Optional[str] = None
-    semester: Optional[str] = None
     course: Optional[str] = None
-    department: Optional[str] = None
-    division: Optional[str] = None
-    fee_category: Optional[str] = None
     payment_mode: Optional[str] = None
-    payment_status: Optional[str] = None
-    transaction_id: Optional[str] = None
-    bank_name: Optional[str] = None
-    cheque_no: Optional[str] = None
-    cheque_date: Optional[str] = None
-    gst_no: Optional[str] = None
-    email: Optional[str] = None
-    phone: Optional[str] = None
-    website: Optional[str] = None
-    currency: Optional[str] = None
-    amount_in_words: Optional[str] = None
     fee_items: list[FeeItem] = Field(default_factory=list)
     fee_sum: Optional[float] = None
-    transaction_charges: Optional[float] = None
-    gross_amount: Optional[float] = None
-    pending_amount: Optional[float] = None
     total_amount: Optional[float] = None
     full_text_preview: Optional[str] = None
     full_text: Optional[str] = None
     page_sources: dict[str, str] = Field(default_factory=dict)
 
-    @field_validator("fee_sum", "transaction_charges", "gross_amount", "pending_amount", "total_amount")
+    @field_validator("fee_sum", "total_amount")
     @classmethod
     def _round_money(cls, v: Optional[float]) -> Optional[float]:
         if v is None:
@@ -223,6 +203,7 @@ class OutputRecord(BaseModel):
     fields: dict[str, Any] = Field(default_factory=dict)
     null_reasons: dict[str, str] = Field(default_factory=dict)
     confidence: dict[str, Optional[float]] = Field(default_factory=dict)
+    overall_confidence: Optional[float] = Field(default=None, ge=0.0, le=1.0)
     confidence_breakdown: dict[str, ConfidenceBreakdown] = Field(default_factory=dict)
     uncertain_fields: list[str] = Field(default_factory=list)
     validation: ValidationResult = Field(default_factory=ValidationResult)

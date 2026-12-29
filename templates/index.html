@@ -83,7 +83,7 @@
               <span class="metric-value" id="m-mode">--</span>
             </div>
             <div class="metric-cell">
-              <span class="metric-label">Avg OCR</span>
+              <span class="metric-label">Confidence</span>
               <span class="metric-value" id="m-conf">--</span>
             </div>
             <div class="metric-cell">
@@ -260,8 +260,11 @@
       st.className = statusChipClass(vstat);
 
       document.getElementById("m-mode").textContent = data.mode || "--";
+      const confDisplay = typeof data.overall_confidence === "number"
+        ? data.overall_confidence
+        : data.avg_source_confidence;
       document.getElementById("m-conf").textContent =
-        typeof data.avg_source_confidence === "number" ? data.avg_source_confidence.toFixed(3) : "--";
+        typeof confDisplay === "number" ? `${(confDisplay * 100).toFixed(1)}%` : "--";
       document.getElementById("m-lines").textContent = data.num_lines ?? "--";
       document.getElementById("m-time").textContent =
         typeof data.elapsed_ms === "number" ? `${Math.round(data.elapsed_ms)} ms` : "--";

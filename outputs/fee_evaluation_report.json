@@ -335,14 +335,14 @@
       "total_amount": "22/24"
     },
     "validation_counts": {
-      "PASSED": 19,
-      "WARNING": 1,
+      "PASSED": 17,
+      "WARNING": 3,
       "FAILED": 4
     },
     "math_check_counts": {
-      "ok": 19,
+      "ok": 18,
       "mismatch": 4,
-      "incomplete": 1
+      "incomplete": 2
     },
     "high_conf_errors_count": 2,
     "high_conf_errors_sample": [

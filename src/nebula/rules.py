@@ -1573,157 +1573,7 @@ def extract_fee_receipt_fields(
         r"(?:mode\s*of\s*(?:payment|instrument|receiving\s*the\s*fee)|payment\s*(?:mode|type)|pay\s*mode|transaction\s*type)\s*[:\-]?\s*([A-Za-z][A-Za-z\s\-/]{1,28}?)(?=\s+(?:online\s*tr|txn|utr|cheque|bank|transaction\s*num|dd|ref|date|no\.)|$)",
     )
 
-    transaction_id, txn_idx = _find_labeled_value(
-        lines,
-        r"(?:transaction\s*(?:id|number|ref\s*id)|txn\s*no\.?|utr\.?\s*no\.?|bank\s*ref(?:erence)?\s*number|instrument\s*no\.?|reference\s*no\.?|online\s*tr\.?\s*no\.?|payment\s*gateway\s*id)\s*[:\-]?\s*([A-Za-z0-9][A-Za-z0-9_\-/]{4,35})",
-    )
-    if transaction_id and transaction_id.lower() in ("date", "online", "cash"):
-        transaction_id, txn_idx = None, None
-
-    phone, phone_idx = find_phone(lines)
-    email_re = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
-    email = email_idx = None
-    for i, ln in enumerate(lines):
-        m = email_re.search(ln)
-        if m:
-            email, email_idx = m.group(0), i
-            break
-
-    amount_in_words = None
-    for ln in lines:
-        m = _FEE_WORDS_RE.search(ln)
-        if m:
-            w = re.sub(r"\s+", " ", m.group(1)).strip(" .:-)")
-            if len(w) >= 4:
-                amount_in_words = w
-                break
-
-    # Extra institutional / payment metadata fields (always null when absent)
-    college_address = addr_idx = None
-    _addr_cue_re = re.compile(
-        r"(?:road|rd\.?|marg|nagar|sector|campus|highway|street|vidyanagar|vadgaon|"
-        r"shivajinagar|viman\s*nagar|vile\s*parle|deonar|akurd[iy]|churchgate|cuncolim|"
-        r"ganeshkhind|kothrud|rambhoomi|chandkheda|kalina|oshawa|\b[1-8]\d{5}\b)",
-        re.I,
-    )
-    _addr_bad_re = re.compile(
-        r"(?:receipt\s*no|student\s*name|received\s+from|total\s*:|fees?\s*paid|"
-        r"amount\s*in\s*words|note\s*:|http|gst\s*no|tuition\s*fee|development\s*fee|"
-        r"bank\s*name|transaction\s*|withdrawals|living\s*costs)",
-        re.I,
-    )
-    if college_idx is not None and college_idx < 14:
-        for j in range(college_idx + 1, min(len(lines), college_idx + 5)):
-            cand_ln = lines[j].strip(" ,.;:|-")
-            if _addr_bad_re.search(cand_ln):
-                continue
-            if _addr_cue_re.search(cand_ln) and len(cand_ln) >= 8:
-                cand_ln = re.split(
-                    r"\b(?:phone|ph\.?\s*no|tel\.?\s*no|email|website|web|date|receipt|contact)\b",
-                    cand_ln,
-                    maxsplit=1,
-                    flags=re.I,
-                )[0].strip(" ,.;:|-")
-                if len(cand_ln) >= 6:
-                    college_address, addr_idx = cand_ln, j
-                    break
-    if college_address is None:
-        for j, ln in enumerate(lines[:6]):
-            if _addr_cue_re.search(ln) and not _addr_bad_re.search(ln) and len(ln) >= 12:
-                college_address, addr_idx = ln.strip(" ,.;:|-"), j
-                break
-
-    application_no, app_idx = _find_labeled_value(
-        lines,
-        r"(?:application\s*no\.?|adm\.?\s*no\.?|adm\.?\s*form\s*no\.?|form\s*no\.?)\s*[:：\-]?\s*([A-Za-z0-9][A-Za-z0-9/\-_]{2,25})",
-    )
-    if application_no and not any(c.isdigit() for c in application_no):
-        application_no, app_idx = None, None
-
-    semester, sem_idx = _find_labeled_value(
-        lines,
-        r"(?:year\s*/\s*semester|semester|sem\.?)\s*[:：\-]\s*([A-Za-z0-9][A-Za-z0-9/\s\-]{0,24}?)(?=\s+(?:division|branch|section|degree|caste|date|year|cheque|roll)|$)",
-    )
-    if semester is None:
-        semester, sem_idx = _find_labeled_value(
-            lines,
-            r"\bsemester\s+(\d(?:st|nd|rd|th)?|[IVX]{1,4})\b",
-        )
-    if semester and (semester.lower() in ("date", "no", "fees", "fee", "details") or len(semester.split()) > 4):
-        semester, sem_idx = None, None
-
-    department, dept_idx = _find_labeled_value(
-        lines,
-        r"(?:department|branch|faculty\s*name(?:\s*\[code\])?|school\s*of)\s*[:：\-]?\s*([A-Za-z0-9][A-Za-z0-9\s,&().\-/\[\]]{1,55}?)(?=\s+(?:division|semester|year|roll|date|receipt|class|course|prn|email|mob)|$)",
-    )
-    if department and department.lower() in ("no", "name", "code"):
-        department, dept_idx = None, None
-
-    division, div_idx = _find_labeled_value(
-        lines,
-        r"(?:division|div\.?)\s*[:：\-]\s*([A-Za-z0-9][A-Za-z0-9\s\-/]{0,18}?)(?=\s+(?:roll|section|fee\s*cat|caste|class|course|semester|year|date|student|alloted|form|reg)|$)",
-    )
-    if division and division.lower() in ("n.a", "na", "n.a."):
-        division, div_idx = None, None
-
-    fee_category, fc_idx = _find_labeled_value(
-        lines,
-        r"(?:fee\s*category|fee\s*type|caste\s*category|payment\s*cat\.?)\s*[:：\-]?\s*([A-Za-z][A-Za-z0-9\s/\-&().]{1,42}?)(?=\s+(?:\d+\.?\s+[A-Za-z]|total\s*course|caste\s*cat|division|roll|section|online|transaction|date|class|course|student|adm)|$)",
-    )
-    if fee_category and fee_category.lower() in ("general", "obc", "ews", "sc", "st", "nt", "ebc", "open", "non-grant", "non grant"):
-        pass
-
-    bank_name, bank_idx = _find_labeled_value(
-        lines,
-        r"(?:(?:dd[\s\-]*)?bank\s*name|transaction\s*bank\s*name)\s*[:：\-]?\s*([A-Za-z][A-Za-z0-9\s&.\-]{2,35}?)(?=\s+(?:branch|cheque|dd|ref|date|account|mode|payment)|$)",
-    )
-    if bank_name and bank_name.lower() in ("branch", "date", "account", "no", "name"):
-        bank_name, bank_idx = None, None
-
-    cheque_no, chq_idx = _find_labeled_value(
-        lines,
-        r"(?:cheque\s*no\.?|d\.?d\.?\s*no\.?)\s*[:：\-]?\s*([A-Za-z0-9][A-Za-z0-9/\-_]{3,24})",
-    )
-    if cheque_no and not any(c.isdigit() for c in cheque_no):
-        cheque_no, chq_idx = None, None
-
-    cheque_date = chq_date_idx = None
-    for i, ln in enumerate(lines):
-        cm = re.search(r"(?:cheque\s*date|d\.?d\.?[\s\-]*date)\s*\.?\s*[:：\-]?\s*(.+)", ln, re.I)
-        if cm:
-            cd, _ = find_date([cm.group(1)])
-            if cd:
-                cheque_date, chq_date_idx = cd, i
-                break
-
-    gst_no = gst_idx = None
-    _gst_re = re.compile(r"\b(\d{2}[A-Z]{5}\d{4}[A-Z][1-9A-Z]Z[0-9A-Z])\b")
-    for i, ln in enumerate(lines):
-        gm = _gst_re.search(ln.upper())
-        if gm:
-            gst_no, gst_idx = gm.group(1), i
-            break
-
-    payment_status = ps_idx = None
-    for i, ln in enumerate(lines):
-        sm = re.search(r"transaction\s*status(?:\s*desc\.?)?\s*[:：\-]?\s*([A-Za-z\s]{3,30})", ln, re.I)
-        if sm:
-            payment_status, ps_idx = sm.group(1).strip(" .:-"), i
-            break
-    if payment_status is None:
-        for i, ln in enumerate(lines):
-            if re.search(r"^\s*paid\s*$", ln, re.I) or re.search(r"\btransaction\s+successful\b", ln, re.I):
-                payment_status, ps_idx = ln.strip(), i
-                break
-
-    website = web_idx = None
-    _web_re = re.compile(r"\b((?:www\.)[A-Za-z0-9\-]+\.[A-Za-z]{2,}(?:\.[A-Za-z]{2,})?)\b", re.I)
-    for i, ln in enumerate(lines):
-        wm = _web_re.search(ln)
-        if wm and not re.search(r"vri?ddhisoftware|adobe|google", wm.group(1), re.I):
-            website, web_idx = wm.group(1).strip(" .,;:"), i
-            break
-
+    # Fee items & calculated sum
     fee_items = _extract_fee_items_from_lines(lines)
     fee_sum = (
         round(sum(float(it["amount"]) for it in fee_items if isinstance(it.get("amount"), (int, float))), 2)
@@ -1732,35 +1582,14 @@ def extract_fee_receipt_fields(
     )
 
     total_amount = total_idx = None
-    txn_charges = txn_chg_idx = None
-    gross_amount = gross_idx = None
-    pending_amount = pend_idx = None
-
     for i, ln in enumerate(lines):
-        if re.search(r"transaction\s*charges?", ln, re.I):
-            nums = _FEE_AMOUNT_TOKEN_RE.findall(ln)
-            if nums:
-                txn_charges = _parse_fee_num(nums[-1])
-                txn_chg_idx = i
-            continue
-        if re.search(r"gross\s*amount\s*paid", ln, re.I):
-            nums = _FEE_AMOUNT_TOKEN_RE.findall(ln)
-            if nums:
-                gross_amount = _parse_fee_num(nums[-1])
-                gross_idx = i
-            continue
-        if re.search(r"(?:total\s*pending\s*fee|pending\s*fee|balance\s*amount)", ln, re.I):
-            nums = _FEE_AMOUNT_TOKEN_RE.findall(ln)
-            if nums:
-                pending_amount = _parse_fee_num(nums[-1])
-                pend_idx = i
+        if re.search(r"(?:transaction\s*charges?|gross\s*amount\s*paid|total\s*pending\s*fee|pending\s*fee|balance\s*amount)", ln, re.I):
             continue
         if _FEE_TOTAL_LABEL_RE.search(ln) and not _FEE_TOTAL_EXCLUDE_RE.search(ln):
             # Take the FIRST amount immediately following the total label so trailing fields
             # like "Cheque No.: 001361" or "Payment Type..." never overwrite the real total!
             m = _FEE_TOTAL_LABEL_RE.search(ln)
             tail = ln[m.end() :] if m else ln
-            # Cut off any subsequent unrelated label on the same row.
             tail = re.split(
                 r"\b(?:cheque\s*no|payment\s*type|payment\s*mode|mode\s*of|bank\s*name|utr|txn|ref\s*no)\b",
                 tail,
@@ -1774,40 +1603,19 @@ def extract_fee_receipt_fields(
                     total_amount = cand
                     total_idx = i
 
-    currency = _detect_currency(full_text)
-
+    # Keep only the most common, reliable fee receipt fields (null when missing).
     fields: dict[str, Any] = {
         "document_type": "fee_receipt",
         "college_name": college_name,
-        "college_address": college_address,
         "student_name": student_name,
         "roll_number": roll_number,
-        "application_no": application_no,
         "receipt_no": receipt_no,
         "date": date_val,
         "academic_year": academic_year,
-        "semester": semester,
         "course": course,
-        "department": department,
-        "division": division,
-        "fee_category": fee_category,
         "payment_mode": payment_mode,
-        "payment_status": payment_status,
-        "transaction_id": transaction_id,
-        "bank_name": bank_name,
-        "cheque_no": cheque_no,
-        "cheque_date": cheque_date,
-        "gst_no": gst_no,
-        "email": email,
-        "phone": phone,
-        "website": website,
-        "currency": currency,
-        "amount_in_words": amount_in_words,
         "fee_items": fee_items,
         "fee_sum": fee_sum,
-        "transaction_charges": txn_charges,
-        "gross_amount": gross_amount,
-        "pending_amount": pending_amount,
         "total_amount": total_amount,
         "full_text_preview": " ".join(lines)[:500],
         "full_text": full_text,
@@ -1815,31 +1623,13 @@ def extract_fee_receipt_fields(
 
     idx_map = {
         "college_name": college_idx,
-        "college_address": addr_idx,
         "student_name": stu_idx,
         "roll_number": roll_idx,
-        "application_no": app_idx,
         "receipt_no": rec_idx,
         "date": date_idx,
         "academic_year": ay_idx,
-        "semester": sem_idx,
         "course": course_idx,
-        "department": dept_idx,
-        "division": div_idx,
-        "fee_category": fc_idx,
         "payment_mode": pm_idx,
-        "payment_status": ps_idx,
-        "transaction_id": txn_idx,
-        "bank_name": bank_idx,
-        "cheque_no": chq_idx,
-        "cheque_date": chq_date_idx,
-        "gst_no": gst_idx,
-        "email": email_idx,
-        "phone": phone_idx,
-        "website": web_idx,
-        "transaction_charges": txn_chg_idx,
-        "gross_amount": gross_idx,
-        "pending_amount": pend_idx,
         "total_amount": total_idx,
     }
 

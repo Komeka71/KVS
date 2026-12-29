@@ -55,7 +55,7 @@ confidence = round(
 )
 ```
 
-Every output record now includes both `confidence` (float map) and `confidence_breakdown` (Pydantic `ConfidenceBreakdown` per field showing `source_ocr`, `format_match`, `multi_pass_agreement`, `input_quality`, `final_score`, `is_uncertain`, and plain-English `reason`).
+Every output record now includes `confidence` (float map), `overall_confidence` (mean of non-null field confidences), and `confidence_breakdown` (Pydantic `ConfidenceBreakdown` per field showing `source_ocr`, `format_match`, `multi_pass_agreement`, `input_quality`, `final_score`, `is_uncertain`, and plain-English `reason`).
 
 Fields below `0.72` are listed in `uncertain_fields`. Confidence is **never** proof of correctness — validation runs independently and can still return `FAILED` on a high-confidence output.
 
@@ -63,16 +63,24 @@ Fields below `0.72` are listed in `uncertain_fields`. Confidence is **never** pr
 
 - **Backend flexibility:** `pdf_extractor.py` uses `pymupdf` when installed and automatically falls back to `pypdf` (coordinate-sorted text lines for digital PDFs + embedded image extraction + `RapidOCR` fallback for scanned PDFs).
 - **Auto-routing:** Automatically separates `fee_receipt` PDFs from college `notice` PDFs (`24/24` fee receipts and `18/18` existing notices routed accurately).
-- **Pydantic v2 schemas (`schemas.py`):** Added `FeeItem`, `FeeReceiptFields`, `PDFNoticeFields`, and `ConfidenceBreakdown`.
-- **Independent fee validation (`validation.py`):** Checks required fields, non-negative/non-zero amounts, `total_matches_fee_sum`, `gross_matches_total_plus_charges`, future dates, and phone/email format.
-- **Cross-document conflicts (`conflicts.py`):** Added `detect_cross_document_conflicts()` alongside `validation_rule` and `cross_attempt` conflict detection.
+- **Clean 11-field Pydantic v2 schema (`FeeReceiptFields`):** `college_name`, `student_name`, `roll_number`, `receipt_no`, `date`, `academic_year`, `course`, `payment_mode`, `fee_items` (`[{name, amount}]`), `fee_sum`, and `total_amount` (`null` when missing; never invented).
+- **Independent fee validation (`validation.py`):** Checks required fields, non-negative/non-zero amounts, `total_matches_fee_sum`, and future dates.
+- **Exact ID conflict detection (`conflicts.py`):** `roll_number`, `receipt_no`, `transaction_id`, `reference_no`, `phone`, `date`, `time`, and `academic_year` require exact match (so single-digit diffs like `2026-A14` vs `2026-A74` are always flagged as conflicts with both values & evidence kept).
 - **Verified results on 24 fee PDFs (`labels/fee_labels.json`, `outputs/fee_evaluation_report.json`):**
   - Overall accuracy (6 key fields): **95.8% (`138/144`)** — `receipt_no` **24/24**, `date` **24/24**, `student_name` **23/24**, `roll_number` **23/24**, `college_name` **22/24**, `total_amount` **22/24**.
-  - Math check (`total == sum(fee_items)`): **19/24 `ok`**, **4/24 `mismatch`**, **1/24 `incomplete`**.
-  - Validation status: **19 `PASSED`**, **1 `WARNING`**, **4 `FAILED`**.
+  - Math check (`total == sum(fee_items)`): **18/24 `ok`**, **4/24 `mismatch`**, **2/24 `incomplete`**.
+  - Validation status: **17 `PASSED`**, **3 `WARNING`**, **4 `FAILED`**.
   - High-confidence errors: **2** (both on `fee_4.pdf`, where a stamp partially obscured the total — read as `2185.0` vs fee sum `21,852.00` — and independent validation **caught it** with `status=FAILED`, `total_matches_fee_sum`).
+  - Custom uploads verified in Flask (`app.py`): `my_custom_fee.pdf` (`overall_confidence=0.997`, `PASSED`), `my_custom_receipt.jpeg` (`overall_confidence=0.882`, `PASSED`), empty/corrupted PDFs (`422`), unsupported extension (`400`).
   - Known limitation: `fee_14.pdf` has an interleaved two-column PDF text stream (`Student Name Tuition Fee Prachi Shah $16,156.09`), accounting for the 4 missing fields.
-  - Note on Python environments: `pypdf` and `rapidocr-onnxruntime` are installed in the user Python (`C:\Users\SHREE\AppData\Local\Python\bin\python.exe`), while `pytest` is installed in `.venv\Scripts\python.exe`.
+  - Note on Python environments: `Flask`, `pypdf`, and `rapidocr-onnxruntime` are installed in the user Python (`C:\Users\SHREE\AppData\Local\Python\bin\python.exe`), while `pytest` is installed in `.venv\Scripts\python.exe`.
+
+### Run the Web App
+```powershell
+cd d:\Users\komudi\Nebula
+C:\Users\SHREE\AppData\Local\Python\bin\python.exe app.py
+# Open http://127.0.0.1:5000
+```
 
 ## Validation Rules (`validation.py`)
 

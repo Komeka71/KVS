@@ -101,6 +101,9 @@ def process_file(
     )
 
     elapsed_ms = round((time.perf_counter() - t0) * 1000, 1)
+    scored_vals = [v for v in confidence.values() if isinstance(v, (int, float))]
+    overall_conf = round(sum(scored_vals) / len(scored_vals), 3) if scored_vals else None
+
     record = OutputRecord(
         file=p.name,
         input_type=extractor.input_type,
@@ -115,6 +118,7 @@ def process_file(
         fields=primary.fields,
         null_reasons=primary.null_reasons,
         confidence=confidence,
+        overall_confidence=overall_conf,
         confidence_breakdown=breakdown,
         uncertain_fields=uncertain,
         validation=validation,

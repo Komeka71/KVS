@@ -21,30 +21,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "MIT World Peace University, Pune, India (MIT-WPU)",
-      "college_address": "Survey No. 124, Paud Road, Kothrud, Pune, 411038",
       "student_name": "Ms. Chaudhari Sanika Rajendra",
       "roll_number": "1272240381",
-      "application_no": null,
       "receipt_no": "957",
       "date": "20/06/2024",
       "academic_year": "2024-2025",
-      "semester": null,
       "course": "First",
-      "department": "School of Computer Science and",
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": "27AAAJD1274H1ZG",
-      "email": "sanikachaudhari20@gmail.com",
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "One Lac Rupees only",
       "fee_items": [
         {
           "name": "Development Fee",
@@ -63,9 +46,6 @@
         }
       ],
       "fee_sum": 100000.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 100000.0,
       "full_text_preview": "Survey No. 124, Paud Road, Kothrud, Pune, 411038 FEE RECEIPT BILL OF SUPPLY GST No. 27AAAJD1274H1ZG SAC Code 999242 RECEIPT NO 957 RECEIPT DATE 20/06/2024 Name of Student Ms. Chaudhari Sanika Rajendra Academic Year 2024-2025 Class First year Program MCA Science PRN 1272240381 Faculty Name School of Computer Science and Engineering E-mail ID sanikachaudhari20@gmail.com Mob. No. 919323537972 Address 06, Swami Samartha Row House ,Kathe lane, Dwarka Nashik, Maharashtra, India, Online Payment Details",
       "full_text": "Survey No. 124, Paud Road, Kothrud, Pune, 411038\nFEE RECEIPT\nBILL OF SUPPLY\nGST No. 27AAAJD1274H1ZG\nSAC Code 999242\nRECEIPT NO 957 RECEIPT DATE 20/06/2024\nName of Student Ms. Chaudhari Sanika Rajendra Academic Year 2024-2025\nClass First year Program MCA Science\nPRN 1272240381 Faculty Name School of Computer Science and\nEngineering\nE-mail ID sanikachaudhari20@gmail.com Mob. No. 919323537972\nAddress 06, Swami Samartha Row House ,Kathe lane, Dwarka Nashik, Maharashtra, India,\nOnline Payment Details Offline Payment Details\nUniversity Reference ID Cash/DD/POS/\nNEFT/RTGS No.\nPayment Gateway Ref No. Bank Name\nDate and Time Date\nReceived and credited the amount into Dr Vishwanath Karad MIT-WPU account\nSr. Particulars Amount\nNo.\n1 Development Fee 20000\n2 Program Fee / Tuition Fee 75000\n3 Exam Fees 5000\nTotal Rs. 100000\n( Amount in Word: One Lac Rupees only )\nMIT World Peace University, Pune, India (MIT-WPU)\n\"This receipt is electronically generated and needs no signature\"\nNote: Education service is exempt under GST vide Noti. 12 CTR dated 28/06/2017 as amended from time to\ntime.\n-RCM applicable - No",
@@ -74,65 +54,22 @@
       }
     },
     "null_reasons": {
-      "application_no": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": 1.0,
-      "application_no": null,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": 1.0,
-      "semester": null,
       "course": 0.975,
-      "department": 1.0,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": 1.0,
-      "email": 1.0,
-      "phone": null,
-      "website": null,
-      "currency": 1.0,
-      "amount_in_words": 0.975,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "college_address": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -187,51 +124,6 @@
         "reason": "embedded PDF text"
       },
       "course": {
-        "source_ocr": 1.0,
-        "format_match": 0.9,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 0.975,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "department": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "gst_no": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "email": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "currency": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "amount_in_words": {
         "source_ocr": 1.0,
         "format_match": 0.9,
         "multi_pass_agreement": 1.0,
@@ -273,10 +165,6 @@
         "source_text": "MIT World Peace University, Pune, India (MIT-WPU)",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Survey No. 124, Paud Road, Kothrud, Pune, 411038",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Name of Student Ms. Chaudhari Sanika Rajendra Academic Year 2024-2025",
         "page": 1
@@ -285,7 +173,6 @@
         "source_text": "PRN 1272240381 Faculty Name School of Computer Science and",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "RECEIPT NO 957 RECEIPT DATE 20/06/2024",
         "page": 1
@@ -298,36 +185,11 @@
         "source_text": "Name of Student Ms. Chaudhari Sanika Rajendra Academic Year 2024-2025",
         "page": 1
       },
-      "semester": null,
       "course": {
         "source_text": "Class First year Program MCA Science",
         "page": 1
       },
-      "department": {
-        "source_text": "PRN 1272240381 Faculty Name School of Computer Science and",
-        "page": 1
-      },
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": {
-        "source_text": "GST No. 27AAAJD1274H1ZG",
-        "page": 1
-      },
-      "email": {
-        "source_text": "E-mail ID sanikachaudhari20@gmail.com Mob. No. 919323537972",
-        "page": 1
-      },
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total Rs. 100000",
         "page": 1
@@ -337,7 +199,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.997
   },
   {
     "file": "fee_2.pdf",
@@ -361,30 +224,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "Modern College Of Arts, Science And Commerce, (Autonomous) Shivajinagar, Pune -5",
-      "college_address": "Modern College Of Arts, Science And Commerce, (Autonomous) Shivajinagar, Pune -5",
       "student_name": "JADHAV PRASAD VALMIK",
       "roll_number": "2400046317",
-      "application_no": "2345306",
       "receipt_no": "2915014",
       "date": "13/08/2024",
       "academic_year": null,
-      "semester": null,
       "course": "M.Sc. Computer Science - I",
-      "department": null,
-      "division": null,
-      "fee_category": "NT SCHOLARSHIP",
       "payment_mode": null,
-      "payment_status": "Transaction Successful",
-      "transaction_id": "E24081309YEF1N",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Admission Fee",
@@ -393,9 +239,6 @@
         }
       ],
       "fee_sum": 40919.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 40919.0,
       "full_text_preview": "EaseBuzz Payment Gateway Progressive Education Society's Modern College Of Arts, Science And Commerce, (Autonomous) Shivajinagar, Pune -5 Online Transaction Receipt (Receipt No : 2915014) Academic Year (2024-2025) Fee Paid 1. Name JADHAV PRASAD VALMIK 2. Reg. ID 2400046317 3. Form No. 2345306 4. Division NON-GRANT 5. Section P.G. 6. Class M.Sc. Computer Science - I 7. Fee Category NT SCHOLARSHIP 8. Transaction Date 13/08/2024 07:20 PM 9. Receipt Print Date 13/08/2024 07:21 PM 10. Merchant/Order ",
       "full_text": "EaseBuzz Payment Gateway\nProgressive Education Society's\nModern College Of Arts, Science And Commerce, (Autonomous) Shivajinagar, Pune -5\nOnline Transaction Receipt (Receipt No : 2915014)\nAcademic Year (2024-2025)\nFee Paid\n1. Name JADHAV PRASAD VALMIK 2. Reg. ID 2400046317\n3. Form No. 2345306 4. Division NON-GRANT\n5. Section P.G. 6. Class M.Sc. Computer Science - I\n7. Fee Category NT SCHOLARSHIP 8. Transaction Date 13/08/2024 07:20 PM\n9. Receipt Print Date 13/08/2024 07:21 PM 10. Merchant/Order ID 2400046317-A-2915014\n11. Payment Gateway ID E24081309YEF1N 12. Bank Tran. ID E24081309YEF1N\n13. Alloted Div (If any) N.A. 14. Alloted Roll No. (If any) N.A.\n15. Transaction Status Desc. Transaction Successful\nCollege/Student Copy\nFee Details\nSr. Particulars Amount\n1. Admission Fee 40919.00/-\nPAID\nPlease collect original admission confirmation receipt from your college, this is not admission\nreceipt, this is only online transaction receipt.\nTotal Amount 40919.00/-",
@@ -405,64 +248,22 @@
     },
     "null_reasons": {
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": 1.0,
-      "application_no": 1.0,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": null,
-      "semester": null,
       "course": 0.975,
-      "department": null,
-      "division": null,
-      "fee_category": 1.0,
       "payment_mode": null,
-      "payment_status": 1.0,
-      "transaction_id": 1.0,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "college_address": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -481,15 +282,6 @@
         "reason": "embedded PDF text"
       },
       "roll_number": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "application_no": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -522,33 +314,6 @@
         "multi_pass_agreement": 1.0,
         "input_quality": 1.0,
         "final_score": 0.975,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "fee_category": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "payment_status": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_id": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
@@ -585,20 +350,12 @@
         "source_text": "Modern College Of Arts, Science And Commerce, (Autonomous) Shivajinagar, Pune -5",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Modern College Of Arts, Science And Commerce, (Autonomous) Shivajinagar, Pune -5",
-        "page": 1
-      },
       "student_name": {
         "source_text": "1. Name JADHAV PRASAD VALMIK 2. Reg. ID 2400046317",
         "page": 1
       },
       "roll_number": {
         "source_text": "1. Name JADHAV PRASAD VALMIK 2. Reg. ID 2400046317",
-        "page": 1
-      },
-      "application_no": {
-        "source_text": "3. Form No. 2345306 4. Division NON-GRANT",
         "page": 1
       },
       "receipt_no": {
@@ -610,36 +367,11 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "5. Section P.G. 6. Class M.Sc. Computer Science - I",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": {
-        "source_text": "7. Fee Category NT SCHOLARSHIP 8. Transaction Date 13/08/2024 07:20 PM",
-        "page": 1
-      },
       "payment_mode": null,
-      "payment_status": {
-        "source_text": "15. Transaction Status Desc. Transaction Successful",
-        "page": 1
-      },
-      "transaction_id": {
-        "source_text": "11. Payment Gateway ID E24081309YEF1N 12. Bank Tran. ID E24081309YEF1N",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total Amount 40919.00/-",
         "page": 1
@@ -649,7 +381,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.997
   },
   {
     "file": "fee_3.pdf",
@@ -674,30 +407,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "BHONSALAMILITARYCOLLEGE",
-      "college_address": "Rambhoomi Nashik-5",
       "student_name": "TIDAME TEJAS ANIL",
       "roll_number": "17139",
-      "application_no": "2245476",
       "receipt_no": "266",
       "date": "12/09/2024",
       "academic_year": null,
-      "semester": null,
       "course": "MSCCOMPSCI-1 www.vriddhisoftware.com",
-      "department": null,
-      "division": null,
-      "fee_category": "OBC SCHOLARSHIP",
       "payment_mode": "Card Swipe",
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "Rupees Four Thousand Five Hundred Eighty Five Only Paid Fee 4585",
       "fee_items": [
         {
           "name": "Admission Fee",
@@ -811,9 +527,6 @@
         }
       ],
       "fee_sum": 3440.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 47050.0,
       "total_amount": 4585.0,
       "full_text_preview": "CENTRALHINDUMILITARYEDUCATION SOCIETY'S BHONSALAMILITARYCOLLEGE Rambhoomi Nashik-5,, Member ID: 35663 Regular Admission Fee Receipt (Confirmed Admission-2024-2025ection: Center Unit Name: TIDAME TEJAS ANIL Class: MSCCOMPSCI-1 www.vriddhisoftware.com GR/PRN No.: 17139 Adm.FormNo.:2245476 Division Type: NON-GRANT Date: 12/09/2024 Cell No.:9423229953 Roll No.: 18 Receipt No.: 266 Division: Bank Details: No.: Fee Category: OBC SCHOLARSHIP Pay Mode: Card Swipe Online Tr. No.: online Ltd. Admission Fe",
       "full_text": "CENTRALHINDUMILITARYEDUCATION SOCIETY'S\nBHONSALAMILITARYCOLLEGE\nRambhoomi Nashik-5,,\nMember ID: 35663 Regular Admission Fee Receipt (Confirmed Admission-2024-2025ection: Center Unit\nName: TIDAME TEJAS ANIL Class: MSCCOMPSCI-1 www.vriddhisoftware.com\nGR/PRN No.: 17139 Adm.FormNo.:2245476 Division Type: NON-GRANT\nDate: 12/09/2024 Cell No.:9423229953 Roll No.: 18\nReceipt No.: 266 Division:\nBank Details: No.: Fee Category: OBC SCHOLARSHIP\nPay Mode: Card Swipe Online Tr. No.: online Ltd.\nAdmission Fee 50 Develop. Fund 250 Lib. Deposit 100 ***\nTuition Fee Std. Activity 30 Lab. Deposit 100 Solutions Pvt. L\nTerm Fee 30 Veri. of Rec. 10 Gen. Maint. Lab 1000\nGymkhana Fee 250 TermEnd Exam Online Fee 100\nLibrary Fee 300 Sport Activity 200 LY Fee Dues Software\nStd. Wel. Fund 100 AshwamedhFee 30 Eligibility (L)\nSem.&Workshop 50 Std. Insurance 20 Skill Base Cour 500\nStd. Aid. Fund 25 Eligibility Fee 600 N.S.S 10\nMagazine Fee 50 Laboratory Fee CollegeFacility 525\nID-Card Fee 35 MedicalExam Other fee Copyright 1998 VRIDDHI s\nDisaster Mgmt. 20 Lab. Breakage Eli add late fd\nComp. Rec. 100 Registration Fe 100 O.M.S Fee\nFee In Words: Rupees Four Thousand Five Hundred Eighty Five Only Paid Fee 4585\nTotalPendingFeeTillDate:47050\nDRP For Principal Printed By: DRP\nSeal & Sign. BHONSALAMILITARY COLLEGE",
@@ -822,65 +535,22 @@
       }
     },
     "null_reasons": {
-      "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document"
+      "academic_year": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.878,
-      "college_address": 0.878,
       "student_name": 0.878,
       "roll_number": 0.878,
-      "application_no": 0.878,
       "receipt_no": 0.878,
       "date": 0.878,
       "academic_year": null,
-      "semester": null,
       "course": 0.853,
-      "department": null,
-      "division": null,
-      "fee_category": 0.878,
       "payment_mode": 0.878,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": 0.786,
-      "amount_in_words": 0.761,
       "fee_sum": 0.878,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 0.878,
       "total_amount": 0.878
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 0.83,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.976,
-        "final_score": 0.878,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "college_address": {
         "source_ocr": 0.83,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -899,15 +569,6 @@
         "reason": "strong measurable signals"
       },
       "roll_number": {
-        "source_ocr": 0.83,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.976,
-        "final_score": 0.878,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "application_no": {
         "source_ocr": 0.83,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -943,15 +604,6 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "fee_category": {
-        "source_ocr": 0.83,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.976,
-        "final_score": 0.878,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
       "payment_mode": {
         "source_ocr": 0.83,
         "format_match": 1.0,
@@ -961,34 +613,7 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "currency": {
-        "source_ocr": 0.6,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.976,
-        "final_score": 0.786,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
-      "amount_in_words": {
-        "source_ocr": 0.6,
-        "format_match": 0.9,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.976,
-        "final_score": 0.761,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
       "fee_sum": {
-        "source_ocr": 0.83,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.976,
-        "final_score": 0.878,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "pending_amount": {
         "source_ocr": 0.83,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -1049,19 +674,11 @@
         "source_text": "BHONSALAMILITARYCOLLEGE",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Rambhoomi Nashik-5,,",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Name: TIDAME TEJAS ANIL Class: MSCCOMPSCI-1 www.vriddhisoftware.com",
         "page": 1
       },
       "roll_number": {
-        "source_text": "GR/PRN No.: 17139 Adm.FormNo.:2245476 Division Type: NON-GRANT",
-        "page": 1
-      },
-      "application_no": {
         "source_text": "GR/PRN No.: 17139 Adm.FormNo.:2245476 Division Type: NON-GRANT",
         "page": 1
       },
@@ -1074,34 +691,12 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Name: TIDAME TEJAS ANIL Class: MSCCOMPSCI-1 www.vriddhisoftware.com",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": {
-        "source_text": "Bank Details: No.: Fee Category: OBC SCHOLARSHIP",
-        "page": 1
-      },
       "payment_mode": {
         "source_text": "Pay Mode: Card Swipe Online Tr. No.: online Ltd.",
-        "page": 1
-      },
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": {
-        "source_text": "TotalPendingFeeTillDate:47050",
         "page": 1
       },
       "total_amount": {
@@ -1113,7 +708,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.875
   },
   {
     "file": "fee_4.pdf",
@@ -1138,30 +734,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "SIMCA-NARHE (FROM1-APR-24TO31-MAR-25)",
-      "college_address": "S.No.49,Narhe Off Westerly Bypass Road,,Narhe, Pune",
       "student_name": "Patil Kalyani Sunil",
       "roll_number": "2425/NSIM/02969",
-      "application_no": null,
       "receipt_no": "NSIM2425/00949",
       "date": "3-9-2024",
       "academic_year": null,
-      "semester": null,
       "course": "MCA",
-      "department": null,
-      "division": "MCA-I-A",
-      "fee_category": null,
       "payment_mode": "Cash BofMa",
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": "simcaccounts@sinhgad.eduWebsite",
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "EligibilityFee",
@@ -1200,9 +779,6 @@
         }
       ],
       "fee_sum": 21852.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 2185.0,
       "full_text_preview": "SINHGAD TECHNICAL EDUCATION SOCIETY'S SIMCA-NARHE (FROM1-APR-24TO31-MAR-25) S.No.49,Narhe Off Westerly Bypass Road,,Narhe, Pune Sinhgad Institutes Phone No:02066831908Emall simcaccounts@sinhgad.eduWebsite:www.sinhgaded 411041 FEERECEIPT Receipt No :NSIM2425/00949 Date :3-9-2024 StudentName :Patil Kalyani Sunil Student-ID :2425/NSIM/02969 Mother Name : Anita Course : MCA Division : MCA-I-A Class : MCA-I Description Amount? EligibilityFee/24-25 650.00Cr MedialFee/24-25 60.00Cr SPPUPro-Rata /24-25 ",
       "full_text": "SINHGAD TECHNICAL EDUCATION SOCIETY'S\nSIMCA-NARHE (FROM1-APR-24TO31-MAR-25)\nS.No.49,Narhe Off Westerly Bypass Road,,Narhe, Pune\nSinhgad Institutes Phone No:02066831908Emall simcaccounts@sinhgad.eduWebsite:www.sinhgaded 411041\nFEERECEIPT\nReceipt No :NSIM2425/00949 Date :3-9-2024\nStudentName :Patil Kalyani Sunil Student-ID :2425/NSIM/02969\nMother Name : Anita Course : MCA\nDivision : MCA-I-A Class : MCA-I\nDescription Amount?\nEligibilityFee/24-25 650.00Cr\nMedialFee/24-25 60.00Cr\nSPPUPro-Rata /24-25 2,495.00Cr\nStudentInsurance/24-25 25.00 Cr\nCredit BaseCourse Fee /24-25 200.00Cr\nCautionMoneyDeposit/24-25 5,000.00 Cr\nDevelopmentFees/24-25 13,422.00 Cr\naent\nTOTAL 21,85\nModeOf Payment : Cash BofMa\n:INRTwenty One Thousand Eight Hunded\nAmount in Words\nOnly.\nSignature\nDD/Chequesubjecttoberealisation.",
@@ -1211,66 +787,22 @@
       }
     },
     "null_reasons": {
-      "application_no": "not_found_in_document",
-      "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "academic_year": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.869,
-      "college_address": 0.869,
       "student_name": 0.869,
       "roll_number": 0.869,
-      "application_no": null,
       "receipt_no": 0.869,
       "date": 0.869,
       "academic_year": null,
-      "semester": null,
       "course": 0.844,
-      "department": null,
-      "division": 0.869,
-      "fee_category": null,
       "payment_mode": 0.869,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": 0.869,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 0.869,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 0.869
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 0.839,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.887,
-        "final_score": 0.869,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "college_address": {
         "source_ocr": 0.839,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -1324,25 +856,7 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "division": {
-        "source_ocr": 0.839,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.887,
-        "final_score": 0.869,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
       "payment_mode": {
-        "source_ocr": 0.839,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.887,
-        "final_score": 0.869,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "email": {
         "source_ocr": 0.839,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -1412,10 +926,6 @@
         "source_text": "SIMCA-NARHE (FROM1-APR-24TO31-MAR-25)",
         "page": 1
       },
-      "college_address": {
-        "source_text": "S.No.49,Narhe Off Westerly Bypass Road,,Narhe, Pune",
-        "page": 1
-      },
       "student_name": {
         "source_text": "StudentName :Patil Kalyani Sunil Student-ID :2425/NSIM/02969",
         "page": 1
@@ -1424,7 +934,6 @@
         "source_text": "StudentName :Patil Kalyani Sunil Student-ID :2425/NSIM/02969",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No :NSIM2425/00949 Date :3-9-2024",
         "page": 1
@@ -1434,36 +943,14 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Mother Name : Anita Course : MCA",
         "page": 1
       },
-      "department": null,
-      "division": {
-        "source_text": "Division : MCA-I-A Class : MCA-I",
-        "page": 1
-      },
-      "fee_category": null,
       "payment_mode": {
         "source_text": "ModeOf Payment : Cash BofMa",
         "page": 1
       },
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": {
-        "source_text": "Sinhgad Institutes Phone No:02066831908Emall simcaccounts@sinhgad.eduWebsite:www.sinhgaded 411041",
-        "page": 1
-      },
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "TOTAL 21,85",
         "page": 1
@@ -1473,7 +960,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.866
   },
   {
     "file": "fee_5.pdf",
@@ -1498,30 +986,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "R.H. Sapat College Of Engineering",
-      "college_address": "Prin. T. A. Kulkarni Vidyanagar, Krishi Nagar, Nashik, Maharashtra",
       "student_name": "Abhishek Maroti Samrit",
       "roll_number": null,
-      "application_no": null,
       "receipt_no": "073664-9-2024-841",
       "date": "10/09/2024",
       "academic_year": null,
-      "semester": null,
       "course": "FY-MCA",
-      "department": null,
-      "division": null,
-      "fee_category": "General",
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "Rupees Thirty Thousand Paid Fee 30000",
       "fee_items": [
         {
           "name": "Tuition Fee",
@@ -1530,9 +1001,6 @@
         }
       ],
       "fee_sum": 30000.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 34879.0,
       "total_amount": 30000.0,
       "full_text_preview": "GokahleEducation Society's R.H. Sapat College Of Engineering Prin. T. A. Kulkarni Vidyanagar, Krishi Nagar, Nashik, Maharashtra FY MCA - 2024-25 (Masters of Computer Application) Name: Abhishek Maroti Samrit Class: FY-MCA GRNO: Fee Type: General Receipt No: 073664-9-2024-841 (By Cash) Roll No: Txn Id: Catse Category: OBC Date: 10/09/2024 Id: Fee Details Tuition Fee 30000 Fee In Words: Rupees Thirty Thousand Paid Fee 30000 Pending Fee For All Academic Year34879 Instruction-(I) Please preserve thi",
       "full_text": "GokahleEducation Society's\nR.H. Sapat College Of Engineering\nPrin. T. A. Kulkarni Vidyanagar, Krishi Nagar, Nashik, Maharashtra\nFY MCA - 2024-25 (Masters of Computer Application)\nName: Abhishek Maroti Samrit Class: FY-MCA\nGRNO: Fee Type: General\nReceipt No: 073664-9-2024-841 (By Cash) Roll No:\nTxn Id: Catse Category: OBC\nDate: 10/09/2024 Id:\nFee Details\nTuition Fee 30000\nFee In Words: Rupees Thirty Thousand Paid Fee 30000\nPending Fee For All Academic Year34879\nInstruction-(I) Please preserve this reccipt for refund of deposits and fecs. (2) Fees once paid will not be refunded on account of cancllation of admission (3) Receipt must b demanded by the Ofice.(4)Pilease chock theamount entered inthereceipt and amountactially paid beforeleaving thecounterNocomplaints will beentertainedafenarnser edwhen\nCertificale will not be issued unless all the arrecars of fees are paid.\nRare\nA/C Clerk Principal",
@@ -1542,67 +1010,23 @@
     },
     "null_reasons": {
       "roll_number": "not_found_in_document",
-      "application_no": "not_found_in_document",
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.878,
-      "college_address": 0.878,
       "student_name": 0.878,
       "roll_number": null,
-      "application_no": null,
       "receipt_no": 0.878,
       "date": 0.878,
       "academic_year": null,
-      "semester": null,
       "course": 0.853,
-      "department": null,
-      "division": null,
-      "fee_category": 0.878,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": 0.774,
-      "amount_in_words": 0.749,
       "fee_sum": 0.878,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 0.878,
       "total_amount": 0.878
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 0.862,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.891,
-        "final_score": 0.878,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "college_address": {
         "source_ocr": 0.862,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -1647,43 +1071,7 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "fee_category": {
-        "source_ocr": 0.862,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.891,
-        "final_score": 0.878,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "currency": {
-        "source_ocr": 0.6,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.891,
-        "final_score": 0.774,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
-      "amount_in_words": {
-        "source_ocr": 0.6,
-        "format_match": 0.9,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.891,
-        "final_score": 0.749,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
       "fee_sum": {
-        "source_ocr": 0.862,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.891,
-        "final_score": 0.878,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "pending_amount": {
         "source_ocr": 0.862,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -1716,16 +1104,11 @@
         "source_text": "R.H. Sapat College Of Engineering",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Prin. T. A. Kulkarni Vidyanagar, Krishi Nagar, Nashik, Maharashtra",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Name: Abhishek Maroti Samrit Class: FY-MCA",
         "page": 1
       },
       "roll_number": null,
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No: 073664-9-2024-841 (By Cash) Roll No:",
         "page": 1
@@ -1735,33 +1118,11 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Name: Abhishek Maroti Samrit Class: FY-MCA",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": {
-        "source_text": "GRNO: Fee Type: General",
-        "page": 1
-      },
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": {
-        "source_text": "Pending Fee For All Academic Year34879",
-        "page": 1
-      },
       "total_amount": {
         "source_text": "Fee In Words: Rupees Thirty Thousand Paid Fee 30000",
         "page": 1
@@ -1771,7 +1132,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.874
   },
   {
     "file": "fee_6.pdf",
@@ -1795,30 +1157,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "Dr.Moonje Institute Of Management& Computer",
-      "college_address": "Dr.MoonjelnstutcofManngement and Computer.Sudies MilitaryCollegeCampusRambhoomi,Nashik-422005",
       "student_name": "Shinde Shruti Sachin",
       "roll_number": "STMIOM24157",
-      "application_no": null,
       "receipt_no": "403",
       "date": "25 Aug,2024",
       "academic_year": "2024-25",
-      "semester": null,
       "course": "MCA First",
-      "department": null,
-      "division": null,
-      "fee_category": "EBC",
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": "HDFCBANK",
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "Fifteen Thousand Two Hundred and One Rupees Only",
       "fee_items": [
         {
           "name": "Development Fees",
@@ -1847,9 +1192,6 @@
         }
       ],
       "fee_sum": 15201.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 0.0,
       "total_amount": 15201.0,
       "full_text_preview": "[Student Copy] Central Hindu Military Education Society's Dr.Moonje Institute Of Management& Computer Studies (Affilited to S.P.Pune University & Approved by AICTE New Delhi & Dr.MoonjelnstutcofManngement and Computer.Sudies MilitaryCollegeCampusRambhoomi,Nashik-422005,Ph.No.(0253) DTE Maharashtra) (Accredited by NAACwith B+Grade)Bhonsala 2309617/2342840 Telefax(0253)2309617 Fee Receipt Reg.No.STMIOM24157 Date:Sun,25th Aug,2024 Receipt No.403 Student Name:Shinde Shruti Sachin Year:2024-25 Fee Ty",
       "full_text": "[Student Copy]\nCentral Hindu Military Education Society's\nDr.Moonje Institute Of Management& Computer\nStudies\n(Affilited to S.P.Pune University & Approved by AICTE New Delhi &\nDr.MoonjelnstutcofManngement and Computer.Sudies MilitaryCollegeCampusRambhoomi,Nashik-422005,Ph.No.(0253) DTE Maharashtra) (Accredited by NAACwith B+Grade)Bhonsala\n2309617/2342840 Telefax(0253)2309617\nFee Receipt\nReg.No.STMIOM24157 Date:Sun,25th Aug,2024 Receipt No.403\nStudent Name:Shinde Shruti Sachin\nYear:2024-25 Fee Type:EBC\nClass:MCA First Year\nSr.No. Head Total\nDevelopment Fees 10056\nUniversity Fees 3145\nT.C.Fees 500\nActivity Fees 1000\nAlumni Fees 500\nTotal 15201.00\nPayment Mode:ONLINE Paid Amount:15201.00\nScolership/BalanceAmount:0.00\nAmount in Word :Fifteen Thousand Two Hundred and One Rupees Only\nBankname:HDFCBANK\nPaid By-423802395759\nCashjer's Sign Parert's Sign / Student Sign",
@@ -1858,65 +1200,22 @@
       }
     },
     "null_reasons": {
-      "application_no": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.872,
-      "college_address": 0.872,
       "student_name": 0.872,
       "roll_number": 0.872,
-      "application_no": null,
       "receipt_no": 0.872,
       "date": 0.872,
       "academic_year": 0.872,
-      "semester": null,
       "course": 0.847,
-      "department": null,
-      "division": null,
-      "fee_category": 0.872,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": 0.872,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": 0.77,
-      "amount_in_words": 0.745,
       "fee_sum": 0.872,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 0.872,
       "total_amount": 0.872
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 0.853,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.869,
-        "final_score": 0.872,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "college_address": {
         "source_ocr": 0.853,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -1979,52 +1278,7 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "fee_category": {
-        "source_ocr": 0.853,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.869,
-        "final_score": 0.872,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "bank_name": {
-        "source_ocr": 0.853,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.869,
-        "final_score": 0.872,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "currency": {
-        "source_ocr": 0.6,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.869,
-        "final_score": 0.77,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
-      "amount_in_words": {
-        "source_ocr": 0.6,
-        "format_match": 0.9,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.869,
-        "final_score": 0.745,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
       "fee_sum": {
-        "source_ocr": 0.853,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.869,
-        "final_score": 0.872,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "pending_amount": {
         "source_ocr": 0.853,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -2057,10 +1311,6 @@
         "source_text": "Dr.Moonje Institute Of Management& Computer",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Dr.MoonjelnstutcofManngement and Computer.Sudies MilitaryCollegeCampusRambhoomi,Nashik-422005,Ph.No.(0253) DTE Maharashtra) (Accredited by NAACwith B+Grade)Bhonsala",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Student Name:Shinde Shruti Sachin",
         "page": 1
@@ -2069,7 +1319,6 @@
         "source_text": "Reg.No.STMIOM24157 Date:Sun,25th Aug,2024 Receipt No.403",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "Reg.No.STMIOM24157 Date:Sun,25th Aug,2024 Receipt No.403",
         "page": 1
@@ -2082,36 +1331,11 @@
         "source_text": "Year:2024-25 Fee Type:EBC",
         "page": 1
       },
-      "semester": null,
       "course": {
         "source_text": "Class:MCA First Year",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": {
-        "source_text": "Year:2024-25 Fee Type:EBC",
-        "page": 1
-      },
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": {
-        "source_text": "Bankname:HDFCBANK",
-        "page": 1
-      },
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": {
-        "source_text": "Scolership/BalanceAmount:0.00",
-        "page": 1
-      },
       "total_amount": {
         "source_text": "Total 15201.00",
         "page": 1
@@ -2121,7 +1345,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.869
   },
   {
     "file": "fee_7.pdf",
@@ -2147,30 +1372,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "ignou",
-      "college_address": null,
       "student_name": "GARUD VAIBHAVI ANIL",
       "roll_number": "2470461995S",
-      "application_no": null,
       "receipt_no": null,
       "date": "2024-08-01",
       "academic_year": null,
-      "semester": null,
       "course": "me Fee 12700.00",
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": "20540439882",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": "vaibhavigarud91@gmail.com",
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Programme Fee",
@@ -2189,9 +1397,6 @@
         }
       ],
       "fee_sum": 13200.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 13200.0,
       "full_text_preview": "ignou THEPEOPLE'S UNIVERSITY Acknowledgement Slip Name GARUD VAIBHAVI ANIL Control Number 2470461995S Email vaibhavigarud91@gmail.com Phone number 8208196575 Course MCAOL:MasterofComputerApplications Registration Fee Paid 13200.00 Registration Fee Details FEE DETAILS DESCRIPTION AMOUNT() Programme Fee 12700.00 Development Fee 200.00 Registration Fee 300.00 Total amount 13200.00 Transaction ID 20540439882 Date 2024-08-0100:38:23 Note: Pleaseretaintheprintof theacknowledgementslipforfurtherreferen",
       "full_text": "ignou\nTHEPEOPLE'S\nUNIVERSITY\nAcknowledgement Slip\nName GARUD VAIBHAVI ANIL\nControl Number 2470461995S\nEmail vaibhavigarud91@gmail.com\nPhone number 8208196575\nCourse MCAOL:MasterofComputerApplications\nRegistration Fee Paid 13200.00\nRegistration Fee Details FEE DETAILS\nDESCRIPTION AMOUNT()\nProgramme Fee 12700.00\nDevelopment Fee 200.00\nRegistration Fee 300.00\nTotal amount 13200.00\nTransaction ID 20540439882\nDate 2024-08-0100:38:23\nNote: Pleaseretaintheprintof theacknowledgementslipforfurtherreference.",
@@ -2200,56 +1405,20 @@
       }
     },
     "null_reasons": {
-      "college_address": "not_found_in_document",
-      "application_no": "not_found_in_document",
       "receipt_no": "not_found_in_document",
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.864,
-      "college_address": null,
       "student_name": 0.864,
       "roll_number": 0.864,
-      "application_no": null,
       "receipt_no": null,
       "date": 0.864,
       "academic_year": null,
-      "semester": null,
       "course": 0.839,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": 0.864,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": 0.864,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 0.864,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 0.864
     },
     "confidence_breakdown": {
@@ -2298,24 +1467,6 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "transaction_id": {
-        "source_ocr": 0.866,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.786,
-        "final_score": 0.864,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "email": {
-        "source_ocr": 0.866,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.786,
-        "final_score": 0.864,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
       "fee_sum": {
         "source_ocr": 0.866,
         "format_match": 1.0,
@@ -2337,11 +1488,15 @@
     },
     "uncertain_fields": [],
     "validation": {
-      "status": "PASSED",
+      "status": "WARNING",
       "math_check": "ok",
       "failed_rules": [],
-      "warnings": [],
-      "messages": []
+      "warnings": [
+        "receipt_no_missing"
+      ],
+      "messages": [
+        "receipt_no is missing."
+      ]
     },
     "conflicts": [],
     "evidence": {
@@ -2349,7 +1504,6 @@
         "source_text": "ignou",
         "page": 1
       },
-      "college_address": null,
       "student_name": {
         "source_text": "Name GARUD VAIBHAVI ANIL",
         "page": 1
@@ -2358,40 +1512,17 @@
         "source_text": "Control Number 2470461995S",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": null,
       "date": {
         "source_text": "Date 2024-08-0100:38:23",
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Programme Fee 12700.00",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Transaction ID 20540439882",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": {
-        "source_text": "Email vaibhavigarud91@gmail.com",
-        "page": 1
-      },
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total amount 13200.00",
         "page": 1
@@ -2401,7 +1532,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.86
   },
   {
     "file": "fee_8.pdf",
@@ -2425,30 +1557,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "SAVITRIBAI PHULE PUNE UNIVERSITY",
-      "college_address": "School of Open Learning (Distance Education) - Ganeshkhind Rd, Pune, Maharashtra 411007",
       "student_name": "SONAWANE ARPANA SUNIL",
       "roll_number": null,
-      "application_no": "11404",
       "receipt_no": "3819",
       "date": "13/11/2022",
       "academic_year": "2022-2023",
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": "Within Maharashtra",
       "payment_mode": "Online Payment",
-      "payment_status": null,
-      "transaction_id": "90041668374367650",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Registration Fee",
@@ -2507,9 +1622,6 @@
         }
       ],
       "fee_sum": 7620.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 7620.0,
       "full_text_preview": "SAVITRIBAI PHULE PUNE UNIVERSITY School of Open Learning (Distance Education) - Ganeshkhind Rd, Pune, Maharashtra 411007 Admission Fee Receipt (Academic Year: 2022-2023) Receipt No: 3819 Application No: 11404 Programme Name: M.Com.(with Credits) - Distance Education - CBCS 2019 - M.Com Part - I Study Center Name [Code]: Brihan Maharashtra College of Commerce (BMCC)[CAAP010080] Student Name: SONAWANE ARPANA SUNIL Fee Category: Within Maharashtra Total Course Fee: 7620 Transaction Type: Online Pay",
       "full_text": "SAVITRIBAI PHULE PUNE UNIVERSITY\nSchool of Open Learning (Distance Education) - Ganeshkhind Rd, Pune, Maharashtra 411007\nAdmission Fee Receipt (Academic Year: 2022-2023)\nReceipt No: 3819 Application No: 11404\nProgramme Name: M.Com.(with Credits) - Distance Education - CBCS 2019 - M.Com Part - I\nStudy Center Name [Code]: Brihan Maharashtra College of Commerce (BMCC)[CAAP010080]\nStudent Name: SONAWANE ARPANA SUNIL\nFee Category: Within Maharashtra Total Course Fee: 7620\nTransaction Type: Online Payment Transaction Number: 90041668374367650 Transaction Date: 13/11/2022 21:19:27\nSr.No. Description Amount\n1 Registration Fee(111016) 500\n2 E Suvidha Fee(113045) 50\n3 Exam Fee(101009) 520\n4 Statement of Marks Fee(113003) 85\n5 CAP Fee(113031) 85\n6 Eligibility Fee(111006) 350\n7 Management ( Tuition) Fee(111029) 3060\n8 Study Material Fee(114031) 1600\n9 Disaster Fund Fee(103021) 20\n10 Study Center Fee(114030) 1200\n11 Internal Assessment Fee (111041) 150\nTotal Fees Paid 7620\nThis receipt is electronically generated, therefore, does not require a signature.\nPrinted On : 15/11/2022 08:26:33",
@@ -2519,52 +1631,18 @@
     },
     "null_reasons": {
       "roll_number": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "course": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "course": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": null,
-      "application_no": 1.0,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": 1.0,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": 1.0,
       "payment_mode": 1.0,
-      "payment_status": null,
-      "transaction_id": 1.0,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
@@ -2577,25 +1655,7 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "college_address": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "student_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "application_no": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -2631,25 +1691,7 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "fee_category": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "payment_mode": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_id": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -2691,19 +1733,11 @@
         "source_text": "SAVITRIBAI PHULE PUNE UNIVERSITY",
         "page": 1
       },
-      "college_address": {
-        "source_text": "School of Open Learning (Distance Education) - Ganeshkhind Rd, Pune, Maharashtra 411007",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Student Name: SONAWANE ARPANA SUNIL",
         "page": 1
       },
       "roll_number": null,
-      "application_no": {
-        "source_text": "Receipt No: 3819 Application No: 11404",
-        "page": 1
-      },
       "receipt_no": {
         "source_text": "Receipt No: 3819 Application No: 11404",
         "page": 1
@@ -2716,33 +1750,11 @@
         "source_text": "Admission Fee Receipt (Academic Year: 2022-2023)",
         "page": 1
       },
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": {
-        "source_text": "Fee Category: Within Maharashtra Total Course Fee: 7620",
-        "page": 1
-      },
       "payment_mode": {
         "source_text": "Transaction Type: Online Payment Transaction Number: 90041668374367650 Transaction Date: 13/11/2022 21:19:27",
         "page": 1
       },
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Transaction Type: Online Payment Transaction Number: 90041668374367650 Transaction Date: 13/11/2022 21:19:27",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total Fees Paid 7620",
         "page": 1
@@ -2752,7 +1764,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 1.0
   },
   {
     "file": "fee_9.pdf",
@@ -2776,30 +1789,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "Symbiosis Law School, Pune",
-      "college_address": "Symbiosis Campus, Opp Pune International Airport",
       "student_name": "PURVA HANUMANT MANDALE",
       "roll_number": "225300016",
-      "application_no": null,
       "receipt_no": "SLS/Receipt/Batch22-23/0005",
       "date": "02/07/2022",
       "academic_year": null,
-      "semester": null,
       "course": "Bachelor of Laws",
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": "20274752",
-      "bank_name": "UTI",
-      "cheque_no": null,
-      "cheque_date": "02/07/2022",
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "One Lakh Fifty-Two Thousand Only",
       "fee_items": [
         {
           "name": "Academic Fees",
@@ -2813,9 +1809,6 @@
         }
       ],
       "fee_sum": 152000.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 152000.0,
       "full_text_preview": "7/2/22, 4:27 PM E-Receipt Symbiosis Law School, Pune Symbiosis Campus, Opp Pune International Airport, VIP Road, Viman Nagar, Pune, Maharashtra RECEIPT Date : 02/07/2022 Name of Programme : Bachelor of Laws ReceiptNo : SLS/Receipt/Batch22-23/0005 SET ID : 225300016 Received with thanks from Mr./Ms : PURVA HANUMANT MANDALE Batch : 2022 - 2025 Installment/Year : Installment 1 / Year 1 S.No Particulars Amount Rs. 1 Academic Fees 132000.00 2 Institute Deposit 20000.00 3 Total Fees Paid 152000.00 Amo",
       "full_text": "7/2/22, 4:27 PM E-Receipt\nSymbiosis Law School, Pune\nSymbiosis Campus, Opp Pune International Airport,\nVIP Road, Viman Nagar,\nPune, Maharashtra\nRECEIPT\nDate : 02/07/2022\nName of Programme : Bachelor of Laws\nReceiptNo : SLS/Receipt/Batch22-23/0005\nSET ID : 225300016\nReceived with thanks from Mr./Ms : PURVA HANUMANT MANDALE\nBatch : 2022 - 2025\nInstallment/Year : Installment 1 / Year 1\nS.No Particulars Amount Rs.\n1 Academic Fees 132000.00\n2 Institute Deposit 20000.00\n3 Total Fees Paid 152000.00\nAmount InWords : One Lakh Fifty-Two Thousand Only\nMode of receiving the Fee : BillDesk Payment *\nD.D.No./ Transaction Ref ID : 20274752\nDD-Date / Transaction Date : 02/07/2022\nDD-Bank Name / Transaction Bank Name : UTI\nAccount Holder Name : WUTI1251881237\n*Payments made through DD / Payment Gateway / EFT are subject to realization.\nThis is a computer generated receipt and does not require signature.\nhttps://siufinance.ishinfo.com/UGStudentAdmission/EReceipt.aspx?A=4xTLEliQ6qQ%3d&B=QINIAXJNfnk%3d&C=vL5JrNUnvNE%3d 1 / 1",
@@ -2824,66 +1817,23 @@
       }
     },
     "null_reasons": {
-      "application_no": "not_found_in_document",
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": 1.0,
-      "application_no": null,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": null,
-      "semester": null,
       "course": 0.975,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": 1.0,
-      "bank_name": 1.0,
-      "cheque_no": null,
-      "cheque_date": 1.0,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": 1.0,
-      "amount_in_words": 0.975,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "college_address": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -2929,51 +1879,6 @@
         "reason": "embedded PDF text"
       },
       "course": {
-        "source_ocr": 1.0,
-        "format_match": 0.9,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 0.975,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_id": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "bank_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "cheque_date": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "currency": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "amount_in_words": {
         "source_ocr": 1.0,
         "format_match": 0.9,
         "multi_pass_agreement": 1.0,
@@ -3015,10 +1920,6 @@
         "source_text": "Symbiosis Law School, Pune",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Symbiosis Campus, Opp Pune International Airport,",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Received with thanks from Mr./Ms : PURVA HANUMANT MANDALE",
         "page": 1
@@ -3027,7 +1928,6 @@
         "source_text": "SET ID : 225300016",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "ReceiptNo : SLS/Receipt/Batch22-23/0005",
         "page": 1
@@ -3037,36 +1937,11 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Name of Programme : Bachelor of Laws",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "D.D.No./ Transaction Ref ID : 20274752",
-        "page": 1
-      },
-      "bank_name": {
-        "source_text": "DD-Bank Name / Transaction Bank Name : UTI",
-        "page": 1
-      },
-      "cheque_no": null,
-      "cheque_date": {
-        "source_text": "DD-Date / Transaction Date : 02/07/2022",
-        "page": 1
-      },
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "3 Total Fees Paid 152000.00",
         "page": 1
@@ -3076,7 +1951,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.997
   },
   {
     "file": "fee_10.pdf",
@@ -3100,30 +1976,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "SINHGAD TECHNICAL EDUCATION SOCIETY, PUNE",
-      "college_address": "Pune-411041",
       "student_name": "Phand Rohan Hanumant",
       "roll_number": "2223/ASIM/06244",
-      "application_no": null,
       "receipt_no": "ASIM/2022/434382",
       "date": "15-11-2022",
       "academic_year": null,
-      "semester": null,
       "course": "MBA",
-      "department": "MBA",
-      "division": "MBA I-A",
-      "fee_category": null,
       "payment_mode": "e-Fund Transfer",
-      "payment_status": null,
-      "transaction_id": "pay_KgEbAWOUzqhRDv",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": "siomaccounts@sinhgad.edu",
-      "phone": "020-24356592",
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "INR Eighty Nine Thousand Nine Hundred Thirty Only",
       "fee_items": [
         {
           "name": "ELIGIBILITY FEES",
@@ -3172,9 +2031,6 @@
         }
       ],
       "fee_sum": 89930.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 89930.0,
       "full_text_preview": "SINHGAD TECHNICAL EDUCATION SOCIETY, PUNE FEES RECEIPT Sinhgad Institute of Management Date : 15-11-2022 44/1, Vadgaon(Bk.), Off Sinhgad Road, Receipt No. : ASIM/2022/434382 Pune-411041 Phone No. : 020-24356592 Email : siomaccounts@sinhgad.edu Student Id : 2223/ASIM/06244 Course : MBA Received From : Phand Rohan Hanumant Class : MBA I Mothers Name : Rajeshri Branch : MBA Division : MBA I-A Description Amount (Rs) ELIGIBILITY FEES / 2223 650.00 Student Insurance / 2223 25.00 SPPU Pro-Rata Fees / ",
       "full_text": "SINHGAD TECHNICAL EDUCATION SOCIETY, PUNE\nFEES RECEIPT\nSinhgad Institute of Management Date : 15-11-2022\n44/1, Vadgaon(Bk.), Off Sinhgad Road, Receipt No. : ASIM/2022/434382\nPune-411041\nPhone No. : 020-24356592\nEmail : siomaccounts@sinhgad.edu\nStudent Id : 2223/ASIM/06244 Course : MBA\nReceived From : Phand Rohan Hanumant Class : MBA I\nMothers Name : Rajeshri Branch : MBA\nDivision : MBA I-A\nDescription Amount (Rs)\nELIGIBILITY FEES / 2223 650.00\nStudent Insurance / 2223 25.00\nSPPU Pro-Rata Fees / 2223 2,495.00\nCREDIT BASE COURSE FEE / 2223 200.00\nCaution Money Deposit / 2223 5,000.00\nMedical Fees / 2223 60.00\nDevelopment Fees / 2223 16,499.00\nStudent Training Programme Fees / 2223 2,500.00\nTution Fees / 2223 62,501.00\nTotal 89,930.00\nMode of Payment : e-Fund Transfer\nAmounts in Words : INR Eighty Nine Thousand Nine Hundred Thirty Only\nInstrument No. : pay_KgEbAWOUzqhRDv\nBank Name :\nBranch :\nDate : 15-11-2022\n* This is a computer generated receipt, no signature is required",
@@ -3183,63 +2039,22 @@
       }
     },
     "null_reasons": {
-      "application_no": "not_found_in_document",
-      "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "academic_year": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": 1.0,
-      "application_no": null,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": null,
-      "semester": null,
       "course": 0.975,
-      "department": 1.0,
-      "division": 1.0,
-      "fee_category": null,
       "payment_mode": 1.0,
-      "payment_status": null,
-      "transaction_id": 0.875,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": 1.0,
-      "phone": 1.0,
-      "website": null,
-      "currency": 1.0,
-      "amount_in_words": 0.975,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "college_address": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -3293,75 +2108,12 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "department": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "division": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "payment_mode": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
         "input_quality": 1.0,
         "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_id": {
-        "source_ocr": 1.0,
-        "format_match": 0.5,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 0.875,
-        "is_uncertain": false,
-        "reason": "embedded PDF text; weak format match (0.50)"
-      },
-      "email": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "phone": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "currency": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "amount_in_words": {
-        "source_ocr": 1.0,
-        "format_match": 0.9,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 0.975,
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
@@ -3398,10 +2150,6 @@
         "source_text": "SINHGAD TECHNICAL EDUCATION SOCIETY, PUNE",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Pune-411041",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Received From : Phand Rohan Hanumant Class : MBA I",
         "page": 1
@@ -3410,7 +2158,6 @@
         "source_text": "Student Id : 2223/ASIM/06244 Course : MBA",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "44/1, Vadgaon(Bk.), Off Sinhgad Road, Receipt No. : ASIM/2022/434382",
         "page": 1
@@ -3420,45 +2167,14 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Student Id : 2223/ASIM/06244 Course : MBA",
         "page": 1
       },
-      "department": {
-        "source_text": "Mothers Name : Rajeshri Branch : MBA",
-        "page": 1
-      },
-      "division": {
-        "source_text": "Division : MBA I-A",
-        "page": 1
-      },
-      "fee_category": null,
       "payment_mode": {
         "source_text": "Mode of Payment : e-Fund Transfer",
         "page": 1
       },
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Instrument No. : pay_KgEbAWOUzqhRDv",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": {
-        "source_text": "Email : siomaccounts@sinhgad.edu",
-        "page": 1
-      },
-      "phone": {
-        "source_text": "Phone No. : 020-24356592",
-        "page": 1
-      },
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total 89,930.00",
         "page": 1
@@ -3468,7 +2184,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.997
   },
   {
     "file": "fee_11.pdf",
@@ -3492,30 +2209,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "SAVITRIBAI PHULE PUNE UNIVERSITY",
-      "college_address": "School of Open Learning (Distance Education) - Ganeshkhind Rd, Pune, Maharashtra 411007",
       "student_name": "KARNAWAT SWAPNIL SANTOSH",
       "roll_number": null,
-      "application_no": "14205",
       "receipt_no": "4863",
       "date": "14/11/2022",
       "academic_year": "2022-2023",
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": "Within Maharashtra",
       "payment_mode": "Online Payment",
-      "payment_status": null,
-      "transaction_id": "117921668465181771",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Registration Fee",
@@ -3574,9 +2274,6 @@
         }
       ],
       "fee_sum": 7620.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 7620.0,
       "full_text_preview": "SAVITRIBAI PHULE PUNE UNIVERSITY School of Open Learning (Distance Education) - Ganeshkhind Rd, Pune, Maharashtra 411007 Admission Fee Receipt (Academic Year: 2022-2023) Receipt No: 4863 Application No: 14205 Programme Name: M.Com.(with Credits) - Distance Education - CBCS 2019 - M.Com Part - I Study Center Name [Code]: Brihan Maharashtra College of Commerce (BMCC)[CAAP010080] Student Name: KARNAWAT SWAPNIL SANTOSH Fee Category: Within Maharashtra Total Course Fee: 7620 Transaction Type: Online ",
       "full_text": "SAVITRIBAI PHULE PUNE UNIVERSITY\nSchool of Open Learning (Distance Education) - Ganeshkhind Rd, Pune, Maharashtra 411007\nAdmission Fee Receipt (Academic Year: 2022-2023)\nReceipt No: 4863 Application No: 14205\nProgramme Name: M.Com.(with Credits) - Distance Education - CBCS 2019 - M.Com Part - I\nStudy Center Name [Code]: Brihan Maharashtra College of Commerce (BMCC)[CAAP010080]\nStudent Name: KARNAWAT SWAPNIL SANTOSH\nFee Category: Within Maharashtra Total Course Fee: 7620\nTransaction Type: Online Payment Transaction Number: 117921668465181771 Transaction Date: 14/11/2022 22:33:01\nSr.No. Description Amount\n1 Registration Fee(111016) 500\n2 E Suvidha Fee(113045) 50\n3 Exam Fee(101009) 520\n4 Statement of Marks Fee(113003) 85\n5 CAP Fee(113031) 85\n6 Eligibility Fee(111006) 350\n7 Management ( Tuition) Fee(111029) 3060\n8 Study Material Fee(114031) 1600\n9 Disaster Fund Fee(103021) 20\n10 Study Center Fee(114030) 1200\n11 Internal Assessment Fee (111041) 150\nTotal Fees Paid 7620\nThis receipt is electronically generated, therefore, does not require a signature.\nPrinted On : 15/11/2022 20:19:59",
@@ -3586,52 +2283,18 @@
     },
     "null_reasons": {
       "roll_number": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "course": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "course": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": null,
-      "application_no": 1.0,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": 1.0,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": 1.0,
       "payment_mode": 1.0,
-      "payment_status": null,
-      "transaction_id": 1.0,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
@@ -3644,25 +2307,7 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "college_address": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "student_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "application_no": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -3698,25 +2343,7 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "fee_category": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "payment_mode": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_id": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -3758,19 +2385,11 @@
         "source_text": "SAVITRIBAI PHULE PUNE UNIVERSITY",
         "page": 1
       },
-      "college_address": {
-        "source_text": "School of Open Learning (Distance Education) - Ganeshkhind Rd, Pune, Maharashtra 411007",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Student Name: KARNAWAT SWAPNIL SANTOSH",
         "page": 1
       },
       "roll_number": null,
-      "application_no": {
-        "source_text": "Receipt No: 4863 Application No: 14205",
-        "page": 1
-      },
       "receipt_no": {
         "source_text": "Receipt No: 4863 Application No: 14205",
         "page": 1
@@ -3783,33 +2402,11 @@
         "source_text": "Admission Fee Receipt (Academic Year: 2022-2023)",
         "page": 1
       },
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": {
-        "source_text": "Fee Category: Within Maharashtra Total Course Fee: 7620",
-        "page": 1
-      },
       "payment_mode": {
         "source_text": "Transaction Type: Online Payment Transaction Number: 117921668465181771 Transaction Date: 14/11/2022 22:33:01",
         "page": 1
       },
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Transaction Type: Online Payment Transaction Number: 117921668465181771 Transaction Date: 14/11/2022 22:33:01",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total Fees Paid 7620",
         "page": 1
@@ -3819,7 +2416,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 1.0
   },
   {
     "file": "fee_12.pdf",
@@ -3843,35 +2441,15 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "INSTITUTE OF DISTANCE EDUCATION - UNIVERSITY OF MADRAS",
-      "college_address": null,
       "student_name": "JAYASRI.V",
       "roll_number": "C20101PBF6108",
-      "application_no": null,
       "receipt_no": null,
       "date": "08/02/2021",
       "academic_year": null,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": "E0000022021030660885",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": null,
       "fee_items": [],
       "fee_sum": null,
-      "transaction_charges": 23.6,
-      "gross_amount": 21123.6,
-      "pending_amount": null,
       "total_amount": 21100.0,
       "full_text_preview": "2/8/2021 :: INDIAN BANK - PRINT RECEIPT E-Receipt for Fee INSTITUTE OF DISTANCE EDUCATION - UNIVERSITY OF MADRAS REFERENCE NO: E0000022021030660885 DATE : 08/02/2021 REGISTRATION NUMBER C20101PBF6108 NAME OF THE STUDENT JAYASRI.V PURPOSE OF THE FEE Second Year Fee DEGREE PBF AMOUNT Rs. 21100 TOTAL FEE AMOUNT: Rs. 21100 /- TRANSACTION CHARGES: Rs. 23.60 /- GROSS AMOUNT PAID: Rs. 21123.60 /- * Payment made through (PG) Debit cards /Credit cards/Other Bank Net Banking facility. This is a system gen",
       "full_text": "2/8/2021 :: INDIAN BANK - PRINT RECEIPT\nE-Receipt for Fee\nINSTITUTE OF DISTANCE EDUCATION - UNIVERSITY OF MADRAS\nREFERENCE NO: E0000022021030660885 DATE : 08/02/2021\nREGISTRATION NUMBER C20101PBF6108\nNAME OF THE STUDENT JAYASRI.V\nPURPOSE OF THE FEE Second Year Fee\nDEGREE PBF\nAMOUNT Rs. 21100\nTOTAL FEE AMOUNT: Rs. 21100 /-\nTRANSACTION CHARGES: Rs. 23.60 /-\nGROSS AMOUNT PAID: Rs. 21123.60 /-\n* Payment made through (PG) Debit cards /Credit cards/Other Bank Net Banking facility. This\nis a system generated e- receipt. Signature is not required.\nhttps://apps.indianbank.in/muexam/PrintTPPGReceipt.aspx?refno=E0000022021030660885# 1 / 1",
@@ -3880,57 +2458,22 @@
       }
     },
     "null_reasons": {
-      "college_address": "not_found_in_document",
-      "application_no": "not_found_in_document",
       "receipt_no": "not_found_in_document",
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
       "course": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
       "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "pending_amount": "not_found_in_document",
       "fee_sum": "no_fee_items_detected"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": null,
       "student_name": 1.0,
       "roll_number": 1.0,
-      "application_no": null,
       "receipt_no": null,
       "date": 1.0,
       "academic_year": null,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": 1.0,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": 1.0,
-      "amount_in_words": null,
       "fee_sum": null,
-      "transaction_charges": 1.0,
-      "gross_amount": 1.0,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
@@ -3970,42 +2513,6 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "transaction_id": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "currency": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_charges": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "gross_amount": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "total_amount": {
         "source_ocr": 1.0,
         "format_match": 1.0,
@@ -4018,11 +2525,15 @@
     },
     "uncertain_fields": [],
     "validation": {
-      "status": "PASSED",
-      "math_check": "ok",
+      "status": "WARNING",
+      "math_check": "incomplete",
       "failed_rules": [],
-      "warnings": [],
-      "messages": []
+      "warnings": [
+        "receipt_no_missing"
+      ],
+      "messages": [
+        "receipt_no is missing."
+      ]
     },
     "conflicts": [],
     "evidence": {
@@ -4030,7 +2541,6 @@
         "source_text": "INSTITUTE OF DISTANCE EDUCATION - UNIVERSITY OF MADRAS",
         "page": 1
       },
-      "college_address": null,
       "student_name": {
         "source_text": "NAME OF THE STUDENT JAYASRI.V",
         "page": 1
@@ -4039,46 +2549,21 @@
         "source_text": "REGISTRATION NUMBER C20101PBF6108",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": null,
       "date": {
         "source_text": "REFERENCE NO: E0000022021030660885 DATE : 08/02/2021",
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "REFERENCE NO: E0000022021030660885 DATE : 08/02/2021",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": {
-        "source_text": "TRANSACTION CHARGES: Rs. 23.60 /-",
-        "page": 1
-      },
-      "gross_amount": {
-        "source_text": "GROSS AMOUNT PAID: Rs. 21123.60 /-",
-        "page": 1
-      },
-      "pending_amount": null,
       "total_amount": {
         "source_text": "TOTAL FEE AMOUNT: Rs. 21100 /-",
         "page": 1
       },
       "fee_sum": null
-    }
+    },
+    "overall_confidence": 1.0
   },
   {
     "file": "fee_13.pdf",
@@ -4102,30 +2587,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "TATA INSTITUTE OF SOCIAL SCIENCES",
-      "college_address": "V.N. Purav Marg, Deonar, Mumbai-400088",
       "student_name": "Pawar Surabhi Sandeep Smita",
       "roll_number": "MM2020PSY003",
-      "application_no": null,
       "receipt_no": "MM2020PSY003_92925",
       "date": "March 18, 2021",
       "academic_year": "2020-2022",
-      "semester": "2nd",
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": "107731055103",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": "student-tech-help@tiss.edu",
-      "phone": "022 2552 5252",
-      "website": "www.tiss.edu",
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Tuition Fees",
@@ -4164,9 +2632,6 @@
         }
       ],
       "fee_sum": 18300.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 18300.0,
       "full_text_preview": "TATA INSTITUTE OF SOCIAL SCIENCES (A Deemed University Under Section 3 of the UGC Act, 1956) V.N. Purav Marg, Deonar, Mumbai-400088 Web: www.tiss.edu | Call : 022 2552 5252 | Email : student-tech-help@tiss.edu Fee Receipt (Acknowledment Slip) Fee Receipt Number MM2020PSY003_92925 Registration Number/Enrollment MM2020PSY003 Number Student Name Pawar Surabhi Sandeep Smita Academic Year 2020-2022 Semester 2nd semester Campus Mumbai Master of Philosophy in Applied Psychology (Clinical and Counsellin",
       "full_text": "TATA INSTITUTE OF SOCIAL SCIENCES\n(A Deemed University Under Section 3 of the UGC Act, 1956)\nV.N. Purav Marg, Deonar, Mumbai-400088\nWeb: www.tiss.edu | Call : 022 2552 5252 | Email : student-tech-help@tiss.edu\nFee Receipt (Acknowledment Slip)\nFee Receipt Number MM2020PSY003_92925\nRegistration Number/Enrollment\nMM2020PSY003\nNumber\nStudent Name Pawar Surabhi Sandeep Smita\nAcademic Year 2020-2022\nSemester 2nd semester\nCampus Mumbai\nMaster of Philosophy in Applied Psychology (Clinical and Counselling\nProgram Name\nPractice)\nFee Amount Paid 18300.00\nBank Reference Number 107731055103\nFee Payment Date and Time March 18, 2021, 7:55 p.m.\nFee Breakup Details\nFee Head Amount\nTuition Fees 12000.0\nExamination Fee 800.0\nField Work Charges 0.0\nComputer Charges 1000.0\nStudent Union Fund 500.0\nDevelopment Fund 4000.0\nOutstanding 0.0\nExcess Fee Paid 0.0\nThis is computer generated receipt. No signature required.\nNote-Kindly take print out of this for future refrence. (For printing, press ctrl+p )",
@@ -4175,64 +2640,23 @@
       }
     },
     "null_reasons": {
-      "application_no": "not_found_in_document",
       "course": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": 1.0,
-      "application_no": null,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": 1.0,
-      "semester": 1.0,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": 1.0,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": 1.0,
-      "phone": 1.0,
-      "website": 1.0,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "college_address": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -4278,51 +2702,6 @@
         "reason": "embedded PDF text"
       },
       "academic_year": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "semester": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_id": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "email": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "phone": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "website": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -4364,10 +2743,6 @@
         "source_text": "TATA INSTITUTE OF SOCIAL SCIENCES",
         "page": 1
       },
-      "college_address": {
-        "source_text": "V.N. Purav Marg, Deonar, Mumbai-400088",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Student Name Pawar Surabhi Sandeep Smita",
         "page": 1
@@ -4376,7 +2751,6 @@
         "source_text": "MM2020PSY003",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "Fee Receipt Number MM2020PSY003_92925",
         "page": 1
@@ -4389,39 +2763,8 @@
         "source_text": "Academic Year 2020-2022",
         "page": 1
       },
-      "semester": {
-        "source_text": "Semester 2nd semester",
-        "page": 1
-      },
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Bank Reference Number 107731055103",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": {
-        "source_text": "Web: www.tiss.edu | Call : 022 2552 5252 | Email : student-tech-help@tiss.edu",
-        "page": 1
-      },
-      "phone": {
-        "source_text": "Web: www.tiss.edu | Call : 022 2552 5252 | Email : student-tech-help@tiss.edu",
-        "page": 1
-      },
-      "website": {
-        "source_text": "Web: www.tiss.edu | Call : 022 2552 5252 | Email : student-tech-help@tiss.edu",
-        "page": 1
-      },
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Fee Amount Paid 18300.00",
         "page": 1
@@ -4431,7 +2774,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 1.0
   },
   {
     "file": "fee_14.pdf",
@@ -4455,30 +2799,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": null,
-      "college_address": null,
       "student_name": null,
       "roll_number": null,
-      "application_no": null,
       "receipt_no": null,
       "date": "2021/07/22",
       "academic_year": null,
-      "semester": null,
       "course": "Graduation Fee Addictions and Mental Health see incidental",
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": "www.durhamcollege.ca",
-      "currency": "CAD",
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Student Name Tuition Fee Prachi Shah",
@@ -4497,9 +2824,6 @@
         }
       ],
       "fee_sum": 18179.09,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": null,
       "full_text_preview": "Date (YYYY/MM/DD): 2021/07/22 FEE ESTIMATE Student Name Tuition Fee Prachi Shah $16,156.09 Student ID Incidental Fees (includes U Pass) 100840755 $3,162.79 Program Graduation Fee Addictions and Mental Health see incidental Program Code Health/Medical Insurance (mandatory) ADMH see incidental Length Program Supply Fee Year 1 of 1 (3 consecutive semesters) $0.00 Start Date: Additional Program Fee (YYYY/MM/DD) Start date: 2022/01/10 Completion date: 2022/12/31 see incidental Type Full-time TOTAL DU",
       "full_text": "Date (YYYY/MM/DD): 2021/07/22\nFEE ESTIMATE\nStudent Name Tuition Fee Prachi Shah $16,156.09\nStudent ID Incidental Fees (includes U Pass) 100840755 $3,162.79\nProgram Graduation Fee Addictions and Mental Health see incidental\nProgram Code Health/Medical Insurance (mandatory) ADMH see incidental\nLength Program Supply Fee Year 1 of 1 (3 consecutive semesters) $0.00\nStart Date: Additional Program Fee\n(YYYY/MM/DD) Start date: 2022/01/10\nCompletion date: 2022/12/31 see incidental\nType Full-time TOTAL DUE\n$19,318.88\n***All fees are quoted in Canadian Dollars CAD. Please be advised that the fees noted above are an estimate. January 2022 fees are\nnot yet approved, please anticipate an increase to the fees shown above. All students MUST accept their offer and pay their fees\nthrough their MyCampus portal only. Seats are not guaranteed until payment of fees for first semester as noted in Box 25 of your\nLetter of Acceptance are received in full. After you have completed your timetable registration, please check your MyCampus account\nto view updated fees owed. Students are responsible for all charges as listed on their MyCampus portal once they have registered in a\ntimetable, and all fees are assessed and charged to the student's account.***\nStudents may be charged a $150.00 late payment fee for any payment received after the due dates.\nWithdrawals: Please refer to and read our official withdrawal and refund policy at: https://www.durhamcollege.ca/wp-\ncontent/uploads/international-student-withdrawal-and-refund-policy.pdf. All international student withdrawal or refund requests are\nhandled through the International Office. Students must meet the withdrawal and refund policy requirements plus complete and sign an\nofficial withdrawal form and submit other documents, including the refusal letter from the Canadian Embassy for visa refusals, as\nrequested to be eligible for any refund. Be advised that any refunds that are authorized will be less the application fee, tuition and\nancillary fee as per MTCU Policy, and other fees as outlined in our withdrawal and refund policy. Study Permits are issued based on\nletters of admission to Durham College, so international students are expected to attend this college. There will be no refunds for requests\nreceived after the 10th official day of the semester. Failure to attend does not constitute a withdrawal.\nBy paying your fees, you are agreeing to the terms and conditions as stated on this letter of acceptance, as well as the above\nlinked withdrawal policy document.\nLiving Costs\nThe following is the approximate living costs for 1 school year (8 months) in Oshawa, Ontario, Canada for a student living on their own off\ncampus:\nHousing - $450 - $1250 per month;\nFood $150/week;\nBooks and other school supplies $500 - $2000; and\nLaptop Computer (depending on program) $700 – $ 1000\nCosts are not guaranteed and vary according to each individual student and their needs and spending habits. Other costs to take into\nconsideration include: cell phones, phone cards, extra activities (i.e. skiing, bus trips) winter clothing, flights back home, visa renewal\nfees.\n3 ofPage 3",
@@ -4509,60 +2833,23 @@
     },
     "null_reasons": {
       "college_name": "not_found_in_document",
-      "college_address": "not_found_in_document",
       "student_name": "not_found_in_document",
       "roll_number": "not_found_in_document",
-      "application_no": "not_found_in_document",
       "receipt_no": "not_found_in_document",
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
       "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document",
       "total_amount": "not_found_in_document"
     },
     "confidence": {
       "college_name": null,
-      "college_address": null,
       "student_name": null,
       "roll_number": null,
-      "application_no": null,
       "receipt_no": null,
       "date": 1.0,
       "academic_year": null,
-      "semester": null,
       "course": 0.975,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": 1.0,
-      "currency": 1.0,
-      "amount_in_words": null,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": null
     },
     "confidence_breakdown": {
@@ -4581,24 +2868,6 @@
         "multi_pass_agreement": 1.0,
         "input_quality": 1.0,
         "final_score": 0.975,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "website": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "currency": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
@@ -4621,59 +2890,39 @@
         "college_name_missing",
         "student_name_missing",
         "total_amount_missing",
-        "receipt_identifier_missing"
+        "receipt_no_missing"
       ],
       "messages": [
         "college_name is missing.",
         "student_name is missing.",
         "total_amount is missing.",
-        "Neither receipt_no nor transaction_id was found."
+        "receipt_no is missing."
       ]
     },
     "conflicts": [],
     "evidence": {
       "college_name": null,
-      "college_address": null,
       "student_name": null,
       "roll_number": null,
-      "application_no": null,
       "receipt_no": null,
       "date": {
         "source_text": "Date (YYYY/MM/DD): 2021/07/22",
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Program Graduation Fee Addictions and Mental Health see incidental",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": {
-        "source_text": "Withdrawals: Please refer to and read our official withdrawal and refund policy at: https://www.durhamcollege.ca/wp-",
-        "page": 1
-      },
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": null,
       "fee_sum": {
         "source_text": "sum of 3 fee items = 18179.09",
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.992
   },
   {
     "file": "fee_15.pdf",
@@ -4697,30 +2946,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "S.N.D.T. Women's University",
-      "college_address": "Section Name : [0383] Department Of Sociology, Churchgate, Mumbai",
       "student_name": "SAYYED NAHID ANJUM ABBAS",
       "roll_number": null,
-      "application_no": null,
       "receipt_no": "801549/2021",
       "date": "26 August, 2020",
       "academic_year": "2020-21",
-      "semester": null,
       "course": null,
-      "department": "Of Sociology, Churchgate, Mumbai",
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": "27AACTS2211D1Z0",
-      "email": "sayyednahid01@icloud.com",
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "Two Thousand Nine Hundred Thirteen Rupees Only",
       "fee_items": [
         {
           "name": "Development Fees From Student - Institute Share",
@@ -4809,9 +3041,6 @@
         }
       ],
       "fee_sum": 2913.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 2913.0,
       "full_text_preview": "A - S0383 S.N.D.T. Women's University University Copy Receipt No : Date : Wednesday, 26 August, 2020801549/2021 Section Name : [0383] Department Of Sociology, Churchgate, Mumbai Received From : SAYYED NAHID ANJUM ABBAS Narration : Being Dept. Of Sociology M.A. Part 2 Admission Fees Received AY 2020-21 Installment 1 Email Address Mobile No. : : sayyednahid01@icloud.com 7304111574 On Account Of Amount [Rs] 1. 0111 AR10101001 Development Fees From Student - Institute Share 500.00 2. 0223 AR21202004",
       "full_text": "A - S0383\nS.N.D.T. Women's University\nUniversity Copy\nReceipt No : Date : Wednesday, 26 August, 2020801549/2021\nSection Name : [0383] Department Of Sociology, Churchgate, Mumbai\nReceived From : SAYYED NAHID ANJUM ABBAS\nNarration : Being Dept. Of Sociology M.A. Part 2 Admission Fees Received AY 2020-21\nInstallment 1\nEmail Address Mobile No. : : sayyednahid01@icloud.com 7304111574\nOn Account Of Amount [Rs]\n1. 0111 AR10101001 Development Fees From Student - Institute Share 500.00\n2. 0223 AR21202004 Identity Card Fee 75.00\n3. 0227 AR21202005A E-Suvidha Fee - Gross 75.00\n4. 0230 AR21202006A Students Welfare Fee - Gross 100.00\n5. 0233 AR21202007A Medical Fee - Gross 100.00\n6. 0236 AR21202008A Sports Fee - Gross 150.00\n7. 0239 AR21202009A Disaster Management Fee - Gross 10.00\n8. 0242 AR21202010A Ashwamedh/ Avishkar/ Indradhanushya Fee - Gross 30.00\n9. 0260 AR21203001 Gymkhana Fee 500.00\n10. 0355 AR21203096 Insurance Fees 25.00\n11. 0406 AR21206002 Database Membership Fees 100.00\n(This copy is to submit to respective section for which payee paid/paying this.) 2020 - 2021\n12. 0412 AR21207002 Fine/ Miscellaneous Fee 23.00\n13. 0413 AR21207003 Magazine Fee 75.00\n14. 6304 AR21202016A Convocation Fee - Gross 500.00\n15. 6318 AR21202022A Passing Certificate Fee - Gross 200.00\n16. 6327 AR21202025A Association Fee - Gross 250.00\n17. 6370 AR21201025A Alumni Fee - Gross 200.00\nSubject To Relisation Receipt Total 2,913.00\nRupees (in words) : Two Thousand Nine Hundred Thirteen Rupees Only.\nPayment Details : 1 Card\n1. 26.08.20 2,913.00 By Card 2202060414460987,\nDepartment : 0383 -Department Of Sociology, Churchgate, Mumbai (PG Department)\nGST Number: 27AACTS2211D1Z0\nReceipt Type: StudentFees\nReceiver : Online Receipt Counter Registrar SNDT, University, Mumbai\nMonday, 26 July, 2021 02:01 pm [AD: 1721811193, ADMIN-PC, shalaka, 12924] Page 1 of 1",
@@ -4821,66 +3050,23 @@
     },
     "null_reasons": {
       "roll_number": "not_found_in_document",
-      "application_no": "not_found_in_document",
-      "semester": "not_found_in_document",
       "course": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": null,
-      "application_no": null,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": 1.0,
-      "semester": null,
       "course": null,
-      "department": 1.0,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": 1.0,
-      "email": 1.0,
-      "phone": null,
-      "website": null,
-      "currency": 1.0,
-      "amount_in_words": 0.975,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "college_address": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -4922,51 +3108,6 @@
         "multi_pass_agreement": 1.0,
         "input_quality": 1.0,
         "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "department": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "gst_no": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "email": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "currency": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "amount_in_words": {
-        "source_ocr": 1.0,
-        "format_match": 0.9,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 0.975,
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
@@ -5003,16 +3144,11 @@
         "source_text": "S.N.D.T. Women's University",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Section Name : [0383] Department Of Sociology, Churchgate, Mumbai",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Received From : SAYYED NAHID ANJUM ABBAS",
         "page": 1
       },
       "roll_number": null,
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No : Date : Wednesday, 26 August, 2020801549/2021",
         "page": 1
@@ -5025,33 +3161,8 @@
         "source_text": "Narration : Being Dept. Of Sociology M.A. Part 2 Admission Fees Received AY 2020-21",
         "page": 1
       },
-      "semester": null,
       "course": null,
-      "department": {
-        "source_text": "Section Name : [0383] Department Of Sociology, Churchgate, Mumbai",
-        "page": 1
-      },
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": {
-        "source_text": "GST Number: 27AACTS2211D1Z0",
-        "page": 1
-      },
-      "email": {
-        "source_text": "Email Address Mobile No. : : sayyednahid01@icloud.com 7304111574",
-        "page": 1
-      },
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Subject To Relisation Receipt Total 2,913.00",
         "page": 1
@@ -5061,7 +3172,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 1.0
   },
   {
     "file": "fee_16.pdf",
@@ -5085,30 +3197,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "Institute of Distance and Open Learning, University of Mumbai",
-      "college_address": "Dr. Shankar Dayal Sharma Bhavan, Vidyanagari, Kalina, Santacruz East, Mumbai - 400098",
       "student_name": "QURESHI ZEENAT IMTIYAZ MINAZ",
       "roll_number": null,
-      "application_no": "216488",
       "receipt_no": "61194",
       "date": "23/12/2021",
       "academic_year": "2021-2022",
-      "semester": null,
       "course": null,
-      "department": "Institute of Distance and Open Learning[279]",
-      "division": null,
-      "fee_category": null,
       "payment_mode": "Online Payment",
-      "payment_status": null,
-      "transaction_id": "211721640261025",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "E-Suvidha",
@@ -5212,9 +3307,6 @@
         }
       ],
       "fee_sum": 6815.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 6815.0,
       "full_text_preview": "Institute of Distance and Open Learning, University of Mumbai Dr. Shankar Dayal Sharma Bhavan, Vidyanagari, Kalina, Santacruz East, Mumbai - 400098, Maharashtra(India) Admission Fee Receipt (Academic Year: 2021-2022) Receipt No: 61194 Application No: 216488 Programme Name: M.A. Part I CBCS (Economics, English, Hindi, History, Marathi, Politics, Sociology) Faculty Name [Code]: Institute of Distance and Open Learning[279] Student Name: QURESHI ZEENAT IMTIYAZ MINAZ Fee Category: Regular with Eligib",
       "full_text": "Institute of Distance and Open Learning, University of Mumbai\nDr. Shankar Dayal Sharma Bhavan, Vidyanagari, Kalina, Santacruz East, Mumbai - 400098,\nMaharashtra(India)\nAdmission Fee Receipt (Academic Year: 2021-2022)\nReceipt No: 61194 Application No: 216488\nProgramme Name: M.A. Part I CBCS (Economics, English, Hindi, History, Marathi, Politics, Sociology)\nFaculty Name [Code]: Institute of Distance and Open Learning[279]\nStudent Name: QURESHI ZEENAT IMTIYAZ MINAZ\nFee Category: Regular with Eligibility and Doc Verification Fees for MS Total Course Fee: 6815\nTransaction Type: Online Payment Transaction Number: 211721640261025 Transaction Date: 23/12/2021 12:03:45\nSr.No. Description Amount\n1 E-Suvidha 50\n2 Other Fee/ Extra Curricular Acitivity 125\n3 Disaster Relief Fund 10\n4 Student Welfare Fund 0\n5 Vice Chancellor's Fund 20\n6 E-Charges 20\n7 Application Fees 20\n8 Adm. Processing Fee 200\n9 Eligibility Fee 200\n10 Document Verification Fee 400\n11 Library Fee 500\n12 Development Fee 375\n13 Utility Fee 250\n14 I-Card Fee 50\n15 Statement of Marks and Certificate 100\n16 Registration Fee 1025\n17 University Exam Fee 2410\n18 Miscellaneous Fee 40\n19 Eligibility Form Fee 20\n20 Tution Fee 1000\nTotal Fees Paid 6815\nThis receipt is electronically generated, therefore, does not require a signature.\nPrinted On : 23/12/2021 14:25:20",
@@ -5224,52 +3316,18 @@
     },
     "null_reasons": {
       "roll_number": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "course": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "course": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": null,
-      "application_no": 1.0,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": 1.0,
-      "semester": null,
       "course": null,
-      "department": 1.0,
-      "division": null,
-      "fee_category": null,
       "payment_mode": 1.0,
-      "payment_status": null,
-      "transaction_id": 1.0,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
@@ -5282,25 +3340,7 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "college_address": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "student_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "application_no": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -5336,25 +3376,7 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "department": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "payment_mode": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_id": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -5396,19 +3418,11 @@
         "source_text": "Institute of Distance and Open Learning, University of Mumbai",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Dr. Shankar Dayal Sharma Bhavan, Vidyanagari, Kalina, Santacruz East, Mumbai - 400098,",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Student Name: QURESHI ZEENAT IMTIYAZ MINAZ",
         "page": 1
       },
       "roll_number": null,
-      "application_no": {
-        "source_text": "Receipt No: 61194 Application No: 216488",
-        "page": 1
-      },
       "receipt_no": {
         "source_text": "Receipt No: 61194 Application No: 216488",
         "page": 1
@@ -5421,33 +3435,11 @@
         "source_text": "Admission Fee Receipt (Academic Year: 2021-2022)",
         "page": 1
       },
-      "semester": null,
       "course": null,
-      "department": {
-        "source_text": "Faculty Name [Code]: Institute of Distance and Open Learning[279]",
-        "page": 1
-      },
-      "division": null,
-      "fee_category": null,
       "payment_mode": {
         "source_text": "Transaction Type: Online Payment Transaction Number: 211721640261025 Transaction Date: 23/12/2021 12:03:45",
         "page": 1
       },
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Transaction Type: Online Payment Transaction Number: 211721640261025 Transaction Date: 23/12/2021 12:03:45",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total Fees Paid 6815",
         "page": 1
@@ -5457,7 +3449,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 1.0
   },
   {
     "file": "fee_17.pdf",
@@ -5481,30 +3474,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "GUJARAT TECHNOLOGICAL UNIVERSITY",
-      "college_address": "Nr. Vishwakarma Government Engineering College Nr.Visat Three Roads, Visat - Gandhinagar Highway",
       "student_name": "Punjani Nazmeen Mehboobbhai",
       "roll_number": "207290592200",
-      "application_no": null,
       "receipt_no": "2020-21/MF/0082308",
       "date": "03/03/2021",
       "academic_year": "2020-21",
-      "semester": "First",
       "course": "Mb (Mba)",
-      "department": null,
-      "division": "A",
-      "fee_category": "Amount",
       "payment_mode": "Online",
-      "payment_status": null,
-      "transaction_id": "30222331",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": "079-23267521",
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "Rupees One Hundred Fifty Only",
       "fee_items": [
         {
           "name": "Enrollment Fee",
@@ -5513,9 +3489,6 @@
         }
       ],
       "fee_sum": 150.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 150.0,
       "full_text_preview": "GUJARAT TECHNOLOGICAL UNIVERSITY Nr. Vishwakarma Government Engineering College Nr.Visat Three Roads, Visat - Gandhinagar Highway Chandkheda, Ahmedabad – 382424 - Gujarat, Contact - 079-23267521/570 Receipt Receipt No : 2020-21/MF/0082308 Payment Date : 03/03/2021 Name : Punjani Nazmeen Mehboobbhai Enrollment No : 207290592200 Program : Mb (Mba) Year : 2020-21 Semester: First Year/Semester I Division : A Sr No. Fee Type Amount 1 Enrollment Fee 150.00 Total Amount Paid : 150.00 Amount In Words : ",
       "full_text": "GUJARAT TECHNOLOGICAL UNIVERSITY\nNr. Vishwakarma Government Engineering College Nr.Visat Three Roads, Visat - Gandhinagar Highway\nChandkheda, Ahmedabad – 382424 - Gujarat, Contact - 079-23267521/570\nReceipt\nReceipt No : 2020-21/MF/0082308 Payment Date : 03/03/2021\nName : Punjani Nazmeen Mehboobbhai Enrollment No : 207290592200\nProgram : Mb (Mba) Year : 2020-21\nSemester: First Year/Semester I Division : A\nSr No. Fee Type Amount\n1 Enrollment Fee 150.00\nTotal Amount Paid : 150.00\nAmount In Words : Rupees One Hundred Fifty Only\nDetails of Payment\nPayment Mode : Online Txn No. 30222331\nThis receipt is electronically generated and does not require a signature",
@@ -5523,63 +3496,21 @@
         "1": "embedded_text"
       }
     },
-    "null_reasons": {
-      "application_no": "not_found_in_document",
-      "department": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
-    },
+    "null_reasons": {},
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": 1.0,
-      "application_no": null,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": 1.0,
-      "semester": 1.0,
       "course": 0.975,
-      "department": null,
-      "division": 0.875,
-      "fee_category": 1.0,
       "payment_mode": 1.0,
-      "payment_status": null,
-      "transaction_id": 1.0,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": 1.0,
-      "website": null,
-      "currency": 1.0,
-      "amount_in_words": 0.975,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "college_address": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -5633,15 +3564,6 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "semester": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "course": {
         "source_ocr": 1.0,
         "format_match": 0.9,
@@ -5651,66 +3573,12 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "division": {
-        "source_ocr": 1.0,
-        "format_match": 0.5,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 0.875,
-        "is_uncertain": false,
-        "reason": "embedded PDF text; weak format match (0.50)"
-      },
-      "fee_category": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "payment_mode": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
         "input_quality": 1.0,
         "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "transaction_id": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "phone": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "currency": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "amount_in_words": {
-        "source_ocr": 1.0,
-        "format_match": 0.9,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 0.975,
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
@@ -5747,10 +3615,6 @@
         "source_text": "GUJARAT TECHNOLOGICAL UNIVERSITY",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Nr. Vishwakarma Government Engineering College Nr.Visat Three Roads, Visat - Gandhinagar Highway",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Name : Punjani Nazmeen Mehboobbhai Enrollment No : 207290592200",
         "page": 1
@@ -5759,7 +3623,6 @@
         "source_text": "Name : Punjani Nazmeen Mehboobbhai Enrollment No : 207290592200",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No : 2020-21/MF/0082308 Payment Date : 03/03/2021",
         "page": 1
@@ -5772,45 +3635,14 @@
         "source_text": "Program : Mb (Mba) Year : 2020-21",
         "page": 1
       },
-      "semester": {
-        "source_text": "Semester: First Year/Semester I Division : A",
-        "page": 1
-      },
       "course": {
         "source_text": "Program : Mb (Mba) Year : 2020-21",
-        "page": 1
-      },
-      "department": null,
-      "division": {
-        "source_text": "Semester: First Year/Semester I Division : A",
-        "page": 1
-      },
-      "fee_category": {
-        "source_text": "Sr No. Fee Type Amount",
         "page": 1
       },
       "payment_mode": {
         "source_text": "Payment Mode : Online Txn No. 30222331",
         "page": 1
       },
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Payment Mode : Online Txn No. 30222331",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": {
-        "source_text": "Chandkheda, Ahmedabad – 382424 - Gujarat, Contact - 079-23267521/570",
-        "page": 1
-      },
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total Amount Paid : 150.00",
         "page": 1
@@ -5820,7 +3652,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.997
   },
   {
     "file": "fee_18.pdf",
@@ -5844,30 +3677,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "Maniben Nanavati Women's College",
-      "college_address": "Vallabhbhai Road, Vile Parle (West), Mumbai - 400056",
       "student_name": "DHRUVIKA AMIT VORA",
       "roll_number": null,
-      "application_no": null,
       "receipt_no": "5013",
       "date": "23-09-2021",
       "academic_year": "2021-2022",
-      "semester": null,
       "course": "MA-I ( PSYCHOLOGY )",
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": "Cash Seal",
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Ashamedh &",
@@ -5971,9 +3787,6 @@
         }
       ],
       "fee_sum": 30531.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 0.0,
       "total_amount": 35000.0,
       "full_text_preview": "Name : DHRUVIKA AMIT VORA Maniben Nanavati Women's College Academic Year : 2021-2022 Vallabhbhai Road, Vile Parle (West), Mumbai - 400056 Mobile : 9869784208 Class : MA-I ( PSYCHOLOGY ) FEES RECEIPT Receipt No. : 5013 Date : 23-09-2021 MNWC SCNWI1 SCNWI2 SCNWI3 SCNWI4 SCNWI5 Heads Amount Heads Amount Heads Amount Heads Amount Heads Amount Heads Amount Ashamedh & 30 Admission 550 Annual Tuition 5000 Psychology 8000 Psychology 9000 Avishkar Fee Fee Miscellaneous 300 Fee Fees Fees 1 Disaster Co Fee",
       "full_text": "Name : DHRUVIKA AMIT VORA\nManiben Nanavati Women's College Academic Year : 2021-2022\nVallabhbhai Road, Vile Parle (West), Mumbai - 400056\nMobile : 9869784208\nClass : MA-I ( PSYCHOLOGY )\nFEES RECEIPT\nReceipt No. : 5013\nDate : 23-09-2021\nMNWC SCNWI1 SCNWI2 SCNWI3 SCNWI4 SCNWI5\nHeads Amount Heads Amount Heads Amount Heads Amount Heads Amount Heads Amount\nAshamedh & 30 Admission 550 Annual Tuition 5000 Psychology 8000 Psychology 9000\nAvishkar Fee Fee Miscellaneous 300 Fee Fees Fees 1\nDisaster Co Fee\nManagement 10 Curricular 100 College 1000\nFee Fee Library Fee\nE-Suvidha 75 College 60 Development 3000\nFee Diary Fees Fee / Infra\nEnrollment 300 Insurance 25 Gymkhana 700\nFee Fee Fee\nSports Fee 150 Student Identity Card 75\nStudents Committee 500 Fee\nWelfare Fees 100 Fees Laboratory\nFee 2500\nUniversity 2000\nExam Fees Magazine Fee 75\nUniversity Medical Fee 100\nLibrary Fees 100 Subject\n(Database) Association 250\nUniversity Fee\nPractical 1000\nExam Fee\nFees Paid: 35000 Payment Type: Cash Seal\nBalance amount: 0",
@@ -5982,67 +3795,22 @@
       }
     },
     "null_reasons": {
-      "roll_number": "not_found_in_document",
-      "application_no": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document"
+      "roll_number": "not_found_in_document"
     },
     "confidence": {
       "college_name": 1.0,
-      "college_address": 1.0,
       "student_name": 1.0,
       "roll_number": null,
-      "application_no": null,
       "receipt_no": 1.0,
       "date": 1.0,
       "academic_year": 1.0,
-      "semester": null,
       "course": 0.975,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": 1.0,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 1.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 1.0,
       "total_amount": 1.0
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
-      "college_address": {
         "source_ocr": 1.0,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -6114,15 +3882,6 @@
         "is_uncertain": false,
         "reason": "embedded PDF text"
       },
-      "pending_amount": {
-        "source_ocr": 1.0,
-        "format_match": 1.0,
-        "multi_pass_agreement": 1.0,
-        "input_quality": 1.0,
-        "final_score": 1.0,
-        "is_uncertain": false,
-        "reason": "embedded PDF text"
-      },
       "total_amount": {
         "source_ocr": 1.0,
         "format_match": 1.0,
@@ -6175,16 +3934,11 @@
         "source_text": "Maniben Nanavati Women's College Academic Year : 2021-2022",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Vallabhbhai Road, Vile Parle (West), Mumbai - 400056",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Name : DHRUVIKA AMIT VORA",
         "page": 1
       },
       "roll_number": null,
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No. : 5013",
         "page": 1
@@ -6197,31 +3951,12 @@
         "source_text": "Maniben Nanavati Women's College Academic Year : 2021-2022",
         "page": 1
       },
-      "semester": null,
       "course": {
         "source_text": "Class : MA-I ( PSYCHOLOGY )",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": {
         "source_text": "Fees Paid: 35000 Payment Type: Cash Seal",
-        "page": 1
-      },
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": {
-        "source_text": "Balance amount: 0",
         "page": 1
       },
       "total_amount": {
@@ -6233,7 +3968,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.997
   },
   {
     "file": "fee_19.pdf",
@@ -6258,30 +3994,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "Dr.Bhanuben Nanavati Career Development Centre",
-      "college_address": "Vallabhbhai Road, Vile Parle (West), Mumbai-400056 CIass : P.G.DIPLOMA IN ARTS BASED THERAPY (1 YEAR)",
       "student_name": "RISHITA VINAY JAIN",
       "roll_number": null,
-      "application_no": null,
       "receipt_no": "20",
       "date": "19-05-2023",
       "academic_year": "2023-2024",
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": "Cheque",
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": "ICICI BANK",
-      "cheque_no": "001361",
-      "cheque_date": "19-05-2023",
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "ADMISSION FEES",
@@ -6320,9 +4039,6 @@
         }
       ],
       "fee_sum": 55000.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 0.0,
       "total_amount": 55000.0,
       "full_text_preview": "Dr.Bhanuben Nanavati Career Development Centre Name:RISHITA VINAY JAIN Conducted by AcademicYear:2023-2024 Shree Chandulal Nanavati Women's Institute & Girls' High School Mobile:9819744554 Vallabhbhai Road, Vile Parle (West), Mumbai-400056 CIass : P.G.DIPLOMA IN ARTS BASED THERAPY (1 YEAR) FEES RECEIPT Receipt No. : 20 Date : 19-05-2023 speah Amount ADMISSION FEES 1500 TUITION FEES 22900 MAINTENANCE-DEVFEES 1500 IDENTITY CARD FEES 100 SUPERVISION CHARGES 4000 MATERIALFEES 17500 MISCELLANEOUS FEE",
       "full_text": "Dr.Bhanuben Nanavati Career Development Centre Name:RISHITA VINAY JAIN\nConducted by AcademicYear:2023-2024\nShree Chandulal Nanavati Women's Institute & Girls' High School Mobile:9819744554\nVallabhbhai Road, Vile Parle (West), Mumbai-400056 CIass : P.G.DIPLOMA IN ARTS BASED THERAPY (1 YEAR)\nFEES RECEIPT\nReceipt No. : 20\nDate : 19-05-2023\nspeah Amount\nADMISSION FEES 1500\nTUITION FEES 22900\nMAINTENANCE-DEVFEES 1500\nIDENTITY CARD FEES 100\nSUPERVISION CHARGES 4000\nMATERIALFEES 17500\nMISCELLANEOUS FEES 7500\nFees Paid: 55000 Payment Type: Cheque Cheque No.: 001361\nCheque Date.: 19-05-2023 Bank Name: ICICI BANK\nBranch Name: .D.CE\nSEAL & SIGN\nBalance amount: 0",
@@ -6332,64 +4048,22 @@
     },
     "null_reasons": {
       "roll_number": "not_found_in_document",
-      "application_no": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "course": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document"
+      "course": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.876,
-      "college_address": 0.876,
       "student_name": 0.876,
       "roll_number": null,
-      "application_no": null,
       "receipt_no": 0.876,
       "date": 0.876,
       "academic_year": 0.876,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": 0.876,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": 0.876,
-      "cheque_no": 0.876,
-      "cheque_date": 0.876,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 0.876,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": 0.876,
       "total_amount": 0.876
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 0.85,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.908,
-        "final_score": 0.876,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "college_address": {
         "source_ocr": 0.85,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -6443,43 +4117,7 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "bank_name": {
-        "source_ocr": 0.85,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.908,
-        "final_score": 0.876,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "cheque_no": {
-        "source_ocr": 0.85,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.908,
-        "final_score": 0.876,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "cheque_date": {
-        "source_ocr": 0.85,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.908,
-        "final_score": 0.876,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
       "fee_sum": {
-        "source_ocr": 0.85,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.908,
-        "final_score": 0.876,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "pending_amount": {
         "source_ocr": 0.85,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -6512,16 +4150,11 @@
         "source_text": "Dr.Bhanuben Nanavati Career Development Centre Name:RISHITA VINAY JAIN",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Vallabhbhai Road, Vile Parle (West), Mumbai-400056 CIass : P.G.DIPLOMA IN ARTS BASED THERAPY (1 YEAR)",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Dr.Bhanuben Nanavati Career Development Centre Name:RISHITA VINAY JAIN",
         "page": 1
       },
       "roll_number": null,
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No. : 20",
         "page": 1
@@ -6534,37 +4167,9 @@
         "source_text": "Conducted by AcademicYear:2023-2024",
         "page": 1
       },
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": {
         "source_text": "Fees Paid: 55000 Payment Type: Cheque Cheque No.: 001361",
-        "page": 1
-      },
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": {
-        "source_text": "Cheque Date.: 19-05-2023 Bank Name: ICICI BANK",
-        "page": 1
-      },
-      "cheque_no": {
-        "source_text": "Fees Paid: 55000 Payment Type: Cheque Cheque No.: 001361",
-        "page": 1
-      },
-      "cheque_date": {
-        "source_text": "Cheque Date.: 19-05-2023 Bank Name: ICICI BANK",
-        "page": 1
-      },
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": {
-        "source_text": "Balance amount: 0",
         "page": 1
       },
       "total_amount": {
@@ -6576,7 +4181,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.876
   },
   {
     "file": "fee_20.pdf",
@@ -6602,30 +4208,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "SHIVAJI UNIVRESITY,KOLHAPUR",
-      "college_address": null,
       "student_name": "THORWAT SANJIVANI DNYANDEV",
       "roll_number": null,
-      "application_no": null,
       "receipt_no": "145446",
       "date": "26-09-2023",
       "academic_year": null,
-      "semester": null,
       "course": "7819 M.B.A.CBCS(Distance Mode)",
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": "AX1854f2ed0a20c40ef828df71357b3489f",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Eligibility Fee",
@@ -6689,9 +4278,6 @@
         }
       ],
       "fee_sum": 24525.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 24525.0,
       "full_text_preview": "SHIVAJI UNIVRESITY,KOLHAPUR Payment Gateway Receipt Receipt No. 145446 Receipt Date :26-09-2023 Received From : THORWAT SANJIVANI DNYANDEV Course : 7819 M.B.A.CBCS(Distance Mode) Modeof Instrument Idn : Utr. No. AX1854f2ed0a20c40ef828df71357b3489f Sr. No. Particulars Budget Amount (Rs.) Eligibility Fee A.59.R.1 100 Exam. Fee A.3.R.7 1490 RegistrationFee A.59.R.1 1860 Tution / Course Fee A.59.R.1.2 20030 Examination Late Fee A.59.R.1 ExaminationSuperLateFee A.59.R.1 CostofApplicationForm A.59.R.1",
       "full_text": "SHIVAJI UNIVRESITY,KOLHAPUR\nPayment Gateway Receipt\nReceipt No. 145446\nReceipt Date :26-09-2023\nReceived From : THORWAT SANJIVANI DNYANDEV\nCourse : 7819 M.B.A.CBCS(Distance Mode)\nModeof Instrument Idn :\nUtr. No. AX1854f2ed0a20c40ef828df71357b3489f\nSr. No. Particulars Budget Amount (Rs.)\nEligibility Fee A.59.R.1 100\nExam. Fee A.3.R.7 1490\nRegistrationFee A.59.R.1 1860\nTution / Course Fee A.59.R.1.2 20030\nExamination Late Fee A.59.R.1\nExaminationSuperLateFee A.59.R.1\nCostofApplicationForm A.59.R.1 20\nSale of S.I.M. Fee A.59.R.2\nProspectus Fee A.59.R.2 20\n10 E-Facility Fee A.59.R.1 50\n11 Study Centre Fee A.59.R.1 775\n12 Dhwaj Nidhi A.59.R.3 10\n13 Receipt for Student, Parents, Teacher And Administrative Staff E.3.R.49 100\nWelfare Fund\n14 Youth Hostel E.4.R.110 50\n15 Students Accident/Medical HelpFundFee E.4.R.115 20\nTotal (Rs.) : 24525\nRUPEES TWENTY-FOUR THOUSAND FIVE HUNDRED TWENTY-FIVE ONLY\n26-Sep-2023\nComputer generated receipt, Signature not required.",
@@ -6700,57 +4286,20 @@
       }
     },
     "null_reasons": {
-      "college_address": "not_found_in_document",
       "roll_number": "not_found_in_document",
-      "application_no": "not_found_in_document",
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.874,
-      "college_address": null,
       "student_name": 0.874,
       "roll_number": null,
-      "application_no": null,
       "receipt_no": 0.874,
       "date": 0.874,
       "academic_year": null,
-      "semester": null,
       "course": 0.849,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": 0.874,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": 0.781,
-      "amount_in_words": null,
       "fee_sum": 0.874,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 0.874
     },
     "confidence_breakdown": {
@@ -6799,24 +4348,6 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "transaction_id": {
-        "source_ocr": 0.833,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.939,
-        "final_score": 0.874,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "currency": {
-        "source_ocr": 0.6,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.939,
-        "final_score": 0.781,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
       "fee_sum": {
         "source_ocr": 0.833,
         "format_match": 1.0,
@@ -6850,13 +4381,11 @@
         "source_text": "SHIVAJI UNIVRESITY,KOLHAPUR",
         "page": 1
       },
-      "college_address": null,
       "student_name": {
         "source_text": "Received From : THORWAT SANJIVANI DNYANDEV",
         "page": 1
       },
       "roll_number": null,
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No. 145446",
         "page": 1
@@ -6866,30 +4395,11 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Course : 7819 M.B.A.CBCS(Distance Mode)",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Utr. No. AX1854f2ed0a20c40ef828df71357b3489f",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total (Rs.) : 24525",
         "page": 1
@@ -6899,7 +4409,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.87
   },
   {
     "file": "fee_21.pdf",
@@ -6924,30 +4435,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY, MUMBAI",
-      "college_address": null,
       "student_name": "Arindam Das",
       "roll_number": "22NO151",
-      "application_no": null,
       "receipt_no": "2022/1/2242010213",
       "date": "2022-08-11",
       "academic_year": null,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": "ONLINE",
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_items": [
         {
           "name": "Student Benevolent Fund",
@@ -7061,9 +4555,6 @@
         }
       ],
       "fee_sum": 40450.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 40450.0,
       "full_text_preview": "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY, MUMBAI FEE RECEIPT Student Id.: 22NO151 Name: Arindam Das Year: Semester: Receipt No.: 2022/1/2242010213 Receipt Date: 2022-08-11 Cheque No.: Cheque Date Payment mode: ONLINE No. Sr. Fee Head Description Fee Amount () Student Benevolent Fund 600.00 Student Welfare Fund 1150.00 Mess Student Security Deposit 3000.00 Institute Student Security Deposit 3000.00 Library Student Security Deposit 3000.00 Student Accident Insurance Fund (SAIF) 250.00 RefundableFee 3",
       "full_text": "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY, MUMBAI\nFEE RECEIPT\nStudent Id.: 22NO151 Name: Arindam Das\nYear: Semester:\nReceipt No.: 2022/1/2242010213 Receipt Date: 2022-08-11\nCheque No.: Cheque Date\nPayment mode: ONLINE\nNo. Sr. Fee Head Description Fee Amount ()\nStudent Benevolent Fund 600.00\nStudent Welfare Fund 1150.00\nMess Student Security Deposit 3000.00\nInstitute Student Security Deposit 3000.00\nLibrary Student Security Deposit 3000.00\nStudent Accident Insurance Fund (SAIF) 250.00\nRefundableFee 3150.00\nHostelAmenitiesFund 1800.00\nAdmissionFees 2550.00\n10 Registration Fees 850.00\n11 Medical Examination Fees 500.00\n12 Modernisation & Upgradation Fees 2900.00\n13 ExaminationFees 1150.00\nGraduation Transcript Fees 600.00\n15 IdentityCard Fees 600.00\n16 Provisional Certificate Fees 600.00\n17 Medical Fees 1750.00\n18 Gymkhana Fees 2000.00\n19 Hostel Seat Rent/Post Graduate 2300.00\n20 Hostel Establishment Charges 3450.00\n21 Mess EstablishmentCharges 1800.00\n22 Water & Electricity Charges (Hostel) 3450.00\nTotal: 40450.00\nof\nRECEIPT\nBomb.\nCashier\nTION",
@@ -7072,57 +4563,19 @@
       }
     },
     "null_reasons": {
-      "college_address": "not_found_in_document",
-      "application_no": "not_found_in_document",
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "course": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "course": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.873,
-      "college_address": null,
       "student_name": 0.873,
       "roll_number": 0.873,
-      "application_no": null,
       "receipt_no": 0.873,
       "date": 0.873,
       "academic_year": null,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": 0.873,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": null,
       "fee_sum": 0.873,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 0.873
     },
     "confidence_breakdown": {
@@ -7213,7 +4666,6 @@
         "source_text": "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY, MUMBAI",
         "page": 1
       },
-      "college_address": null,
       "student_name": {
         "source_text": "Student Id.: 22NO151 Name: Arindam Das",
         "page": 1
@@ -7222,7 +4674,6 @@
         "source_text": "Student Id.: 22NO151 Name: Arindam Das",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No.: 2022/1/2242010213 Receipt Date: 2022-08-11",
         "page": 1
@@ -7232,27 +4683,11 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": null,
-      "department": null,
-      "division": null,
-      "fee_category": null,
       "payment_mode": {
         "source_text": "Payment mode: ONLINE",
         "page": 1
       },
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total: 40450.00",
         "page": 1
@@ -7262,7 +4697,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.873
   },
   {
     "file": "fee_22.pdf",
@@ -7288,30 +4724,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "National Institute of Technology Goa",
-      "college_address": "Cuncolim, South Goa,Goa-403703,India",
       "student_name": "THIRUMALASETTYSAIALEKHYA",
       "roll_number": "22ECE1035",
-      "application_no": null,
       "receipt_no": "aa0acb1ac8b7fa98fdf1",
       "date": "03/01/2025",
       "academic_year": null,
-      "semester": "I",
       "course": null,
-      "department": "ECE",
-      "division": null,
-      "fee_category": "GEN",
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "Rupees Thirty Six Thousand Seven Hundred and Fifty",
       "fee_items": [
         {
           "name": "AdmissionFees",
@@ -7370,9 +4789,6 @@
         }
       ],
       "fee_sum": 15000.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 36750.0,
       "full_text_preview": "A/C No. : SB/01/001250 National Institute of Technology Goa Cuncolim, South Goa,Goa-403703,India STUDENT COPY Receipt No :aa0acb1ac8b7fa98fdf1 Date:03/01/2025 Roll No :22ECE1035 Year/Semester I VI Payment Cat.GEN/OBC-Income! Caste Category :GEN Degree. :B.Tech. Department ECE Branch : Electronics and Communication Engineering Rec.From :THIRUMALASETTYSAIALEKHYA No. PARTICULARS AMOUNT AdmissionFees 0.00 Hostel Rent 6.000.00 21,750.00 Establishment Charges 6.000.00 Adjustment 0.00 Fine 0.00 Other F",
       "full_text": "A/C No. : SB/01/001250\nNational Institute of Technology Goa\nCuncolim, South Goa,Goa-403703,India\nSTUDENT COPY\nReceipt No :aa0acb1ac8b7fa98fdf1 Date:03/01/2025\nRoll No :22ECE1035 Year/Semester I VI\nPayment Cat.GEN/OBC-Income! Caste Category :GEN\nDegree. :B.Tech. Department ECE\nBranch : Electronics and Communication Engineering\nRec.From :THIRUMALASETTYSAIALEKHYA\nNo. PARTICULARS AMOUNT\nAdmissionFees 0.00\nHostel Rent 6.000.00\n21,750.00\nEstablishment Charges 6.000.00\nAdjustment 0.00\nFine 0.00\nOther Fee 0.00\nWater,Electricityand Service 3.000.00\nStudent Extra Curricular Activ 0.00\n10 Caution Money Deposit (CMD) 0.00\n11 ExcessAmount 0.00\nGrossTotalAmount 36.750.00\nLess AdjustmentofExcessAmount 0.00\nLess. PaidtoCSAB/CCMT 0.00\nLess : Paid to other Institude 0.00\nNet Total Amount : 36.750.00\nIn words : Rupees Thirty Six Thousand Seven Hundred and Fifty\nonly\nOnline Amount :\nRemark: ONLINE PAYMENT",
@@ -7381,67 +4797,24 @@
       }
     },
     "null_reasons": {
-      "application_no": "not_found_in_document",
       "academic_year": "not_found_in_document",
       "course": "not_found_in_document",
-      "division": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.865,
-      "college_address": 0.865,
       "student_name": 0.865,
       "roll_number": 0.865,
-      "application_no": null,
       "receipt_no": 0.865,
       "date": 0.865,
       "academic_year": null,
-      "semester": 0.74,
       "course": null,
-      "department": 0.865,
-      "division": null,
-      "fee_category": 0.865,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": 0.771,
-      "amount_in_words": 0.746,
       "fee_sum": 0.865,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 0.865
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 0.834,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.873,
-        "final_score": 0.865,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "college_address": {
         "source_ocr": 0.834,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -7485,51 +4858,6 @@
         "final_score": 0.865,
         "is_uncertain": false,
         "reason": "strong measurable signals"
-      },
-      "semester": {
-        "source_ocr": 0.834,
-        "format_match": 0.5,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.873,
-        "final_score": 0.74,
-        "is_uncertain": false,
-        "reason": "weak format match (0.50)"
-      },
-      "department": {
-        "source_ocr": 0.834,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.873,
-        "final_score": 0.865,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "fee_category": {
-        "source_ocr": 0.834,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.873,
-        "final_score": 0.865,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "currency": {
-        "source_ocr": 0.6,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.873,
-        "final_score": 0.771,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
-      "amount_in_words": {
-        "source_ocr": 0.6,
-        "format_match": 0.9,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.873,
-        "final_score": 0.746,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
       },
       "fee_sum": {
         "source_ocr": 0.834,
@@ -7592,10 +4920,6 @@
         "source_text": "National Institute of Technology Goa",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Cuncolim, South Goa,Goa-403703,India",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Rec.From :THIRUMALASETTYSAIALEKHYA",
         "page": 1
@@ -7604,7 +4928,6 @@
         "source_text": "Roll No :22ECE1035 Year/Semester I VI",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No :aa0acb1ac8b7fa98fdf1 Date:03/01/2025",
         "page": 1
@@ -7614,33 +4937,8 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": {
-        "source_text": "Roll No :22ECE1035 Year/Semester I VI",
-        "page": 1
-      },
       "course": null,
-      "department": {
-        "source_text": "Degree. :B.Tech. Department ECE",
-        "page": 1
-      },
-      "division": null,
-      "fee_category": {
-        "source_text": "Payment Cat.GEN/OBC-Income! Caste Category :GEN",
-        "page": 1
-      },
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Net Total Amount : 36.750.00",
         "page": 1
@@ -7650,7 +4948,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.865
   },
   {
     "file": "fee_23.pdf",
@@ -7676,30 +4975,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "FERGUSSONCOLLEGE(AUTONOMOUS)",
-      "college_address": "Fergusson College Rd, Shivajinagar, Pune, Maharashtra 411004",
       "student_name": "MR.AHIREMAYURPRALHAD",
       "roll_number": "795692",
-      "application_no": "650",
       "receipt_no": "FCPB21/SFC/BA/24-25/3084",
       "date": "30/07/2024",
       "academic_year": null,
-      "semester": null,
       "course": "M.SC.COM. SCI NEP 1",
-      "department": null,
-      "division": null,
-      "fee_category": "MH RES",
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": "Eighty-EightThousand One Hundred Forty-Six Only",
       "fee_items": [
         {
           "name": "Tuition fee",
@@ -7723,9 +5005,6 @@
         }
       ],
       "fee_sum": 88146.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 88146.0,
       "full_text_preview": "STUDENT COPY Deccan Education Society's FERGUSSONCOLLEGE(AUTONOMOUS) Fergusson College Rd, Shivajinagar, Pune, Maharashtra 411004 SFC Rec. No. :FCPB21/SFC/BA/24-25/3084 Adm.No.:650 Date : 30/07/2024 Class : M.SC.COM. SCI NEP 1 Student Id. : 795692 Category :OBC Section : Fee Type : MH RES Name :MR.AHIREMAYURPRALHAD Roll No : Received the following (\")Amount Tuition fee 16,296.00 Student Deposit 3,500.00 ExamFee 4,330.00 Other fees 64,020.00 HSN No.\" Total : 88,146.00 In words:Eighty-EightThousan",
       "full_text": "STUDENT COPY\nDeccan Education Society's\nFERGUSSONCOLLEGE(AUTONOMOUS)\nFergusson College Rd, Shivajinagar, Pune, Maharashtra 411004\nSFC\nRec. No. :FCPB21/SFC/BA/24-25/3084 Adm.No.:650 Date : 30/07/2024\nClass : M.SC.COM. SCI NEP 1 Student Id. : 795692\nCategory :OBC Section : Fee Type : MH RES\nName :MR.AHIREMAYURPRALHAD Roll No :\nReceived the following (\")Amount\nTuition fee 16,296.00\nStudent Deposit 3,500.00\nExamFee 4,330.00\nOther fees 64,020.00\nHSN No.\"\nTotal : 88,146.00\nIn words:Eighty-EightThousand One Hundred Forty-Six Only\nMed : ENG, Subject :\nBank :88146.00\nRemarks :\nThis is computer generated receipt, hence does not require any signature / stamp\nRECEIVER'SSIGNATURE\nBA-21-ADMIN-30/07/2024 MAYUR PRALHA Page 1 of 1\nPrint Date: 30-07-2024",
@@ -7735,66 +5014,22 @@
     },
     "null_reasons": {
       "academic_year": "not_found_in_document",
-      "semester": "not_found_in_document",
-      "department": "not_found_in_document",
-      "division": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "transaction_id": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.876,
-      "college_address": 0.876,
       "student_name": 0.876,
       "roll_number": 0.876,
-      "application_no": 0.876,
       "receipt_no": 0.876,
       "date": 0.876,
       "academic_year": null,
-      "semester": null,
       "course": 0.851,
-      "department": null,
-      "division": null,
-      "fee_category": 0.876,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": null,
-      "amount_in_words": 0.743,
       "fee_sum": 0.876,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 0.876
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 0.87,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.854,
-        "final_score": 0.876,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "college_address": {
         "source_ocr": 0.87,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -7813,15 +5048,6 @@
         "reason": "strong measurable signals"
       },
       "roll_number": {
-        "source_ocr": 0.87,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.854,
-        "final_score": 0.876,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "application_no": {
         "source_ocr": 0.87,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -7857,24 +5083,6 @@
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
-      "fee_category": {
-        "source_ocr": 0.87,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.854,
-        "final_score": 0.876,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "amount_in_words": {
-        "source_ocr": 0.6,
-        "format_match": 0.9,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.854,
-        "final_score": 0.743,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
       "fee_sum": {
         "source_ocr": 0.87,
         "format_match": 1.0,
@@ -7908,20 +5116,12 @@
         "source_text": "FERGUSSONCOLLEGE(AUTONOMOUS)",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Fergusson College Rd, Shivajinagar, Pune, Maharashtra 411004",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Name :MR.AHIREMAYURPRALHAD Roll No :",
         "page": 1
       },
       "roll_number": {
         "source_text": "Class : M.SC.COM. SCI NEP 1 Student Id. : 795692",
-        "page": 1
-      },
-      "application_no": {
-        "source_text": "Rec. No. :FCPB21/SFC/BA/24-25/3084 Adm.No.:650 Date : 30/07/2024",
         "page": 1
       },
       "receipt_no": {
@@ -7933,30 +5133,11 @@
         "page": 1
       },
       "academic_year": null,
-      "semester": null,
       "course": {
         "source_text": "Class : M.SC.COM. SCI NEP 1 Student Id. : 795692",
         "page": 1
       },
-      "department": null,
-      "division": null,
-      "fee_category": {
-        "source_text": "Category :OBC Section : Fee Type : MH RES",
-        "page": 1
-      },
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": null,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total : 88,146.00",
         "page": 1
@@ -7966,7 +5147,8 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.873
   },
   {
     "file": "fee_24.pdf",
@@ -7991,30 +5173,13 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "DYP Dr. DY Patil College Of Pharmacy DRD,Y,IATL",
-      "college_address": "Dr.D.Y.PatlCollegeofPharmacy.D.Y.Patil.Educational Complex,Sector29. COLLEGE OF PEAMACTY",
       "student_name": "ShrutikaMahavirKambhale",
       "roll_number": "512",
-      "application_no": null,
       "receipt_no": "DYP-M.Pharm/2024-2025/30",
       "date": "29/08/2024",
       "academic_year": "2024-2025",
-      "semester": null,
       "course": null,
-      "department": "otherwise you wll have to pay generalcategory fees",
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": "UTRDate",
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": "INR",
-      "amount_in_words": "RupeesOneLakhFiftyOneThousandFiftyNineOnly",
       "fee_items": [
         {
           "name": "Tuition Fees",
@@ -8043,9 +5208,6 @@
         }
       ],
       "fee_sum": 151059.0,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 151059.0,
       "full_text_preview": "Dr D YPatil Pratishthan DYP DYP Dr. DY Patil College Of Pharmacy DRD,Y,IATL Dr.D.Y.PatlCollegeofPharmacy.D.Y.Patil.Educational Complex,Sector29. COLLEGE OF PEAMACTY Akurdi,Pune4t1044. Fee Receipt(Student Copy) Year Of Receipt 2nd Year Receipt No. :DYP-M.Pharm/2024-2025/30 Receipt Date :29/08/2024 Student Name :ShrutikaMahavirKambhale EnrollmenvUID/Reg : 512 No. Class :MPham (POA)(COP)SEM Il[insttuteLevel (MS)Open) Academic Year :2024-2025 S No. Particulars Total (in Rs.) 1Tuition Fees 132.286.00",
       "full_text": "Dr D YPatil Pratishthan DYP\nDYP Dr. DY Patil College Of Pharmacy DRD,Y,IATL\nDr.D.Y.PatlCollegeofPharmacy.D.Y.Patil.Educational Complex,Sector29. COLLEGE OF PEAMACTY\nAkurdi,Pune4t1044.\nFee Receipt(Student Copy)\nYear Of Receipt 2nd Year\nReceipt No. :DYP-M.Pharm/2024-2025/30 Receipt Date :29/08/2024\nStudent Name :ShrutikaMahavirKambhale EnrollmenvUID/Reg : 512\nNo.\nClass :MPham (POA)(COP)SEM Il[insttuteLevel (MS)Open) Academic Year :2024-2025\nS No. Particulars Total (in Rs.)\n1Tuition Fees 132.286.00\nDevelopmentFees 15.214.00\nStudent'SActivityFee 1.000.00\n4insuranceFee 1,104.00\nUnivercity Fees 1.455.00\n6OtherFees\nTolal Amount 151,059.00\nAmt.inwords:RupeesOneLakhFiftyOneThousandFiftyNineOnly\nPaidby:UTRNo:UTRDate:29/08/2024\nTotal Fees Applicable : Rs. 151.059.00\nStudentFees Recelvable:Rs.0.00 TotalFeesPaldbyStudent:Rs.151,059.00\nRemark:ShrutikaMahavirKambhaleProgramName :MPharm(PQA) (COP)RefNo.:5MXFE8NW916COXE,Application\nNo.:NA,Roll No.:512\nSignature\n(Accounted by : )\nNote:1.Theadmission is purelyprovisional and subjecttoconfirmationbyConcem Authorities likeUniversity.ARA,DTE.\nMSBTE,MCAER, DOAetc.as perapplicable.\nadmissionwill bedealtwithinthecourtofCivil JudgeJuniorDivisionPuneonly.\n3. In the event of cancellation of admission,discontinuation ofstudies and refund of admission will be as per due procedure lald\ndown byappropriate authoritytime to time.\n4. The original receipt must be submitted while ctaiming the refund.\n5.Those Reserve Categoryf EBC student who want to get facility of scholarship/free ship he/she shouldfll up the\nscholarship/free shipformcompulsory.Thisfacilitywill be applicablesubjecttoscholarship/freeshipapprovedbyconcem\ndepartment otherwise you wll have to pay generalcategory fees.\nNote:This is a systemgenerated receiptanddoes notrequiresealand signature",
@@ -8054,67 +5216,23 @@
       }
     },
     "null_reasons": {
-      "application_no": "not_found_in_document",
-      "semester": "not_found_in_document",
       "course": "not_found_in_document",
-      "division": "not_found_in_document",
-      "fee_category": "not_found_in_document",
-      "payment_mode": "not_found_in_document",
-      "payment_status": "not_found_in_document",
-      "bank_name": "not_found_in_document",
-      "cheque_no": "not_found_in_document",
-      "cheque_date": "not_found_in_document",
-      "gst_no": "not_found_in_document",
-      "email": "not_found_in_document",
-      "phone": "not_found_in_document",
-      "website": "not_found_in_document",
-      "transaction_charges": "not_found_in_document",
-      "gross_amount": "not_found_in_document",
-      "pending_amount": "not_found_in_document"
+      "payment_mode": "not_found_in_document"
     },
     "confidence": {
       "college_name": 0.882,
-      "college_address": 0.882,
       "student_name": 0.882,
       "roll_number": 0.882,
-      "application_no": null,
       "receipt_no": 0.882,
       "date": 0.882,
       "academic_year": 0.882,
-      "semester": null,
       "course": null,
-      "department": 0.882,
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": 0.757,
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "currency": 0.776,
-      "amount_in_words": 0.751,
       "fee_sum": 0.882,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": 0.882
     },
     "confidence_breakdown": {
       "college_name": {
-        "source_ocr": 0.864,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.907,
-        "final_score": 0.882,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "college_address": {
         "source_ocr": 0.864,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
@@ -8167,42 +5285,6 @@
         "final_score": 0.882,
         "is_uncertain": false,
         "reason": "strong measurable signals"
-      },
-      "department": {
-        "source_ocr": 0.864,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.907,
-        "final_score": 0.882,
-        "is_uncertain": false,
-        "reason": "strong measurable signals"
-      },
-      "transaction_id": {
-        "source_ocr": 0.864,
-        "format_match": 0.5,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.907,
-        "final_score": 0.757,
-        "is_uncertain": false,
-        "reason": "weak format match (0.50)"
-      },
-      "currency": {
-        "source_ocr": 0.6,
-        "format_match": 1.0,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.907,
-        "final_score": 0.776,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
-      },
-      "amount_in_words": {
-        "source_ocr": 0.6,
-        "format_match": 0.9,
-        "multi_pass_agreement": 0.75,
-        "input_quality": 0.907,
-        "final_score": 0.751,
-        "is_uncertain": false,
-        "reason": "low OCR score (0.60)"
       },
       "fee_sum": {
         "source_ocr": 0.864,
@@ -8237,10 +5319,6 @@
         "source_text": "DYP Dr. DY Patil College Of Pharmacy DRD,Y,IATL",
         "page": 1
       },
-      "college_address": {
-        "source_text": "Dr.D.Y.PatlCollegeofPharmacy.D.Y.Patil.Educational Complex,Sector29. COLLEGE OF PEAMACTY",
-        "page": 1
-      },
       "student_name": {
         "source_text": "Student Name :ShrutikaMahavirKambhale EnrollmenvUID/Reg : 512",
         "page": 1
@@ -8249,7 +5327,6 @@
         "source_text": "No.:NA,Roll No.:512",
         "page": 1
       },
-      "application_no": null,
       "receipt_no": {
         "source_text": "Receipt No. :DYP-M.Pharm/2024-2025/30 Receipt Date :29/08/2024",
         "page": 1
@@ -8262,30 +5339,8 @@
         "source_text": "Class :MPham (POA)(COP)SEM Il[insttuteLevel (MS)Open) Academic Year :2024-2025",
         "page": 1
       },
-      "semester": null,
       "course": null,
-      "department": {
-        "source_text": "department otherwise you wll have to pay generalcategory fees.",
-        "page": 1
-      },
-      "division": null,
-      "fee_category": null,
       "payment_mode": null,
-      "payment_status": null,
-      "transaction_id": {
-        "source_text": "Paidby:UTRNo:UTRDate:29/08/2024",
-        "page": 1
-      },
-      "bank_name": null,
-      "cheque_no": null,
-      "cheque_date": null,
-      "gst_no": null,
-      "email": null,
-      "phone": null,
-      "website": null,
-      "transaction_charges": null,
-      "gross_amount": null,
-      "pending_amount": null,
       "total_amount": {
         "source_text": "Total Fees Applicable : Rs. 151.059.00",
         "page": 1
@@ -8295,6 +5350,7 @@
         "page": 1,
         "derived": true
       }
-    }
+    },
+    "overall_confidence": 0.882
   }
 ]
