@@ -1,228 +1,131 @@
 {
   "adaptive": {
     "mode": "adaptive_preprocessed",
-    "docs_scored": 45,
-    "avg_source_conf": 0.81,
-    "field_accuracy_%": 94.9,
-    "fields_correct": "470/495",
-    "items_correct": "195/225",
-    "items_accuracy_%": 86.7,
+    "docs_scored": 0,
+    "avg_source_conf": 0.0,
+    "field_accuracy_%": 0.0,
+    "fields_correct": "0/0",
+    "items_correct": "0/0",
+    "items_accuracy_%": 0.0,
     "validation_counts": {
-      "PASSED": 36,
-      "WARNING": 9,
+      "PASSED": 0,
+      "WARNING": 0,
       "FAILED": 0
     },
-    "total_conflicts": 55,
-    "high_conf_errors_count": 4,
-    "high_conf_errors_sample": [
-      {
-        "file": "test_26.jpeg",
-        "field": "store_name",
-        "pred": "LE00PIZZA",
-        "true": "LEDO PIZZA #206",
-        "confidence": 0.909,
-        "validation_status": "PASSED"
-      },
-      {
-        "file": "test_27.jpeg",
-        "field": "store_name",
-        "pred": "Cafe",
-        "true": "Japengo Café",
-        "confidence": 0.849,
-        "validation_status": "PASSED"
-      },
-      {
-        "file": "test_44.jpeg",
-        "field": "store_name",
-        "pred": "mcdvoicts",
-        "true": "McDonald's Restaurant",
-        "confidence": 0.877,
-        "validation_status": "PASSED"
-      },
-      {
-        "file": "test_45.jpeg",
-        "field": "store_address",
-        "pred": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD",
-        "true": "SM MALL OF ASIA UNIT 103 SM CBP, BAY BLVD. PASAY CITY",
-        "confidence": 0.908,
-        "validation_status": "WARNING"
-      }
-    ]
-  },
-  "baseline_raw": {
-    "mode": "baseline_raw",
-    "docs_scored": 45,
-    "avg_source_conf": 0.812,
-    "field_accuracy_%": 83.6,
-    "fields_correct": "414/495",
-    "items_correct": "137/225",
-    "items_accuracy_%": 60.9,
-    "validation_counts": {
-      "PASSED": 22,
-      "WARNING": 14,
-      "FAILED": 9
-    },
-    "total_conflicts": 15,
-    "high_conf_errors_count": 23,
-    "high_conf_errors_sample": [
-      {
-        "file": "test_05.jpeg",
-        "field": "store_name",
-        "pred": "ARIBELMSVr CK:1310/24/14",
-        "true": "OLDCASTLE PUB",
-        "confidence": 0.847,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "test_05.jpeg",
-        "field": "store_address",
-        "pred": "16O W54THSTREET OLDCASTLEPUB, O125TALE.5Party1",
-        "true": "160 W 54TH STREET",
-        "confidence": 0.849,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "test_05.jpeg",
-        "field": "tax",
-        "pred": 26.13,
-        "true": 2.13,
-        "confidence": 0.818,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "test_08.jpeg",
-        "field": "subtotal",
-        "pred": 16.0,
-        "true": 28.0,
-        "confidence": 0.839,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "test_08.jpeg",
-        "field": "total",
-        "pred": 3.85,
-        "true": 31.85,
-        "confidence": 0.824,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "test_10.jpeg",
-        "field": "time",
-        "pred": "0:04 PM",
-        "true": "6:04PM",
-        "confidence": 0.843,
-        "validation_status": "WARNING"
-      },
-      {
-        "file": "test_21.jpg",
-        "field": "server",
-        "pred": "FLUID T.",
-        "true": null,
-        "confidence": 0.865,
-        "validation_status": "WARNING"
-      },
-      {
-        "file": "test_23.jpeg",
-        "field": "server",
-        "pred": "cashier",
-        "true": "Marquita",
-        "confidence": 0.862,
-        "validation_status": "WARNING"
-      },
-      {
-        "file": "test_23.jpeg",
-        "field": "tax",
-        "pred": 12.33,
-        "true": 0.28,
-        "confidence": 0.862,
-        "validation_status": "WARNING"
-      },
-      {
-        "file": "test_26.jpeg",
-        "field": "store_name",
-        "pred": "LE00PIZZA",
-        "true": "LEDO PIZZA #206",
-        "confidence": 0.859,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "test_27.jpeg",
-        "field": "store_name",
-        "pred": "Cafe",
-        "true": "Japengo Café",
-        "confidence": 0.808,
-        "validation_status": "PASSED"
-      },
-      {
-        "file": "test_28.jpeg",
-        "field": "total",
-        "pred": 0.92,
-        "true": 12.17,
-        "confidence": 0.846,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "test_30.jpeg",
-        "field": "store_address",
-        "pred": "1414 Heola Way",
-        "true": "1414 Hecla Way, Louisville, CO 80027",
-        "confidence": 0.826,
-        "validation_status": "PASSED"
-      },
-      {
-        "file": "test_31.jpeg",
-        "field": "store_name",
-        "pred": "Restaurant & Catering PTE LTD SARIRATU",
-        "true": "SARI RATU Restaurant & Catering PTE LTD",
-        "confidence": 0.836,
-        "validation_status": "PASSED"
-      },
-      {
-        "file": "test_29.jpeg",
-        "field": "total",
-        "pred": 20.13,
-        "true": 17.13,
-        "confidence": 0.844,
-        "validation_status": "FAILED"
-      }
-    ]
+    "total_conflicts": 0,
+    "high_conf_errors_count": 0,
+    "high_conf_errors_sample": []
   },
   "fee_pdf": {
     "mode": "fee_receipt_pdf",
     "docs_scored": 24,
-    "field_accuracy_%": 99.6,
-    "fields_correct": "239/240",
+    "field_accuracy_%": 96.7,
+    "fields_correct": "232/240",
     "per_field": {
       "college_name": "24/24",
-      "student_name": "24/24",
-      "roll_number": "24/24",
+      "student_name": "23/24",
+      "roll_number": "23/24",
       "receipt_no": "24/24",
       "date": "24/24",
       "academic_year": "23/24",
-      "course": "24/24",
-      "payment_mode": "24/24",
-      "fee_sum": "24/24",
-      "total_amount": "24/24"
+      "course": "23/24",
+      "payment_mode": "23/24",
+      "fee_sum": "22/24",
+      "total_amount": "23/24"
     },
     "validation_counts": {
-      "PASSED": 21,
+      "PASSED": 18,
       "WARNING": 3,
-      "FAILED": 0
+      "FAILED": 3
     },
     "math_check_counts": {
-      "ok": 23,
-      "mismatch": 0,
+      "ok": 20,
+      "mismatch": 3,
       "incomplete": 1
     },
-    "high_conf_errors_count": 0,
-    "high_conf_errors_sample": [],
+    "high_conf_errors_count": 3,
+    "high_conf_errors_sample": [
+      {
+        "file": "fee_18.pdf",
+        "field": "fee_sum",
+        "pred": 30531.0,
+        "true": 35000.0,
+        "confidence": 1.0,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "fee_22.pdf",
+        "field": "fee_sum",
+        "pred": 15000.0,
+        "true": 36750.0,
+        "confidence": 0.865,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "fee_4.pdf",
+        "field": "total_amount",
+        "pred": 2185.0,
+        "true": 21852.0,
+        "confidence": 0.844,
+        "validation_status": "FAILED"
+      }
+    ],
     "mismatches_sample": [
+      {
+        "file": "fee_14.pdf",
+        "field": "student_name",
+        "pred": null,
+        "true": "Prachi Shah",
+        "confidence": null
+      },
+      {
+        "file": "fee_14.pdf",
+        "field": "roll_number",
+        "pred": null,
+        "true": "100840755",
+        "confidence": null
+      },
+      {
+        "file": "fee_18.pdf",
+        "field": "fee_sum",
+        "pred": 30531.0,
+        "true": 35000.0,
+        "confidence": 1.0
+      },
+      {
+        "file": "fee_20.pdf",
+        "field": "payment_mode",
+        "pred": null,
+        "true": "UPI",
+        "confidence": null
+      },
+      {
+        "file": "fee_22.pdf",
+        "field": "course",
+        "pred": null,
+        "true": "B.Tech.",
+        "confidence": null
+      },
+      {
+        "file": "fee_22.pdf",
+        "field": "fee_sum",
+        "pred": 15000.0,
+        "true": 36750.0,
+        "confidence": 0.865
+      },
       {
         "file": "fee_3.pdf",
         "field": "academic_year",
         "pred": null,
         "true": "2024-2025",
         "confidence": null
+      },
+      {
+        "file": "fee_4.pdf",
+        "field": "total_amount",
+        "pred": 2185.0,
+        "true": 21852.0,
+        "confidence": 0.844
       }
     ]
   }

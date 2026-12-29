@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import re
 import threading
+from difflib import SequenceMatcher
 from typing import Any
 
 import cv2
@@ -56,6 +58,194 @@ def _is_sideways(results: list[Any]) -> bool:
     if len(results) <= 5 and total_chars > 80 and max_len > 40:
         return True
     return bool(ratios and float(np.median(ratios)) > 1.35)
+
+
+_CLEAN_RE = re.compile(r"[^a-z0-9]", re.IGNORECASE)
+
+
+def _should_split_box(text: str) -> bool:
+    """Return True only for text boxes that are mostly letters (never dates, amounts, or IDs)."""
+    stripped = text.strip()
+    alpha = sum(ch.isalpha() for ch in stripped)
+    digits = sum(ch.isdigit() for ch in stripped)
+    alnum = alpha + digits
+    if alpha < 6 or alnum == 0:
+        return False
+    # Skip boxes with significant digits (dates, amounts, phone numbers, roll/receipt IDs).
+    if digits > 0 and (digits / alnum) > 0.20:
+        return False
+    if (alpha / alnum) < 0.80:
+        return False
+    # Skip URLs / emails / slash-heavy codes.
+    if any(ch in stripped for ch in ("@", "/", "\\")):
+        return False
+    # Skip boxes that already look reasonably spaced (no glued word token > 12 letters).
+    tokens = stripped.split()
+    if len(tokens) >= 2 and max(sum(ch.isalpha() for ch in tok) for tok in tokens) <= 12:
+        return False
+    return True
+
+
+def _perspective_crop_box(img: np.ndarray, box: Any) -> np.ndarray | None:
+    """Perspective-crop a 4-point OCR polygon from the exact image that was OCR'd."""
+    pts = np.array(box, dtype=np.float32).reshape(4, 2)
+    w_top = float(np.linalg.norm(pts[1] - pts[0]))
+    w_bot = float(np.linalg.norm(pts[2] - pts[3]))
+    h_left = float(np.linalg.norm(pts[3] - pts[0]))
+    h_right = float(np.linalg.norm(pts[2] - pts[1]))
+    crop_w = int(round(max(w_top, w_bot)))
+    crop_h = int(round(max(h_left, h_right)))
+    if crop_w < 12 or crop_h < 6:
+        return None
+    dst = np.array(
+        [[0, 0], [crop_w - 1, 0], [crop_w - 1, crop_h - 1], [0, crop_h - 1]],
+        dtype=np.float32,
+    )
+    matrix = cv2.getPerspectiveTransform(pts, dst)
+    crop = cv2.warpPerspective(
+        img,
+        matrix,
+        (crop_w, crop_h),
+        flags=cv2.INTER_CUBIC,
+        borderMode=cv2.BORDER_REPLICATE,
+    )
+    return crop if crop.size > 0 else None
+
+
+def _find_word_segments(crop: np.ndarray, gap_ratio: float = 0.18) -> list[tuple[int, int]]:
+    """Find horizontal [x0, x1) word segments separated by column gaps > gap_ratio * box_height."""
+    gray = crop if crop.ndim == 2 else cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
+    h, w = gray.shape[:2]
+    if h < 6 or w < 12:
+        return []
+    _, binary = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
+    # Keep the middle 60% of the height to avoid border lines / ascender-descender noise.
+    y0 = int(round(h * 0.20))
+    y1 = max(y0 + 1, int(round(h * 0.80)))
+    band = binary[y0:y1, :]
+    col_ink = np.sum(band > 0, axis=0)
+
+    min_gap = max(2, int(round(h * gap_ratio)))
+    min_seg_w = max(3, int(round(h * 0.15)))
+
+    raw_segments: list[tuple[int, int]] = []
+    in_seg = False
+    seg_start = 0
+    for x in range(w):
+        has_ink = col_ink[x] > 0
+        if has_ink and not in_seg:
+            seg_start = x
+            in_seg = True
+        elif not has_ink and in_seg:
+            raw_segments.append((seg_start, x))
+            in_seg = False
+    if in_seg:
+        raw_segments.append((seg_start, w))
+
+    if len(raw_segments) < 2:
+        return []
+
+    # Merge segments separated by gaps narrower than min_gap.
+    merged: list[tuple[int, int]] = [raw_segments[0]]
+    for start, end in raw_segments[1:]:
+        prev_start, prev_end = merged[-1]
+        if (start - prev_end) <= min_gap:
+            merged[-1] = (prev_start, end)
+        else:
+            merged.append((start, end))
+
+    # Drop tiny stray ink specks.
+    filtered = [(s, e) for s, e in merged if (e - s) >= min_seg_w]
+    return filtered if len(filtered) >= 2 else []
+
+
+def _recognize_segments(engine: Any, seg_crops: list[np.ndarray]) -> list[str]:
+    """Run recognition only (no detection, no angle classifier) on cropped word segments."""
+    # RapidOCR's text_recognizer expects 3-channel BGR arrays; preprocessed images are 2D grayscale.
+    bgr_crops = [
+        cv2.cvtColor(seg, cv2.COLOR_GRAY2BGR) if seg.ndim == 2 else seg
+        for seg in seg_crops
+    ]
+    if hasattr(engine, "text_recognizer"):
+        rec_res, _ = engine.text_recognizer(bgr_crops)
+        return [str(item[0]).strip() for item in (rec_res or []) if item and str(item[0]).strip()]
+    texts: list[str] = []
+    for seg in bgr_crops:
+        res, _ = engine(seg, use_det=False, use_cls=False, use_rec=True)
+        if res:
+            txt = str(res[0][1]).strip() if isinstance(res[0], (list, tuple)) and len(res[0]) >= 2 else str(res[0]).strip()
+            if txt:
+                texts.append(txt)
+    return texts
+
+
+def _split_glued_boxes(img: np.ndarray, results: list[Any]) -> list[Any]:
+    """Restore dropped spaces in mostly-letter boxes using column-gap re-recognition.
+
+    Keeps every box's original confidence score and only accepts the spaced text
+    when it is >= 90% similar (ignoring spaces and punctuation) to the original.
+    """
+    if not results:
+        return results
+    engine = _get_ocr()
+    updated: list[Any] = []
+
+    for box, orig_text, score in results:
+        text = orig_text.strip() if isinstance(orig_text, str) else str(orig_text).strip()
+        if not _should_split_box(text):
+            updated.append([box, orig_text, score])
+            continue
+
+        crop = _perspective_crop_box(img, box)
+        if crop is None:
+            updated.append([box, orig_text, score])
+            continue
+
+        segments = _find_word_segments(crop)
+        if len(segments) < 2:
+            updated.append([box, orig_text, score])
+            continue
+
+        h, w = crop.shape[:2]
+        pad = max(2, int(round(h * 0.12)))
+        seg_crops = [
+            crop[:, max(0, s - pad) : min(w, e + pad)]
+            for s, e in segments
+            if min(w, e + pad) > max(0, s - pad)
+        ]
+        if len(seg_crops) < 2:
+            updated.append([box, orig_text, score])
+            continue
+
+        try:
+            parts = _recognize_segments(engine, seg_crops)
+        except Exception:
+            updated.append([box, orig_text, score])
+            continue
+
+        candidate = " ".join(parts).strip()
+        if not candidate or candidate.count(" ") <= text.count(" "):
+            updated.append([box, orig_text, score])
+            continue
+
+        orig_clean = _CLEAN_RE.sub("", text.lower())
+        cand_clean = _CLEAN_RE.sub("", candidate.lower())
+        if not orig_clean or not cand_clean:
+            updated.append([box, orig_text, score])
+            continue
+
+        # Reject if any digits were dropped or altered during segment re-recognition.
+        if [ch for ch in text if ch.isdigit()] != [ch for ch in candidate if ch.isdigit()]:
+            updated.append([box, orig_text, score])
+            continue
+
+        similarity = SequenceMatcher(None, orig_clean, cand_clean).ratio()
+        if similarity >= 0.90:
+            updated.append([box, candidate, score])
+        else:
+            updated.append([box, orig_text, score])
+
+    return updated
 
 
 def run_ocr_lines(
@@ -117,10 +307,14 @@ def run_ocr_lines(
             strong_res = _run_raw(strong)
             if _ocr_quality(strong_res) > _ocr_quality(results):
                 results = strong_res
+                work = strong
                 notes.append("hard_fallback_unsharp")
 
     if not results:
         return [], 0.0, notes
+
+    # Restore dropped spaces inside mostly-letter boxes from the exact OCR'd image.
+    results = _split_glued_boxes(work, results)
 
     boxes = [
         {

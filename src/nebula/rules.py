@@ -1670,13 +1670,31 @@ def extract_fee_receipt_fields(
     if not course:
         course, course_idx = _find_labeled_value(
             lines,
-            r"\b(?:program(?:me)?\s*name|name\s*of\s*programme|degree|program(?:me)?|course)\s+([A-Za-z0-9][A-Za-z0-9.\-()/&:,\s]{1,95}?)(?=\s+(?:academic|division|roll|section|fee\s*type|semester|year|branch|faculty|student|receipt|batch|department|ref\s*no|appl|total|graduation|length|code)|$)",
+            r"\b(?:program(?:me)?\s*name|name\s*of\s*programme|degree|program(?:me)?|course)\s+([A-Za-z0-9][A-Za-z0-9.\-()/&:,\s]{1,95}?)(?=\s+(?:academic|division|roll|section|fee\s*type|semester|year|branch|faculty|student|receipt|batch|department|ref\s*no|appl(?:ication)?\s*no\.?|total|graduation|length|code)|$)",
         )
     if not course:
         course, course_idx = _find_labeled_value(
             lines,
-            r"\b(?:class|ciass)\s*[:\-]?\s*([A-Za-z0-9][A-Za-z0-9.\-()/&,\s]{1,65}?)(?=\s+(?:academic|division|roll|section|fee\s*type|semester|year|branch|faculty|student|receipt|batch|www\.)|$)",
+            r"\b(?:class|ciass)\s*[:\-]?\s*([A-Za-z0-9][A-Za-z0-9.\-()/&,\s]{1,95}?)(?=\s+(?:academic|division|roll|section|fee\s*type|semester|year\s*[:\-]|year\s+of\b|branch|faculty|student|receipt|batch|www\.)|$)",
         )
+        # Join a wrapped plain-word continuation line directly below "Class :" (e.g. "Administration").
+        if course and course_idx is not None and course_idx + 1 < len(lines):
+            nxt = lines[course_idx + 1].strip(" ,.;:|-")
+            if (
+                len(nxt) <= 30
+                and re.fullmatch(r"[A-Za-z][A-Za-z.&()\-]*(?:\s+[A-Za-z][A-Za-z.&()\-]*){0,2}", nxt)
+                and not re.search(
+                    r"\b(?:sr|no|date|time|roll|name|student|mother|father|fee|fees|total|paid|amount|"
+                    r"balance|bank|mode|payment|cheque|cash|online|upi|division|div|section|sec|"
+                    r"academic|semester|sem|branch|batch|category|caste|gender|mobile|phone|tel|"
+                    r"email|receipt|signature|seal|note|remarks|particulars|description|heads|copy|"
+                    r"regular|grant|open|obc|ews|tuition|admission|development|exam|library|status|"
+                    r"reg|prn|enrollment|gr|inst|college|university|course|class|year)\b",
+                    nxt,
+                    re.I,
+                )
+            ):
+                course = f"{course} {nxt}".strip()
     if course and (
         course.lower() in ("receipt", "details", "name", "code", "fee", "fees")
         or re.search(r"^(?:fee|fees)\b|\b\d{3,}\.\d{2}\b", course, re.I)
