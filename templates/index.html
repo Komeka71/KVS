@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nebula: Document Extraction and Verification</title>
+  <title>KVS: Document Extraction and Verification</title>
   <meta name="description" content="Upload a receipt image or PDF to extract structured fields, verify math and confidence, and download verified JSON.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,12 +13,13 @@
 <body>
   <header class="site-nav">
     <div class="wrap nav-inner">
-      <a class="wordmark" href="#top">Nebula</a>
+      <a class="wordmark" href="/">KVS</a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="#visuals-section">Visuals</a>
         <a href="#fields-section">Fields</a>
         <a href="#text-section">Text</a>
         <a href="#json-section">JSON</a>
-        <a href="#eval-section">Evaluation</a>
+        <a href="/model" class="nav-tab--model">Model</a>
       </nav>
     </div>
   </header>
@@ -46,7 +47,7 @@
                 </select>
               </div>
               <div>
-                <label class="field-label" for="sample-pdf">Or test a PDF (notice / fee receipt)</label>
+                <label class="field-label" for="sample-pdf">Or test a fee receipt PDF</label>
                 <select id="sample-pdf">
                   <option value="">Choose PDF sample</option>
                 </select>
@@ -101,7 +102,43 @@
           <div id="hero-summary" class="empty-state">
             Select a receipt image, a PDF document, or upload your own file to run extraction and inspect validation results.
           </div>
+          <div id="preview-wrap" class="preview-wrap hidden">
+            <div class="preview-bar">
+              <span id="preview-caption">Input preview</span>
+              <button type="button" class="btn" id="btn-expand-preview" style="min-height: 32px; padding: 0 var(--space-sm); font-size: 0.8125rem;">Expand</button>
+            </div>
+            <div class="preview-frame" id="preview-frame"></div>
+          </div>
         </section>
+      </div>
+    </section>
+
+    <section class="section-block" id="visuals-section">
+      <div class="wrap">
+        <h2>Raw vs preprocessed detection</h2>
+        <p class="section-sub">Compare the original input against the adaptively preprocessed pass with every detected OCR bounding box. Click either image to inspect full size.</p>
+        <div class="split-2">
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h3 class="panel-title">Raw input</h3>
+              <span class="chip chip--cool" id="raw-box-chip">--</span>
+            </div>
+            <div class="visual-frame" id="raw-visual-frame">
+              <p class="empty-state" style="padding: var(--space-md); margin: 0;">Run extraction to view the raw pass with OCR boxes.</p>
+            </div>
+            <p class="visual-note" id="raw-visual-note">Waiting for extraction.</p>
+          </div>
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h3 class="panel-title">Preprocessed input</h3>
+              <span class="chip chip--cool" id="prep-box-chip">--</span>
+            </div>
+            <div class="visual-frame" id="prep-visual-frame">
+              <p class="empty-state" style="padding: var(--space-md); margin: 0;">Run extraction to view the preprocessed pass with OCR boxes.</p>
+            </div>
+            <p class="visual-note" id="prep-visual-note">Waiting for extraction.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -198,7 +235,7 @@
     <section class="section-block" id="eval-section">
       <div class="wrap">
         <h2>Benchmark summary</h2>
-        <p class="section-sub">Latest recorded run from outputs/evaluation_report.json comparing raw and adaptive pipelines plus PDF notices.</p>
+        <p class="section-sub">Latest recorded run from outputs/evaluation_report.json comparing raw and adaptive pipelines plus fee receipt PDFs.</p>
         <div class="panel-surface">
           <pre class="code-pane" id="eval-out">Loading evaluation report...</pre>
         </div>
@@ -208,10 +245,20 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>Nebula Document Extraction Engine</span>
+      <span>KVS Document Extraction Engine</span>
       <span>Local Flask server running src/nebula pipeline</span>
     </div>
   </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Full-size image viewer">
+    <div class="lightbox-head">
+      <span class="panel-title" id="lightbox-title">Image preview</span>
+      <button type="button" class="btn" id="lightbox-close" style="min-height: 34px; padding: 0 var(--space-sm); font-size: 0.8125rem;">Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="Full-size document preview">
+    </div>
+  </dialog>
 
   <script>
     const fileInput = document.getElementById("file-input");
@@ -230,6 +277,99 @@
 
     let lastResult = null;
     let lastFullText = "";
+    let currentPreviewUrl = null;
+    let currentPreviewIsImage = false;
+    let currentPreviewLabel = "";
+
+    const previewWrap = document.getElementById("preview-wrap");
+    const previewCaption = document.getElementById("preview-caption");
+    const previewFrame = document.getElementById("preview-frame");
+    const btnExpandPreview = document.getElementById("btn-expand-preview");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxTitle = document.getElementById("lightbox-title");
+    const lightboxClose = document.getElementById("lightbox-close");
+
+    function openLightbox(src, title) {
+      if (!src) return;
+      lightboxTitle.textContent = title || "Image preview";
+      lightboxImg.src = src;
+      lightbox.showModal();
+    }
+
+    lightboxClose.addEventListener("click", () => lightbox.close());
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) lightbox.close();
+    });
+    btnExpandPreview.addEventListener("click", () => {
+      if (currentPreviewUrl && currentPreviewIsImage) {
+        openLightbox(currentPreviewUrl, currentPreviewLabel);
+      } else if (currentPreviewUrl) {
+        window.open(currentPreviewUrl, "_blank", "noopener");
+      }
+    });
+
+    function clearPreviewObjectUrl() {
+      if (currentPreviewUrl && currentPreviewUrl.startsWith("blob:")) {
+        URL.revokeObjectURL(currentPreviewUrl);
+      }
+      currentPreviewUrl = null;
+    }
+
+    function showPreview({ url, isPdf = false, label = "Input preview", caption = "" }) {
+      previewWrap.classList.remove("hidden");
+      previewCaption.textContent = caption || label;
+      currentPreviewUrl = url;
+      currentPreviewIsImage = !isPdf;
+      currentPreviewLabel = label;
+      btnExpandPreview.textContent = isPdf ? "Open PDF" : "Expand";
+      if (isPdf) {
+        previewFrame.innerHTML = `<iframe class="preview-pdf" src="${escapeHtml(url)}" title="${escapeHtml(label)}"></iframe>`;
+      } else {
+        previewFrame.innerHTML = `<button type="button" class="preview-img-btn" id="preview-img-btn" aria-label="Expand ${escapeHtml(label)}"><img class="preview-img" src="${escapeHtml(url)}" alt="${escapeHtml(label)}"></button>`;
+        const btn = document.getElementById("preview-img-btn");
+        if (btn) btn.addEventListener("click", () => openLightbox(url, label));
+      }
+    }
+
+    function renderVisuals(visuals, fileLabel) {
+      const rawFrame = document.getElementById("raw-visual-frame");
+      const prepFrame = document.getElementById("prep-visual-frame");
+      const rawChip = document.getElementById("raw-box-chip");
+      const prepChip = document.getElementById("prep-box-chip");
+      const rawNote = document.getElementById("raw-visual-note");
+      const prepNote = document.getElementById("prep-visual-note");
+
+      if (!visuals) {
+        rawChip.textContent = "--";
+        prepChip.textContent = "--";
+        rawNote.textContent = "No visual data returned.";
+        prepNote.textContent = "No visual data returned.";
+        return;
+      }
+
+      if (visuals.raw_boxed) {
+        const label = `Raw input: ${fileLabel}`;
+        rawChip.textContent = visuals.embedded_pdf ? "embedded" : `${visuals.raw_box_count} boxes`;
+        rawFrame.innerHTML = `<button type="button" class="visual-img-btn" id="raw-img-btn" aria-label="Expand ${escapeHtml(label)}"><img class="visual-img" src="${escapeHtml(visuals.raw_boxed)}" alt="${escapeHtml(label)}"></button>`;
+        document.getElementById("raw-img-btn").addEventListener("click", () => openLightbox(visuals.raw_boxed, label));
+      } else {
+        rawChip.textContent = "skipped";
+        rawFrame.innerHTML = `<p class="empty-state" style="padding: var(--space-md); margin: 0;">${escapeHtml(visuals.raw_note || "Raw pass was not run.")}</p>`;
+      }
+      rawNote.textContent = visuals.raw_note || "";
+
+      if (visuals.prep_boxed) {
+        const label = `Preprocessed input: ${fileLabel}`;
+        prepChip.textContent = `${visuals.prep_box_count} boxes`;
+        prepFrame.innerHTML = `<button type="button" class="visual-img-btn" id="prep-img-btn" aria-label="Expand ${escapeHtml(label)}"><img class="visual-img" src="${escapeHtml(visuals.prep_boxed)}" alt="${escapeHtml(label)}"></button>`;
+        document.getElementById("prep-img-btn").addEventListener("click", () => openLightbox(visuals.prep_boxed, label));
+      } else {
+        prepChip.textContent = visuals.embedded_pdf ? "n/a" : "skipped";
+        prepFrame.innerHTML = `<p class="empty-state" style="padding: var(--space-md); margin: 0;">${escapeHtml(visuals.prep_note || "Preprocessed pass was not run.")}</p>`;
+      }
+      prepNote.textContent = visuals.prep_note || "";
+    }
 
     function setStatus(msg, kind = "") {
       statusLine.textContent = msg;
@@ -252,7 +392,11 @@
     }
 
     function renderResult(data) {
-      lastResult = data;
+      const visuals = data.visuals || null;
+      const cleanData = Object.assign({}, data);
+      delete cleanData.visuals;
+      lastResult = cleanData;
+      renderVisuals(visuals, data.file || "document");
       const vstat = data.validation?.status || "UNKNOWN";
       document.getElementById("inspector-file").textContent = data.file || "result";
       const st = document.getElementById("inspector-status");
@@ -389,8 +533,9 @@
       }
       document.getElementById("full-text-out").textContent = lastFullText;
 
-      // Raw JSON
-      document.getElementById("json-out").textContent = JSON.stringify(data, null, 2);
+      // Strict Week 2 expected JSON output (no extra metadata)
+      lastWeek2Json = toWeek2Output(lastResult);
+      document.getElementById("json-out").textContent = JSON.stringify(lastWeek2Json, null, 2);
 
       btnDownloadTop.disabled = false;
       btnDownloadJson.disabled = false;
@@ -398,12 +543,37 @@
       btnCopyText.disabled = false;
     }
 
+    let lastWeek2Json = null;
+
+    function toWeek2Output(rec) {
+      const rawFields = rec.fields || {};
+      const fields = {};
+      for (const [k, v] of Object.entries(rawFields)) {
+        if (k === "document_type" || k === "full_text" || k === "full_text_preview" || k === "page_sources") continue;
+        fields[k] = v;
+      }
+      const val = rec.validation || {};
+      const conflicts = (rec.conflicts || [])
+        .map((c) => (typeof c === "string" ? c : c.explanation || ""))
+        .filter(Boolean);
+      return {
+        fields,
+        confidence: rec.confidence || {},
+        validation: {
+          status: val.status || "PASSED",
+          failed_rules: Array.isArray(val.failed_rules) ? val.failed_rules : [],
+        },
+        conflicts,
+        evidence: rec.evidence || {},
+      };
+    }
+
     function downloadJson() {
-      if (!lastResult) return;
-      const blob = new Blob([JSON.stringify(lastResult, null, 2)], { type: "application/json" });
+      if (!lastWeek2Json) return;
+      const blob = new Blob([JSON.stringify(lastWeek2Json, null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
-      const stem = (lastResult.file || "nebula_result").replace(/\.[^.]+$/, "");
+      const stem = (lastResult?.file || "nebula_result").replace(/\.[^.]+$/, "");
       a.href = url;
       a.download = `${stem}.extracted.json`;
       a.click();
@@ -413,8 +583,8 @@
     btnDownloadTop.addEventListener("click", downloadJson);
     btnDownloadJson.addEventListener("click", downloadJson);
     btnCopyJson.addEventListener("click", async () => {
-      if (!lastResult) return;
-      await navigator.clipboard.writeText(JSON.stringify(lastResult, null, 2));
+      if (!lastWeek2Json) return;
+      await navigator.clipboard.writeText(JSON.stringify(lastWeek2Json, null, 2));
       setStatus("Copied JSON to clipboard.", "ok");
     });
     btnCopyText.addEventListener("click", async () => {
@@ -429,6 +599,15 @@
         sampleImg.value = "";
         samplePdf.value = "";
         fileChosen.textContent = `${f.name} (${(f.size / 1024).toFixed(1)} KB)`;
+        clearPreviewObjectUrl();
+        const isPdf = f.type === "application/pdf" || /\.pdf$/i.test(f.name);
+        const objUrl = URL.createObjectURL(f);
+        showPreview({
+          url: objUrl,
+          isPdf,
+          label: f.name,
+          caption: `Preview: ${f.name} (${(f.size / 1024).toFixed(1)} KB)`,
+        });
       }
     });
     sampleImg.addEventListener("change", () => {
@@ -436,13 +615,30 @@
         fileInput.value = "";
         samplePdf.value = "";
         fileChosen.textContent = `sample: img/${sampleImg.value}`;
+        clearPreviewObjectUrl();
+        showPreview({
+          url: `/api/sample-preview/img/${encodeURIComponent(sampleImg.value)}`,
+          isPdf: false,
+          label: sampleImg.value,
+          caption: `Preview: img/${sampleImg.value}`,
+        });
       }
     });
     samplePdf.addEventListener("change", () => {
       if (samplePdf.value) {
         fileInput.value = "";
         sampleImg.value = "";
+        const parts = samplePdf.value.split(":");
+        const kind = parts.length === 2 ? parts[0] : "pdf";
+        const name = parts.length === 2 ? parts[1] : samplePdf.value;
         fileChosen.textContent = `sample: ${samplePdf.value}`;
+        clearPreviewObjectUrl();
+        showPreview({
+          url: `/api/sample-preview/${encodeURIComponent(kind)}/${encodeURIComponent(name)}`,
+          isPdf: false,
+          label: name,
+          caption: `Preview (page 1): ${name}`,
+        });
       }
     });
 

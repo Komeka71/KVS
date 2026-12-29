@@ -135,33 +135,6 @@ def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False
     }
 
 
-def validate_notice(fields: dict[str, Any]) -> dict[str, Any]:
-    """Validate generic college notice/circular PDF fields."""
-    failed: list[str] = []
-    warnings: list[str] = []
-    messages: list[str] = []
-
-    if not fields.get("college_name"):
-        warnings.append("college_name_missing")
-        messages.append("college_name is missing.")
-    if not fields.get("subject"):
-        warnings.append("subject_missing")
-        messages.append("subject is missing.")
-    if not (fields.get("content") or fields.get("full_text_preview")):
-        failed.append("empty_document_text")
-        messages.append("No readable text extracted from PDF.")
-
-    status = "FAILED" if failed else ("WARNING" if warnings else "PASSED")
-    return {
-        "status": status,
-        "math_check": "not_applicable",
-        "failed_rules": failed,
-        "warnings": warnings,
-        "messages": messages,
-    }
-
-
-
 def validate_fee_receipt(fields: dict[str, Any]) -> dict[str, Any]:
     """Independent rule-based validation for institutional fee receipts (PDFs).
 

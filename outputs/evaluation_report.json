@@ -189,40 +189,178 @@
   },
   "fee_pdf": {
     "mode": "fee_receipt_pdf",
-    "docs_scored": 24,
-    "field_accuracy_%": 99.6,
-    "fields_correct": "239/240",
+    "docs_scored": 26,
+    "field_accuracy_%": 93.8,
+    "fields_correct": "244/260",
     "per_field": {
-      "college_name": "24/24",
-      "student_name": "24/24",
-      "roll_number": "24/24",
-      "receipt_no": "24/24",
-      "date": "24/24",
-      "academic_year": "23/24",
-      "course": "24/24",
-      "payment_mode": "24/24",
-      "fee_sum": "24/24",
-      "total_amount": "24/24"
+      "college_name": "21/26",
+      "student_name": "25/26",
+      "roll_number": "25/26",
+      "receipt_no": "25/26",
+      "date": "26/26",
+      "academic_year": "24/26",
+      "course": "24/26",
+      "payment_mode": "26/26",
+      "fee_sum": "23/26",
+      "total_amount": "25/26"
     },
     "validation_counts": {
-      "PASSED": 21,
+      "PASSED": 19,
       "WARNING": 3,
-      "FAILED": 0
+      "FAILED": 4
     },
     "math_check_counts": {
-      "ok": 23,
-      "mismatch": 0,
-      "incomplete": 1
+      "ok": 20,
+      "mismatch": 4,
+      "incomplete": 2
     },
-    "high_conf_errors_count": 0,
-    "high_conf_errors_sample": [],
+    "high_conf_errors_count": 4,
+    "high_conf_errors_sample": [
+      {
+        "file": "fee_11.pdf",
+        "field": "fee_sum",
+        "pred": 2000.0,
+        "true": 15974.0,
+        "confidence": 0.815,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "fee_11.pdf",
+        "field": "total_amount",
+        "pred": 1587.0,
+        "true": 15974.0,
+        "confidence": 0.815,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "fee_24.pdf",
+        "field": "fee_sum",
+        "pred": 11289.0,
+        "true": 11519.0,
+        "confidence": 0.806,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "fee_25.pdf",
+        "field": "fee_sum",
+        "pred": 58000.0,
+        "true": 29000.0,
+        "confidence": 0.84,
+        "validation_status": "FAILED"
+      }
+    ],
     "mismatches_sample": [
       {
-        "file": "fee_3.pdf",
+        "file": "fee_01.pdf",
         "field": "academic_year",
         "pred": null,
         "true": "2024-2025",
         "confidence": null
+      },
+      {
+        "file": "fee_08.pdf",
+        "field": "roll_number",
+        "pred": null,
+        "true": "YCCE/MTECH/2024-2518",
+        "confidence": null
+      },
+      {
+        "file": "fee_08.pdf",
+        "field": "receipt_no",
+        "pred": null,
+        "true": "YCCE/RCPT/ST/7118/2024-2025",
+        "confidence": null
+      },
+      {
+        "file": "fee_11.pdf",
+        "field": "college_name",
+        "pred": null,
+        "true": "Sinhgad Institute of Business Administration and Research",
+        "confidence": null
+      },
+      {
+        "file": "fee_11.pdf",
+        "field": "academic_year",
+        "pred": null,
+        "true": "2024-2025",
+        "confidence": null
+      },
+      {
+        "file": "fee_11.pdf",
+        "field": "fee_sum",
+        "pred": 2000.0,
+        "true": 15974.0,
+        "confidence": 0.815
+      },
+      {
+        "file": "fee_11.pdf",
+        "field": "total_amount",
+        "pred": 1587.0,
+        "true": 15974.0,
+        "confidence": 0.815
+      },
+      {
+        "file": "fee_12.pdf",
+        "field": "college_name",
+        "pred": null,
+        "true": "TILAK MAHARASHTRA VIDYAPEETH, PUNE",
+        "confidence": null
+      },
+      {
+        "file": "fee_12.pdf",
+        "field": "course",
+        "pred": null,
+        "true": "MASTER OF BUSINESS ADMINISTRATION - R - FIRST YEAR",
+        "confidence": null
+      },
+      {
+        "file": "fee_17.pdf",
+        "field": "college_name",
+        "pred": null,
+        "true": "JAIN ONLINE",
+        "confidence": null
+      },
+      {
+        "file": "fee_19.pdf",
+        "field": "course",
+        "pred": null,
+        "true": "MSC I - ANA CHEM",
+        "confidence": null
+      },
+      {
+        "file": "fee_24.pdf",
+        "field": "college_name",
+        "pred": null,
+        "true": "SHIVAJI UNIVRESITY, KOLHAPUR",
+        "confidence": null
+      },
+      {
+        "file": "fee_24.pdf",
+        "field": "student_name",
+        "pred": null,
+        "true": "KHOT SALONI SANJAY",
+        "confidence": null
+      },
+      {
+        "file": "fee_24.pdf",
+        "field": "fee_sum",
+        "pred": 11289.0,
+        "true": 11519.0,
+        "confidence": 0.806
+      },
+      {
+        "file": "fee_25.pdf",
+        "field": "college_name",
+        "pred": null,
+        "true": "KRISHNA INSTITUTE OF MEDICAL SCIENCES",
+        "confidence": null
+      },
+      {
+        "file": "fee_25.pdf",
+        "field": "fee_sum",
+        "pred": 58000.0,
+        "true": 29000.0,
+        "confidence": 0.84
       }
     ]
   }

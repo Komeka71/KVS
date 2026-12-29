@@ -133,25 +133,6 @@ class FeeReceiptFields(BaseModel):
         return round(float(v), 2)
 
 
-class PDFNoticeFields(BaseModel):
-    """Typed Pydantic v2 schema for college notices/circulars (PDF)."""
-
-    model_config = ConfigDict(extra="allow")
-
-    document_type: str = "notice"
-    college_name: Optional[str] = None
-    subject: Optional[str] = None
-    date: Optional[str] = None
-    content: Optional[str] = None
-    reference_no: Optional[str] = None
-    phone: Optional[str] = None
-    email: Optional[str] = None
-    detected_amounts: list[float] = Field(default_factory=list)
-    full_text_preview: Optional[str] = None
-    full_text: Optional[str] = None
-    page_sources: dict[str, str] = Field(default_factory=dict)
-
-
 class ConfidenceBreakdown(BaseModel):
     """Explainable per-signal confidence breakdown for a single extracted field."""
 
@@ -208,3 +189,29 @@ class OutputRecord(BaseModel):
     validation: ValidationResult = Field(default_factory=ValidationResult)
     conflicts: list[ConflictRecord] = Field(default_factory=list)
     evidence: dict[str, Any] = Field(default_factory=dict)
+
+
+def to_week2_output(record: dict[str, Any]) -> dict[str, Any]:
+    """Return strictly the 5-key Week 2 expected JSON output without extra metadata."""
+    raw_fields = record.get("fields") or {}
+    fields = {
+        k: v
+        for k, v in raw_fields.items()
+        if k not in ("document_type", "full_text", "full_text_preview", "page_sources")
+    }
+    raw_val = record.get("validation") or {}
+    raw_conflicts = record.get("conflicts") or []
+    conflicts = [
+        c.get("explanation") if isinstance(c, dict) else str(c)
+        for c in raw_conflicts
+    ]
+    return {
+        "fields": fields,
+        "confidence": record.get("confidence") or {},
+        "validation": {
+            "status": raw_val.get("status", "PASSED"),
+            "failed_rules": list(raw_val.get("failed_rules") or []),
+        },
+        "conflicts": [msg for msg in conflicts if msg],
+        "evidence": record.get("evidence") or {},
+    }

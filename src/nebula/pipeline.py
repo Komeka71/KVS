@@ -34,6 +34,7 @@ def process_file(
     use_preprocessing: bool = True,
     multi_pass: bool = True,
     use_cache: bool = True,
+    visual_out: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Run extraction -> confidence scoring -> independent validation -> conflict detection."""
     t0 = time.perf_counter()
@@ -47,21 +48,33 @@ def process_file(
         bool(use_preprocessing),
         bool(multi_pass),
     )
-    if use_cache:
+    if use_cache and visual_out is None:
         with _CACHE_LOCK:
             cached = _RESULT_CACHE.get(cache_key)
         if cached is not None:
             return copy.deepcopy(cached)
 
     extractor = get_extractor(p)
-    primary = extractor.extract(p, use_preprocessing=use_preprocessing)
+    if visual_out is not None and extractor.input_type in ("receipt_image", "pdf_document"):
+        primary = extractor.extract(p, use_preprocessing=use_preprocessing, visual_out=visual_out)
+    else:
+        primary = extractor.extract(p, use_preprocessing=use_preprocessing)
 
     # Second pass (raw) for multi-pass agreement & cross-attempt conflict detection on:
     #   - image receipts
     #   - scanned PDFs that used OCR fallback (digital embedded PDFs don't benefit from OCR pass 2)
     secondary = None
     is_ocr_pdf = primary.mode == "adaptive_pdf_ocr"
-    if multi_pass and use_preprocessing and (extractor.input_type == "receipt_image" or is_ocr_pdf):
+    # Fast path: when a scanned fee PDF already passes its math check at >=0.80 OCR confidence
+    # (and the caller did not request visual_out for side-by-side comparison), skip the redundant Pass 2.
+    skip_pdf_pass2 = (
+        is_ocr_pdf
+        and visual_out is None
+        and primary.document_type == "fee_receipt"
+        and primary.avg_source_confidence >= 0.80
+        and extractor.validate(primary.fields).get("math_check") == "ok"
+    )
+    if multi_pass and use_preprocessing and (extractor.input_type == "receipt_image" or is_ocr_pdf) and not skip_pdf_pass2:
         if primary.preprocessing_applied == ["none"]:
             secondary = primary
         elif extractor.input_type == "receipt_image":
@@ -70,9 +83,24 @@ def process_file(
                 (t for t in primary.preprocessing_applied if t in ("rot_90_cw", "rot_90_ccw", "rot_180")),
                 None,
             )
-            secondary = extractor.extract(p, use_preprocessing=False, forced_orientation=rot_tag)
+            if visual_out is not None:
+                secondary = extractor.extract(
+                    p, use_preprocessing=False, forced_orientation=rot_tag, visual_out=visual_out
+                )
+            else:
+                secondary = extractor.extract(p, use_preprocessing=False, forced_orientation=rot_tag)
         else:
-            secondary = extractor.extract(p, use_preprocessing=False)
+            # Reuse orientation detected in Pass 1 so rotated PDFs aren't re-probed on Pass 2.
+            rot_tag = next(
+                (t for t in primary.preprocessing_applied if t in ("rot_90_cw", "rot_90_ccw", "rot_180")),
+                None,
+            )
+            if visual_out is not None:
+                secondary = extractor.extract(
+                    p, use_preprocessing=False, forced_orientation=rot_tag, visual_out=visual_out
+                )
+            else:
+                secondary = extractor.extract(p, use_preprocessing=False, forced_orientation=rot_tag)
 
     def _has_sc(ev: dict[str, Any], fields_d: dict[str, Any]) -> bool:
         if extractor.input_type != "receipt_image":

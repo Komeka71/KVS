@@ -26,6 +26,7 @@ class ImageReceiptExtractor(BaseExtractor):
         *,
         use_preprocessing: bool = True,
         forced_orientation: str | None = None,
+        visual_out: dict[str, Any] | None = None,
     ) -> ExtractionPass:
         raw_img = load_image(path)
         if use_preprocessing:
@@ -35,12 +36,19 @@ class ImageReceiptExtractor(BaseExtractor):
             quality = measure_quality(raw_img)
             applied = ["none"]
 
+        img_capture: list[Any] | None = [] if visual_out is not None else None
         text_lines, avg_conf, ocr_notes = run_ocr_lines(
             work_img,
             auto_deskew=use_preprocessing,
             hard_fallback=use_preprocessing,
             forced_orientation=forced_orientation,
+            image_out=img_capture,
         )
+        if visual_out is not None:
+            key = "prep" if use_preprocessing else "raw"
+            visual_out[f"{key}_img"] = img_capture[0] if img_capture else work_img
+            visual_out[f"{key}_lines"] = text_lines
+            visual_out[f"{key}_notes"] = applied + ocr_notes if ocr_notes else applied
         all_applied = applied + ocr_notes if ocr_notes else applied
         fields, null_reasons, evidence, ocr_scores = extract_receipt_fields(text_lines)
 

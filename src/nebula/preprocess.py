@@ -97,9 +97,14 @@ def preprocess_adaptive(img: np.ndarray) -> tuple[np.ndarray, dict[str, Any], li
 def enhance_for_worst_image(img: np.ndarray) -> np.ndarray:
     """Stronger cleaning + unsharp-mask fallback for blurry, faded, or noisy inputs."""
     h, w = img.shape[:2]
-    if max(h, w) < 1600:
-        scale = 1600.0 / max(h, w)
+    max_dim = max(h, w)
+    if max_dim < 1600:
+        scale = 1600.0 / max_dim
         img = cv2.resize(img, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
+    elif max_dim > 2200:
+        # Cap oversized phone photos before fastNlMeansDenoising to keep CPU time fast without hurting OCR.
+        scale = 2200.0 / max_dim
+        img = cv2.resize(img, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
     gray = img if img.ndim == 2 else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     denoised = cv2.fastNlMeansDenoising(gray, None, h=7, templateWindowSize=7, searchWindowSize=21)
     bg = cv2.GaussianBlur(denoised, (0, 0), sigmaX=45)

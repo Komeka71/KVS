@@ -1,7 +1,6 @@
-"""Chunked PDF extractor: embedded text (PyMuPDF or pypdf fallback) + concurrent OCR fallback.
+"""Chunked PDF fee receipt extractor: embedded text (PyMuPDF or pypdf fallback) + concurrent OCR fallback.
 
-Automatically classifies each PDF as either a ``fee_receipt`` or a college ``notice``
-and dispatches to the matching extractor and independent validator.
+Every PDF is treated as a ``fee_receipt`` and validated independently with ``validate_fee_receipt``.
 """
 
 from __future__ import annotations
@@ -26,9 +25,9 @@ except ImportError:
 
 from ..ocr import run_ocr_lines
 from ..preprocess import measure_quality, preprocess_adaptive
-from ..rules import extract_fee_receipt_fields, extract_notice_fields, is_fee_receipt_text
+from ..rules import extract_fee_receipt_fields
 from ..schemas import DocumentChunk, ExtractionPass, TextLine
-from ..validation import validate_fee_receipt, validate_notice
+from ..validation import validate_fee_receipt
 from .base import BaseExtractor
 
 
@@ -139,54 +138,19 @@ def _extract_multicolumn_table_lines(page: Any) -> list[TextLine] | None:
     for w in words:
         rows.setdefault(round(float(w[1]) / 3.0), []).append(w)
 
-    hdr_bucket: int | None = None
-    hdr_words: list[tuple[Any, ...]] = []
+    # Locate ALL repeated (Head, Amount) header rows so multi-table PDFs are reconstructed band by band.
+    hdr_rows: list[list[tuple[Any, ...]]] = []
     for bucket in sorted(rows):
         rw = sorted(rows[bucket], key=lambda z: float(z[0]))
         heads = [z for z in rw if _MULTI_COL_HEAD_RE.match(str(z[4]).strip(" :"))]
         amts = [z for z in rw if _MULTI_COL_AMT_RE.match(str(z[4]).strip(" :"))]
         if len(heads) >= 2 and len(amts) >= 2:
-            hdr_bucket = bucket
-            hdr_words = rw
-            break
+            hdr_rows.append(rw)
 
-    if hdr_bucket is None:
-        return None
-
-    head_xs = sorted(
-        float(z[0]) for z in hdr_words if _MULTI_COL_HEAD_RE.match(str(z[4]).strip(" :"))
-    )
-    amt_spans = sorted(
-        (float(z[0]), float(z[2])) for z in hdr_words if _MULTI_COL_AMT_RE.match(str(z[4]).strip(" :"))
-    )
-    n_cols = min(len(head_xs), len(amt_spans))
-    if n_cols < 2:
-        return None
-
-    # Pair each head column with the nearest Amount column to its right (head_x0, amt_x0, amt_x1).
-    col_pairs: list[tuple[float, float, float]] = []
-    used_amt: set[int] = set()
-    for hx in head_xs:
-        match_idx = next(
-            (idx for idx, (_, ax1) in enumerate(amt_spans) if idx not in used_amt and ax1 > hx),
-            None,
-        )
-        if match_idx is not None:
-            used_amt.add(match_idx)
-            col_pairs.append((hx, amt_spans[match_idx][0], amt_spans[match_idx][1]))
-    if len(col_pairs) < 2:
+    if not hdr_rows:
         return None
 
     page_w = float(page.rect.width or 612.0)
-    hdr_y0 = min(float(z[1]) for z in hdr_words)
-    hdr_y1 = max(float(z[3]) for z in hdr_words)
-
-    col_bounds: list[tuple[float, float, float]] = []
-    for k in range(len(col_pairs)):
-        x_min = 0.0 if k == 0 else (col_pairs[k - 1][2] + col_pairs[k][0]) / 2.0
-        x_max = page_w if k == len(col_pairs) - 1 else (col_pairs[k][2] + col_pairs[k + 1][0]) / 2.0
-        amt_x0 = col_pairs[k][1]
-        col_bounds.append((x_min, x_max, amt_x0))
 
     def _merge_words_to_lines(subset: list[tuple[Any, ...]], y_tol: float = 4.0) -> list[tuple[float, str]]:
         if not subset:
@@ -207,73 +171,108 @@ def _extract_multicolumn_table_lines(page: Any) -> list[TextLine] | None:
                 out.append((float(g[0][1]), text))
         return out
 
-    above = [w for w in words if float(w[1]) < hdr_y0 - 1.5]
-    below = [w for w in words if float(w[1]) > hdr_y1 + 0.5]
-
-    below_lines = _merge_words_to_lines(below)
-    table_end_y = float("inf")
-    for ly, ltxt in below_lines:
-        if _TABLE_FOOTER_RE.search(ltxt):
-            table_end_y = ly - 1.0
-            break
-
-    table_words = [w for w in below if float(w[1]) < table_end_y]
-    footer_words = [w for w in below if float(w[1]) >= table_end_y]
-
-    result: list[TextLine] = [
-        TextLine(text=txt, confidence=1.0) for _, txt in _merge_words_to_lines(above)
-    ]
-
     amt_token_re = re.compile(r"^(?:₹|Rs\.?|INR|\$)?(\d{1,3}(?:,\d{2,3})+(?:\.\d{1,2})?|\d+(?:\.\d{1,2})?)$", re.I)
-    for x_min, x_max, amt_x0 in col_bounds:
-        cwords = [w for w in table_words if x_min <= float(w[0]) < x_max]
-        if not cwords:
+
+    first_hdr_y0 = min(float(z[1]) for z in hdr_rows[0])
+    result: list[TextLine] = [
+        TextLine(text=txt, confidence=1.0)
+        for _, txt in _merge_words_to_lines([w for w in words if float(w[1]) < first_hdr_y0 - 1.5])
+    ]
+    any_band_parsed = False
+
+    for b_idx, hdr_words in enumerate(hdr_rows):
+        head_xs = sorted(
+            float(z[0]) for z in hdr_words if _MULTI_COL_HEAD_RE.match(str(z[4]).strip(" :"))
+        )
+        amt_spans = sorted(
+            (float(z[0]), float(z[2])) for z in hdr_words if _MULTI_COL_AMT_RE.match(str(z[4]).strip(" :"))
+        )
+        if min(len(head_xs), len(amt_spans)) < 2:
             continue
 
-        # Split words using the geometric Amount column start so digits inside fee names
-        # (e.g. "Psychology Fees 1") stay in the label instead of becoming fake $1 amounts.
-        ordered_c = sorted(cwords, key=lambda z: (float(z[1]), float(z[0])))
-        grouped_c: list[list[tuple[Any, ...]]] = []
-        for w in ordered_c:
-            wy = float(w[1])
-            if grouped_c and abs(wy - float(grouped_c[-1][0][1])) <= 3.5:
-                grouped_c[-1].append(w)
-            else:
-                grouped_c.append([w])
+        col_pairs: list[tuple[float, float, float]] = []
+        used_amt: set[int] = set()
+        for hx in head_xs:
+            match_idx = next(
+                (idx for idx, (_, ax1) in enumerate(amt_spans) if idx not in used_amt and ax1 > hx),
+                None,
+            )
+            if match_idx is not None:
+                used_amt.add(match_idx)
+                col_pairs.append((hx, amt_spans[match_idx][0], amt_spans[match_idx][1]))
+        if len(col_pairs) < 2:
+            continue
 
-        priced: list[dict[str, Any]] = []
-        unpriced: list[tuple[float, str]] = []
-        for g in grouped_c:
-            g.sort(key=lambda z: float(z[0]))
-            ly = float(g[0][1])
-            last = g[-1]
-            last_txt = str(last[4]).strip()
-            if float(last[0]) >= amt_x0 - 10.0 and amt_token_re.match(last_txt):
-                label = re.sub(r"\s+", " ", " ".join(str(z[4]) for z in g[:-1])).strip()
-                priced.append({"y": ly, "parts": [(ly, label)] if label else [], "amount": last_txt})
-            else:
-                ltxt = re.sub(r"\s+", " ", " ".join(str(z[4]) for z in g)).strip()
-                if ltxt:
-                    unpriced.append((ly, ltxt))
+        any_band_parsed = True
+        hdr_y1 = max(float(z[3]) for z in hdr_words)
+        next_hdr_y0 = (
+            min(float(z[1]) for z in hdr_rows[b_idx + 1]) - 1.5
+            if b_idx + 1 < len(hdr_rows)
+            else float("inf")
+        )
 
-        # Attach wrapped label lines (above or below) to their vertically nearest priced row.
-        for uy, utxt in unpriced:
-            if not priced:
+        col_bounds: list[tuple[float, float, float]] = []
+        for k in range(len(col_pairs)):
+            x_min = 0.0 if k == 0 else (col_pairs[k - 1][2] + col_pairs[k][0]) / 2.0
+            x_max = page_w if k == len(col_pairs) - 1 else (col_pairs[k][2] + col_pairs[k + 1][0]) / 2.0
+            col_bounds.append((x_min, x_max, col_pairs[k][1]))
+
+        below = [w for w in words if hdr_y1 + 0.5 < float(w[1]) < next_hdr_y0]
+        band_end_y = next_hdr_y0
+        for ly, ltxt in _merge_words_to_lines(below):
+            if _TABLE_FOOTER_RE.search(ltxt):
+                band_end_y = ly - 1.0
+                break
+
+        table_words = [w for w in below if float(w[1]) < band_end_y]
+        between_footer_words = [w for w in below if float(w[1]) >= band_end_y]
+
+        for x_min, x_max, amt_x0 in col_bounds:
+            cwords = [w for w in table_words if x_min <= float(w[0]) < x_max]
+            if not cwords:
                 continue
-            nearest = min(priced, key=lambda p: abs(p["y"] - uy))
-            if abs(nearest["y"] - uy) <= 22.0:
-                nearest["parts"].append((uy, utxt))
+            ordered_c = sorted(cwords, key=lambda z: (float(z[1]), float(z[0])))
+            grouped_c: list[list[tuple[Any, ...]]] = []
+            for w in ordered_c:
+                wy = float(w[1])
+                if grouped_c and abs(wy - float(grouped_c[-1][0][1])) <= 3.5:
+                    grouped_c[-1].append(w)
+                else:
+                    grouped_c.append([w])
 
-        for p in priced:
-            p["parts"].sort(key=lambda it: it[0])
-            label = re.sub(r"\s+", " ", " ".join(t for _, t in p["parts"] if t)).strip()
-            if label:
-                result.append(TextLine(text=f"{label} {p['amount']}", confidence=1.0))
+            priced: list[dict[str, Any]] = []
+            unpriced: list[tuple[float, str]] = []
+            for g in grouped_c:
+                g.sort(key=lambda z: float(z[0]))
+                ly = float(g[0][1])
+                last = g[-1]
+                last_txt = str(last[4]).strip()
+                if float(last[0]) >= amt_x0 - 10.0 and amt_token_re.match(last_txt):
+                    label = re.sub(r"\s+", " ", " ".join(str(z[4]) for z in g[:-1])).strip()
+                    priced.append({"y": ly, "parts": [(ly, label)] if label else [], "amount": last_txt})
+                else:
+                    ltxt = re.sub(r"\s+", " ", " ".join(str(z[4]) for z in g)).strip()
+                    if ltxt:
+                        unpriced.append((ly, ltxt))
 
-    result.extend(
-        TextLine(text=txt, confidence=1.0) for _, txt in _merge_words_to_lines(footer_words)
-    )
-    return result
+            for uy, utxt in unpriced:
+                if not priced:
+                    continue
+                nearest = min(priced, key=lambda p: abs(p["y"] - uy))
+                if abs(nearest["y"] - uy) <= 22.0:
+                    nearest["parts"].append((uy, utxt))
+
+            for p in priced:
+                p["parts"].sort(key=lambda it: it[0])
+                label = re.sub(r"\s+", " ", " ".join(t for _, t in p["parts"] if t)).strip()
+                if label:
+                    result.append(TextLine(text=f"{label} {p['amount']}", confidence=1.0))
+
+        result.extend(
+            TextLine(text=txt, confidence=1.0) for _, txt in _merge_words_to_lines(between_footer_words)
+        )
+
+    return result if any_band_parsed else None
 
 
 def _extract_pymupdf_lines_sorted(page: Any) -> list[TextLine]:
@@ -290,7 +289,7 @@ def _extract_pymupdf_lines_sorted(page: Any) -> list[TextLine]:
 
 
 class PDFExtractor(BaseExtractor):
-    """Handles digital and scanned PDFs (fee receipts & college notices) per page chunk."""
+    """Handles digital and scanned fee receipt PDFs per page chunk."""
 
     input_type = "pdf_document"
     supported_extensions = {".pdf"}
@@ -305,6 +304,8 @@ class PDFExtractor(BaseExtractor):
         embedded_lines: list[TextLine],
         raw_img: np.ndarray | None,
         use_preprocessing: bool,
+        forced_orientation: str | None = None,
+        visual_out: dict[str, Any] | None = None,
     ) -> DocumentChunk:
         embedded_chars = sum(len(ln.text) for ln in embedded_lines)
         if embedded_chars >= self.min_embedded_chars:
@@ -326,11 +327,20 @@ class PDFExtractor(BaseExtractor):
             quality = measure_quality(raw_img)
             applied = ["none"]
 
+        img_capture: list[Any] | None = [] if (visual_out is not None and page_num == 1) else None
         ocr_lines, avg_conf, ocr_notes = run_ocr_lines(
             work_img,
             auto_deskew=use_preprocessing,
             hard_fallback=use_preprocessing,
+            forced_orientation=forced_orientation,
+            unwrap_multicolumn=True,
+            image_out=img_capture,
         )
+        if visual_out is not None and page_num == 1:
+            key = "prep" if use_preprocessing else "raw"
+            visual_out[f"{key}_img"] = img_capture[0] if img_capture else work_img
+            visual_out[f"{key}_lines"] = ocr_lines
+            visual_out[f"{key}_notes"] = applied + ocr_notes if ocr_notes else applied
         quality["avg_ocr_conf"] = avg_conf
         return DocumentChunk(
             page=page_num,
@@ -380,7 +390,14 @@ class PDFExtractor(BaseExtractor):
             tasks.append((idx + 1, lines, img))
         return tasks
 
-    def extract(self, path: Path, *, use_preprocessing: bool = True) -> ExtractionPass:
+    def extract(
+        self,
+        path: Path,
+        *,
+        use_preprocessing: bool = True,
+        forced_orientation: str | None = None,
+        visual_out: dict[str, Any] | None = None,
+    ) -> ExtractionPass:
         if not path.exists():
             raise FileNotFoundError(f"File not found: {path}")
         if path.stat().st_size == 0:
@@ -391,19 +408,17 @@ class PDFExtractor(BaseExtractor):
         with ThreadPoolExecutor(max_workers=self.max_workers) as pool:
             chunks = list(
                 pool.map(
-                    lambda t: self._process_page_chunk(t[0], t[1], t[2], use_preprocessing),
+                    lambda t: self._process_page_chunk(
+                        t[0], t[1], t[2], use_preprocessing, forced_orientation=forced_orientation, visual_out=visual_out
+                    ),
                     tasks,
                 )
             )
 
         chunks.sort(key=lambda c: c.page)
         all_lines = [ln for c in chunks for ln in c.lines]
-        doc_type = "fee_receipt" if is_fee_receipt_text(all_lines) else "notice"
-
-        if doc_type == "fee_receipt":
-            fields, null_reasons, evidence, ocr_scores = extract_fee_receipt_fields(all_lines)
-        else:
-            fields, null_reasons, evidence, ocr_scores = extract_notice_fields(all_lines)
+        doc_type = "fee_receipt"
+        fields, null_reasons, evidence, ocr_scores = extract_fee_receipt_fields(all_lines)
 
         is_all_embedded = all(c.source_mode == "embedded_text" for c in chunks)
 
@@ -511,6 +526,4 @@ class PDFExtractor(BaseExtractor):
         return False
 
     def validate(self, fields: dict[str, Any], *, has_service_charge: bool = False) -> dict[str, Any]:
-        if fields.get("document_type") == "fee_receipt" or "fee_items" in fields:
-            return validate_fee_receipt(fields)
-        return validate_notice(fields)
+        return validate_fee_receipt(fields)

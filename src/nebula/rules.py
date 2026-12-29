@@ -1,4 +1,4 @@
-"""Modular rule-based extraction for receipt images and structured notices/PDFs.
+"""Modular rule-based extraction for receipt images and fee receipt PDFs.
 
 Every missing field is returned as `None` with an explicit reason in `null_reasons`
 (never invented or guessed silently).
@@ -69,11 +69,11 @@ DATE_RES = [
     re.compile(r"(?<!\d)(\d{1,2}[/\-]\d{1,2}[/\-](?:20\d{2}|19\d{2}|\d{2}))"),
     re.compile(r"(?<!\d)((?:0?[1-9]|[12]\d|3[01])\.(?:0?[1-9]|1[0-2])\.(?:20\d{2}|19\d{2}))(?!\d)"),
     re.compile(
-        r"(?:^|[^A-Za-z])((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[\s.\-]*\d{1,2}[,'\u2032\u2019 .\-]+(?<!\.)(?:20\d{2}|19\d{2}|\d{2}))(?:(?!\d)|(?=\d{1,2}:\d{2}))",
+        r"(?:^|[^A-Za-z])((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[\s.\-]*\d{1,2}[,'\u2032\u2019 .\-]+(?:20\d{2}|19\d{2}|(?<!\.)\d{2}))(?:(?!\d)|(?=\d{1,2}:\d{2}))",
         re.I,
     ),
     re.compile(
-        r"(?<!\d)(\d{1,2}[\s.\-]*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[,'\u2032\u2019 .\-]*(?:20\d{2}|19\d{2}|\d{2}))(?:(?!\d)|(?=\d{1,2}:\d{2}))",
+        r"(?<!\d)(\d{1,2}[\s.\-/]*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[,'\u2032\u2019 ./\-]*(?:20\d{2}|19\d{2}|\d{2}))(?:(?!\d)|(?=\d{1,2}:\d{2}))",
         re.I,
     ),
     re.compile(r"(\d{2}/\d{2}/\d{2})(?=\d{2}:\d{2}\s*[AaPp][Mm]\b)"),
@@ -1008,245 +1008,6 @@ def extract_receipt_fields(text_lines: list[TextLine]) -> tuple[dict[str, Any], 
     return fields, null_reasons, evidence, ocr_scores
 
 
-def _is_english_line(text: str) -> bool:
-    ascii_alpha = sum(c.isascii() and c.isalpha() for c in text)
-    non_ascii_alpha = sum((not c.isascii()) and c.isalpha() for c in text)
-    return ascii_alpha >= 4 and ascii_alpha >= non_ascii_alpha * 2
-
-
-def _extract_college_name(lines: list[str]) -> tuple[str | None, int | None]:
-    """Extract the college/institute name in English from the PDF header (skips Hindi/non-English lines)."""
-    inst_re = re.compile(
-        r"(institute\s*of\s*technology|national\s*institute|indian\s*institute|university|college|svnit|nitkkr|iit\s*indore|s\.?\s*v\.?\s*n\.?\s*i\.?\s*t)",
-        re.I,
-    )
-    for i, raw in enumerate(lines[:10]):
-        if not _is_english_line(raw):
-            continue
-        # Repair OCR-glued all-caps headers like NATIONALINSTITUTEOFTECHNOLOGYKURUKSHETRA
-        norm = re.sub(r"NATIONALINSTITUTEOFTECHNOLOGY", "NATIONAL INSTITUTE OF TECHNOLOGY ", raw, flags=re.I)
-        norm = re.sub(r"INDIANINSTITUTEOFTECHNOLOGY", "INDIAN INSTITUTE OF TECHNOLOGY ", norm, flags=re.I)
-        norm = re.sub(r"\s+", " ", norm).strip(" ,.;:")
-        if inst_re.search(norm):
-            parts = [norm]
-            # Join a short city/pin continuation line directly below (e.g. "KURUKSHETRA-136119")
-            if i + 1 < len(lines):
-                nxt = lines[i + 1].strip()
-                if (
-                    _is_english_line(nxt)
-                    and len(nxt) <= 32
-                    and not re.search(r"\b(no\.|ref|date|dated|notice|notification|circular|section|office|dean|venue|event|hostel|academic|khandwa|road)\b", nxt, re.I)
-                    and not re.search(r"/", nxt)
-                ):
-                    parts.append(nxt.strip(" ,.;:"))
-            return ", ".join(parts).replace(" ,", ","), i
-    return None, None
-
-
-def _extract_subject_and_content(lines: list[str]) -> tuple[str | None, int | None, str]:
-    """Extract the notice subject line and the full body content following the header/subject block."""
-    subj_label_re = re.compile(r"^\s*(?:su[bh]ject|sub\.?)\s*[:\-–—]\s*(.*)$", re.I)
-    marker_re = re.compile(r"^\s*(?:[A-Za-z]+/\s*)?(?:notice|notification|circular)\s*[:\-]?\s*(.*)$", re.I)
-    body_start_re = re.compile(
-        r"^(?:the\s|this\s+is|in\s+view|online\s+applications|all\s+(?:students|m\.?tech|b\.?tech|ug|pg|faculty)|"
-        r"we\s+are\s+pleased|it\s+is\s+mandatory|with\s+reference|congratulations|l'his\s+is|f'his\s+is|"
-        r"students\s+are|please\s+note|as\s+per\s+the|interested\s+)",
-        re.I,
-    )
-    meta_skip_re = re.compile(r"^(?:no\.|f\.?\s*no|ref|date|dated|sr\.?\s*no|sl\.?\s*no|iiti/|acad/|event\s*:)", re.I)
-
-    subject: str | None = None
-    subj_idx: int | None = None
-    content_start = 0
-
-    # 1. Explicit "Subject:" / "Sub:" / "Suhject:" label
-    for i, ln in enumerate(lines[:20]):
-        m = subj_label_re.match(ln)
-        if m:
-            parts = [m.group(1).strip(" -–—:")]
-            j = i + 1
-            while j < min(i + 3, len(lines)):
-                nxt = lines[j].strip()
-                if not nxt or body_start_re.match(nxt) or marker_re.match(nxt):
-                    break
-                if len(parts[0]) < 140 and len(nxt) <= 110:
-                    parts.append(nxt)
-                    j += 1
-                else:
-                    break
-            subject = re.sub(r"\s+", " ", " ".join(p for p in parts if p)).strip(" .")
-            subj_idx = i
-            content_start = j
-            break
-
-    # 2. Inline or immediately-following heading after NOTICE / NOTIFICATION / CIRCULAR
-    if subject is None:
-        for i, ln in enumerate(lines[:15]):
-            m = marker_re.match(ln)
-            if not m:
-                continue
-            inline = m.group(1).strip(" :-–—")
-            if inline and len(inline) >= 6 and not body_start_re.match(inline):
-                if re.match(r"^(?:for|regarding|about|on)\b", inline, re.I):
-                    parts = [ln.strip()]
-                    k = i + 1
-                    if k < len(lines) and _is_english_line(lines[k]) and len(lines[k]) <= 60 and not body_start_re.match(lines[k]):
-                        parts.append(lines[k].strip())
-                        k += 1
-                    subject = re.sub(r"\s+", " ", " ".join(parts)).strip()
-                    subj_idx = i
-                    content_start = k
-                else:
-                    subject = inline
-                    subj_idx = i
-                    content_start = i + 1
-                break
-            j = i + 1
-            while j < min(i + 4, len(lines)) and (not _is_english_line(lines[j]) or meta_skip_re.match(lines[j])):
-                j += 1
-            if j < len(lines) and not body_start_re.match(lines[j]) and len(lines[j]) <= 120:
-                parts = [lines[j].strip()]
-                k = j + 1
-                if (
-                    k < min(j + 2, len(lines))
-                    and _is_english_line(lines[k])
-                    and len(lines[k]) <= 70
-                    and not body_start_re.match(lines[k])
-                    and not re.search(r"[.!]$", parts[0])
-                ):
-                    parts.append(lines[k].strip())
-                    k += 1
-                subject = re.sub(r"\s+", " ", " ".join(parts)).strip()
-                subj_idx = j
-                content_start = k
-            else:
-                content_start = j
-            break
-
-    # 3. Fallback: notice heading right after the Date/No line (e.g. pdf_02)
-    if subject is None and content_start == 0:
-        for i, ln in enumerate(lines[:8]):
-            if re.match(r"^(?:notice|circular|event)\b", ln, re.I) and len(ln) >= 8:
-                subject = ln.strip()
-                subj_idx = i
-                content_start = i + 1
-                break
-
-    # Compute content (everything from content_start onward; fallback to all non-empty lines after Date/header)
-    if content_start == 0:
-        for i, ln in enumerate(lines[:6]):
-            if body_start_re.match(ln):
-                content_start = i
-                break
-    content = "\n".join(lines[content_start:]).strip()
-    return subject, subj_idx, content
-
-
-def extract_notice_fields(text_lines: list[TextLine]) -> tuple[dict[str, Any], dict[str, str], dict[str, dict[str, Any] | None], dict[str, float | None]]:
-    """Extract college_name (English), subject, date, content, plus reference/contact metadata from PDFs."""
-    lines = [tl.text.strip() for tl in text_lines if tl.text.strip()]
-    college_name, college_idx = _extract_college_name(lines)
-    subject, subj_idx, content = _extract_subject_and_content(lines)
-
-    # Require a digit so prose like "NOTICE: Kind Attention" or "Ref: Minutes" never matches.
-    ref_patterns = [
-        re.compile(r"\b([A-Z]{2,8}/[A-Za-z0-9.\-]+(?:/[A-Za-z0-9.\-]+){2,5})\b"),
-        re.compile(r"(?<![A-Za-z/])(?:F\.?\s*No|Ref(?:erence)?\s*No|Circular\s*No|Notice\s*No|Letter\s*No|File\s*No|No)\.?\s*[:#\-]?\s*([A-Za-z0-9()./\-_]*\d[A-Za-z0-9()./\-_]{2,44})", re.I),
-    ]
-    ref_no = ref_idx = None
-    for i, ln in enumerate(lines):
-        for pat in ref_patterns:
-            m = pat.search(ln)
-            if m:
-                cand = m.group(1).strip(" .,:;-")
-                if any(c.isdigit() for c in cand) and ("/" in cand or len(cand) >= 5):
-                    ref_no, ref_idx = cand, i
-                    break
-        if ref_no:
-            break
-
-    # Prefer an explicitly labeled issue date ("Date:" / "Dated:") over the first unlabeled date in the body.
-    date = date_idx = None
-    for i, ln in enumerate(lines):
-        if re.search(r"\b(?:date|dated)\s*[:#\-]?\s*", ln, re.I):
-            d, _ = find_date([ln])
-            if d:
-                date, date_idx = d, i
-                break
-    if date is None:
-        date, date_idx = find_date(lines)
-    phone, phone_idx = find_phone(lines)
-    email_re = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
-    email = email_idx = None
-    for i, ln in enumerate(lines):
-        m = email_re.search(ln)
-        if m:
-            email, email_idx = m.group(0), i
-            break
-
-    # Only capture genuine currency amounts — skip dates (18.04.2026), years (2026.27), times (9.30), and percents.
-    curr_re = re.compile(
-        r"(?:₹|Rs\.?|INR|USD|EUR|GBP|\$|€|£)\s*(\d{1,3}(?:,\d{2,3})+(?:\.\d{1,2})?|\d{1,9}(?:\.\d{1,2})?)"
-        r"|(\d{1,3}(?:,\d{2,3})+(?:\.\d{1,2})?|\d{1,9}(?:\.\d{1,2})?)\s*(?:/-|\blakhs?\b|\blacs?\b|\bcrores?\b|\brupees\b)",
-        re.I,
-    )
-    amounts: list[float] = []
-    for tl in text_lines:
-        cleaned = re.sub(r"\b\d{1,2}[./\-]\d{1,2}[./\-]\d{2,4}\b", " ", tl.text)
-        cleaned = re.sub(r"\b\d{1,2}\.\d{2}\s*(?:a\.?m\.?|p\.?m\.?|hrs?)\b", " ", cleaned, flags=re.I)
-        for m in curr_re.finditer(cleaned):
-            raw = (m.group(1) or m.group(2) or "").replace(",", "")
-            try:
-                val = round(float(raw), 2)
-                if val > 0 and val not in amounts:
-                    amounts.append(val)
-            except ValueError:
-                pass
-
-    full_text = "\n".join(lines)
-    fields = {
-        "college_name": college_name,
-        "subject": subject,
-        "date": date,
-        "content": content or full_text,
-        "reference_no": ref_no,
-        "phone": phone,
-        "email": email,
-        "detected_amounts": amounts[:20],
-        "full_text_preview": " ".join(lines)[:500],
-        "full_text": full_text,
-    }
-    idx_map = {
-        "college_name": college_idx,
-        "subject": subj_idx,
-        "date": date_idx,
-        "reference_no": ref_idx,
-        "phone": phone_idx,
-        "email": email_idx,
-    }
-    evidence: dict[str, dict[str, Any] | None] = {}
-    ocr_scores: dict[str, float | None] = {}
-    null_reasons: dict[str, str] = {}
-    for k, idx in idx_map.items():
-        if fields[k] is None:
-            evidence[k] = None
-            ocr_scores[k] = None
-            null_reasons[k] = "no_text_detected" if not lines else "not_found_in_document"
-        elif idx is not None and 0 <= idx < len(text_lines):
-            evidence[k] = {"source_text": text_lines[idx].text}
-            ocr_scores[k] = text_lines[idx].confidence
-        else:
-            evidence[k] = None
-            ocr_scores[k] = None
-
-    evidence["content"] = {"source_text": content[:200]} if content else None
-    ocr_scores["content"] = round(sum(tl.confidence for tl in text_lines) / len(text_lines), 3) if text_lines else None
-    if not content:
-        null_reasons["content"] = "no_text_detected"
-
-    return fields, null_reasons, evidence, ocr_scores
-
-
 # ---------------------------------------------------------------------------
 # Institutional / college fee receipt extraction (PDF digital + scanned OCR)
 # ---------------------------------------------------------------------------
@@ -1259,67 +1020,31 @@ FEE_MONEY_FIELDS = {
     "pending_amount",
 }
 
-_FEE_HEADER_KW = re.compile(
-    r"\b(?:fee[s]?\s*receipt|e-?\s*receipt|fee\s*estimate|payment\s*gateway\s*receipt|"
-    r"acknowledg(?:e)?ment\s*slip|bill\s*of\s*supply|admission\s*fee\s*receipt|"
-    r"online\s*transaction\s*receipt)\b",
-    flags=re.IGNORECASE,
-)
-_FEE_DETAIL_KW = re.compile(
-    r"\b(?:tuition\s*fee|tution\s*fee|development\s*fee|exam(?:ination)?\s*fee|"
-    r"library\s*fee|lab(?:oratory)?\s*fee|registration\s*fee|admission\s*fee|"
-    r"eligibility\s*fee|gymkhana|hostel\s*(?:rent|fee|amenities)|mess\s*advance|"
-    r"total\s*(?:fees?\s*)?paid|gross\s*total|net\s*total\s*amount|fees?\s*paid|"
-    r"paid\s*fee|fee\s*details|receipt\s*no|rec\.?\s*no|amount\s*in\s*words|"
-    r"roll\s*no|enrollment\s*no|student\s*id|student\s*copy|bill\s*of\s*supply)\b",
-    flags=re.IGNORECASE,
-)
-_NOTICE_STRONG_KW = re.compile(
-    r"\b(?:hereby\s+informed|hereby\s+instructed|cordially\s+invited|vacate\s+their\s+hostels|"
-    r"copy\s+to\s*:|anti[\s\-]*ragging|alumni\s+award|distinguished\s+alumni|special\s+re[\s\-]*appear|"
-    r"open\s+elective|remission\s+of\s+tuition|submission\s+of\s+income\s+certificate)\b",
-    flags=re.IGNORECASE,
-)
-
-
-def is_fee_receipt_text(text_lines: list[TextLine]) -> bool:
-    """Classify a PDF as a ``fee_receipt`` vs a college ``notice`` using transparent signals."""
-    joined = "\n".join(tl.text for tl in text_lines)
-    if not joined.strip():
-        return False
-    # Notices often mention "tuition fee" or "mess advance fee" in prose; strong notice phrases win.
-    if _NOTICE_STRONG_KW.search(joined):
-        return False
-    header_hits = len(_FEE_HEADER_KW.findall(joined))
-    detail_hits = len(_FEE_DETAIL_KW.findall(joined))
-    if header_hits >= 2:
-        return True
-    if header_hits >= 1 and detail_hits >= 1:
-        return True
-    if detail_hits >= 2:
-        return True
-    return False
-
-
 _FEE_INST_RE = re.compile(
-    r"(?:institute\s*of\s*technology|institute\s*of\s*management|institute\s*of\s*distance|"
-    r"institute\s*of\s*social\s*sciences|college\s*of\s*(?:arts|engineering|pharmacy|management)|"
-    r"military\s*college|fergusson\s*college|law\s*school|university|univer?sity|univresity|"
+    r"(?:institutes?\s*of\s*technology|institutes?\s*of\s*management|institutes?\s*of\s*distance|"
+    r"institutes?\s*of\s*social\s*sciences|institutes?\s*of\s*business|institutes?\s*of\s*chartered|"
+    r"academy\s*of\s*engineering|group\s*of\s*institutions|school\s*of\s*m[il]?anagement|"
+    r"college\s*of\s*(?:arts|engineering|pharmacy|management|technologies)|"
+    r"military\s*college|fergusson\s*college|new\s*college|jaysingpur\s*college|"
+    r"gogate[\-\s]*jogalekar\s*college|mahavidyalaya|vidyapeeth|medical\s*sciences|"
+    r"law\s*school|jain\s*online|university|univer?sity|univresity|"
     r"career\s*development\s*centre|women'?s\s*college|durham\s*college|"
+    r"(?<!lead\s)(?<!study\s)college\b(?!\s*fee)|"
     r"mit[\s\-]*wpu|ignou|indira\s*gandhi\s*national\s*open|sinhgad\s*institute|simca[\s\-]*narhe|"
     r"education\s*society)",
     flags=re.IGNORECASE,
 )
 _FEE_PARENT_TRUST_RE = re.compile(
-    r"(?:education\s*society(?:'?s|\s+s)?|pratishthan(?:'?s)?|trust(?:'?s)?)\s*$",
+    r"(?:education\s*society(?:'?s|\s+s|,?\s*pune)?|pratishthan(?:'?s)?|trust(?:'?s)?|mandal(?:'?s)?|house(?:'?s)?)\s*$",
     flags=re.IGNORECASE,
 )
 _FEE_BAD_COLLEGE_RE = re.compile(
     r"^(?:http|www\.|easebuzz|billdesk|survey\s*no|a/c\s*no|student\s*copy|seal|gst\s*no|"
-    r"note\s*:|this\s*receipt|received\s*and\s*credited|payment\s*made)|"
+    r"note\s*:|this\s*receipt|received\s*and\s*credited|payment\s*made|student\s*paid|"
+    r"for\s*:|prepared\s*by)|"
     r"(?:reference\s*id|ref\.?\s*no|gateway\s*ref|transaction\s*id|bank\s*ref|cash/dd/pos|"
     r"neft/rtgs|affil(?:i|ia)ted\s+to|approved\s+by|accredited\s+by|deemed\s+university\s+under|"
-    r"electronic(?:ally)?\s*generated|refund\s*policy|withdrawal)",
+    r"electronic(?:ally)?\s*generated|refund\s*policy|withdrawal|exam\s*fee|tuition\s*fee|lead\s*college)",
     flags=re.IGNORECASE,
 )
 _FEE_AMOUNT_TOKEN_RE = re.compile(
@@ -1329,7 +1054,7 @@ _FEE_AMOUNT_TOKEN_RE = re.compile(
     flags=re.IGNORECASE,
 )
 _FEE_ITEM_HEAD_RE = re.compile(
-    r"(?:fe[eo]s?|\bfe\b|deposit|fund|charg[eo]s?|insurance|rent|advance|activ[il]ty|pro[\-\s]*rata|"
+    r"(?:fe[eo]s?|fec|\bfe\b|deposit|fund|charg[eo]s?|insurance|rent|advance|activ[il]ty|pro[\-\s]*ra[tl]e?|"
     r"relief|welfare|library|gymkhana|magazine|medical|sports|card|id[\-\s]*card|"
     r"misc(?:ellaneous)?|convocation|certificate|alumni|association|development|"
     r"tuition|tution|exam|registration|admission|eligibility|verification|"
@@ -1337,12 +1062,17 @@ _FEE_ITEM_HEAD_RE = re.compile(
     r"establishment|comp\.?\s*rec\.?|veri\.?\s*of\s*rec\.?|gen\.?\s*maint\.?|"
     r"extra\s*curricular|adjustment|fine|excess|other|e[\-\s]*suvidha|e[\-\s]*charges|"
     r"cap\s*fee|statement\s*of\s*marks|internal\s*assessment|study\s*material|"
-    r"study\s*center|study\s*centre|breakage|workshop|std\.?\s*|o\.?m\.?s|skill\s*base|"
+    r"study\s*center|study\s*centre|breakage|workshop|\bstd\.?\s+|o\.?m\.?s|skill\s*base|"
     r"l/y|ashamedh|ashwamedh|avishkar|academic|incidental|graduation|supply|outstanding|"
     r"psychology|committee|diary|co[\-\s]*curricular|prospectus|sale\s*of|cost\s*of|"
     r"e[\-\s]*facility|youth|accident|medical\s*help|computer|union|field\s*work|"
     r"modernisation|upgradation|transcript|saif|benevolent|refundable|caution|"
-    r"training\s*programme|credit\s*base|college\s*facility|n\.?s\.?s|univer[cs]ity)",
+    r"training\s*programme|credit\s*base|college\s*facility|n\.?s\.?s|univer[cs]ity|"
+    r"center|centre|news\s*bulletin|bulletin|paper|pro[\-\s]*rate|program\s*fee|"
+    r"payment\s*amount|store\s*advance|digital\s*i?card|i[\-\s]*card|nidhi|"
+    r"cul[t]?ural|emergency|head\s*charge|internet|placement|jubilee|f\.?n\.?d|"
+    r"gimkhana|insurence|deposti|deposite|c\.?d\.?f|c\.?l\.?m|found|ashwamegha|"
+    r"aptkalin|lead\s*college|self\s*finance|s\.?u\.?\s*fees?|regular\s*fees?|late\s*f[de])",
     flags=re.IGNORECASE,
 )
 _FEE_NON_ITEM_RE = re.compile(
@@ -1359,14 +1089,15 @@ _FEE_NON_ITEM_RE = re.compile(
     r"budget|category|application\s*no|form\s*no|merchant|order\s*id|set\s*id|"
     r"university\s*ref|dd[\-\s]|installment|survey\s*no|address|campus|"
     r"in\s*words|amount\s*due|total\s*due|payable|receivable|total\s*course\s*fee|"
-    r"total\s*fees\s*applicable|paid\s*to|paid\s*by|cheque\s*no)\b",
+    r"total\s*fees\s*applicable|paid\s*to|paid\s*by|cheque\s*no|estd\.?)\b",
     flags=re.IGNORECASE,
 )
 _FEE_TOTAL_LABEL_RE = re.compile(
     r"(?:net\s*total\s*amount|grand\s*total|gross\s*total\s*amount|total\s*amount\s*paid|"
     r"total\s*fees?\s*paid(?:\s*by\s*student)?|total\s*fee\s*amount|total\s*fees?\s*applicable|"
     r"total\s*amount|receipt\s*total|total\s*due|fee\s*amount\s*paid|fees?\s*paid|"
-    r"paid\s*fee|total\s*(?:\(\s*rs\.?\s*\)|in\s*rs\.?)?\s*[:\-]|^\s*total\b)",
+    r"paid\s*amount(?:\s*\(\s*rs\.?\s*\))?|payment\s*amount|paid\s*fee|"
+    r"tota[li1]\s*(?:\(\s*rs\.?\s*\)|in\s*rs\.?|\brs\.?)?\s*[:\-]?)",
     flags=re.IGNORECASE,
 )
 _FEE_TOTAL_EXCLUDE_RE = re.compile(
@@ -1418,9 +1149,20 @@ def _find_fee_college(lines: list[str]) -> tuple[str | None, int | None]:
     fallback_trust: tuple[str, int] | None = None
     for i, ln in enumerate(lines[:14]):
         clean = re.sub(r"\s+", " ", ln).strip(" ,.;:|-")
+        clean = re.sub(r"\s*STUDENT\s*COPY\s*$", "", clean, flags=re.I).strip(" ,.;:|-")
         if len(clean) < 4 or _FEE_BAD_COLLEGE_RE.search(clean):
             continue
         if _FEE_INST_RE.search(clean):
+            # Combine 2-line split headers like "VISHWAKARMA" + "UNIVERSITY"
+            if clean.upper() in ("UNIVERSITY", "INSTITUTE", "COLLEGE") and i > 0:
+                prev = re.sub(r"\s+", " ", lines[i - 1]).strip(" ,.;:|-")
+                if 3 <= len(prev) <= 30 and prev.replace(" ", "").isalpha():
+                    clean = f"{prev} {clean}"
+            # Join a dangling "College of" / "College af" line with the following subject word.
+            if re.search(r"\bcollege(?:\s+(?:of|af))?\s*$", clean, re.I) and i + 1 < len(lines):
+                nxt = re.sub(r"\s+", " ", lines[i + 1]).strip(" ,.;:|-")
+                if re.match(r"^(?:engineering|engineoring|arts|science|commerce|management|pharmacy|technology)\b", nxt, re.I):
+                    clean = re.sub(r"\s+af\s*$", " of", clean, flags=re.I) + " " + nxt.split()[0]
             clean = re.split(
                 r"\s{2,}|\b(?:Name|Academic\s*Year|Date|Receipt\s*No)\s*:",
                 clean,
@@ -1455,24 +1197,36 @@ def _find_fee_college(lines: list[str]) -> tuple[str | None, int | None]:
     return None, None
 
 
+_FEE_BUDGET_CODE_RE = re.compile(
+    r"\b[AE][.,]?\s*\d[\dBTI]?[.,]?\s*R[.,]?\s*[\dJ]{1,4}(?:[.,]\d{1,2})?\b",
+    flags=re.IGNORECASE,
+)
+
+
 def _extract_fee_items_from_lines(lines: list[str]) -> list[dict[str, Any]]:
-    """Extract fee head line items (handles 1-col, 2-col, 3-col, and multi-col tables)."""
+    """Extract fee head line items (handles 1-col, 2-col, 3-col, multi-col, and zero-amount rows)."""
     items: list[dict[str, Any]] = []
 
     pair_re = re.compile(
         r"(?:\d{1,2}\.?\s+)?"
-        r"([A-Za-z][A-Za-z0-9\s/&().\-',]{2,48}?)"
-        r"\s+(?:[A-Z]\.\d+\.[A-Z]\.\d+(?:\.\d+)?\s+)?"
-        r"(?:₹|Rs\.?|INR|\$)?\s*"
+        r"([A-Za-z][A-Za-z0-9\s/&().\-',]{2,80}?)"
+        r"\s+(?:₹|Rs\.?|INR|\$)?\s*"
         r"(\d{1,3}(?:[,.]\d{2,3})+(?:\.\d{1,2})?|\d{1,6}(?:\.\d{1,2})?)"
         r"(?:\s*/-|\s*Cr\.?)?(?=\s|$)",
         flags=re.IGNORECASE,
     )
+    in_table = False
 
     for raw in lines:
         ln = re.sub(r"\s+", " ", raw).strip()
         if not ln:
             continue
+        if re.search(r"\b(?:sr\.?\s*no|particulars|fee\s*head|fee\s*types|description)\b", ln, re.I) and re.search(r"\b(?:amount|rs\.?)\b", ln, re.I):
+            in_table = True
+            continue
+        # Stop zero-amount row recovery once we hit the summary/total section.
+        if in_table and _FEE_TOTAL_LABEL_RE.search(ln) and not _FEE_TOTAL_EXCLUDE_RE.search(ln):
+            in_table = False
         # Strip a left-column "Student ID <num>" prefix on two-column fee tables with a currency amount.
         if re.search(r"(?:₹|Rs\.?|INR|USD|CAD|\$|€|£)\s*\d", ln, re.I):
             ln = re.sub(r"^\s*student\s*id\s*[:\-]?\s*[A-Za-z0-9/\-_]+\s+", "", ln, flags=re.I)
@@ -1488,17 +1242,19 @@ def _extract_fee_items_from_lines(lines: list[str]) -> list[dict[str, Any]]:
             continue
         if re.search(r"\b20\d{2}\s*[-/]\s*(?:20)?\d{2}\b", ln) and not re.search(r"(?:fee|deposit|fund|charge|tuition|tution)", ln, re.I):
             continue
-        if not _FEE_ITEM_HEAD_RE.search(ln):
+        had_budget_code = bool(_FEE_BUDGET_CODE_RE.search(ln))
+        if not _FEE_ITEM_HEAD_RE.search(ln) and not (in_table and had_budget_code):
             continue
 
         # Remove leading serial numbers / account codes like "1. 0111 AR10101001"
         stripped = re.sub(r"^\s*\d{1,2}\s*[.)]?\s+", "", ln)
         stripped = re.sub(r"\b\d{4}\s+AR\d+[A-Z]?\s+", "", stripped)
-        # Remove bracketed fee codes like "(111016)" or budget codes like "A.59.R.1.2"
+        # Remove bracketed fee codes like "(111016)" or budget codes like "A.59.R.1.2" / "A59.R.1" / "E.3.R49"
         stripped = re.sub(r"\(\s*\d{5,8}\s*\)", "", stripped)
-        stripped = re.sub(r"\b[A-Z]\.\d+\.[A-Z]\.\d+(?:\.\d+)?\b", "", stripped)
+        stripped = _FEE_BUDGET_CODE_RE.sub("", stripped)
         # Strip trailing "/24-25" or "/ 2223" fiscal-year tags
         stripped = re.sub(r"\s*/\s*\d{2,4}(?:-\d{2})?\b", "", stripped)
+        stripped = re.sub(r"\s+", " ", stripped).strip()
 
         matches = list(pair_re.finditer(stripped))
         if len(matches) == 1:
@@ -1521,6 +1277,7 @@ def _extract_fee_items_from_lines(lines: list[str]) -> list[dict[str, Any]]:
                 if 1990 <= amt <= 2035 and not re.search(r"\.\d{2}", amt_raw) and (len(name_part) > 38 or not re.search(r"fee|deposit|charge|fund", name_part, re.I)):
                     continue
                 if 0 <= amt < 10_000_000:
+                    in_table = True
                     items.append({"name": re.sub(r"\s+", " ", name_part), "amount": amt})
         elif len(matches) > 1:
             for m in matches:
@@ -1529,7 +1286,32 @@ def _extract_fee_items_from_lines(lines: list[str]) -> list[dict[str, Any]]:
                 if amt is None or len(name_part) < 3 or not _FEE_ITEM_HEAD_RE.search(name_part):
                     continue
                 if 0 <= amt < 10_000_000:
+                    in_table = True
                     items.append({"name": re.sub(r"\s+", " ", name_part), "amount": amt})
+        elif (had_budget_code or (in_table and not re.search(r"\d", stripped))) and len(stripped) >= 3:
+            # Recover zero-amount fee rows (explicit 0/NIL/O/- or OCR-dropped single-digit "0")
+            # (e.g. "Examination Late Fee A.59.R.1", "Caution Money NIL", "Bils Payble Alc E.3.R24").
+            clean_zero = re.sub(r"\s+(?:NIL|N/?A|O|-+)\s*$", "", stripped, flags=re.IGNORECASE).strip(" .:-|,")
+            has_serial = bool(re.match(r"^\d{1,2}\s*[.)]?\s+", ln))
+            if (
+                (_FEE_ITEM_HEAD_RE.search(clean_zero) or (in_table and had_budget_code))
+                and len(clean_zero) >= 3
+                and not re.search(r"[:=]", clean_zero)
+                and not re.search(r"\b(?:college|university|institute|school|academy|mahavidyalaya|received|receipt|student\s*copy|seal|remarks|words|issued)\b", clean_zero, re.I)
+            ):
+                # Merge short wrapped continuation lines (e.g. "Welfare Fund" below "... Administrative Staff")
+                # into the previous item instead of creating a phantom $0 row.
+                if (
+                    not had_budget_code
+                    and not has_serial
+                    and items
+                    and len(clean_zero.split()) <= 3
+                    and len(items[-1]["name"]) >= 28
+                    and not re.search(r"\b(?:fee|fees|deposit|fund|charges|form|nidhi|hostel)\s*$", items[-1]["name"], re.I)
+                ):
+                    items[-1]["name"] = f"{items[-1]['name']} {clean_zero}"
+                elif had_budget_code or has_serial or len(clean_zero.split()) >= 2:
+                    items.append({"name": clean_zero, "amount": 0.0})
 
     return items
 
@@ -1562,13 +1344,13 @@ def extract_fee_receipt_fields(
 
     student_name, stu_idx = _find_labeled_value(
         lines,
-        r"(?:name\s*of\s*(?:the\s*)?student|student(?:'s)?\s*name|received\s*(?:with\s*thanks\s*)?from(?:\s*mr\.?/ms\.?)?|rec\.?\s*from)\s*(?:[:：\-]\s*|\s+)([A-Za-z][A-Za-z.\s]{2,55}?)(?=\s+(?:academic|student[\s\-]*id|e[nr]?roll\w*|reg|form|division|roll|adm|class|course|program|prn|fee\s*type|year|semester|date|receipt|mob|phone|email|cat)|$)",
+        r"(?:name\s*of\s*(?:the\s*)?student|student(?:'s)?\s*name|received\s*(?:with\s*thanks\s*)?from(?:\s*mr\.?/ms\.?)?|receipt\s*from|rec\.?\s*from)\s*(?:[:：\-]\s*|\s*)([A-Za-z][A-Za-z.\s]{2,55}?)(?=\s+(?:academic|student[\s\-]*id|e[nr]?roll\w*|reg|form|division|roll|adm|class|course|program|prn|fee\s*type|year|semester|date|receipt|mob|phone|email|cat|branch|paying)|$)",
     )
     if not student_name:
         # Match standalone "Name" / "1. Name" while strictly excluding "Mother Name" / "Father Name" / "Faculty Name"
         student_name, stu_idx = _find_labeled_value(
             lines,
-            r"(?:^\s*(?:\d+\.\s*)?|\s)(?<!mother\s)(?<!mothers\s)(?<!mother's\s)(?<!father\s)(?<!fathers\s)(?<!father's\s)(?<!faculty\s)(?<!bank\s)(?<!branch\s)(?<!study\s)(?<!center\s)(?<!programme\s)(?<!program\s)(?<!section\s)(?<!account\s)(?<!student)name\s*(?:[:：\-]\s*|\s+)(?:H-)?([A-Za-z][A-Za-z.\s]{2,55}?)(?=\s+(?:\d+\.\s*reg|academic|student\s*id|e[nr]?roll\w*|reg\.?\s*id|class|course|prn|gr/?prn|roll|date|receipt|mob|phone|year|semester|fee|tuition)|$)",
+            r"(?:^\s*(?:\d+\.\s*)?|\s)(?<!mother\s)(?<!mothers\s)(?<!mother's\s)(?<!father\s)(?<!fathers\s)(?<!father's\s)(?<!faculty\s)(?<!bank\s)(?<!branch\s)(?<!study\s)(?<!center\s)(?<!programme\s)(?<!program\s)(?<!section\s)(?<!account\s)(?<!student)name\s*(?:[:：\-]\s*|\s+)(?:H-)?([A-Za-z][A-Za-z.\s]{2,55}?)(?=\s*(?:\()|\s+(?:\d+\.\s*reg|academic|student\s*id|id\s*:|admn|e[nr]?roll\w*|reg\.?\s*id|reg\.?\s*no|paying|class|course|prn|gr/?prn|roll|date|receipt|mob|phone|year|semester|fee|tuition)|$)",
         )
     if student_name:
         student_name = re.sub(r"\s+", " ", student_name).strip(" :;-|,.")
@@ -1582,7 +1364,7 @@ def extract_fee_receipt_fields(
     # First check explicit year+receipt_no glued case like "26 August, 2020801549/2021"
     receipt_no, rec_idx = _find_labeled_value(
         lines,
-        r"(?:fee\s*receipt\s*number|receipt\s*no\.{0,2}|rec\.?\s*no\.{0,2})\s*[:：\-.,]?\s*([A-Za-z0-9][A-Za-z0-9./\-_]{1,35})",
+        r"(?:fee\s*receipt\s*number|receipt\s*n[oa]\.{0,2}|rec\.?\s*no\.{0,2}|recalpt\s*no\.{0,2}|challan\s*no\.{0,2}|bill\s*no\.{0,2}|vou\.?\s*no\.{0,2})\s*[:：\-.,]?\s*([A-Za-z0-9][A-Za-z0-9./\-_]{1,35})",
     )
     if receipt_no and not any(c.isdigit() for c in receipt_no):
         receipt_no, rec_idx = None, None
@@ -1594,10 +1376,18 @@ def extract_fee_receipt_fields(
                     receipt_no, rec_idx = gm_rec.group(1), i
                     break
 
+    # Prefer an explicit Roll No. over generic Reg.No / PRN when both appear on the same receipt.
     roll_number, roll_idx = _find_labeled_value(
         lines,
-        r"(?:roll\s*no\.?|student[\s\-]*id\.?|enrollment\s*no\.?|registration\s*number(?:/enrollment\s*number)?|gr/?prn\s*no\.?|prn|reg\.?\s*no\.?|reg\.?\s*id|control\s*number|set\s*id)\s*[:：\-]?\s*([A-Za-z0-9][A-Za-z0-9/\-_]{1,28})",
+        r"(?:roll\s*no\.?)\s*[:：\-]?\s*([A-Za-z0-9][A-Za-z0-9/\-_]{1,28})",
     )
+    if roll_number and (roll_number.lower() in ("n.a", "na", "no", "number") or not any(c.isdigit() for c in roll_number)):
+        roll_number, roll_idx = None, None
+    if not roll_number:
+        roll_number, roll_idx = _find_labeled_value(
+            lines,
+            r"(?:student[\s\-]*[il]d\.?|application\s*id|applicant\s*no\.?|admn\.?\s*no\.?|enrollment\s*no\.?|registration\s*number(?:/enrollment\s*number)?|gr/?prn\s*no\.?|gr\s*no\.?|prn|reg\.?\s*no\.?|reg\.?\s*id|control\s*number|set\s*id|\bid)\s*[:：\-]?\s*([A-Za-z0-9][A-Za-z0-9/\-_]{1,28})",
+        )
     if not roll_number:
         # Handle wrapped label where value sits on the next line (e.g. "SET ID\n: 225300016")
         for i, ln in enumerate(lines[:-1]):
@@ -1650,6 +1440,15 @@ def extract_fee_receipt_fields(
             r"\b(20\d{2}\s*[-/]\s*(?:20\d{2}|2[0-9]|3[0-9]))(?!\s*[-/]\d{2})\b",
         )
     if not academic_year:
+        # Compact 4-digit academic year (e.g. "Academic Yea: : 2425" or "Regular Fees / 2425" -> "2024-2025")
+        for i, ln in enumerate(lines):
+            mc = re.search(r"(?:academic\s*yea[r:]?|regular\s*fees\s*/)\s*[:\s]*(\d{2})(\d{2})\b", ln, re.I)
+            if mc:
+                y1, y2 = int(mc.group(1)), int(mc.group(2))
+                if 20 <= y1 <= 35 and y2 == y1 + 1:
+                    academic_year, ay_idx = f"20{y1}-20{y2}", i
+                    break
+    if not academic_year:
         # Fiscal/academic span such as "FROM 1-APR-24 TO 31-MAR-25"
         for i, ln in enumerate(lines):
             mf = re.search(r"from\s*\d{1,2}[-/\s]*(?:apr|april|jun|june|jul|july)[-/\s]*(\d{2,4})\s*to\s*\d{1,2}[-/\s]*(?:mar|march|may|jun|june)[-/\s]*(\d{2,4})", ln, re.I)
@@ -1665,12 +1464,19 @@ def extract_fee_receipt_fields(
     # Prefer explicit programme/program/degree labels before generic "class" (e.g. fee_1.pdf).
     course, course_idx = _find_labeled_value(
         lines,
-        r"\b(?:program(?:me)?\s*name|name\s*of\s*programme|degree|program(?:me)?|course)\s*[:\-]\s*([A-Za-z0-9][A-Za-z0-9.\-()/&:,\s]{1,95}?)(?=\s+(?:academic|division|roll|section|fee\s*type|semester|year|branch|faculty|student|receipt|batch|department|ref\s*no|appl|total)|$)",
+        r"\b(?:program(?:me)?\s*name|name\s*of\s*programme|branch\s*/\s*std|standard|stream|degree|programm?|course)\s*[:\-]\s*([A-Za-z0-9][A-Za-z0-9.\-()/&:,\s]{1,95}?)(?=\s+(?:academic|division|roll|section|fee\s*type|semester|year|branch|faculty|student|receipt|batch|department|ref\s*no|appl|total|paying|gr\s*no|standard)|$)",
     )
+    if course and re.fullmatch(r"(?:FY|SY|TY|I{1,3})", course.strip(), re.I):
+        br, br_idx = _find_labeled_value(
+            lines,
+            r"\bbranch\s*[:\-]\s*([A-Za-z][A-Za-z.\s()\-&]{3,65}?)(?=\s+(?:div|roll|sec|year|sem|date|fee)|$)",
+        )
+        if br and re.search(r"(?:master|bachelor|m\.?sc|m\.?tech|mba|mca|b\.?tech|b\.?sc|diploma)", br, re.I):
+            course, course_idx = br, br_idx
     if not course:
         course, course_idx = _find_labeled_value(
             lines,
-            r"\b(?:program(?:me)?\s*name|name\s*of\s*programme|degree|program(?:me)?|course)\s+([A-Za-z0-9][A-Za-z0-9.\-()/&:,\s]{1,95}?)(?=\s+(?:academic|division|roll|section|fee\s*type|semester|year|branch|faculty|student|receipt|batch|department|ref\s*no|appl|total|graduation|length|code)|$)",
+            r"\b(?:course\s*applied\s*for|program(?:me)?\s*name|name\s*of\s*programme|degree|program(?:me)?|course)\s+([A-Za-z0-9][A-Za-z0-9.\-()/&:,\s]{1,95}?)(?=\s+(?:academic|division|roll|section|fee\s*type|semester|year|branch|faculty|student|receipt|batch|department|ref\s*no|appl|total|graduation|length|code)|$)",
         )
     if not course:
         course, course_idx = _find_labeled_value(
@@ -1679,13 +1485,13 @@ def extract_fee_receipt_fields(
         )
     if course and (
         course.lower() in ("receipt", "details", "name", "code", "fee", "fees")
-        or re.search(r"^(?:fee|fees)\b|\b\d{3,}\.\d{2}\b", course, re.I)
+        or re.search(r"^(?:fee|fees|year|type)\b|\b\d{3,}\.\d{2}\b", course, re.I)
     ):
         course, course_idx = None, None
     if not course:
         for i, ln in enumerate(lines):
-            mn = re.search(r"\b((?:M\.?A\.?|M\.?Sc\.?|M\.?Com\.?|M\.?Pharm|B\.?Tech\.?|B\.?Sc\.?|MBA|MCA)\s*(?:Part\s*\d+|I{1,3}|[A-Za-z().\- ]{0,25})?)\s+(?:Admission\s+Fees|Fee)\b", ln, re.I)
-            if mn:
+            mn = re.search(r"\b((?:M\.?A\.?|M\.?Sc\.?|M\.?Com\.?|M\.?Pharm|B\.?Tech\.?|B\.?Sc\.?|MBA|MCA)\b\s*(?:Part\s*\d+|I{1,3}|[A-Za-z().\- ]{0,25})?)\s+(?:Admission\s+Fees|Fee)\b", ln, re.I)
+            if mn and not re.search(r"\b(?:magazine|magezire|library|gymkhana|medical|sports|misc)\b", mn.group(1), re.I):
                 course, course_idx = mn.group(1).strip(), i
                 break
     if not course:
@@ -1696,10 +1502,27 @@ def extract_fee_receipt_fields(
 
     payment_mode, pm_idx = _find_labeled_value(
         lines,
-        r"(?:mode\s*of\s*(?:payment|instrument|receiving\s*the\s*fee)|payment\s*(?:mode|type)|pay\s*mode|transaction\s*type)\s*[:\-]?\s*([A-Za-z][A-Za-z\s\-/]{1,28}?)(?=\s*(?:\*|\s+(?:online\s*tr|txn|utr|cheque|bank|transaction\s*num|dd|ref|date|no\.|paid\s*amount|seal))|$)",
+        r"(?:mode\s*of\s*(?:payment|instrum[ae]nt|receiving\s*the\s*fee)|payment\s*(?:mode|type)|pay\s*mode|transaction\s*type|received\s*thru)\s*[:\-]?\s*([A-Za-z][A-Za-z\s\-/]{1,28}?)(?=\s*(?:\*|,\s*transaction|\s+(?:online\s*tr|txn|utr|cheque|bank|transaction\s*num|dd|ref|date|no\.|paid\s*amount|seal))|$)",
     )
+    if payment_mode and re.search(r"(?:towards\s*fees|drawn\s*on|cheque\s*no|details\s*of)", payment_mode, re.I):
+        payment_mode, pm_idx = None, None
     if not payment_mode:
         for i, ln in enumerate(lines):
+            if re.search(r"\b(?:by\s*dd|dd\s*no\.?\s*:)\b", ln, re.I):
+                payment_mode, pm_idx = "DD", i
+                break
+            mpb = re.search(r"(?:paid\s*by\s*[:\-]?\s*|received\s*by\s*|fee\s*receipt\s+)(cash|online|card|cheque|upi|neft|rtgs|dd)\b|\b(cash)\s+receipt\b", ln, re.I)
+            if mpb:
+                payment_mode, pm_idx = (mpb.group(1) or mpb.group(2)).title(), i
+                break
+            if re.search(r"\bpayment\s*mode\b.*\b(?:drawn\s*on|dd\s*no|cheque\s*no|date)\b", ln, re.I) and i + 1 < len(lines):
+                m_tbl_pm = re.match(r"^\s*(online|cash|card|cheque|upi|neft|rtgs|dd)\b", lines[i + 1], re.I)
+                if m_tbl_pm:
+                    payment_mode, pm_idx = m_tbl_pm.group(1).title(), i + 1
+                    break
+            if re.search(r"\beasebuzz\b", ln, re.I):
+                payment_mode, pm_idx = "EASEBUZZ", i
+                break
             if re.search(r"\bonline\s+(?:payment|transaction\s*receipt)\b", ln, re.I) and not re.search(r"\bonline\s+payment\s+details\b", ln, re.I):
                 payment_mode, pm_idx = ("ONLINE PAYMENT" if "online payment" in ln.lower() else "Online"), i
                 break
@@ -1726,6 +1549,7 @@ def extract_fee_receipt_fields(
     )
 
     total_amount = total_idx = None
+    total_is_grand = False
     for i, ln in enumerate(lines):
         if re.search(r"(?:transaction\s*charges?|gross\s*amount\s*paid|total\s*pending\s*fee|pending\s*fee|balance\s*amount)", ln, re.I):
             continue
@@ -1754,9 +1578,37 @@ def extract_fee_receipt_fields(
                         if alt is not None and abs(alt - fee_sum) <= 1.0:
                             cand = alt
                 if cand is not None and cand > 0:
-                    total_amount = cand
-                    total_idx = i
+                    is_grand = bool(re.search(r"\b(?:grand\s*total|net\s*total\s*amount|total\s*fees?\s*paid|total\s*amount\s*paid)\b", ln, re.I))
+                    if total_amount is None or is_grand or not total_is_grand:
+                        total_amount = cand
+                        total_idx = i
+                        total_is_grand = is_grand
 
+    if total_amount is None:
+        for i, ln in enumerate(lines):
+            if _FEE_WORDS_RE.search(ln):
+                wnums = _FEE_AMOUNT_TOKEN_RE.findall(ln)
+                if wnums:
+                    cand = _parse_fee_num(wnums[-1])
+                    if cand is not None and cand > 0:
+                        total_amount, total_idx = cand, i
+                        break
+    if total_amount is None and fee_sum is not None and fee_items:
+        # Standalone bare total cell matching fee_sum (e.g. unlabelled total row "20000.00").
+        for i, ln in enumerate(lines):
+            if re.fullmatch(r"\s*[:\-]?\s*(?:₹|Rs\.?|INR)?\s*(\d{1,3}(?:,\d{2,3})+(?:\.\d{1,2})?|\d{3,7}(?:\.\d{1,2})?)\s*", ln, re.I):
+                cand = _parse_fee_num(ln)
+                if cand is not None and abs(cand - fee_sum) <= 1.0:
+                    total_amount, total_idx = cand, i
+                    break
+    if total_amount is None:
+        for i, ln in enumerate(lines):
+            mbd = re.search(r"\bby\s*(?:dd|cash|cheque|upi|neft|rtgs)\s*(?:rs\.?|₹|inr)?\s*(\d{1,3}(?:,\d{2,3})+(?:\.\d{1,2})?|\d{3,7}(?:\.\d{1,2})?)", ln, re.I)
+            if mbd:
+                cand = _parse_fee_num(mbd.group(1))
+                if cand is not None and cand > 0:
+                    total_amount, total_idx = cand, i
+                    break
     if total_amount is None:
         for i, ln in enumerate(lines):
             mb = re.search(r"\b(?:bank|8ank)\s*\.?\s*[:\-]\s*(?:₹|Rs\.?|INR)?\s*(\d{3,7}(?:\.\d{2})?)", ln, re.I)
