@@ -6321,7 +6321,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 23421.4,
+    "elapsed_ms": 3212.0,
     "avg_source_confidence": 0.73,
     "input_quality": {
       "width": 222,
@@ -6363,12 +6363,12 @@
           "price": 68.0
         },
         {
-          "quantity": 1,
+          "quantity": 2,
           "name": "Sm Ton Soup",
           "price": 70.0
         },
         {
-          "quantity": 1,
+          "quantity": 2,
           "name": "Sezbas",
           "price": 180.0
         },
@@ -6388,7 +6388,7 @@
           "price": 15.0
         }
       ],
-      "full_text": "NOOJLEHOUSE\nTE OVBAIMA.L\n0BA1 - U.4\n105333 R11800\n3711 Chk 8683 Z .139\n0c:23 05:01Px\nwan<\nLrg Waseo 68.00\nSm Ton Soup 70.00\nSezbas: 180.00\nThit?\nVeg Sp-ing Rolls 32.00\nSan Peile 18.00\nCoke Diet Can 15.00\nCash 500.00\nSut Total 383.00\npayient 383.00\nChange Due 117.00\n-1250:7 Check C10sed-.\n----0c1231605:34PN--\nTHANK YOU OR DINING\nTHANK YOU FOR SAINIO"
+      "full_text": "NOOJLEHOUSE\nTE OVBAIMA.L\n0BA1 - U.4\n105333 R11800\n3711 Chk 8683 Z .139\n0c:23 05:01Px\nwan<\nLrg Waseo 68.00\n2 Sm Ton Soup 70.00\n2 Sezbas: 180.00\nThit?\nVeg Sp-ing Rolls 32.00\nSan Peile 18.00\nCoke Diet Can 15.00\nCash 500.00\nSut Total 383.00\npayient 383.00\nChange Due 117.00\n-1250:7 Check C10sed-.\n----0c1231605:34PN--\nTHANK YOU OR DINING\nTHANK YOU FOR SAINIO"
     },
     "null_reasons": {
       "store_address": "not_found_in_document",

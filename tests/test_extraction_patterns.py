@@ -202,3 +202,40 @@ def test_multiline_store_name_joins_business_subtitle():
     assert find_merchant(["SARI RATU", "Restaurant & Catering PTE LTD", "Tel: 6299"])[0] == "SARI RATU Restaurant & Catering PTE LTD"
     # Must NOT append an address line containing a business word or a stop-line.
     assert find_merchant(["ACME", "123 Market Street"])[0] == "ACME"
+
+
+def test_left_margin_qty_recovery_general_synthetic():
+    import cv2
+    import numpy as np
+    from nebula.ocr import _recover_left_margin_qty
+
+    canvas = np.full((260, 520), 255, dtype=np.uint8)
+    # Row 0: standalone '2' left of single-box priced item
+    cv2.putText(canvas, "2", (58, 78), cv2.FONT_HERSHEY_SIMPLEX, 0.9, 0, 2, cv2.LINE_AA)
+    cv2.putText(canvas, "Latte 4.50", (95, 78), cv2.FONT_HERSHEY_SIMPLEX, 0.85, 0, 2, cv2.LINE_AA)
+    # Row 1: blank margin (must stay unchanged)
+    cv2.putText(canvas, "Muffin 3.25", (95, 138), cv2.FONT_HERSHEY_SIMPLEX, 0.85, 0, 2, cv2.LINE_AA)
+    # Row 2: vertical table border '|' (must NOT become '1')
+    cv2.line(canvas, (82, 168), (82, 212), 0, 2)
+    cv2.putText(canvas, "Bagel 2.50", (95, 198), cv2.FONT_HERSHEY_SIMPLEX, 0.85, 0, 2, cv2.LINE_AA)
+
+    lines = [
+        TextLine("Latte 4.50", 0.95, boxes=[[[95, 54], [260, 54], [260, 84], [95, 84]]]),
+        TextLine("Muffin 3.25", 0.95, boxes=[[[95, 114], [260, 114], [260, 144], [95, 144]]]),
+        TextLine("Bagel 2.50", 0.95, boxes=[[[95, 174], [260, 174], [260, 204], [95, 204]]]),
+    ]
+    _recover_left_margin_qty(canvas, lines)
+    assert lines[0].text == "2 Latte 4.50"
+    assert lines[1].text == "Muffin 3.25"
+    assert lines[2].text == "Bagel 2.50"
+
+
+def test_left_margin_qty_recovery_on_test_03():
+    from pathlib import Path
+    from nebula.pipeline import process_file
+
+    img = Path(__file__).resolve().parent.parent / "dataset" / "test" / "img" / "test_03.jpeg"
+    if not img.exists():
+        return
+    res = process_file(img, use_cache=False)
+    assert [it["quantity"] for it in res["fields"]["items"]] == [1, 2, 2, 1, 1, 1]

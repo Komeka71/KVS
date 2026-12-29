@@ -348,6 +348,84 @@ def _restore_word_spaces(img: np.ndarray, text: str, box: list[Any]) -> str:
     return " ".join(out_parts)
 
 
+_QTY_SKIP_RE = re.compile(
+    r"\b(sub\s*-?\s*total|total|grand|amount|tax|vat|gst|cash|change|tender|"
+    r"payment|paid|balance|due|discount|card|visa|master|amex|date|time|table|tbl|chk|check|order|tip|gratuity|service)\b",
+    re.I,
+)
+_QTY_PRICE_END_RE = re.compile(r"^[$€£R]?\s*\d{1,6}[.,]\s?\d{2}\s*[A-Za-z\-*]?$")
+
+
+def _recover_left_margin_qty(img: np.ndarray, lines: list[TextLine]) -> None:
+    """Recover narrow standalone quantity digits (e.g. '1', '2', '12') skipped by DBNet left of item rows."""
+    if not lines:
+        return
+    gray = img if img.ndim == 2 else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    img_h, _ = gray.shape[:2]
+    candidates: list[tuple[int, np.ndarray]] = []
+    for idx, tl in enumerate(lines):
+        if not tl.boxes or not tl.text:
+            continue
+        toks = tl.text.split()
+        first_tok = toks[0]
+        if first_tok[0].isdigit() or not first_tok[0].isalpha():
+            continue
+        if _QTY_SKIP_RE.search(tl.text):
+            continue
+        if not _QTY_PRICE_END_RE.match(toks[-1]):
+            continue
+        b0 = tl.boxes[0]
+        xs = [p[0] for p in b0]
+        ys = [p[1] for p in b0]
+        x0 = int(min(xs))
+        y0 = max(0, int(min(ys)) - 4)
+        y1 = min(img_h, int(max(ys)) + 4)
+        h = y1 - y0
+        if h < 12 or x0 < int(h * 0.6):
+            continue
+        lx0 = max(0, x0 - int(h * 1.6))
+        lx1 = max(lx0 + 4, x0 - 3)
+        band = gray[y0:y1, lx0:lx1]
+        if band.size == 0:
+            continue
+        # Guard against blank/grainy margins before Otsu binarization.
+        if float(np.percentile(band, 90) - np.percentile(band, 5)) < 45.0:
+            continue
+        _, bw = cv2.threshold(band, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
+        # Keep only glyph-sized components so specks or stray dots don't distort the crop.
+        num_cc, labels, stats, _ = cv2.connectedComponentsWithStats(bw)
+        fg = np.zeros_like(bw)
+        for cid in range(1, num_cc):
+            cw, ch, carea = stats[cid, cv2.CC_STAT_WIDTH], stats[cid, cv2.CC_STAT_HEIGHT], stats[cid, cv2.CC_STAT_AREA]
+            if carea >= 10 and ch >= h * 0.28 and not (ch >= h * 0.95 and cw <= 5):
+                fg[labels == cid] = 255
+        ys_i, xs_i = np.where(fg > 0)
+        if len(xs_i) < 12:
+            continue
+        ix0, ix1 = max(0, int(xs_i.min()) - 2), min(band.shape[1], int(xs_i.max()) + 3)
+        iy0, iy1 = max(0, int(ys_i.min()) - 2), min(band.shape[0], int(ys_i.max()) + 3)
+        dw, dh = ix1 - ix0, iy1 - iy0
+        if dh < h * 0.35 or dw < 4 or dw > h * 1.3 or (dh >= h * 0.95 and dw <= 5):
+            continue
+        ink = band[iy0:iy1, ix0:ix1]
+        scale = 48.0 / max(1, ink.shape[0])
+        ink = cv2.resize(ink, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
+        padded = cv2.copyMakeBorder(ink, 8, 8, 16, 16, cv2.BORDER_CONSTANT, value=255)
+        candidates.append((idx, cv2.cvtColor(padded, cv2.COLOR_GRAY2BGR)))
+
+    if not candidates:
+        return
+    crops = [c for _, c in candidates]
+    rec_out, _ = _get_ocr().text_recognizer(crops)
+    for (idx, _), (txt, score) in zip(candidates, rec_out):
+        s = (txt or "").strip()
+        sc = float(score)
+        if re.fullmatch(r"[1-9]", s) and ((s == "1" and sc >= 0.15) or sc >= 0.35):
+            lines[idx].text = f"{s} {lines[idx].text}"
+        elif re.fullmatch(r"[1-9]\d", s) and sc >= 0.65:
+            lines[idx].text = f"{s} {lines[idx].text}"
+
+
 def run_ocr_lines(
     img: np.ndarray,
     *,
@@ -448,6 +526,8 @@ def run_ocr_lines(
             notes.append("multicolumn_grid")
     if lines is None:
         lines = _group_boxes_to_lines(boxes, row_gap)
+    if not unwrap_multicolumn:
+        _recover_left_margin_qty(work, lines)
 
     avg_conf = round(float(np.mean([b["score"] for b in boxes])), 3)
     return lines, avg_conf, notes
