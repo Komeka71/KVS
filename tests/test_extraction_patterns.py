@@ -83,6 +83,7 @@ def test_abbreviated_service_charge_reconciles_total():
     for sc_line, amt in (("10%SVCCHG 10.03", 10.03), ("10% Svr Chrg $18. 55", 18.55)):
         fields, *_ = extract_receipt_fields([
             TextLine("Cafe Test", 0.9),
+            TextLine("Dish 100.30" if amt == 10.03 else "Dish $185.50", 0.9),
             TextLine("SUBTOTAL 100.30" if amt == 10.03 else "SUBTOTAL $185.50", 0.9),
             TextLine(sc_line, 0.9),
             TextLine("7%GST 7.72" if amt == 10.03 else "7% GST $14. 28", 0.9),
@@ -230,6 +231,46 @@ def test_left_margin_qty_recovery_general_synthetic():
     assert lines[2].text == "Bagel 2.50"
 
 
+def test_split_tall_merged_boxes_synthetic():
+    import cv2
+    import numpy as np
+    from nebula.ocr import _split_tall_merged_boxes
+
+    canvas = np.full((340, 420), 255, dtype=np.uint8)
+    for y, amt in [(90, "$2.00"), (145, "$0.18"), (200, "$2.18")]:
+        cv2.putText(canvas, amt, (295, y), cv2.FONT_HERSHEY_SIMPLEX, 0.75, 0, 2, cv2.LINE_AA)
+
+    results = [
+        ([[20, 30], [200, 30], [200, 62], [20, 62]], "SUBTOTAL", 0.95),
+        ([[20, 70], [180, 70], [180, 100], [20, 100]], "TAX", 0.95),
+        ([[20, 125], [180, 125], [180, 155], [20, 155]], "TOTAL", 0.95),
+        ([[290, 62], [365, 62], [365, 212], [290, 212]], "83383", 0.65),
+    ]
+    split_res = _split_tall_merged_boxes(canvas, results)
+    texts = [t for _, t, _ in split_res]
+    assert "83383" not in texts
+    assert len(split_res) >= 5
+    assert any("2.0" in t for t in texts) and any("0.18" in t for t in texts) and any("2.18" in t for t in texts)
+
+    # Also test high-resolution shadowed receipt with 4 stacked EUR rows & a neighbor on the right
+    hi = np.full((600, 700), 210, dtype=np.uint8)
+    for y in range(600):
+        hi[y, :] = max(130, 225 - y // 6)
+    for y, amt in [(180, "12.50"), (260, "1.25"), (340, "13.75"), (420, "20.00")]:
+        cv2.putText(hi, amt, (360, y), cv2.FONT_HERSHEY_SIMPLEX, 1.35, 25, 3, cv2.LINE_AA)
+    hi_res = [
+        ([[30, 120], [220, 120], [220, 185], [30, 185]], "SUBTOTAL", 0.95),
+        ([[30, 200], [180, 200], [180, 265], [30, 265]], "VAT", 0.95),
+        ([[30, 280], [200, 280], [200, 345], [30, 345]], "TOTAL", 0.95),
+        ([[355, 130], [500, 130], [500, 435], [355, 435]], "121320", 0.60),
+    ]
+    hi_split = _split_tall_merged_boxes(hi, hi_res)
+    hi_texts = [t for _, t, _ in hi_split]
+    assert "121320" not in hi_texts
+    assert len(hi_split) == 7
+    assert any("12.50" in t for t in hi_texts) and any("13.75" in t for t in hi_texts) and any("20.00" in t for t in hi_texts)
+
+
 def test_left_margin_qty_recovery_on_test_03():
     from pathlib import Path
     from nebula.pipeline import process_file
@@ -239,3 +280,33 @@ def test_left_margin_qty_recovery_on_test_03():
         return
     res = process_file(img, use_cache=False)
     assert [it["quantity"] for it in res["fields"]["items"]] == [1, 2, 2, 1, 1, 1]
+
+
+def test_two_line_upc_barcode_item_recovery():
+    items = find_items([
+        "SPARKLING WATER 12PK",
+        "049000012345 4.99",
+        "ORGANIC CHIPS 8OZ",
+        "028400516464 3.50 T",
+    ])
+    assert [(it["name"], it["price"]) for it in items] == [
+        ("SPARKLING WATER 12PK", 4.99),
+        ("ORGANIC CHIPS 8OZ", 3.50),
+    ]
+
+
+def test_low_res_retail_receipt_test_41_recovery():
+    from pathlib import Path
+    from nebula.pipeline import process_file
+
+    img = Path(__file__).resolve().parent.parent / "dataset" / "test" / "img" / "test_41.jpeg"
+    if not img.exists():
+        return
+    res = process_file(img, use_cache=False)
+    fields = res["fields"]
+    assert fields["subtotal"] == 2.0
+    assert fields["total"] == 2.18
+    assert fields["store_address"] is not None
+    assert len(fields["items"]) == 2
+    assert sum(it["price"] for it in fields["items"]) == 2.0
+    assert res["validation"]["status"] == "FAILED"  # 2.00 + 0.13 != 2.18 must still be flagged honestly

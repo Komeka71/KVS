@@ -121,7 +121,13 @@ def process_file(
         if validation["status"] == "FAILED" or primary.fields.get("total") is None or "items_sum_differs_from_subtotal" in validation.get("warnings", []):
             sec_has_sc = _has_sc(secondary.evidence, secondary.fields)
             sec_val = extractor.validate(secondary.fields, has_service_charge=sec_has_sc)
-            sec_better = (
+            prim_items = primary.fields.get("items") or []
+            sec_items = secondary.fields.get("items") or []
+            loses_all_items = bool(prim_items and not sec_items)
+            trades_mismatch_for_incomplete = (
+                validation.get("math_check") == "mismatch" and sec_val.get("math_check") == "incomplete"
+            )
+            sec_better = not loses_all_items and not trades_mismatch_for_incomplete and (
                 (validation["status"] == "FAILED" and sec_val["status"] != "FAILED")
                 or (validation.get("math_check") == "mismatch" and sec_val.get("math_check") == "ok")
                 or (len(sec_val["failed_rules"]) < len(validation["failed_rules"]))

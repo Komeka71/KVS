@@ -98,6 +98,16 @@ def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False
 
     # 5. Item sum vs subtotal check (only when items all have prices)
     items = fields.get("items") or []
+    if "items" in fields and not items:
+        if fields.get("store_name") is None and fields.get("total") is None:
+            failed.append("insufficient_receipt_fields")
+            messages.append("Receipt extraction produced no store_name, total, or line items.")
+        else:
+            warnings.append("no_items_extracted")
+            messages.append("No line items were extracted from the receipt.")
+            if fields.get("date") is None and fields.get("store_address") is None:
+                warnings.append("sparse_receipt_extraction")
+                messages.append("Key receipt context (items, date, store_address) is missing.")
     priced_items = [it for it in items if isinstance(it.get("price"), (int, float))]
     if isinstance(sub, (int, float)) and priced_items and len(priced_items) == len(items):
         item_sum = round(sum(float(it["price"]) for it in priced_items), 2)

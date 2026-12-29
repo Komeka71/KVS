@@ -23,3 +23,28 @@ def test_gratuity_is_included_in_total_math_check():
     result = validate_receipt({"subtotal": 37.0, "tax": 3.28, "gratuity": 6.66, "discount": 0.0, "total": 46.94, "store_name": "Farfasha"})
     assert result["status"] == "PASSED"
     assert result["math_check"] == "ok"
+
+
+def test_empty_items_on_sparse_receipt_warns_instead_of_passing():
+    result = validate_receipt({
+        "store_name": "Sample Store",
+        "store_address": None,
+        "date": None,
+        "subtotal": 2.0,
+        "tax": 0.13,
+        "total": 2.13,
+        "items": [],
+    })
+    assert result["status"] == "WARNING"
+    assert "no_items_extracted" in result["warnings"]
+    assert "sparse_receipt_extraction" in result["warnings"]
+
+
+def test_unreadable_receipt_with_no_core_fields_fails():
+    result = validate_receipt({
+        "store_name": None,
+        "total": None,
+        "items": [],
+    })
+    assert result["status"] == "FAILED"
+    assert "insufficient_receipt_fields" in result["failed_rules"]

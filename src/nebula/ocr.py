@@ -426,6 +426,197 @@ def _recover_left_margin_qty(img: np.ndarray, lines: list[TextLine]) -> None:
             lines[idx].text = f"{s} {lines[idx].text}"
 
 
+def _split_tall_merged_boxes(img: np.ndarray, results: list[Any]) -> list[Any]:
+    """Split narrow tall DBNet boxes that vertically merged multiple stacked lines/prices."""
+    if len(results) < 4 or _is_sideways(results):
+        return results
+    gray = img if img.ndim == 2 else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    img_h, img_w = gray.shape[:2]
+    hs = [max(p[1] for p in b) - min(p[1] for p in b) for b, _, _ in results]
+    med_h = float(np.median(hs)) if hs else 0.0
+    if med_h < 12.0:
+        return results
+
+    out: list[Any] = []
+    min_band_h = max(8, int(med_h * 0.28))
+    ocr = _get_ocr()
+    for box, text, score in results:
+        xs = [p[0] for p in box]
+        ys = [p[1] for p in box]
+        x0, x1 = max(0, int(min(xs))), min(img_w, int(max(xs)))
+        y0, y1 = max(0, int(min(ys))), min(img_h, int(max(ys)))
+        bw, bh = x1 - x0, y1 - y0
+        if not (bh >= max(40.0, med_h * 2.0) and bw > 8 and bw < bh * 1.1 and " " not in (text or "").strip()):
+            out.append((box, text, score))
+            continue
+
+        core = gray[y0:y1, x0:x1]
+        if core.size == 0 or float(np.percentile(core, 90) - np.percentile(core, 10)) < 25.0:
+            out.append((box, text, score))
+            continue
+        flat_c = cv2.divide(core, cv2.GaussianBlur(core, (0, 0), sigmaX=19), scale=255)
+        bw_c = cv2.adaptiveThreshold(flat_c, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY_INV, 25, 12)
+        row_sum = (bw_c > 0).sum(axis=1)
+        in_band = row_sum >= max(3, int(bw * 0.08))
+        bands: list[tuple[int, int]] = []
+        st: int | None = None
+        for r, active in enumerate(in_band):
+            if active and st is None:
+                st = r
+            elif not active and st is not None:
+                if r - st >= min_band_h:
+                    bands.append((st, r))
+                st = None
+        if st is not None and bh - st >= min_band_h:
+            bands.append((st, bh))
+
+        if len(bands) < 2:
+            out.append((box, text, score))
+            continue
+
+        # Expand right up to nearest neighboring box (or 0.7 * median_h) to recover faint trailing decimals.
+        right_limit = min(img_w, x1 + int(med_h * 0.70))
+        for ob, _, _ in results:
+            if ob is box:
+                continue
+            ox0 = min(p[0] for p in ob)
+            oy0, oy1 = min(p[1] for p in ob), max(p[1] for p in ob)
+            if oy1 > y0 and oy0 < y1 and ox0 >= x1:
+                right_limit = min(right_limit, max(x1, int(ox0) - 4))
+
+        cx0 = max(0, x0 - 2)
+        cx1 = max(x1, right_limit)
+        strip = gray[y0:y1, cx0:cx1]
+        flat_s = cv2.divide(strip, cv2.GaussianBlur(strip, (0, 0), sigmaX=19), scale=255)
+        subs: list[np.ndarray] = []
+        for a, c in bands:
+            sub = flat_s[max(0, a - 4) : min(bh, c + 4), :]
+            if sub.shape[0] < 44:
+                sc = 44.0 / max(1, sub.shape[0])
+                sub = cv2.resize(sub, None, fx=sc, fy=sc, interpolation=cv2.INTER_CUBIC)
+            pad = cv2.copyMakeBorder(sub, 6, 6, 12, 12, cv2.BORDER_CONSTANT, value=255)
+            subs.append(cv2.cvtColor(pad, cv2.COLOR_GRAY2BGR))
+
+        rec_out, _ = ocr.text_recognizer(subs)
+        split_items: list[Any] = []
+        for (a, c), (rt, rsc) in zip(bands, rec_out):
+            rtxt = (rt or "").strip()
+            if not rtxt:
+                continue
+            sub_box = [
+                [float(cx0), float(y0 + a)],
+                [float(cx1), float(y0 + a)],
+                [float(cx1), float(y0 + c)],
+                [float(cx0), float(y0 + c)],
+            ]
+            split_items.append((sub_box, rtxt, float(rsc)))
+
+        if len(split_items) >= 2:
+            out.extend(split_items)
+        else:
+            out.append((box, text, score))
+    return out
+
+
+_BOX_PRICE_RE = re.compile(r"\d[.,]\s?\d{2}(?!\d)")
+
+
+def _split_wide_code_price_boxes(img: np.ndarray, results: list[Any]) -> list[Any]:
+    """Split wide horizontal boxes where DBNet merged a long numeric SKU/barcode with a trailing decimal price."""
+    if not results:
+        return results
+    gray = img if img.ndim == 2 else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    img_h, img_w = gray.shape[:2]
+    ocr = _get_ocr()
+    out: list[Any] = []
+    for box, text, score in results:
+        txt = (text or "").strip()
+        xs = [p[0] for p in box]
+        ys = [p[1] for p in box]
+        bw, bh = max(xs) - min(xs), max(ys) - min(ys)
+        if not (
+            bw >= max(120.0, bh * 4.5)
+            and bh >= 14.0
+            and sum(c.isdigit() for c in txt) >= 8
+            and not _BOX_PRICE_RE.search(txt)
+        ):
+            out.append((box, text, score))
+            continue
+
+        src = np.array(box, dtype=np.float32)
+        w = int(round(max(np.linalg.norm(src[1] - src[0]), np.linalg.norm(src[2] - src[3]))))
+        h = int(round(max(np.linalg.norm(src[3] - src[0]), np.linalg.norm(src[2] - src[1]))))
+        if w < 100 or h < 12 or w > img_w or h > img_h:
+            out.append((box, text, score))
+            continue
+        M = cv2.getPerspectiveTransform(
+            src, np.array([[0, 0], [w - 1, 0], [w - 1, h - 1], [0, h - 1]], dtype=np.float32)
+        )
+        wp = cv2.warpPerspective(gray, M, (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+        flat = cv2.divide(wp, cv2.GaussianBlur(wp, (0, 0), sigmaX=19), scale=255)
+        bw_bin = cv2.adaptiveThreshold(flat, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY_INV, 25, 12)
+        empty = (bw_bin > 0).sum(axis=0) <= 1
+        runs: list[tuple[int, int, int]] = []
+        st: int | None = None
+        for idx_c, is_e in enumerate(empty):
+            if is_e and st is None:
+                st = idx_c
+            elif not is_e and st is not None:
+                if st > 2 and idx_c < w - 2:
+                    runs.append((st, idx_c, idx_c - st))
+                st = None
+        cands = sorted(
+            (r for r in runs if 0.45 * w <= (r[0] + r[1]) / 2 <= 0.85 * w and r[2] >= 3),
+            key=lambda r: (-r[2], -r[0]),
+        )
+        best: tuple[float, int, str, float, str, float] | None = None
+        tried_cuts: list[int] = []
+        for a, c, _ in cands:
+            cut = (a + c) // 2
+            if any(abs(cut - tc) < 8 for tc in tried_cuts):
+                continue
+            tried_cuts.append(cut)
+            if len(tried_cuts) > 4:
+                break
+            sl = cv2.copyMakeBorder(
+                cv2.divide(wp[:, :cut], cv2.GaussianBlur(wp[:, :cut], (0, 0), sigmaX=15), scale=255),
+                4, 4, 8, 8, cv2.BORDER_CONSTANT, value=255,
+            )
+            sr = cv2.copyMakeBorder(
+                cv2.divide(wp[:, cut:], cv2.GaussianBlur(wp[:, cut:], (0, 0), sigmaX=15), scale=255),
+                4, 4, 8, 8, cv2.BORDER_CONSTANT, value=255,
+            )
+            # Recognize left/right crops separately so batch padding does not distort short price tokens.
+            rl, _ = ocr.text_recognizer([cv2.cvtColor(sl, cv2.COLOR_GRAY2BGR)])
+            rr, _ = ocr.text_recognizer([cv2.cvtColor(sr, cv2.COLOR_GRAY2BGR)])
+            if not rl or not rr:
+                continue
+            lt, ls = (rl[0][0] or "").strip(), float(rl[0][1])
+            rt, rs = (rr[0][0] or "").strip(), float(rr[0][1])
+            if (
+                ls >= 0.70
+                and rs >= 0.45
+                and sum(ch.isalnum() for ch in lt) >= 6
+                and len(rt) <= 14
+                and _BOX_PRICE_RE.search(rt)
+            ):
+                cand_score = ls + rs
+                if best is None or cand_score > best[0]:
+                    best = (cand_score, cut, lt, ls, rt, rs)
+        if best is None:
+            out.append((box, text, score))
+            continue
+        _, cut, lt, ls, rt, rs = best
+        t_frac = cut / float(w)
+        top_mid = [src[0][0] + t_frac * (src[1][0] - src[0][0]), src[0][1] + t_frac * (src[1][1] - src[0][1])]
+        bot_mid = [src[3][0] + t_frac * (src[2][0] - src[3][0]), src[3][1] + t_frac * (src[2][1] - src[3][1])]
+        left_box = [box[0], top_mid, bot_mid, box[3]]
+        right_box = [top_mid, box[1], box[2], bot_mid]
+        out.append((left_box, lt, ls))
+        out.append((right_box, rt, rs))
+    return out
+
+
 def run_ocr_lines(
     img: np.ndarray,
     *,
@@ -452,6 +643,23 @@ def run_ocr_lines(
             notes.append(f"deskew_{tilt:+.1f}deg")
 
     results = _run_raw(work)
+
+    # Relax DBNet thresholds as a general fallback when initial pass is unusually sparse (e.g., dense low-res receipts).
+    if auto_deskew and hard_fallback and not unwrap_multicolumn and results and len(results) <= 12:
+        post = getattr(getattr(_get_ocr(), "text_detector", None), "postprocess_op", None)
+        if post is not None and hasattr(post, "box_thresh"):
+            orig_bt, orig_th, orig_ur = post.box_thresh, post.thresh, post.unclip_ratio
+            try:
+                post.box_thresh, post.thresh, post.unclip_ratio = 0.35, 0.22, 1.4
+                relaxed_res = _run_raw(work)
+            finally:
+                post.box_thresh, post.thresh, post.unclip_ratio = orig_bt, orig_th, orig_ur
+            if (
+                len(relaxed_res) > len(results)
+                and _ocr_quality(relaxed_res, work.shape[0]) > _ocr_quality(results, work.shape[0])
+            ):
+                results = relaxed_res
+                notes.append("relaxed_det")
 
     # Auto-rotate sideways 90°/270° photos at full resolution (skipped if orientation already known)
     if auto_deskew and forced_orientation is None and _is_sideways(results):
@@ -501,6 +709,10 @@ def run_ocr_lines(
 
     if not results:
         return [], 0.0, notes
+
+    results = _split_tall_merged_boxes(work, results)
+    if not unwrap_multicolumn:
+        results = _split_wide_code_price_boxes(work, results)
 
     boxes = [
         {

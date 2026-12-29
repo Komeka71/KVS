@@ -727,11 +727,20 @@ def find_items(lines: list[str]) -> list[dict[str, Any]]:
         name = re.sub(r"(?:\s+[$€£]?\s*\d{1,5}[.,]\s?\d{2})+\s*$", "", name)
         name = re.sub(r"\s*[$€£]?\d{1,5}[.,]{2,}\s?\d{0,2}\s*$", "", name)
         name = re.sub(r"\s+", " ", name).strip(" *$-:.,|+")
-        # Two-line retail format: SKU + item name on previous line, "1 pcs @ 50.00 50.00" or "OUR PRICE" on this line.
+        # Two-line retail format: SKU + item name or item description on previous line, "1 pcs @ 50.00 50.00",
+        # "OUR PRICE", or pure barcode/UPC + price on this line.
         is_unit_only = bool(re.fullmatch(r"\d{0,3}\s*(?:pcs?|ea|kg|gm?s?|ml|ltr?|lb|oz|pk|pack|box|btl|set)s?\.?", name, re.I))
-        if (re.fullmatch(r"(?:our|your|sale|reg(?:ular)?)\s+price", name, re.I) or is_unit_only) and idx > 0:
+        is_bare_code = bool(re.fullmatch(r"\d{5,16}(?:\s+[A-Z])?", name))
+        if (re.fullmatch(r"(?:our|your|sale|reg(?:ular)?)\s+price", name, re.I) or is_unit_only or is_bare_code) and idx > 0:
             prev_ln = lines[idx - 1].strip()
-            if find_price(prev_ln) is None and sum(c.isalpha() for c in prev_ln) >= 4:
+            if (
+                find_price(prev_ln) is None
+                and sum(c.isalpha() for c in prev_ln) >= 4
+                and (not is_bare_code or (not _STOP_LINE_RE.search(prev_ln) and find_phone([prev_ln])[0] is None))
+            ):
+                clean_prev = re.sub(r"\s+", " ", prev_ln.strip(" *$-:.,|"))
+                if items and items[-1].get("price") is None and items[-1].get("name") == clean_prev:
+                    items.pop()
                 name = re.sub(r"^\d{5,}\s+", "", prev_ln).strip(" *$-:.,|")
 
         m_rq = re.search(r"\s+(\d{1,5}(?:\.\d{1,2})?)\s+(\d{1,2})$", name)
@@ -789,6 +798,12 @@ def extract_receipt_fields(text_lines: list[TextLine]) -> tuple[dict[str, Any], 
         low = line.lower()
         prices = find_all_prices(line)
         price = prices[-1] if prices else None
+        if price is None and (sub_re.search(low) or tot_re.search(low) or TAX_RE.search(low)):
+            # Recover currency summary amounts where OCR dropped the trailing '0' (e.g. 'SUBTOTAL $2.0' or 'TOTAL €12.5 T').
+            m_1d = re.search(r"(?:[$€£₹]|Rs\.?)\s*(\d{1,5}\.\d)(?=\s*[A-Za-z*]?\s*$)", line, re.I)
+            if m_1d:
+                price = round(float(m_1d.group(1)), 2)
+                prices = [price]
         if re.search(r"service\s*charge|sv[cr]\s*\.?\s*ch(?:a?r)?g(?:e)?|gratuity\s*\(", low):
             has_service_chg = True
 

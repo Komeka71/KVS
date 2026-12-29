@@ -22,7 +22,7 @@ src/nebula/
 └── evaluate.py                # Baseline (raw) vs Adaptive evaluation + high-confidence error report
 app.py                         # Flask web app (KVS UI, live preview, raw vs preprocessed boxes, /model)
 run.py                         # Executable CLI entry point
-tests/                         # Repeatable pytest suite (61 passed, 2 skipped)
+tests/                         # Repeatable pytest suite (75 passed, 2 skipped)
 ```
 
 Every PDF is routed directly to the `fee_receipt` extractor (notice classification/routing has been removed). Multi-table stacked PDFs are supported with `Grand Total` priority.
@@ -78,7 +78,7 @@ Fields below `0.72` are marked in `uncertain_fields`. Missing fields are returne
 ## Validation Rules (`validation.py`)
 
 ### Store receipts (`validate_receipt`)
-- **Schema & type:** Flags missing `store_name` / `total`; rejects non-numeric or negative money values.
+- **Schema & type:** Flags missing `store_name` / `total`, flags empty `items` (`no_items_extracted`) and sparse context (`sparse_receipt_extraction`), fails `insufficient_receipt_fields` when `store_name`, `total`, and `items` are all missing, and rejects non-numeric or negative money values.
 - **Mathematical:** `subtotal + tax + gratuity - discount == total` (±0.05 tolerance), detects `tax_inclusive` and `service_charge_present`, rejects `total < subtotal` (with no discount), flags `tax > 40%` of subtotal, checks `item_sum` vs `subtotal` (±0.50 tolerance).
 - **Logical:** Rejects future dates (`> current year + 1`); flags unusual phone digit counts (outside 7–13 digits).
 
@@ -99,9 +99,9 @@ Datasets:
 
 | Dataset | Adaptive Accuracy | Raw Baseline | Validation | Avg Confidence | High-Conf Errors |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Receipt images (45) | **95.2% (`471/495`)**, items **86.7% (`195/225`)** | 84.8% (`420/495`), items 64.0% (`144/225`) | `37 PASSED / 8 WARNING / 0 FAILED` | `0.878` | `4` (was `21` raw) |
+| Receipt images (45) | **95.8% (`474/495`)**, items **87.6% (`197/225`)** | 84.8% (`420/495`), items 64.0% (`144/225`) | `37 PASSED / 7 WARNING / 1 FAILED` | `0.876` | `4` (was `21` raw) |
 | Fee receipt PDFs (26) | **96.2% (`250/260`)** | — | `20 PASSED / 2 WARNING / 4 FAILED` | `0.870` | `1` (caught as `FAILED`) |
-| **Combined (71)** | **95.5% (`721/755`)** | — | **`57 PASSED / 10 WARNING / 4 FAILED`** | **`0.875`** | **`5`** (`522/527` = **99.1%** high-conf precision) |
+| **Combined (71)** | **95.9% (`724/755`)** | — | **`57 PASSED / 9 WARNING / 5 FAILED`** | **`0.874`** | **`5`** (`522/527` = **99.1%** high-conf precision) |
 
 Fee receipt PDF math check: **20 `ok` / 4 `mismatch` / 2 `incomplete`**.
 Per-field fee PDF scores: `roll_number` `26/26`, `receipt_no` `26/26`, `date` `26/26`, `payment_mode` `26/26`, `college_name` `25/26`, `student_name` `25/26`, `total_amount` `25/26`, `academic_year` `24/26`, `course` `24/26`, `fee_sum` `23/26`.

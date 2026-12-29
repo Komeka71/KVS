@@ -5847,7 +5847,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 2642.8,
+    "elapsed_ms": 13260.4,
     "avg_source_confidence": 0.805,
     "input_quality": {
       "width": 338,
@@ -6071,7 +6071,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 29,
-    "elapsed_ms": 26597.9,
+    "elapsed_ms": 22315.2,
     "avg_source_confidence": 0.84,
     "input_quality": {
       "width": 562,
@@ -6159,7 +6159,7 @@
           "price": 4.0
         }
       ],
-      "full_text": "Haveli Restaurant\n1900 Canterbury Red\nSacramento,CA\nUnited States, 95815\nTel:916-333-1186\nPrinted July 9, 2016 at 9:43 PM\nJuly 9, 2016 at 9:43 PM Order #: 976\nTable: F3 (Family), , 6 guests Waiter: Adil\nSales Tax #: R0123456789\nLassi $2.99\n+ $2.99: Mang0\nSoda $1.99\nTandoori Paraiha $2.99\n2× Bulter Tandoori Naan $3.00\n2 x Chicken Tikka Masala $19.98\nChicken Karahi $18.99\nHaveli MixGrill.Plater (tamily Style) + $18.99: HALF $39.99 -\nChickenSamosa $4-99-\nSoda Refill $0.99\n2 × Paan + $0.99: Adult $4.00\nFood Total $99.91\nSub Total $99.91\nSales Tax $8.49\nTotal $108.40\nThank You\nPlease Come Again!\nTip Guide:\n10%=$9.99 15%=$14.99 20%=$19.98\nPrinted from iPad using TouchBistro Pro"
+      "full_text": "Haveli Restaurant\n1900 Canterbury Red\nSacramento,CA\nUnited States, 95815\nTel:916-333-1186\nPrinted July 9, 2016 at 9:43 PM\nJuly 9, 2016 at 9:43 PM Order #: 976\nTable: F3 (Family), , 6 guests Waiter: Adil\nSales Tax #: R0123456789\nLassi $2.99\n+ $2.99: Mang0\n1 Soda $1.99\nTandoori Paraiha $2.99\n2× Bulter Tandoori Naan $3.00\n2 x Chicken Tikka Masala $19.98\nChicken Karahi $18.99\nHaveli MixGrill.Plater (tamily Style) + $18.99: HALF $39.99 -\nChickenSamosa $4-99-\nSoda Refill $0.99\n2 × Paan + $0.99: Adult $4.00\nFood Total $99.91\nSub Total $99.91\nSales Tax $8.49\nTotal $108.40\nThank You\nPlease Come Again!\nTip Guide:\n10%=$9.99 15%=$14.99 20%=$19.98\nPrinted from iPad using TouchBistro Pro"
     },
     "null_reasons": {
       "discount": "not_found_in_document"
@@ -6285,7 +6285,7 @@
         "source_text": "Haveli Restaurant"
       },
       "store_address": {
-        "source_text": "1900 Canterbury Red"
+        "source_text": "1900 Canterbury Red, Sacramento,CA, United States, 95815"
       },
       "phone": {
         "source_text": "Tel:916-333-1186"
@@ -6321,7 +6321,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 3212.0,
+    "elapsed_ms": 14771.1,
     "avg_source_confidence": 0.73,
     "input_quality": {
       "width": 222,
@@ -6525,7 +6525,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 17,
-    "elapsed_ms": 13678.8,
+    "elapsed_ms": 9057.5,
     "avg_source_confidence": 0.832,
     "input_quality": {
       "width": 343,
@@ -6752,7 +6752,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 29,
-    "elapsed_ms": 21106.1,
+    "elapsed_ms": 17585.6,
     "avg_source_confidence": 0.787,
     "input_quality": {
       "width": 337,
@@ -6935,7 +6935,7 @@
             "source_text": "160 5ATH STREET"
           },
           "baseline_raw": {
-            "source_text": "16O W54THSTREET OLDCASTLEPUB"
+            "source_text": "16O W54THSTREET OLDCASTLEPUB, O125TALE.5Party1"
           }
         }
       },
@@ -7023,7 +7023,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 16846.6,
+    "elapsed_ms": 12136.9,
     "avg_source_confidence": 0.807,
     "input_quality": {
       "width": 337,
@@ -7216,7 +7216,7 @@
         "source_text": "Crowne Plaza Ounda lk"
       },
       "store_address": {
-        "source_text": "Green Park"
+        "source_text": "Green Park, Dunda 1k"
       },
       "phone": {
         "source_text": "Tel: 042 93 94 900"
@@ -7248,7 +7248,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 14562.0,
+    "elapsed_ms": 8968.5,
     "avg_source_confidence": 0.825,
     "input_quality": {
       "width": 337,
@@ -7411,7 +7411,7 @@
         "source_text": "Dreamland Aqua Park"
       },
       "store_address": {
-        "source_text": "P.0. Box 655"
+        "source_text": "P.0. Box 655, Unn A1-Quwain, nited Arab Emirates"
       },
       "phone": {
         "source_text": "Tel:(+971)6. 7681 888"
@@ -7439,7 +7439,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 12954.7,
+    "elapsed_ms": 8546.7,
     "avg_source_confidence": 0.834,
     "input_quality": {
       "width": 348,
@@ -7692,7 +7692,7 @@
         "source_text": "Mission Beach Cafe"
       },
       "store_address": {
-        "source_text": "198 Guerrero Street"
+        "source_text": "198 Guerrero Street, SanFrancisco,CA 94132"
       },
       "phone": {
         "source_text": "（415)861-0198"
@@ -7728,7 +7728,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 73131.1,
+    "elapsed_ms": 58790.4,
     "avg_source_confidence": 0.815,
     "input_quality": {
       "width": 3024,
@@ -7890,7 +7890,7 @@
         "source_text": "Main Street Restaurant"
       },
       "store_address": {
-        "source_text": "6332 Business Drive"
+        "source_text": "6332 Business Drive, Suite 528, Palo Alto California 94301"
       },
       "phone": {
         "source_text": "575-1628095"
@@ -7920,7 +7920,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 14760.5,
+    "elapsed_ms": 13208.3,
     "avg_source_confidence": 0.812,
     "input_quality": {
       "width": 457,
@@ -8137,7 +8137,7 @@
         "source_text": "FUJI SUSHI & HIBACHI"
       },
       "store_address": {
-        "source_text": "I6IO DEMING WAY"
+        "source_text": "I6IO DEMING WAY, MIDDLETON. WI 53562"
       },
       "phone": {
         "source_text": "TEL:608-827-8898"
@@ -8169,7 +8169,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 18557.4,
+    "elapsed_ms": 12866.6,
     "avg_source_confidence": 0.839,
     "input_quality": {
       "width": 338,
@@ -8358,7 +8358,7 @@
         "source_text": "BombayBluesRestaurant"
       },
       "store_address": {
-        "source_text": "ZenwayBlvd"
+        "source_text": "ZenwayBlvd, Frigale Bay., Saint Kitts and Nevis,0"
       },
       "phone": {
         "source_text": "Tel:869-466-0166"
@@ -8392,7 +8392,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 18016.2,
+    "elapsed_ms": 13734.8,
     "avg_source_confidence": 0.831,
     "input_quality": {
       "width": 338,
@@ -8662,7 +8662,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 13,
-    "elapsed_ms": 11644.3,
+    "elapsed_ms": 11927.0,
     "avg_source_confidence": 0.79,
     "input_quality": {
       "width": 348,
@@ -8709,7 +8709,7 @@
           "price": 4.25
         }
       ],
-      "full_text": "Subway#24037-0 Phone 303-841-7917\n13097 S.Parker Rd.Unit B\nParker,C0,80134\nServed by:meagan 2/4/20171:34:58pm\nTerm I0-Trans# 1/A-98386\nQty Size Iten Price\n6\"Spicy Italian Sub 4.25\n6\"Meatball Sub 4.25\nSub Total 8.50\nsalestax(8%) 0.68\nTotal (Eat In) 9.18\nCredit Card 9.18\nChanae 0.00"
+      "full_text": "Subway#24037-0 Phone 303-841-7917\n13097 S.Parker Rd.Unit B\nParker,C0,80134\nServed by:meagan 2/4/20171:34:58pm\nTerm I0-Trans# 1/A-98386\nQty Size Iten Price\n6\"Spicy Italian Sub 4.25\n6\"Meatball Sub 4.25\nSub Total 8.50\n1 salestax(8%) 0.68\nTotal (Eat In) 9.18\nCredit Card 9.18\nChanae 0.00"
     },
     "null_reasons": {
       "table": "not_found_in_document",
@@ -8843,7 +8843,7 @@
         "source_text": "Subway#24037-0 Phone 303-841-7917"
       },
       "store_address": {
-        "source_text": "13097 S.Parker Rd.Unit B"
+        "source_text": "13097 S.Parker Rd.Unit B, Parker,C0,80134"
       },
       "phone": {
         "source_text": "Subway#24037-0 Phone 303-841-7917"
@@ -8863,7 +8863,7 @@
       },
       "discount": null,
       "tax": {
-        "source_text": "salestax(8%) 0.68"
+        "source_text": "1 salestax(8%) 0.68"
       },
       "total": {
         "source_text": "Total (Eat In) 9.18"
@@ -8877,7 +8877,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 14980.9,
+    "elapsed_ms": 10312.2,
     "avg_source_confidence": 0.817,
     "input_quality": {
       "width": 550,
@@ -9096,7 +9096,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 15854.3,
+    "elapsed_ms": 11852.2,
     "avg_source_confidence": 0.81,
     "input_quality": {
       "width": 928,
@@ -9256,7 +9256,7 @@
         "source_text": "New York Bagel"
       },
       "store_address": {
-        "source_text": "226 Ironwood Aye"
+        "source_text": "226 Ironwood Aye, Coeur d'A1ene.Idaho83814"
       },
       "phone": null,
       "date": {
@@ -9288,7 +9288,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 15525.5,
+    "elapsed_ms": 13187.3,
     "avg_source_confidence": 0.834,
     "input_quality": {
       "width": 750,
@@ -9512,7 +9512,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 5914.7,
+    "elapsed_ms": 24453.1,
     "avg_source_confidence": 0.782,
     "input_quality": {
       "width": 450,
@@ -9707,7 +9707,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 16665.1,
+    "elapsed_ms": 13500.1,
     "avg_source_confidence": 0.786,
     "input_quality": {
       "width": 338,
@@ -9916,7 +9916,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 20,
-    "elapsed_ms": 15817.0,
+    "elapsed_ms": 15993.9,
     "avg_source_confidence": 0.817,
     "input_quality": {
       "width": 765,
@@ -10109,7 +10109,7 @@
         "source_text": "SHIMBASHI SOBA"
       },
       "store_address": {
-        "source_text": "290 0rchard Road #B1-41"
+        "source_text": "290 0rchard Road #B1-41, Paragon s'pore 238859"
       },
       "phone": {
         "source_text": "Tel:67359882Fax:67359883"
@@ -10143,7 +10143,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 36,
-    "elapsed_ms": 22748.7,
+    "elapsed_ms": 16285.1,
     "avg_source_confidence": 0.814,
     "input_quality": {
       "width": 900,
@@ -10338,7 +10338,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 17908.2,
+    "elapsed_ms": 13394.9,
     "avg_source_confidence": 0.824,
     "input_quality": {
       "width": 328,
@@ -10524,7 +10524,7 @@
         "source_text": "QUICKLUBEEXPRESS"
       },
       "store_address": {
-        "source_text": "567ServiceRoad"
+        "source_text": "567ServiceRoad, Autotown,USA33333, (555)0IL-FAST"
       },
       "phone": {
         "source_text": "(555)0IL-FAST"
@@ -10556,7 +10556,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 2968.7,
+    "elapsed_ms": 14801.2,
     "avg_source_confidence": 0.842,
     "input_quality": {
       "width": 540,
@@ -10814,7 +10814,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 23,
-    "elapsed_ms": 37172.8,
+    "elapsed_ms": 27568.5,
     "avg_source_confidence": 0.779,
     "input_quality": {
       "width": 1280,
@@ -11027,7 +11027,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 12,
-    "elapsed_ms": 12749.4,
+    "elapsed_ms": 10605.8,
     "avg_source_confidence": 0.819,
     "input_quality": {
       "width": 387,
@@ -11235,7 +11235,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 26,
-    "elapsed_ms": 16624.3,
+    "elapsed_ms": 11881.7,
     "avg_source_confidence": 0.828,
     "input_quality": {
       "width": 750,
@@ -11484,7 +11484,7 @@
     "mode": "baseline_raw",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 12365.0,
+    "elapsed_ms": 9350.7,
     "avg_source_confidence": 0.781,
     "input_quality": {
       "width": 337,
@@ -11730,7 +11730,7 @@
         "source_text": "LE00PIZZA#206"
       },
       "store_address": {
-        "source_text": "577Johnsvi1leRoad"
+        "source_text": "577Johnsvi1leRoad, Eldersburg,MD21784"
       },
       "phone": {
         "source_text": "(410)552-4000"
@@ -11767,7 +11767,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 17,
-    "elapsed_ms": 14284.7,
+    "elapsed_ms": 10042.1,
     "avg_source_confidence": 0.823,
     "input_quality": {
       "width": 338,
@@ -11925,7 +11925,7 @@
         "source_text": "Cafe"
       },
       "store_address": {
-        "source_text": "Mall Of The Emirates"
+        "source_text": "Mall Of The Emirates, Tel No-04-3411671"
       },
       "phone": {
         "source_text": "TelNo-04-3411671"
@@ -11955,7 +11955,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 17733.1,
+    "elapsed_ms": 12698.0,
     "avg_source_confidence": 0.768,
     "input_quality": {
       "width": 380,
@@ -12168,7 +12168,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 16957.1,
+    "elapsed_ms": 14962.6,
     "avg_source_confidence": 0.843,
     "input_quality": {
       "width": 531,
@@ -12351,7 +12351,7 @@
         "source_text": "PIONNER"
       },
       "store_address": {
-        "source_text": "822FRANKLINAVE."
+        "source_text": "822FRANKLINAVE., BR0OKLYN NY. 11225"
       },
       "phone": {
         "source_text": "TEL:718-773-8448"
@@ -12385,7 +12385,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 15033.7,
+    "elapsed_ms": 12730.4,
     "avg_source_confidence": 0.797,
     "input_quality": {
       "width": 348,
@@ -12560,7 +12560,7 @@
         "source_text": "Black Dianond Car Yath"
       },
       "store_address": {
-        "source_text": "1414 Heola Way"
+        "source_text": "1414 Heola Way, Louisv111e. C0 80027"
       },
       "phone": {
         "source_text": "303-666-6696"
@@ -12594,7 +12594,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 2163.6,
+    "elapsed_ms": 15030.3,
     "avg_source_confidence": 0.808,
     "input_quality": {
       "width": 338,
@@ -12833,7 +12833,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 14568.4,
+    "elapsed_ms": 12129.1,
     "avg_source_confidence": 0.818,
     "input_quality": {
       "width": 337,
@@ -13070,7 +13070,7 @@
         "source_text": "The Nat ional Underground"
       },
       "store_address": {
-        "source_text": "105 8roadway Ste 101"
+        "source_text": "105 8roadway Ste 101, Nashv11le. TN 37201"
       },
       "phone": {
         "source_text": "ph 615-255-5522"
@@ -13104,7 +13104,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 20068.5,
+    "elapsed_ms": 12243.5,
     "avg_source_confidence": 0.778,
     "input_quality": {
       "width": 338,
@@ -13145,7 +13145,7 @@
           "price": 3.45
         },
         {
-          "quantity": 1,
+          "quantity": 2,
           "name": "CLAM",
           "price": 3.45
         },
@@ -13170,7 +13170,7 @@
           "price": 3.37
         }
       ],
-      "full_text": "olstro bodin a! The i!\nSan Francisco. CA 4130 tbo Jotterich eteet\n3992K106912H\nA02801:S0PM Cnk 2470\nSOOA --COK RESTAURANT\n1 S00A --Coke SODA --COKE 3.45 3.45\nCLAM 88 CRAB MAC. & CHEE 25.95 3.45\n1 PIZZA BASIL 31.90 15.95\nSubtota! 84.15\nSF Emp Mnds* 7.66 3.37\nTotal Due 95.18\nFor your convenience we are\nproviding the following\ngratuity calculations:\n15x is $14.28\n18% is $17.13\n20x is $19.04\n*In Response to San Francisco\nemployer mandates, a 4%\nsurcharge has been added to all\nfood and beverage sales."
+      "full_text": "olstro bodin a! The i!\nSan Francisco. CA 4130 tbo Jotterich eteet\n3992K106912H\nA02801:S0PM Cnk 2470\nSOOA --COK RESTAURANT\n1 S00A --Coke SODA --COKE 3.45 3.45\n2 CLAM 88 CRAB MAC. & CHEE 25.95 3.45\n1 PIZZA BASIL 31.90 15.95\nSubtota! 84.15\nSF Emp Mnds* 7.66 3.37\nTotal Due 95.18\nFor your convenience we are\nproviding the following\ngratuity calculations:\n15x is $14.28\n18% is $17.13\n20x is $19.04\n*In Response to San Francisco\nemployer mandates, a 4%\nsurcharge has been added to all\nfood and beverage sales."
     },
     "null_reasons": {
       "phone": "not_found_in_document",
@@ -13385,7 +13385,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 20,
-    "elapsed_ms": 4070.0,
+    "elapsed_ms": 19719.0,
     "avg_source_confidence": 0.762,
     "input_quality": {
       "width": 1600,
@@ -13624,7 +13624,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 23,
-    "elapsed_ms": 24631.1,
+    "elapsed_ms": 24239.7,
     "avg_source_confidence": 0.845,
     "input_quality": {
       "width": 650,
@@ -13772,8 +13772,8 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 16,
-    "elapsed_ms": 16172.9,
-    "avg_source_confidence": 0.82,
+    "elapsed_ms": 11007.9,
+    "avg_source_confidence": 0.825,
     "input_quality": {
       "width": 450,
       "height": 450,
@@ -13829,12 +13829,17 @@
           "price": 16.99
         },
         {
+          "quantity": 3,
+          "name": "ULT LongIs 1 T",
+          "price": 25.8
+        },
+        {
           "quantity": 2,
           "name": "UlT Mojita Luk7",
           "price": 19.2
         }
       ],
-      "full_text": "03446920285\n10100 THOMASD\nTb1 33/1 Chk 8377 Gst\n31Jan1818:45\n2 Endless Choice @ 12.99 25.98\n9 RF Endiess Choic 0.00\n1 12oz Ribeye 18.99\n1 NY Strip 16.99\nSai LF Balsm\n09'8 0 1 1s16u07170 25.80\n2 UlT Mojita Luk7 @ 9.60 19.20\n20:57 Balance\n106.96\n1932008377657\n* DOWNLOAD TGI FRIDAYS UK APP *\nBARCODE TO PI A OPEN YOUR APP AND SCAN THE"
+      "full_text": "03446920285\n10100 THOMASD\nTb1 33/1 Chk 8377 Gst\n31Jan1818:45\n2 Endless Choice @ 12.99 25.98\n9 RF Endiess Choic 0.00\n1 12oz Ribeye 18.99\n1 NY Strip 16.99\nSai LF Balsm\n3 ULT LongIs 1 T @ 8.60 25.80\n2 UlT Mojita Luk7 @ 9.60 19.20\n20:57 Balance\n106.96\n1932008377657\n* DOWNLOAD TGI FRIDAYS UK APP *\nBARCODE TO PI A OPEN YOUR APP AND SCAN THE"
     },
     "null_reasons": {
       "store_address": "not_found_in_document",
@@ -13933,21 +13938,6 @@
     "conflicts": [
       {
         "type": "cross_attempt",
-        "field": "store_address",
-        "explanation": "store_address differs between adaptive_preprocessed (None) and baseline_raw ('Th133/1 Chk8377 Gst').",
-        "values": {
-          "adaptive_preprocessed": null,
-          "baseline_raw": "Th133/1 Chk8377 Gst"
-        },
-        "evidence": {
-          "adaptive_preprocessed": null,
-          "baseline_raw": {
-            "source_text": "Th133/1 Chk8377 Gst"
-          }
-        }
-      },
-      {
-        "type": "cross_attempt",
         "field": "server",
         "explanation": "server differs between adaptive_preprocessed ('THOMASD') and baseline_raw (None).",
         "values": {
@@ -14027,7 +14017,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 16680.7,
+    "elapsed_ms": 13796.3,
     "avg_source_confidence": 0.82,
     "input_quality": {
       "width": 338,
@@ -14219,7 +14209,7 @@
         "source_text": "PORTUGAL WINE BAR & GRILL"
       },
       "store_address": {
-        "source_text": "15 Palm Harbor Viliage Way A"
+        "source_text": "15 Palm Harbor Viliage Way A, Palm Coast, FL 32137"
       },
       "phone": {
         "source_text": "(386) 447-3872"
@@ -14255,7 +14245,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 16642.6,
+    "elapsed_ms": 17634.2,
     "avg_source_confidence": 0.83,
     "input_quality": {
       "width": 741,
@@ -14329,7 +14319,7 @@
     },
     "confidence": {
       "store_name": 0.928,
-      "store_address": 0.847,
+      "store_address": 0.728,
       "phone": 0.949,
       "date": 0.927,
       "time": 0.927,
@@ -14341,7 +14331,7 @@
       "gratuity": 0.796,
       "total": 0.887
     },
-    "overall_confidence": 0.899,
+    "overall_confidence": 0.888,
     "confidence_breakdown": {
       "store_name": {
         "source_ocr": 0.868,
@@ -14355,11 +14345,11 @@
       "store_address": {
         "source_ocr": 0.694,
         "format_match": 1.0,
-        "multi_pass_agreement": 0.945,
+        "multi_pass_agreement": 0.35,
         "input_quality": 0.87,
-        "final_score": 0.847,
+        "final_score": 0.728,
         "is_uncertain": false,
-        "reason": "low OCR score (0.69)"
+        "reason": "low OCR score (0.69); multi-pass disagreement (0.35)"
       },
       "phone": {
         "source_ocr": 0.922,
@@ -14451,13 +14441,29 @@
       "warnings": [],
       "messages": []
     },
-    "conflicts": [],
+    "conflicts": [
+      {
+        "type": "cross_attempt",
+        "field": "store_address",
+        "explanation": "store_address differs between adaptive_preprocessed ('GS/ 3 CloverWay, Singapore 579078') and baseline_raw (None).",
+        "values": {
+          "adaptive_preprocessed": "GS/ 3 CloverWay, Singapore 579078",
+          "baseline_raw": null
+        },
+        "evidence": {
+          "adaptive_preprocessed": {
+            "source_text": "GS/ 3 CloverWay, Singapore 579078"
+          },
+          "baseline_raw": null
+        }
+      }
+    ],
     "evidence": {
       "store_name": {
         "source_text": "www. follia. asia"
       },
       "store_address": {
-        "source_text": "GS/ 3 CloverWay"
+        "source_text": "GS/ 3 CloverWay, Singapore 579078"
       },
       "phone": {
         "source_text": "Phone: +65 6353 3995"
@@ -14493,7 +14499,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 40705.3,
+    "elapsed_ms": 31327.1,
     "avg_source_confidence": 0.824,
     "input_quality": {
       "width": 3024,
@@ -14665,7 +14671,7 @@
         "source_text": "FIVE GUYS"
       },
       "store_address": {
-        "source_text": "1413 Fourth st SE"
+        "source_text": "1413 Fourth st SE, Minneapolis MN 55414"
       },
       "phone": {
         "source_text": "Phgne (612) 355-5600"
@@ -14699,7 +14705,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 11404.5,
+    "elapsed_ms": 9573.3,
     "avg_source_confidence": 0.763,
     "input_quality": {
       "width": 205,
@@ -14902,9 +14908,9 @@
     "document_type": "generic",
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
-    "num_lines": 6,
-    "elapsed_ms": 6694.2,
-    "avg_source_confidence": 0.788,
+    "num_lines": 12,
+    "elapsed_ms": 14530.3,
+    "avg_source_confidence": 0.752,
     "input_quality": {
       "width": 320,
       "height": 239,
@@ -14922,115 +14928,241 @@
     "preprocessing_applied": [
       "upscale_1200",
       "bilateral_denoise",
-      "clahe_contrast"
+      "clahe_contrast",
+      "relaxed_det"
     ],
     "fields": {
-      "store_name": "FAMILYSDDLLAR",
-      "store_address": null,
+      "store_name": "FAMILY SDDLLAR",
+      "store_address": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551",
       "phone": "918-682-1551",
       "date": null,
       "time": null,
       "server": null,
       "table": null,
-      "subtotal": null,
+      "subtotal": 2.0,
       "discount": null,
-      "tax": null,
+      "tax": 0.13,
       "gratuity": null,
-      "total": null,
-      "items": [],
-      "full_text": "FAMILYSDDLLAR\nHuskoge8.0k.918-682-1551\nCOCA COLA1 25LTR 049000055375107\n042200002675 1.00\nSUBTOTAL\nCASH TOTAL TAXI 83383"
+      "total": 2.18,
+      "items": [
+        {
+          "quantity": 1,
+          "name": "COCA COLA125LTR",
+          "price": 1.0
+        },
+        {
+          "quantity": 1,
+          "name": "RIPENEROY CRINK CITRUS 1GFL Q2",
+          "price": 1.0
+        }
+      ],
+      "full_text": "FAMILY SDDLLAR\ny.tan!ly.ty.tonily.collac\nsTkEC087711329 SYorkStreet\nHuskoge8.ok.918-682-1551\nCOCA COLA125LTR 049000055375 1.00 1\nRIPENEROY CRINK CITRUS 1GFL Q2\n042200002675 1.00\nSUBTOTAL $2.0\nTOTAL TAXI $0.13\nCASH $2.18\n$2.25\n$0.07"
     },
     "null_reasons": {
-      "store_address": "not_found_in_document",
       "date": "not_found_in_document",
       "time": "not_found_in_document",
       "server": "not_found_in_document",
       "table": "not_found_in_document",
-      "subtotal": "not_found_in_document",
-      "discount": "not_found_in_document",
-      "tax": "not_found_in_document",
-      "total": "not_found_in_document"
+      "discount": "not_found_in_document"
     },
     "confidence": {
-      "store_name": 0.886,
-      "store_address": null,
-      "phone": 0.878,
+      "store_name": 0.87,
+      "store_address": 0.763,
+      "phone": 0.87,
       "date": null,
       "time": null,
       "server": null,
       "table": null,
-      "subtotal": null,
+      "subtotal": 0.711,
       "discount": null,
-      "tax": null,
+      "tax": 0.723,
       "gratuity": null,
-      "total": null
+      "total": 0.696
     },
-    "overall_confidence": 0.882,
+    "overall_confidence": 0.772,
     "confidence_breakdown": {
       "store_name": {
-        "source_ocr": 0.82,
+        "source_ocr": 0.781,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
         "input_quality": 0.719,
-        "final_score": 0.886,
+        "final_score": 0.87,
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
+      "store_address": {
+        "source_ocr": 0.737,
+        "format_match": 1.0,
+        "multi_pass_agreement": 0.554,
+        "input_quality": 0.719,
+        "final_score": 0.763,
+        "is_uncertain": false,
+        "reason": "multi-pass disagreement (0.55)"
+      },
       "phone": {
-        "source_ocr": 0.801,
+        "source_ocr": 0.781,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
         "input_quality": 0.719,
-        "final_score": 0.878,
+        "final_score": 0.87,
         "is_uncertain": false,
         "reason": "strong measurable signals"
+      },
+      "subtotal": {
+        "source_ocr": 0.709,
+        "format_match": 1.0,
+        "multi_pass_agreement": 0.35,
+        "input_quality": 0.719,
+        "final_score": 0.711,
+        "is_uncertain": true,
+        "reason": "low OCR score (0.71); multi-pass disagreement (0.35)"
+      },
+      "tax": {
+        "source_ocr": 0.738,
+        "format_match": 1.0,
+        "multi_pass_agreement": 0.35,
+        "input_quality": 0.719,
+        "final_score": 0.723,
+        "is_uncertain": false,
+        "reason": "multi-pass disagreement (0.35)"
+      },
+      "total": {
+        "source_ocr": 0.745,
+        "format_match": 1.0,
+        "multi_pass_agreement": 0.2,
+        "input_quality": 0.719,
+        "final_score": 0.696,
+        "is_uncertain": true,
+        "reason": "multi-pass disagreement (0.20)"
       }
     },
-    "uncertain_fields": [],
+    "uncertain_fields": [
+      "subtotal",
+      "total"
+    ],
     "validation": {
-      "status": "WARNING",
-      "math_check": "incomplete",
-      "failed_rules": [],
-      "warnings": [
-        "total_missing"
+      "status": "FAILED",
+      "math_check": "mismatch",
+      "failed_rules": [
+        "total_matches_subtotal_plus_tax"
       ],
+      "warnings": [],
       "messages": [
-        "total is missing."
+        "Total 2.18 does not match subtotal 2.00 + tax 0.13 - discount 0.00 (= 2.13)."
       ]
     },
     "conflicts": [
       {
+        "type": "validation_rule",
+        "field": "total_matches_subtotal_plus_tax",
+        "explanation": "Total 2.18 does not match subtotal 2.00 + tax 0.13 - discount 0.00 (= 2.13).",
+        "values": {
+          "subtotal": 2.0,
+          "tax": 0.13,
+          "discount": null,
+          "total": 2.18
+        },
+        "evidence": {
+          "subtotal": {
+            "source_text": "SUBTOTAL $2.0"
+          },
+          "tax": {
+            "source_text": "TOTAL TAXI $0.13"
+          },
+          "total": {
+            "source_text": "CASH $2.18"
+          }
+        }
+      },
+      {
         "type": "cross_attempt",
         "field": "store_address",
-        "explanation": "store_address differs between adaptive_preprocessed (None) and baseline_raw ('Muskogee.ok.918-682-1551').",
+        "explanation": "store_address differs between adaptive_preprocessed ('sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551') and baseline_raw ('Muskogee.ok.918-682-1551').",
         "values": {
-          "adaptive_preprocessed": null,
+          "adaptive_preprocessed": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551",
           "baseline_raw": "Muskogee.ok.918-682-1551"
         },
         "evidence": {
-          "adaptive_preprocessed": null,
+          "adaptive_preprocessed": {
+            "source_text": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551"
+          },
           "baseline_raw": {
             "source_text": "Muskogee.ok.918-682-1551"
+          }
+        }
+      },
+      {
+        "type": "cross_attempt",
+        "field": "subtotal",
+        "explanation": "subtotal differs between adaptive_preprocessed (2.0) and baseline_raw (None).",
+        "values": {
+          "adaptive_preprocessed": 2.0,
+          "baseline_raw": null
+        },
+        "evidence": {
+          "adaptive_preprocessed": {
+            "source_text": "SUBTOTAL $2.0"
+          },
+          "baseline_raw": null
+        }
+      },
+      {
+        "type": "cross_attempt",
+        "field": "tax",
+        "explanation": "tax differs between adaptive_preprocessed (0.13) and baseline_raw (None).",
+        "values": {
+          "adaptive_preprocessed": 0.13,
+          "baseline_raw": null
+        },
+        "evidence": {
+          "adaptive_preprocessed": {
+            "source_text": "TOTAL TAXI $0.13"
+          },
+          "baseline_raw": null
+        }
+      },
+      {
+        "type": "cross_attempt",
+        "field": "total",
+        "explanation": "total differs between adaptive_preprocessed (2.18) and baseline_raw (30.78).",
+        "values": {
+          "adaptive_preprocessed": 2.18,
+          "baseline_raw": 30.78
+        },
+        "evidence": {
+          "adaptive_preprocessed": {
+            "source_text": "CASH $2.18"
+          },
+          "baseline_raw": {
+            "source_text": "TAXI TOTAL 30.78"
           }
         }
       }
     ],
     "evidence": {
       "store_name": {
-        "source_text": "FAMILYSDDLLAR"
+        "source_text": "FAMILY SDDLLAR"
       },
-      "store_address": null,
+      "store_address": {
+        "source_text": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551"
+      },
       "phone": {
-        "source_text": "Huskoge8.0k.918-682-1551"
+        "source_text": "Huskoge8.ok.918-682-1551"
       },
       "date": null,
       "time": null,
       "server": null,
       "table": null,
-      "subtotal": null,
+      "subtotal": {
+        "source_text": "SUBTOTAL $2.0"
+      },
       "discount": null,
-      "tax": null,
-      "total": null
+      "tax": {
+        "source_text": "TOTAL TAXI $0.13"
+      },
+      "total": {
+        "source_text": "CASH $2.18"
+      }
     }
   },
   {
@@ -15040,7 +15172,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 31,
-    "elapsed_ms": 23022.6,
+    "elapsed_ms": 16227.7,
     "avg_source_confidence": 0.807,
     "input_quality": {
       "width": 444,
@@ -15276,7 +15408,7 @@
         "source_text": "HOME HOUSE"
       },
       "store_address": {
-        "source_text": "20 Portman Square"
+        "source_text": "20 Portman Square, London W1H 9HF"
       },
       "phone": null,
       "date": null,
@@ -15309,7 +15441,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 28,
-    "elapsed_ms": 20108.7,
+    "elapsed_ms": 20160.4,
     "avg_source_confidence": 0.842,
     "input_quality": {
       "width": 750,
@@ -15530,7 +15662,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 34001.4,
+    "elapsed_ms": 22346.5,
     "avg_source_confidence": 0.787,
     "input_quality": {
       "width": 2390,
@@ -15699,7 +15831,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 3889.2,
+    "elapsed_ms": 19191.7,
     "avg_source_confidence": 0.849,
     "input_quality": {
       "width": 1080,
