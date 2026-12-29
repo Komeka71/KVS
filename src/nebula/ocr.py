@@ -61,22 +61,30 @@ def _is_sideways(results: list[Any]) -> bool:
 def run_ocr_lines(
     img: np.ndarray,
     *,
-    page: int = 1,
     auto_deskew: bool = True,
     hard_fallback: bool = True,
+    forced_orientation: str | None = None,
 ) -> tuple[list[TextLine], float, list[str]]:
     """Run OCR on one image/page and return grouped horizontal TextLine objects."""
     notes: list[str] = []
     work = img
+    _ROT_MAP = {
+        "rot_90_cw": cv2.ROTATE_90_CLOCKWISE,
+        "rot_90_ccw": cv2.ROTATE_90_COUNTERCLOCKWISE,
+        "rot_180": cv2.ROTATE_180,
+    }
+    if forced_orientation in _ROT_MAP:
+        work = cv2.rotate(work, _ROT_MAP[forced_orientation])
+        notes.append(forced_orientation)
     if auto_deskew:
-        work, tilt = deskew_image(img)
+        work, tilt = deskew_image(work)
         if abs(tilt) >= 0.5:
             notes.append(f"deskew_{tilt:+.1f}deg")
 
     results = _run_raw(work)
 
-    # Auto-rotate sideways 90°/270° photos at full resolution to preserve exact accuracy
-    if auto_deskew and _is_sideways(results):
+    # Auto-rotate sideways 90°/270° photos at full resolution (skipped if orientation already known)
+    if auto_deskew and forced_orientation is None and _is_sideways(results):
         best_res, best_q, best_img, best_tag = results, _ocr_quality(results) * 0.6, work, None
         for tag, rot in (("rot_90_cw", cv2.ROTATE_90_CLOCKWISE), ("rot_90_ccw", cv2.ROTATE_90_COUNTERCLOCKWISE)):
             cand_img = cv2.rotate(work, rot)
@@ -89,17 +97,22 @@ def run_ocr_lines(
             notes.append(best_tag)
 
     # Try 180° flip when confidence is still very low (upside-down receipt)
-    if auto_deskew and results and float(np.mean([float(s) for _, _, s in results])) < 0.65:
+    if auto_deskew and forced_orientation is None and results and float(np.mean([float(s) for _, _, s in results])) < 0.65:
         inv_img = cv2.rotate(work, cv2.ROTATE_180)
         inv_res = _run_raw(inv_img)
         if _ocr_quality(inv_res) > _ocr_quality(results) * 1.05:
             results, work = inv_res, inv_img
             notes.append("rot_180")
 
-    # Stronger enhancement fallback ONLY when Pass 1 struggled
+    # Stronger enhancement fallback ONLY when Pass 1 struggled or missed all prices on a sparse receipt
     if hard_fallback:
         avg_c = float(np.mean([float(s) for _, _, s in results])) if results else 0.0
-        if not results or avg_c < 0.72 or len(results) < 5:
+        has_decimal_price = any(
+            len(t) >= 4 and "." in t and any(ch.isdigit() for ch in t)
+            for _, t, _ in results
+        )
+        sparse_no_price = len(results) <= 8 and not has_decimal_price
+        if not results or avg_c < 0.72 or len(results) < 5 or sparse_no_price:
             strong = enhance_for_worst_image(work)
             strong_res = _run_raw(strong)
             if _ocr_quality(strong_res) > _ocr_quality(results):
@@ -142,7 +155,6 @@ def run_ocr_lines(
             TextLine(
                 text=" ".join(b["text"] for b in ordered),
                 confidence=round(float(np.mean([b["score"] for b in ordered])), 3),
-                page=page,
                 boxes=[b["box"] for b in ordered],
             )
         )

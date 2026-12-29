@@ -14,7 +14,7 @@ from nebula.rules import extract_fee_receipt_fields, is_fee_receipt_text
 from nebula.schemas import ConfidenceBreakdown, FeeItem, FeeReceiptFields, TextLine
 from nebula.validation import validate_fee_receipt
 
-FEE_DIR = Path(__file__).resolve().parent.parent / "dataset" / "fee"
+FEE_DIR = Path(__file__).resolve().parent.parent / "dataset" / "test" / "pdf"
 
 
 def _sample_fee_lines() -> list[TextLine]:
@@ -78,8 +78,8 @@ def test_fee_extraction_handles_stamp_cheque_and_dot_thousands():
     assert fields["date"] == "15/08/2024"
     assert fields["total_amount"] == 10000.0
     assert fields["fee_sum"] == 10000.0
-    assert evidence["total_amount"]["page"] == 1
-    assert "phone" in null_reasons
+    assert "page" not in evidence["total_amount"]
+    assert "course" in null_reasons
 
     # OCR reading thousands comma as dot: "36.750.00" -> 36750.0
     dot_lines = [
@@ -123,7 +123,7 @@ def test_high_confidence_wrong_total_fails_validation_and_creates_conflict():
 
     conflicts = detect_conflicts(
         fields,
-        {"fee_sum": {"source_text": "sum=10000", "page": 1}, "total_amount": {"source_text": "Total: 9,500", "page": 1}},
+        {"fee_sum": {"source_text": "sum=10000"}, "total_amount": {"source_text": "Total: 9,500"}},
         validation=val,
     )
     assert len(conflicts) == 1
@@ -151,12 +151,12 @@ def test_cross_document_conflict_keeps_both_values():
     doc_a = {
         "file": "receipt_a.pdf",
         "fields": {"roll_number": "2026-A14", "total_amount": 10000.0},
-        "evidence": {"roll_number": {"source_text": "2026-A14", "page": 1}},
+        "evidence": {"roll_number": {"source_text": "2026-A14"}},
     }
     doc_b = {
         "file": "receipt_b.pdf",
         "fields": {"roll_number": "2026-A74", "total_amount": 10000.0},
-        "evidence": {"roll_number": {"source_text": "2026-A74", "page": 1}},
+        "evidence": {"roll_number": {"source_text": "2026-A74"}},
     }
     conflicts = detect_cross_document_conflicts(doc_a, doc_b)
     assert len(conflicts) == 1
@@ -175,4 +175,52 @@ def test_digital_fee_pdf_end_to_end():
     assert extraction.fields["fee_sum"] == 100000.0
     assert extraction.fields["receipt_no"] == "957"
     assert extraction.mode == "embedded_pdf"
+
+
+def test_fee_row_strips_trailing_copyright_watermark():
+    lines = [
+        TextLine("ABC Institute of Technology, Pune", 0.96, 1),
+        TextLine("Receipt No: 266 Date: 12/09/2024", 0.95, 1),
+        TextLine("Comp. Rec. 100 Registration Fe 100 O.M.S Fee Copyright @", 0.90, 1),
+        TextLine("Copyright @ 2024 Vendor Pvt. Ltd.", 0.90, 1),
+        TextLine("Fee In Words: Rupees Two Hundred Only Paid Fee 200", 0.95, 1),
+    ]
+    fields, *_ = extract_fee_receipt_fields(lines)
+    assert fields["fee_sum"] == 200.0
+    assert len(fields["fee_items"]) == 2
+
+
+def test_fee_ocr_trust_possessive_and_double_dot_receipt_no():
+    lines = [
+        TextLine("Deccan EducationSociety s", 0.85, 1),
+        TextLine("FERGUSSON COLLEGE (AUTONOMOUS)", 0.90, 1),
+        TextLine("Rec. No.. FCP.821/SFC/24-25/3084 Date: 30/07/2024", 0.88, 1),
+        TextLine("Tuition Fee 4330.00", 0.88, 1),
+        TextLine("Total: 4330.00", 0.90, 1),
+    ]
+    fields, *_ = extract_fee_receipt_fields(lines)
+    assert fields["college_name"] == "FERGUSSON COLLEGE (AUTONOMOUS)"
+    assert fields["receipt_no"] == "FCP.821/SFC/24-25/3084"
+
+
+def test_multicolumn_digital_fee_pdf_preserves_exact_sum():
+    fee_18 = Path(__file__).resolve().parent.parent / "dataset" / "test" / "pdf" / "fee_18.pdf"
+    if not fee_18.exists():
+        pytest.skip("dataset/test/pdf/fee_18.pdf not present")
+    extraction = get_extractor(fee_18).extract(fee_18, use_preprocessing=True)
+    assert extraction.mode == "embedded_pdf"
+    assert extraction.fields["total_amount"] == 35000.0
+    assert extraction.fields["fee_sum"] == 35000.0
+    assert validate_fee_receipt(extraction.fields)["math_check"] == "ok"
+
+
+def test_fee_retry_improved_prefers_ok_math_check():
+    from nebula.extractors.pdf_extractor import PDFExtractor
+
+    orig_f = {"fee_sum": 83816.0, "total_amount": 88146.0}
+    orig_v = {"math_check": "mismatch", "failed_rules": ["total_matches_fee_sum"]}
+    retry_f = {"fee_sum": 88146.0, "total_amount": 88146.0}
+    retry_v = {"math_check": "ok", "failed_rules": []}
+    assert PDFExtractor._fee_retry_improved(orig_f, orig_v, retry_f, retry_v) is True
+    assert PDFExtractor._fee_retry_improved(retry_f, retry_v, orig_f, orig_v) is False
 

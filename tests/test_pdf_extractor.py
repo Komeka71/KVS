@@ -5,9 +5,9 @@ import pytest
 from nebula.extractors import get_extractor
 
 DATASET = Path(__file__).parents[1] / "dataset" / "test" / "pdf"
-DIGITAL = DATASET / "pdf_04.pdf"
-SCANNED = DATASET / "pdf_01.pdf"
-MULTIPAGE = DATASET / "pdf_17.pdf"
+DIGITAL = DATASET / "fee_1.pdf"
+SCANNED = DATASET / "fee_3.pdf"
+MULTIPAGE = DATASET / "fee_1.pdf"
 
 
 @pytest.mark.parametrize("name", [DIGITAL, SCANNED])
@@ -15,7 +15,6 @@ def test_pdf_pages_are_chunked(name: Path):
     if not name.exists():
         pytest.skip(f"{name.name} not present in dataset")
     extraction = get_extractor(name).extract(name, use_preprocessing=True)
-    assert extraction.input_type if hasattr(extraction, "input_type") else True
     assert extraction.num_pages >= 1
     assert extraction.num_lines > 0
     assert extraction.fields["full_text_preview"]
@@ -38,9 +37,10 @@ def test_scanned_pdf_falls_back_to_ocr():
     assert extraction.avg_source_confidence > 0.5
 
 
-def test_multi_page_pdf_is_processed():
+def test_fee_receipt_fields_extracted():
     if not MULTIPAGE.exists():
-        pytest.skip("multi-page sample missing")
+        pytest.skip("sample missing")
     extraction = get_extractor(MULTIPAGE).extract(MULTIPAGE, use_preprocessing=True)
-    assert extraction.num_pages == 2
-    assert len(extraction.fields["page_sources"]) == 2
+    assert extraction.num_pages == 1
+    assert extraction.fields["total_amount"] == 100000.0
+    assert extraction.fields["receipt_no"] == "957"

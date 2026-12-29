@@ -6,15 +6,7 @@ import re
 from difflib import SequenceMatcher
 from typing import Any
 
-from .rules import MONEY_FIELDS
-
-ALL_MONEY_FIELDS = set(MONEY_FIELDS) | {
-    "total_amount",
-    "fee_sum",
-    "transaction_charges",
-    "gross_amount",
-    "pending_amount",
-}
+from .confidence import ALL_MONEY_FIELDS
 
 
 def _clean(val: Any) -> str:

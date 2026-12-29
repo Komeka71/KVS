@@ -20,7 +20,13 @@ class ImageReceiptExtractor(BaseExtractor):
     input_type = "receipt_image"
     supported_extensions = set(IMAGE_EXTS)
 
-    def extract(self, path: Path, *, use_preprocessing: bool = True) -> ExtractionPass:
+    def extract(
+        self,
+        path: Path,
+        *,
+        use_preprocessing: bool = True,
+        forced_orientation: str | None = None,
+    ) -> ExtractionPass:
         raw_img = load_image(path)
         if use_preprocessing:
             work_img, quality, applied = preprocess_adaptive(raw_img)
@@ -31,9 +37,9 @@ class ImageReceiptExtractor(BaseExtractor):
 
         text_lines, avg_conf, ocr_notes = run_ocr_lines(
             work_img,
-            page=1,
             auto_deskew=use_preprocessing,
             hard_fallback=use_preprocessing,
+            forced_orientation=forced_orientation,
         )
         all_applied = applied + ocr_notes if ocr_notes else applied
         fields, null_reasons, evidence, ocr_scores = extract_receipt_fields(text_lines)
@@ -57,6 +63,6 @@ class ImageReceiptExtractor(BaseExtractor):
     @staticmethod
     def detect_service_charge(evidence: dict[str, dict[str, Any] | None]) -> bool:
         for ev in evidence.values():
-            if ev and re.search(r"service\s*charge|gratuity\s*\(", str(ev.get("source_text", "")), re.I):
+            if ev and re.search(r"service\s*charge|sv[cr]\s*\.?\s*ch(?:a?r)?g(?:e)?|gratuity\s*\(", str(ev.get("source_text", "")), re.I):
                 return True
         return False

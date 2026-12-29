@@ -75,3 +75,83 @@ def test_glued_staff_id_and_initial_from_notebook():
 def test_receipt_includes_full_detected_text():
     fields, *_ = extract_receipt_fields([TextLine("Cafe One", 0.9), TextLine("Total 12.00", 0.9)])
     assert fields["full_text"] == "Cafe One\nTotal 12.00"
+
+
+def test_abbreviated_service_charge_reconciles_total():
+    from nebula.validation import validate_receipt
+
+    for sc_line, amt in (("10%SVCCHG 10.03", 10.03), ("10% Svr Chrg $18. 55", 18.55)):
+        fields, *_ = extract_receipt_fields([
+            TextLine("Cafe Test", 0.9),
+            TextLine("SUBTOTAL 100.30" if amt == 10.03 else "SUBTOTAL $185.50", 0.9),
+            TextLine(sc_line, 0.9),
+            TextLine("7%GST 7.72" if amt == 10.03 else "7% GST $14. 28", 0.9),
+            TextLine("TOTAL 118.05" if amt == 10.03 else "TOTAL $218. 33", 0.9),
+        ])
+        assert fields["gratuity"] == amt
+        val = validate_receipt(fields, has_service_charge=True)
+        assert val["status"] == "PASSED"
+        assert val["math_check"] == "ok"
+
+
+def test_two_line_retail_sku_and_unit_price_line():
+    items = find_items([
+        "3156420 SPL BREAD-APPLE RAISIN",
+        "1 pcs @ 50.00 50.00",
+        "3560305 CAKE ROLL SLICE-DOUBLE DUTCH",
+        "1 pcs @ 46.00 46.00",
+    ])
+    assert [(it["name"], it["price"]) for it in items] == [
+        ("SPL BREAD-APPLE RAISIN", 50.0),
+        ("CAKE ROLL SLICE-DOUBLE DUTCH", 46.0),
+    ]
+
+
+def test_trailing_dash_zero_price_and_size_prefix_items():
+    items = find_items([
+        "1 Bacon Cheeseburger $8.69",
+        "Bacon $0.00",
+        "1 Regular Soda $2.39",
+        "Mix Grill Platter + $18.99: HALF $39.99 -",
+        "Chicken Samosa $4-99-",
+        "Total $56.06",
+    ])
+    names_prices = [(it["name"], it["price"]) for it in items]
+    assert ("Bacon Cheeseburger", 8.69) in names_prices
+    assert ("Bacon", 0.0) in names_prices
+    assert ("Regular Soda", 2.39) in names_prices
+    assert ("Mix Grill Platter", 39.99) in names_prices
+    assert ("Chicken Samosa", 4.99) in names_prices
+
+
+def test_corroborated_currency_digit_ocr_repair():
+    fields, *_ = extract_receipt_fields([
+        TextLine("Royal Hotel", 0.9),
+        TextLine("Subtotal 869.60", 0.9),
+        TextLine("Total 569.60", 0.9),
+    ])
+    assert fields["subtotal"] == 69.6
+    assert fields["total"] == 69.6
+
+
+def test_glued_dates_before_timestamp_and_ocr_digit_server():
+    from nebula.rules import find_date, find_store_address
+
+    assert find_date(["*1493440/058/002/5304/18/1505:47PM"])[0] == "04/18/15"
+    assert find_date(["Chk6652 Ju1171505:53PM Gst 1"])[0] == "Jul1715"
+    assert find_server(["1sabe1 Don Table:346 Check:8829"])[0] == "Isabel Don"
+    assert "Saint Kitts and Nevis,0" in find_store_address(
+        ["Zenway Blvd", "Frigate Bay.", "Saint Kitts and Nevis,0", "Tel:869-466-0166"]
+    )[0]
+
+
+def test_implausible_ocr_tax_reconciles_from_subtotal_and_total():
+    fields, _, evidence, _ = extract_receipt_fields([
+        TextLine("Pizza Place", 0.9),
+        TextLine("SUB TOTAL: 15.98", 0.9),
+        TextLine("Tax1: 8.86", 0.9),
+        TextLine("TOTAL: $16.94", 0.9),
+    ])
+    assert fields["tax"] == 0.96
+    assert evidence["tax"]["derived"] is True
+    assert "8.86" in evidence["tax"]["source_text"]

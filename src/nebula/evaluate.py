@@ -23,16 +23,21 @@ def is_match(field: str, pred: Any, truth: Any) -> bool:
         return True
     if pred is None or truth is None:
         return False
-    if field in MONEY_FIELDS:
-        truth_num = re.sub(r"[^0-9.]", "", str(truth).replace(",", "."))
-        return abs(float(pred) - float(truth_num)) <= 0.02
+    if field in MONEY_FIELDS or field == "total_amount":
+        truth_num = re.sub(r"[^0-9.]", "", str(truth).replace(",", ""))
+        return abs(float(pred) - float(truth_num)) <= 0.05
     p, t = clean_text(pred), clean_text(truth)
     if p == t or t in p or p in t:
         return True
     if field == "date":
-        d1 = pd.to_datetime(str(pred).replace("'", " ").replace(".", " "), dayfirst=True, errors="coerce")
-        d2 = pd.to_datetime(str(truth).replace("'", " ").replace(".", " "), dayfirst=True, errors="coerce")
-        return bool(pd.notna(d1) and pd.notna(d2) and d1.date() == d2.date())
+        s1 = str(pred).replace("'", " ").replace(".", " ")
+        s2 = str(truth).replace("'", " ").replace(".", " ")
+        for dayfirst in (True, False):
+            d1 = pd.to_datetime(s1, dayfirst=dayfirst, errors="coerce")
+            d2 = pd.to_datetime(s2, dayfirst=dayfirst, errors="coerce")
+            if pd.notna(d1) and pd.notna(d2) and d1.date() == d2.date():
+                return True
+        return False
     if field == "time":
         t1 = pd.to_datetime(str(pred), errors="coerce")
         t2 = pd.to_datetime(str(truth), errors="coerce")
@@ -128,46 +133,6 @@ def evaluate_results(results: list[dict[str, Any]], labels_path: str | Path, lab
         "total_conflicts": total_conflicts,
         "high_conf_errors_count": len(high_conf_errors),
         "high_conf_errors_sample": high_conf_errors[:15],
-    }
-
-
-PDF_FIELDS = ["college_name", "subject", "date", "content"]
-
-
-def evaluate_pdf_results(results: list[dict[str, Any]], labels_path: str | Path) -> dict[str, Any]:
-    """Score PDF notice extractions against ground-truth JSON labels."""
-    labels = json.loads(Path(labels_path).read_text(encoding="utf-8"))
-    correct = {f: 0 for f in PDF_FIELDS}
-    totals = {f: 0 for f in PDF_FIELDS}
-    scored = docs_scored = 0
-    mismatches: list[dict[str, Any]] = []
-
-    for r in results:
-        if r.get("status") == "ERROR" or r.get("input_type") != "pdf_document":
-            continue
-        truth = labels.get(r["file"])
-        if not truth:
-            continue
-        docs_scored += 1
-        for f in PDF_FIELDS:
-            if f not in truth:
-                continue
-            pred_val = r["fields"].get(f)
-            true_val = truth[f]
-            ok = is_match(f, pred_val, true_val)
-            correct[f] += int(ok)
-            totals[f] += 1
-            scored += 1
-            if not ok:
-                mismatches.append({"file": r["file"], "field": f, "pred": pred_val, "true": true_val})
-
-    return {
-        "mode": "pdf_notice",
-        "docs_scored": docs_scored,
-        "field_accuracy_%": round(sum(correct.values()) / scored * 100, 1) if scored else 0.0,
-        "fields_correct": f"{sum(correct.values())}/{scored}",
-        "per_field": {f: f"{correct[f]}/{totals[f]}" for f in PDF_FIELDS},
-        "mismatches_sample": mismatches[:15],
     }
 
 

@@ -311,7 +311,7 @@
           ? (v.length ? v.join(", ") : "[]")
           : (v === null || v === undefined ? `null (${nullMap[k] || "missing"})` : String(v));
         const ev = evMap[k];
-        const evText = ev ? `p${ev.page}: ${ev.source_text}` : "--";
+        const evText = ev ? ev.source_text : "--";
         const confCell = typeof conf === "number"
           ? `<span title="${escapeHtml(brk ? `OCR=${brk.source_ocr}, fmt=${brk.format_match}, agr=${brk.multi_pass_agreement}, q=${brk.input_quality} (${brk.reason})` : "")}">${conf.toFixed(3)}${brk && brk.reason ? `<br><small style="color:var(--color-muted)">${escapeHtml(brk.reason)}</small>` : ""}</span>`
           : "--";
@@ -529,16 +529,10 @@
           o.textContent = n;
           sampleImg.appendChild(o);
         });
-        (s.fee || []).forEach((n) => {
-          const o = document.createElement("option");
-          o.value = `fee:${n}`;
-          o.textContent = `fee / ${n}`;
-          samplePdf.appendChild(o);
-        });
         (s.pdf || []).forEach((n) => {
           const o = document.createElement("option");
           o.value = `pdf:${n}`;
-          o.textContent = `notice / ${n}`;
+          o.textContent = n;
           samplePdf.appendChild(o);
         });
       } catch (_) {}

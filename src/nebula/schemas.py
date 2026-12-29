@@ -19,7 +19,6 @@ class TextLine:
 
     text: str
     confidence: float
-    page: int = 1
     boxes: list[list[list[float]]] = field(default_factory=list)
 
 

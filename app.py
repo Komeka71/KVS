@@ -18,7 +18,6 @@ from nebula.pipeline import process_file
 
 DATASET_IMG = ROOT / "dataset" / "test" / "img"
 DATASET_PDF = ROOT / "dataset" / "test" / "pdf"
-DATASET_FEE = ROOT / "dataset" / "fee"
 REPORT_PATH = ROOT / "outputs" / "evaluation_report.json"
 
 app = Flask(__name__)
@@ -27,16 +26,15 @@ app.config["MAX_CONTENT_LENGTH"] = 20 * 1024 * 1024  # 20 MB
 
 def _list_samples() -> dict[str, list[str]]:
     imgs = sorted(p.name for p in DATASET_IMG.iterdir() if p.is_file()) if DATASET_IMG.exists() else []
-    pdfs = sorted(p.name for p in DATASET_PDF.iterdir() if p.is_file()) if DATASET_PDF.exists() else []
-    fees = (
+    pdfs = (
         sorted(
-            (p.name for p in DATASET_FEE.iterdir() if p.is_file() and p.suffix.lower() == ".pdf"),
+            (p.name for p in DATASET_PDF.iterdir() if p.is_file() and p.suffix.lower() == ".pdf"),
             key=lambda n: int(Path(n).stem.split("_")[1]) if "_" in n and Path(n).stem.split("_")[1].isdigit() else 999,
         )
-        if DATASET_FEE.exists()
+        if DATASET_PDF.exists()
         else []
     )
-    return {"img": imgs, "pdf": pdfs, "fee": fees}
+    return {"img": imgs, "pdf": pdfs}
 
 
 def _truthy(val: str | None, default: bool = True) -> bool:
@@ -95,10 +93,10 @@ def api_extract_sample():
     body = request.get_json(silent=True) or {}
     kind = str(body.get("kind", "")).strip()
     name = secure_filename(str(body.get("name", "")).strip())
-    if kind not in ("img", "pdf", "fee") or not name:
-        return jsonify({"error": "Provide kind ('img', 'pdf', or 'fee') and name."}), 400
+    if kind not in ("img", "pdf") or not name:
+        return jsonify({"error": "Provide kind ('img' or 'pdf') and name."}), 400
 
-    base = DATASET_IMG if kind == "img" else (DATASET_PDF if kind == "pdf" else DATASET_FEE)
+    base = DATASET_IMG if kind == "img" else DATASET_PDF
     target = (base / name).resolve()
     if target.parent != base.resolve() or not target.is_file():
         return jsonify({"error": f"Sample not found: {kind}/{name}"}), 404

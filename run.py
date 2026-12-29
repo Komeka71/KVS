@@ -89,21 +89,13 @@ def main() -> None:
             print(json.dumps({k: v for k, v in raw_summary.items() if k != "high_conf_errors_sample"}, indent=2))
             eval_report["baseline_raw"] = raw_summary
 
-        pdf_labels_path = Path("labels/pdf_labels.json")
-        if pdf_labels_path.exists():
-            from nebula.evaluate import evaluate_pdf_results
-            pdf_summary = evaluate_pdf_results(results, pdf_labels_path)
-            print("\n=== PDF NOTICE EVALUATION ===")
-            print(json.dumps(pdf_summary, indent=2))
-            eval_report["pdf"] = pdf_summary
-
-        fee_labels_path = Path("labels/fee_labels.json")
+        fee_labels_path = ROOT / "labels" / "fee_labels.json"
         if fee_labels_path.exists():
             from nebula.evaluate import evaluate_fee_results
             fee_summary = evaluate_fee_results(results, fee_labels_path)
             if fee_summary["docs_scored"] > 0:
-                print("\n=== PDF FEE RECEIPT EVALUATION ===")
-                print(json.dumps(fee_summary, indent=2))
+                print("\n=== FEE RECEIPT PDF EVALUATION ===")
+                print(json.dumps({k: v for k, v in fee_summary.items() if k not in ("high_conf_errors_sample", "mismatches_sample")}, indent=2))
                 eval_report["fee_pdf"] = fee_summary
 
         (outputs_dir / "evaluation_report.json").write_text(json.dumps(eval_report, indent=2), encoding="utf-8")

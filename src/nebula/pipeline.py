@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import copy
 import json
 import re
 import threading
@@ -50,7 +51,7 @@ def process_file(
         with _CACHE_LOCK:
             cached = _RESULT_CACHE.get(cache_key)
         if cached is not None:
-            return dict(cached)
+            return copy.deepcopy(cached)
 
     extractor = get_extractor(p)
     primary = extractor.extract(p, use_preprocessing=use_preprocessing)
@@ -63,8 +64,58 @@ def process_file(
     if multi_pass and use_preprocessing and (extractor.input_type == "receipt_image" or is_ocr_pdf):
         if primary.preprocessing_applied == ["none"]:
             secondary = primary
+        elif extractor.input_type == "receipt_image":
+            # Reuse orientation detected in Pass 1 so rotated images aren't probed 3-4x again.
+            rot_tag = next(
+                (t for t in primary.preprocessing_applied if t in ("rot_90_cw", "rot_90_ccw", "rot_180")),
+                None,
+            )
+            secondary = extractor.extract(p, use_preprocessing=False, forced_orientation=rot_tag)
         else:
             secondary = extractor.extract(p, use_preprocessing=False)
+
+    def _has_sc(ev: dict[str, Any], fields_d: dict[str, Any]) -> bool:
+        if extractor.input_type != "receipt_image":
+            return False
+        return ImageReceiptExtractor.detect_service_charge(ev) or bool(
+            re.search(
+                r"service\s*charge|s[\-\s]*charge|sv[cr]\s*\.?\s*ch(?:a?r)?g(?:e)?|\bgratuity\b(?!\s+calculations)",
+                fields_d.get("full_text") or "",
+                re.I,
+            )
+        )
+
+    has_sc = _has_sc(primary.evidence, primary.fields)
+    validation = extractor.validate(primary.fields, has_service_charge=has_sc)
+
+    # Validation-guided pass selection: if adaptive preprocessing hurt a receipt's math check
+    # (or missed total) while the raw pass already ran and validates cleanly, promote raw.
+    if (
+        secondary is not None
+        and secondary is not primary
+        and extractor.input_type == "receipt_image"
+        and (validation["status"] == "FAILED" or primary.fields.get("total") is None)
+    ):
+        sec_has_sc = _has_sc(secondary.evidence, secondary.fields)
+        sec_val = extractor.validate(secondary.fields, has_service_charge=sec_has_sc)
+        sec_better = (
+            (validation["status"] == "FAILED" and sec_val["status"] != "FAILED")
+            or (validation.get("math_check") == "mismatch" and sec_val.get("math_check") == "ok")
+            or (len(sec_val["failed_rules"]) < len(validation["failed_rules"]))
+            or (primary.fields.get("total") is None and secondary.fields.get("total") is not None and sec_val["status"] != "FAILED")
+        )
+        if sec_better:
+            for mk, mv in primary.fields.items():
+                if mk in ("items", "full_text") or mv is None:
+                    continue
+                if secondary.fields.get(mk) is None:
+                    secondary.fields[mk] = mv
+                    secondary.null_reasons.pop(mk, None)
+                    secondary.evidence[mk] = primary.evidence.get(mk)
+                    secondary.ocr_scores[mk] = primary.ocr_scores.get(mk)
+            secondary.preprocessing_applied = [*primary.preprocessing_applied, "promoted_raw_on_validation"]
+            primary, secondary = secondary, primary
+            has_sc, validation = sec_has_sc, sec_val
 
     is_embedded = bool(primary.quality.get("embedded_text", False))
     confidence, uncertain, breakdown = score_fields_detailed(
@@ -75,21 +126,6 @@ def process_file(
         embedded_text=is_embedded,
     )
 
-    has_sc = (
-        (
-            ImageReceiptExtractor.detect_service_charge(primary.evidence)
-            or bool(
-                re.search(
-                    r"service\s*charge|s[\-\s]*charge|\bgratuity\b(?!\s+calculations)",
-                    primary.fields.get("full_text") or "",
-                    re.I,
-                )
-            )
-        )
-        if extractor.input_type == "receipt_image"
-        else False
-    )
-    validation = extractor.validate(primary.fields, has_service_charge=has_sc)
     conflicts = detect_conflicts(
         primary.fields,
         primary.evidence,
@@ -129,7 +165,7 @@ def process_file(
     if use_cache:
         with _CACHE_LOCK:
             _RESULT_CACHE[cache_key] = record
-    return dict(record)
+    return copy.deepcopy(record)
 
 
 def stream_batch(

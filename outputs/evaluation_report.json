@@ -3,49 +3,41 @@
     "mode": "adaptive_preprocessed",
     "docs_scored": 45,
     "avg_source_conf": 0.81,
-    "field_accuracy_%": 92.7,
-    "fields_correct": "459/495",
-    "items_correct": "183/225",
-    "items_accuracy_%": 81.3,
+    "field_accuracy_%": 94.9,
+    "fields_correct": "470/495",
+    "items_correct": "195/225",
+    "items_accuracy_%": 86.7,
     "validation_counts": {
-      "PASSED": 28,
-      "WARNING": 10,
-      "FAILED": 7
+      "PASSED": 36,
+      "WARNING": 9,
+      "FAILED": 0
     },
-    "total_conflicts": 74,
-    "high_conf_errors_count": 5,
+    "total_conflicts": 55,
+    "high_conf_errors_count": 4,
     "high_conf_errors_sample": [
-      {
-        "file": "test_11.jpeg",
-        "field": "store_address",
-        "pred": "ZenwayBlvd, Frigale Bay.",
-        "true": "Zenway Blvd, Frigate Bay, Saint Kitts and Nevis, 0",
-        "confidence": 0.853,
-        "validation_status": "FAILED"
-      },
       {
         "file": "test_26.jpeg",
         "field": "store_name",
-        "pred": "LE00 PIZZA",
+        "pred": "LE00PIZZA",
         "true": "LEDO PIZZA #206",
-        "confidence": 0.891,
-        "validation_status": "FAILED"
+        "confidence": 0.909,
+        "validation_status": "PASSED"
       },
       {
         "file": "test_27.jpeg",
         "field": "store_name",
         "pred": "Cafe",
-        "true": "Japengo Caf\u00e9",
+        "true": "Japengo Café",
         "confidence": 0.849,
         "validation_status": "PASSED"
       },
       {
         "file": "test_44.jpeg",
         "field": "store_name",
-        "pred": "W/CHEESE OF EGG MICMUFFIN",
+        "pred": "mcdvoicts",
         "true": "McDonald's Restaurant",
-        "confidence": 0.922,
-        "validation_status": "WARNING"
+        "confidence": 0.877,
+        "validation_status": "PASSED"
       },
       {
         "file": "test_45.jpeg",
@@ -61,33 +53,25 @@
     "mode": "baseline_raw",
     "docs_scored": 45,
     "avg_source_conf": 0.812,
-    "field_accuracy_%": 83.2,
-    "fields_correct": "412/495",
-    "items_correct": "136/225",
-    "items_accuracy_%": 60.4,
+    "field_accuracy_%": 83.6,
+    "fields_correct": "414/495",
+    "items_correct": "137/225",
+    "items_accuracy_%": 60.9,
     "validation_counts": {
-      "PASSED": 21,
-      "WARNING": 16,
-      "FAILED": 8
+      "PASSED": 22,
+      "WARNING": 14,
+      "FAILED": 9
     },
-    "total_conflicts": 11,
+    "total_conflicts": 15,
     "high_conf_errors_count": 23,
     "high_conf_errors_sample": [
-      {
-        "file": "test_03.jpeg",
-        "field": "phone",
-        "pred": "383.00 117.00",
-        "true": null,
-        "confidence": 0.827,
-        "validation_status": "PASSED"
-      },
       {
         "file": "test_05.jpeg",
         "field": "store_name",
         "pred": "ARIBELMSVr CK:1310/24/14",
         "true": "OLDCASTLE PUB",
         "confidence": 0.847,
-        "validation_status": "WARNING"
+        "validation_status": "FAILED"
       },
       {
         "file": "test_05.jpeg",
@@ -95,7 +79,15 @@
         "pred": "16O W54THSTREET OLDCASTLEPUB, O125TALE.5Party1",
         "true": "160 W 54TH STREET",
         "confidence": 0.849,
-        "validation_status": "WARNING"
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_05.jpeg",
+        "field": "tax",
+        "pred": 26.13,
+        "true": 2.13,
+        "confidence": 0.818,
+        "validation_status": "FAILED"
       },
       {
         "file": "test_08.jpeg",
@@ -122,20 +114,12 @@
         "validation_status": "WARNING"
       },
       {
-        "file": "test_17.jpeg",
-        "field": "phone",
-        "pred": "245.00 245.00",
-        "true": null,
-        "confidence": 0.834,
-        "validation_status": "WARNING"
-      },
-      {
         "file": "test_21.jpg",
         "field": "server",
         "pred": "FLUID T.",
         "true": null,
         "confidence": 0.865,
-        "validation_status": "PASSED"
+        "validation_status": "WARNING"
       },
       {
         "file": "test_23.jpeg",
@@ -159,13 +143,13 @@
         "pred": "LE00PIZZA",
         "true": "LEDO PIZZA #206",
         "confidence": 0.859,
-        "validation_status": "PASSED"
+        "validation_status": "FAILED"
       },
       {
         "file": "test_27.jpeg",
         "field": "store_name",
         "pred": "Cafe",
-        "true": "Japengo Caf\u00e9",
+        "true": "Japengo Café",
         "confidence": 0.808,
         "validation_status": "PASSED"
       },
@@ -178,82 +162,67 @@
         "validation_status": "FAILED"
       },
       {
-        "file": "test_29.jpeg",
-        "field": "total",
-        "pred": 20.13,
-        "true": 17.13,
-        "confidence": 0.844,
-        "validation_status": "FAILED"
-      },
-      {
         "file": "test_30.jpeg",
         "field": "store_address",
         "pred": "1414 Heola Way",
         "true": "1414 Hecla Way, Louisville, CO 80027",
         "confidence": 0.826,
         "validation_status": "PASSED"
+      },
+      {
+        "file": "test_31.jpeg",
+        "field": "store_name",
+        "pred": "Restaurant & Catering PTE LTD SARIRATU",
+        "true": "SARI RATU Restaurant & Catering PTE LTD",
+        "confidence": 0.836,
+        "validation_status": "PASSED"
+      },
+      {
+        "file": "test_29.jpeg",
+        "field": "total",
+        "pred": 20.13,
+        "true": 17.13,
+        "confidence": 0.844,
+        "validation_status": "FAILED"
       }
     ]
   },
-  "pdf": {
-    "mode": "pdf_notice",
-    "docs_scored": 18,
-    "field_accuracy_%": 88.9,
-    "fields_correct": "64/72",
+  "fee_pdf": {
+    "mode": "fee_receipt_pdf",
+    "docs_scored": 24,
+    "field_accuracy_%": 99.6,
+    "fields_correct": "239/240",
     "per_field": {
-      "college_name": "17/18",
-      "subject": "18/18",
-      "date": "14/18",
-      "content": "15/18"
+      "college_name": "24/24",
+      "student_name": "24/24",
+      "roll_number": "24/24",
+      "receipt_no": "24/24",
+      "date": "24/24",
+      "academic_year": "23/24",
+      "course": "24/24",
+      "payment_mode": "24/24",
+      "fee_sum": "24/24",
+      "total_amount": "24/24"
     },
+    "validation_counts": {
+      "PASSED": 21,
+      "WARNING": 3,
+      "FAILED": 0
+    },
+    "math_check_counts": {
+      "ok": 23,
+      "mismatch": 0,
+      "incomplete": 1
+    },
+    "high_conf_errors_count": 0,
+    "high_conf_errors_sample": [],
     "mismatches_sample": [
       {
-        "file": "pdf_03.pdf",
-        "field": "content",
-        "pred": "Experts and Topic: Mr. Dinanath Akela (Manager operation, Reliance Industries, Surat)\nTopic: Recent Trends in Modern Thermal Power Plant & Safety\nDate and Tine:\nNovember 15, 2025 (Saturday) (2 pm to 5 pm)\nVenue:\nSeminar hall CSE Department\nAll faculty. stalf and students are cordially invited for the above on the mentioned date. time and\nvenue.\nInterested UG. PG and PhD students can register their nante to student coordinators.\nSurajbhansinh Parmar (8488996802) Kushal Joshi (7030230674) Parin Patel (9558654245)\nHarsh Bhadani (6202881741)\nl 4 j u l 2 0 2 S\nDr. Ashish Doshi\nDr. Kamlesh Sorate\nDr. Rohan Pande\nDr. Amit Kumar\nDr. Naresh Yarramsety etyes\n(DoME)\n14-|202!\nHead (DoME) fagA / HEAD\nDepartment of Mechanical Engineering\n.AA0T.4., Yra-9iS V.NJ.T.. Surat-Z.",
-        "true": "Department of Mechanical Engineering Expert Talk. Interested UG, PG and PhD students can register their name to student coordinators."
-      },
-      {
-        "file": "pdf_05.pdf",
-        "field": "college_name",
-        "pred": "i.a.u.t.H.,TR7-9/S.V.N.I.T.,Surat-7",
-        "true": "Sardar Vallabhbhai National Institute of Technology, Surat"
-      },
-      {
-        "file": "pdf_05.pdf",
-        "field": "date",
-        "pred": "16/11/2026",
-        "true": "01/10/2026"
-      },
-      {
-        "file": "pdf_08.pdf",
-        "field": "date",
+        "file": "fee_3.pdf",
+        "field": "academic_year",
         "pred": null,
-        "true": "03/11/2026"
-      },
-      {
-        "file": "pdf_07.pdf",
-        "field": "date",
-        "pred": "April 01, 2020",
-        "true": "20/11/2020"
-      },
-      {
-        "file": "pdf_13.pdf",
-        "field": "content",
-        "pred": "This is in continuation to the notification no. Acad./OEl26-2712242 December 7,2026\nregarding Open Elective allotment to the students of B.Tech. 6th & 8th Semester of Academic\nYear 2026-27.\nThe Open Elective options can be chosen by the students through the link available on\nthe lnstitute website with the following path:\nThe students are advised to fill their maximum preferences/choices as applicable to\ntheir respective B.Tech. program of Open Elective courses, through the website. The deadline\nto fill Open Elective choices has been extended to 28.12.2026 (Monday). Students who fail to\nsubmit their choices by the deadline will have their electives randomly allocated. No reguest\nfor changes will be entertained after the allocation.\nNote:\n1) Students must use their institute email address to log in and fill their choices.\n2) Students are advised to carefully review the syllabus of open electives before submitting\ntheir choices.\n3) No further extension of the deadline to fill the choices for open electives will be granted.\n4) Students who fail to submit their preferences will be allotted courses randomly.\n5) The course allotted to a student will not be changed under any circumstances after the\nallotment.\nDeputy\nNotice Boards (Boys and Girls Hostels)\nNotice Boards (lnstitute)\nNotice Boards (Library)\nCopy to:\n1. All Heads of the teaching Departments\n2. Dean (SW) for circulation of the notice\n3. Prof. l/c (CCN)with a request to upload on the institute website\n4. Director Office for kind information of the Hon'ble Director\n5. Registrar Office for kind information of the Registrar",
-        "true": "The Open Elective options can be chosen by the students through the link available on the Institute website. The deadline to fill Open Elective choices has been extended to 28.12.2026 (Monday)."
-      },
-      {
-        "file": "pdf_15.pdf",
-        "field": "content",
-        "pred": "l'his is in continuation to Letter No. Acad./2026/1.149 dated 23.06.2026.I'he following categories\nof Pre-Final year students (2023 13atch) are allowed to appear in special re-appear examinations of 6th\nsemcs[er only to bc conducted from 26.1.0.2026 [Monday) to 02,11.2026 [Monday) by the respective\ndcpartmcnt.s.\nSr. No. Programme with Eligibility Form Submission Dates Examinations Fec*\n0nly those tJG Pre-Final Yr-.ar Students (2023\n[3atchJ are eligible who are currently enrolled in\nRs. 300/- Per\ntlrc Ttlr scnrcster c>f AY 2026-27.\n1. 1.1..1.0.2026 to 23.10.2026 (1 1 :59 PM)\nSemester fllxternal\nAll Internal & Iixternal exams ['fheory & Pracrical\nincluding project viva & serninar) ol'6th semesters Exam)\nonly.\n'kTltose stutlurts who ltuve olreudy appeared during the Special Reappeor Examinution o./'lst,3rd &\n5th semester examinution must trote thst tlte muxitrtuttt permissible limit qf 05 reoppeor courses\nupplies cutnulatively ucross ull .fbur scntesters, i.e., tlte lst, 3rd, sth & 6th sentesters. l-or example, iJ'\nu student lrus ulreudy qtpeured in 03 reoppeor courses during Special Reappear examinatiotr./br the\n1st, 3rd & Sth semester, then he/she is eligible to upply.frtr a maximum o./'02 reappeur courses d'6th\nsemcster onl.y.\nx'l'here is^ Ilo f'ee for internal examination and fee for external examination is mentioned in\nthc tablc.\nl'he link for Google form: Spccial Reappear Examination Form luly/Aug -2026\n'l'hc rc-appear cut list of'studcnts will be uploaded on the institute website [wwwnitkl<r.ac.inJ\ntunder Academic---Notification [AcademicJ----Exarn Notification by the Acadernic Section soon.\nI'hc students are required to submit their re-appear forms as per schedule mentioned above\nthrough Google form, failing which their request for submission oI exam form will notbe considered in\nany othcr nrediun-r.\nCooglc I;orrl Linl<:\n'l'he cxanr lvill be conducted at the department level.\nFor any qucry ljrnail Id is- rcappear_exam@nitkkr.ac.in.\n'l'he students are rcquested to visit the website regularly for any update regarding special\nexarninatio ns accordingly,\nConcerned Studcnts: Through Notice Boards in\nAcad..Scction, All Departments, All Hostels and Institutc Buildings,\nCopy to:\n1. Director office for kind information ol'the l-lon'ble Director,\n't. All IIcads of thc Departments.\n3. Dean (Acadcrnic) fbr l<ind infiirmation.\n\\. AR (lixaminationsl [or information.\ns. AR (Accounts)\n(r. Rcgistrar office for kind information of the Resistrar",
-        "true": "This is in continuation to Letter No. Acad./2026/1149 dated 23.06.2026. The following categories of Pre-Final year students (2023 Batch) are allowed to appear in special re-appear examinations of 6th semester only."
-      },
-      {
-        "file": "pdf_10.pdf",
-        "field": "date",
-        "pred": "30/10/2026",
-        "true": "06/10/2026"
+        "true": "2024-2025",
+        "confidence": null
       }
     ]
   }

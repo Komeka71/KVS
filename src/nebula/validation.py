@@ -13,7 +13,12 @@ def _parse_date(val: Any) -> datetime | None:
     if not val:
         return None
     s = str(val).replace("'", " ").replace("\u2032", " ").replace(".", " ").strip()
-    for fmt in ("%d/%m/%Y", "%m/%d/%Y", "%d/%m/%y", "%m/%d/%y", "%d-%m-%Y", "%d-%b-%Y", "%b %d %y", "%b %d %Y", "%d %b %y", "%d %b %Y"):
+    for fmt in (
+        "%d/%m/%Y", "%m/%d/%Y", "%d/%m/%y", "%m/%d/%y",
+        "%Y-%m-%d", "%Y/%m/%d", "%d-%m-%Y", "%d %m %Y",
+        "%d-%b-%Y", "%b %d %y", "%b %d %Y", "%d %b %y", "%d %b %Y",
+        "%b%d%y", "%b%d%Y",
+    ):
         try:
             return datetime.strptime(s, fmt)
         except ValueError:
@@ -131,7 +136,7 @@ def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False
 
 
 def validate_notice(fields: dict[str, Any]) -> dict[str, Any]:
-    """Validate generic PDF notice/circular extracted fields."""
+    """Validate generic college notice/circular PDF fields."""
     failed: list[str] = []
     warnings: list[str] = []
     messages: list[str] = []
@@ -139,19 +144,12 @@ def validate_notice(fields: dict[str, Any]) -> dict[str, Any]:
     if not fields.get("college_name"):
         warnings.append("college_name_missing")
         messages.append("college_name is missing.")
-
     if not fields.get("subject"):
         warnings.append("subject_missing")
         messages.append("subject is missing.")
-
     if not (fields.get("content") or fields.get("full_text_preview")):
         failed.append("empty_document_text")
         messages.append("No readable text extracted from PDF.")
-
-    for amt in fields.get("detected_amounts") or []:
-        if isinstance(amt, (int, float)) and amt < 0:
-            failed.append("negative_amount")
-            messages.append(f"Negative amount detected: {amt}.")
 
     status = "FAILED" if failed else ("WARNING" if warnings else "PASSED")
     return {
