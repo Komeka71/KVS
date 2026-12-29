@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KVS: Model, Architecture and Metrics</title>
+  <meta name="description" content="Pipeline architecture, techniques, accuracy, confidence calibration, validation breakdown, and error tracking for KVS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="/">KVS</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/">Extractor</a>
+        <a href="/model" class="nav-tab--model is-active">Model</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="stage">
+      <div class="wrap">
+        <div style="margin-bottom: var(--space-lg);">
+          <h1 style="font-family:var(--font-display); font-weight:var(--display-weight); font-size:clamp(2rem,3.6vw,3rem); letter-spacing:var(--tracking-display); line-height:1.05; margin:0 0 var(--space-xs); color:var(--color-ink);">Model and metrics</h1>
+          <p class="lede" style="margin:0; max-width:65ch;">Live accuracy, confidence calibration, validation status, processing time, and the full architecture powering KVS extraction.</p>
+        </div>
+
+        <div class="kpi-strip" id="kpi-strip">
+          <div class="kpi-cell">
+            <span class="kpi-label">Combined accuracy</span>
+            <span class="kpi-value" id="kpi-acc">--</span>
+            <span class="kpi-sub" id="kpi-acc-sub">Loading...</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">Receipt images</span>
+            <span class="kpi-value" id="kpi-img">--</span>
+            <span class="kpi-sub" id="kpi-img-sub">--</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">Scanned fee PDFs</span>
+            <span class="kpi-value" id="kpi-pdf">--</span>
+            <span class="kpi-sub" id="kpi-pdf-sub">--</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">Average confidence</span>
+            <span class="kpi-value" id="kpi-conf">--</span>
+            <span class="kpi-sub" id="kpi-conf-sub">--</span>
+          </div>
+        </div>
+
+        <div class="split-2">
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h2 class="panel-title">Receipt images per-field accuracy</h2>
+              <span class="chip chip--ok" id="img-chip">--</span>
+            </div>
+            <div class="bar-list" id="img-bars"></div>
+          </div>
+
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h2 class="panel-title">Fee PDFs per-field accuracy</h2>
+              <span class="chip chip--cool" id="pdf-chip">--</span>
+            </div>
+            <div class="bar-list" id="pdf-bars"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="wrap">
+        <div class="split-2">
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h2 class="panel-title">Validation status distribution</h2>
+              <span class="chip chip--cool" id="val-total-chip">--</span>
+            </div>
+            <div class="stacked-bar" id="val-stacked" role="img" aria-label="Validation status distribution bar"></div>
+            <div class="legend-row" id="val-legend"></div>
+            <div class="compare-grid" id="val-compare"></div>
+          </div>
+
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h2 class="panel-title">Confidence calibration</h2>
+              <span class="chip chip--cool" id="cal-chip">--</span>
+            </div>
+            <div class="bar-list" id="cal-bars"></div>
+            <div class="compare-grid" id="cal-compare"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="wrap">
+        <div class="split-2">
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h2 class="panel-title">Adaptive vs baseline raw (45 images)</h2>
+              <span class="chip chip--ok" id="lift-chip">--</span>
+            </div>
+            <div class="bar-list" id="raw-bars"></div>
+          </div>
+
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h2 class="panel-title">Processing time</h2>
+              <span class="chip chip--cool">per document</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Dataset</th>
+                    <th>Documents</th>
+                    <th>Average</th>
+                    <th>Median</th>
+                  </tr>
+                </thead>
+                <tbody id="timing-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="architecture-section">
+      <div class="wrap">
+        <h2>Pipeline and architecture</h2>
+        <p class="section-sub">Modular, quality-adaptive extraction engine designed to support receipt images and fee receipt PDFs (digital and scanned) without hardcoding or overfitting.</p>
+
+        <div class="pipeline-strip">
+          <div class="pipe-step">
+            <span class="pipe-idx">Stage 1</span>
+            <span class="pipe-title">Input routing</span>
+            <p class="pipe-desc">Extension registry dispatches images to ImageReceiptExtractor and every PDF directly to PDFExtractor (fee_receipt).</p>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-idx">Stage 2</span>
+            <span class="pipe-title">Adaptive prep</span>
+            <p class="pipe-desc">Measures resolution, blur, noise, contrast, and lighting. Applies only needed OpenCV steps (upscale, denoise, flatten, CLAHE).</p>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-idx">Stage 3</span>
+            <span class="pipe-title">OCR or text</span>
+            <p class="pipe-desc">Digital PDFs use PyMuPDF multi-column coordinate parsing (pypdf fallback). Images and scanned PDFs use RapidOCR with layout-aware rotation.</p>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-idx">Stage 4</span>
+            <span class="pipe-title">Extraction</span>
+            <p class="pipe-desc">Rule-based field and line-item parsing with zero-amount row recovery, budget-code stripping, OCR repair, and multi-table Grand Total priority.</p>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-idx">Stage 5</span>
+            <span class="pipe-title">Confidence</span>
+            <p class="pipe-desc">Explainable per-field score combining OCR score, format validity, multi-pass agreement, and measured input quality.</p>
+          </div>
+          <div class="pipe-step">
+            <span class="pipe-idx">Stage 6</span>
+            <span class="pipe-title">Validation</span>
+            <p class="pipe-desc">Independent math, date, type, and non-negative checks plus conflict records. Triggers 300 DPI retry or raw-pass promotion on mismatch.</p>
+          </div>
+        </div>
+
+        <div class="split-2">
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h3 class="panel-title">Core modules</h3>
+              <span class="chip chip--cool">src/nebula</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Module</th>
+                    <th>Responsibility</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="td-field">pipeline.py</td><td class="td-evidence">Concurrent ThreadPoolExecutor runner, JSONL streaming, cache, validation-guided pass promotion, and fast-path skip for passing scanned PDFs.</td></tr>
+                  <tr><td class="td-field">extractors/</td><td class="td-evidence">Pluggable registry with ImageReceiptExtractor and PDFExtractor (PyMuPDF multi-band table parser + 300 DPI retry on math mismatch).</td></tr>
+                  <tr><td class="td-field">preprocess.py</td><td class="td-evidence">Quality metrics (Laplacian blur, contrast, shadow variance, noise), adaptive OpenCV cleaning, deskew, and capped NLM enhancement fallback.</td></tr>
+                  <tr><td class="td-field">ocr.py</td><td class="td-evidence">Thread-local RapidOCR ONNX sessions, layout-aware 0/90/180/270 orientation check, orientation reuse, row grouping, and box drawing.</td></tr>
+                  <tr><td class="td-field">rules.py</td><td class="td-evidence">Modular receipt and fee-receipt parsers with explicit null_reasons, source evidence, budget-code stripping, and reconciliation.</td></tr>
+                  <tr><td class="td-field">confidence.py</td><td class="td-evidence">Four-signal explainable confidence breakdown with uncertainty threshold flagging (&lt; 0.72).</td></tr>
+                  <tr><td class="td-field">validation.py</td><td class="td-evidence">Independent rule checks (math consistency, negative/zero/future date checks) that never trust OCR confidence.</td></tr>
+                  <tr><td class="td-field">conflicts.py</td><td class="td-evidence">Cross-attempt, validation-rule, and cross-document conflict records preserving both values and evidence.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h3 class="panel-title">Tech stack and scoring</h3>
+              <span class="chip chip--ok">Pydantic v2</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Layer</th>
+                    <th>Used in KVS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="td-field">OCR engine</td><td class="td-evidence">RapidOCR (ONNX Runtime), thread-local sessions for parallel inference.</td></tr>
+                  <tr><td class="td-field">Image processing</td><td class="td-evidence">OpenCV (cubic upscale, bilateral/NLM denoise, shadow flattening, CLAHE, deskew, polyline boxes).</td></tr>
+                  <tr><td class="td-field">PDF reading</td><td class="td-evidence">PyMuPDF (coordinate-aware multi-column / multi-table extraction + DPI rendering) with pypdf fallback.</td></tr>
+                  <tr><td class="td-field">Schemas</td><td class="td-evidence">Pydantic v2 OutputRecord, FeeReceiptFields, ReceiptFields, ConfidenceBreakdown, ValidationResult.</td></tr>
+                  <tr><td class="td-field">Webapp</td><td class="td-evidence">Flask backend, instant file/PDF previews, side-by-side raw vs preprocessed box comparison, and JSON export.</td></tr>
+                  <tr><td class="td-field">Efficiency</td><td class="td-evidence">In-memory result cache, visual cache, forced orientation reuse, digital fast path, and Pass-2 skip on verified PDFs.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <pre class="formula-box">confidence = 0.40 * source_ocr
+           + 0.25 * format_match
+           + 0.20 * multi_pass_agreement
+           + 0.15 * input_quality
+uncertain  = confidence &lt; 0.72</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="wrap">
+        <h2>High-confidence errors (&gt;= 0.80)</h2>
+        <p class="section-sub">Every incorrect field with confidence 0.80 or higher is surfaced here along with whether independent validation caught it.</p>
+        <div class="panel-surface">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>File</th>
+                  <th>Field</th>
+                  <th>Predicted</th>
+                  <th>Expected</th>
+                  <th>Confidence</th>
+                  <th>Validation</th>
+                </tr>
+              </thead>
+              <tbody id="hc-tbody">
+                <tr><td colspan="6" class="empty-state">Loading errors...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>KVS Document Extraction Engine</span>
+      <span>Live metrics computed from outputs/enriched_results.json</span>
+    </div>
+  </footer>
+
+  <script>
+    function escapeHtml(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function barClass(pct) {
+      if (pct >= 95) return "bar-fill bar-fill--ok";
+      if (pct >= 88) return "bar-fill bar-fill--cool";
+      return "bar-fill";
+    }
+
+    function renderBarRows(el, rows, formatter) {
+      el.innerHTML = rows.map((r) => `
+        <div class="bar-row">
+          <span class="bar-label" title="${escapeHtml(r.label)}">${escapeHtml(r.label)}</span>
+          <div class="bar-track" aria-hidden="true">
+            <div class="${r.cls || barClass(r.pct)}" style="width:${Math.max(0, Math.min(100, r.pct))}%;"></div>
+          </div>
+          <span class="bar-stat">${escapeHtml(formatter ? formatter(r) : `${r.correct}/${r.total} (${r.pct.toFixed(1)}%)`)}</span>
+        </div>`).join("");
+    }
+
+    function chipForStatus(st) {
+      if (st === "PASSED") return "chip chip--ok";
+      if (st === "FAILED") return "chip chip--bad";
+      return "chip chip--warn";
+    }
+
+    async function loadMetrics() {
+      const m = await fetch("/api/metrics").then((r) => r.json());
+      if (!m.available) {
+        document.getElementById("kpi-acc-sub").textContent = "Run run.py to generate evaluation data.";
+        return;
+      }
+
+      document.getElementById("kpi-acc").textContent = `${m.combined.pct.toFixed(1)}%`;
+      document.getElementById("kpi-acc-sub").textContent = `${m.combined.correct}/${m.combined.total} fields (${m.counts.total} docs)`;
+
+      const ie = m.images.eval;
+      document.getElementById("kpi-img").textContent = `${(ie["field_accuracy_%"] ?? 0).toFixed(1)}%`;
+      document.getElementById("kpi-img-sub").textContent = `${ie.fields_correct} fields · items ${ie["items_accuracy_%"]}%`;
+
+      const pe = m.pdfs.eval;
+      document.getElementById("kpi-pdf").textContent = `${(pe["field_accuracy_%"] ?? 0).toFixed(1)}%`;
+      document.getElementById("kpi-pdf-sub").textContent = `${pe.fields_correct} fields · math ok ${pe.math_check_counts?.ok ?? 0}/${m.counts.pdfs}`;
+
+      document.getElementById("kpi-conf").textContent = `${(m.combined.confidence.avg_overall * 100).toFixed(1)}%`;
+      document.getElementById("kpi-conf-sub").textContent = `OCR source ${(m.combined.confidence.avg_ocr * 100).toFixed(1)}%`;
+
+      document.getElementById("img-chip").textContent = ie.fields_correct;
+      renderBarRows(
+        document.getElementById("img-bars"),
+        m.images.per_field.map((x) => ({ label: x.field, correct: x.correct, total: x.total, pct: x.pct }))
+      );
+
+      document.getElementById("pdf-chip").textContent = pe.fields_correct;
+      renderBarRows(
+        document.getElementById("pdf-bars"),
+        m.pdfs.per_field.map((x) => ({ label: x.field, correct: x.correct, total: x.total, pct: x.pct }))
+      );
+
+      // Validation stacked bar
+      const v = m.combined.validation;
+      const vTot = (v.PASSED + v.WARNING + v.FAILED) || 1;
+      document.getElementById("val-total-chip").textContent = `${m.counts.total} docs`;
+      document.getElementById("val-stacked").innerHTML = `
+        <div class="stacked-seg--ok" style="width:${(v.PASSED / vTot * 100).toFixed(2)}%" title="PASSED: ${v.PASSED}"></div>
+        <div class="stacked-seg--warn" style="width:${(v.WARNING / vTot * 100).toFixed(2)}%" title="WARNING: ${v.WARNING}"></div>
+        <div class="stacked-seg--bad" style="width:${(v.FAILED / vTot * 100).toFixed(2)}%" title="FAILED: ${v.FAILED}"></div>`;
+      document.getElementById("val-legend").innerHTML = `
+        <span>PASSED: ${v.PASSED} (${(v.PASSED / vTot * 100).toFixed(1)}%)</span>
+        <span>WARNING: ${v.WARNING} (${(v.WARNING / vTot * 100).toFixed(1)}%)</span>
+        <span>FAILED: ${v.FAILED} (${(v.FAILED / vTot * 100).toFixed(1)}%)</span>`;
+      document.getElementById("val-compare").innerHTML = `
+        <div class="compare-cell"><span class="metric-label">Images PASSED</span><span class="metric-value">${ie.validation_counts.PASSED}/${m.counts.images}</span></div>
+        <div class="compare-cell"><span class="metric-label">PDFs PASSED</span><span class="metric-value">${pe.validation_counts.PASSED}/${m.counts.pdfs}</span></div>
+        <div class="compare-cell"><span class="metric-label">PDFs math ok</span><span class="metric-value">${pe.math_check_counts.ok}/${m.counts.pdfs}</span></div>`;
+
+      // Confidence calibration
+      const cc = m.combined.confidence;
+      const hi = cc.buckets[0];
+      document.getElementById("cal-chip").textContent = hi && hi.total ? `${hi.pct.toFixed(1)}% high-conf precision` : "--";
+      renderBarRows(
+        document.getElementById("cal-bars"),
+        cc.buckets.filter((b) => b.total > 0).map((b) => ({
+          label: b.label,
+          correct: b.correct,
+          total: b.total,
+          pct: b.pct,
+        }))
+      );
+      document.getElementById("cal-compare").innerHTML = `
+        <div class="compare-cell"><span class="metric-label">On correct fields</span><span class="metric-value">${cc.on_correct.toFixed(3)}</span></div>
+        <div class="compare-cell"><span class="metric-label">On wrong fields</span><span class="metric-value">${cc.on_wrong.toFixed(3)}</span></div>
+        <div class="compare-cell"><span class="metric-label">Separation</span><span class="metric-value">+${(cc.on_correct - cc.on_wrong).toFixed(3)}</span></div>`;
+
+      // Raw vs Adaptive comparison
+      const raw = m.baseline_raw;
+      if (raw) {
+        const lift = (ie["field_accuracy_%"] - raw["field_accuracy_%"]).toFixed(1);
+        document.getElementById("lift-chip").textContent = `+${lift} pts fields`;
+        renderBarRows(document.getElementById("raw-bars"), [
+          { label: "Fields (raw)", pct: raw["field_accuracy_%"], cls: "bar-fill", text: `${raw.fields_correct} (${raw["field_accuracy_%"]}%)` },
+          { label: "Fields (adaptive)", pct: ie["field_accuracy_%"], cls: "bar-fill bar-fill--ok", text: `${ie.fields_correct} (${ie["field_accuracy_%"]}%)` },
+          { label: "Items (raw)", pct: raw["items_accuracy_%"], cls: "bar-fill", text: `${raw.items_correct} (${raw["items_accuracy_%"]}%)` },
+          { label: "Items (adaptive)", pct: ie["items_accuracy_%"], cls: "bar-fill bar-fill--ok", text: `${ie.items_correct} (${ie["items_accuracy_%"]}%)` },
+        ], (r) => r.text);
+      }
+
+      // Timing table
+      document.getElementById("timing-tbody").innerHTML = `
+        <tr>
+          <td class="td-field">Receipt images</td>
+          <td class="td-measured">${m.counts.images}</td>
+          <td class="td-measured">${(m.images.timing.avg_ms / 1000).toFixed(1)} s</td>
+          <td class="td-measured">${(m.images.timing.median_ms / 1000).toFixed(1)} s</td>
+        </tr>
+        <tr>
+          <td class="td-field">Scanned fee PDFs</td>
+          <td class="td-measured">${m.counts.pdfs}</td>
+          <td class="td-measured">${(m.pdfs.timing.avg_ms / 1000).toFixed(1)} s</td>
+          <td class="td-measured">${(m.pdfs.timing.median_ms / 1000).toFixed(1)} s</td>
+        </tr>`;
+
+      // High-conf errors table
+      const hce = m.high_conf_errors || [];
+      document.getElementById("hc-tbody").innerHTML = hce.length
+        ? hce.map((e) => `
+          <tr class="${e.validation_status === 'FAILED' ? 'row--bad' : 'row--warn'}">
+            <td class="td-field">${escapeHtml(e.file)}</td>
+            <td class="td-measured">${escapeHtml(e.field)}</td>
+            <td class="td-evidence">${escapeHtml(String(e.pred))}</td>
+            <td class="td-evidence">${escapeHtml(String(e.true))}</td>
+            <td class="td-measured">${typeof e.confidence === 'number' ? e.confidence.toFixed(3) : '--'}</td>
+            <td class="td-measured"><span class="${chipForStatus(e.validation_status)}">${escapeHtml(e.validation_status || '--')}</span></td>
+          </tr>`).join("")
+        : `<tr><td colspan="6" class="empty-state">No high-confidence errors recorded.</td></tr>`;
+    }
+
+    loadMetrics();
+  </script>
+</body>
+</html>

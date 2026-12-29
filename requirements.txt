@@ -1,7 +1,9 @@
-# Use Python 3.12 (rapidocr-onnxruntime needs Python below 3.13)
-opencv-python
-rapidocr-onnxruntime
-numpy
-pandas
-matplotlib
-jupyter
+flask>=3.0
+pydantic>=2.0
+opencv-python>=4.8
+numpy>=1.24
+rapidocr-onnxruntime>=1.2
+pymupdf>=1.24
+pytest>=8.0
+# Optional PDF fallback when PyMuPDF is unavailable:
+# pypdf>=4.0

@@ -1,58 +1,487 @@
 {
   "test_01.jpeg": {
+    "store_name": "POTAMOS SEA FOOD RESTAURANT",
+    "store_address": "POTAMOS LIOPETRIOY",
+    "phone": "99658243",
+    "date": "05/04/2015",
+    "time": "13:33:23",
+    "server": "Cashier",
+    "table": "54",
+    "items": [
+      {
+        "name": "Fresh Fish 250g",
+        "quantity": 1,
+        "price": 14.50
+      },
+      {
+        "name": "Fresh Kalamari La",
+        "quantity": 1,
+        "price": 15.90
+      },
+      {
+        "name": "Cypriot Village S",
+        "quantity": 1,
+        "price": 6.50
+      },
+      {
+        "name": "Tahini",
+        "quantity": 1,
+        "price": 2.00
+      },
+      {
+        "name": "Keo 63cl",
+        "quantity": 1,
+        "price": 3.50
+      }
+    ],
+    "subtotal": 42.40,
+    "discount": 0.00,
+    "tax": 3.50,
+    "total": 42.40
+  },
+  "test_02.jpeg": {
+    "store_name": "Haveli Restaurant",
+    "store_address": "1900 Canterbury Red, Sacramento, CA, United States, 95815",
+    "phone": "916-333-1186",
+    "date": "July 9, 2016",
+    "time": "9:43 PM",
+    "server": "Adil",
+    "table": "F3 (Family)",
+    "items": [
+      {
+        "name": "Lassi",
+        "quantity": 1,
+        "price": 2.99
+      },
+      {
+        "name": "Soda",
+        "quantity": 1,
+        "price": 1.99
+      },
+      {
+        "name": "Tandoori Paratha",
+        "quantity": 1,
+        "price": 2.99
+      },
+      {
+        "name": "Butter Tandoori Naan",
+        "quantity": 2,
+        "price": 3.00
+      },
+      {
+        "name": "Chicken Tikka Masala",
+        "quantity": 2,
+        "price": 19.98
+      },
+      {
+        "name": "Chicken Karahi",
+        "quantity": 1,
+        "price": 18.99
+      },
+      {
+        "name": "Haveli Mix Grill Plater (family Style)",
+        "quantity": 1,
+        "price": 39.99
+      },
+      {
+        "name": "Chicken Samosa",
+        "quantity": 1,
+        "price": 4.99
+      },
+      {
+        "name": "Soda Refill",
+        "quantity": 1,
+        "price": 0.99
+      },
+      {
+        "name": "Paan",
+        "quantity": 2,
+        "price": 4.00
+      }
+    ],
+    "subtotal": 99.91,
+    "discount": null,
+    "tax": 8.49,
+    "total": 108.40
+  },
+  "test_03.jpeg": {
+    "store_name": "NOODLE HOUSE",
+    "store_address": "THE DUBAI MALL, DUBAI - U.A.E",
+    "phone": null,
+    "date": "Oct23'16",
+    "time": "05:01PM",
+    "server": "Rinson S",
+    "table": "37/1",
+    "items": [
+      {
+        "name": "Lrg Wasabi",
+        "quantity": 1,
+        "price": 68.00
+      },
+      {
+        "name": "Sm Tom Yam Soup",
+        "quantity": 2,
+        "price": 70.00
+      },
+      {
+        "name": "Seabass",
+        "quantity": 2,
+        "price": 180.00
+      },
+      {
+        "name": "Veg Spring Rolls",
+        "quantity": 1,
+        "price": 32.00
+      },
+      {
+        "name": "San Pelle S",
+        "quantity": 1,
+        "price": 18.00
+      },
+      {
+        "name": "Coke Diet Can",
+        "quantity": 1,
+        "price": 15.00
+      }
+    ],
+    "subtotal": 383.00,
+    "discount": null,
+    "tax": null,
+    "total": 383.00
+  },
+  "test_04.jpeg": {
+    "store_name": "Asia Bay",
+    "store_address": "1007 Kane Concourse",
+    "phone": "305 861-2222",
+    "date": "12/09/12",
+    "time": "07:56 PM",
+    "server": "SUNNY",
+    "table": "12",
+    "items": [
+      {
+        "name": "Spicy Tuna Rock",
+        "quantity": 1,
+        "price": 14.00
+      },
+      {
+        "name": "Rainbow roll",
+        "quantity": 1,
+        "price": 11.00
+      },
+      {
+        "name": "Spider Roll",
+        "quantity": 1,
+        "price": 11.00
+      },
+      {
+        "name": "Pad Thai.. beef",
+        "quantity": 1,
+        "price": 16.00
+      }
+    ],
+    "subtotal": 52.00,
+    "discount": null,
+    "tax": 4.30,
+    "total": 65.66
+  },
+  "test_05.jpeg": {
+    "store_name": "OLDCASTLE PUB",
+    "store_address": "160 W 54TH STREET",
+    "phone": null,
+    "date": "10/24/14",
+    "time": null,
+    "server": "MARIBEL M",
+    "table": "5",
+    "items": [
+      {
+        "name": "Domestic Draft",
+        "quantity": 2,
+        "price": 12.00
+      },
+      {
+        "name": "PEPPERONI PIZZA, 9\"",
+        "quantity": 1,
+        "price": 12.00
+      }
+    ],
+    "subtotal": 24.00,
+    "discount": null,
+    "tax": 2.13,
+    "total": 26.13
+  },
+  "test_06.jpeg": {
+    "store_name": "Crowne Plaza Dundalk",
+    "store_address": "Green Park, Dundalk",
+    "phone": "042 93 94 900",
+    "date": "27Apr'13",
+    "time": "17:51",
+    "server": "Diarmui",
+    "table": "12/1",
+    "items": [
+      {
+        "name": "Guinness Pie",
+        "quantity": 1,
+        "price": 14.50
+      },
+      {
+        "name": "Blue Ch Burger",
+        "quantity": 1,
+        "price": 12.00
+      },
+      {
+        "name": "Cappuccino",
+        "quantity": 1,
+        "price": 2.80
+      },
+      {
+        "name": "PT Carlsberg @ 4.70",
+        "quantity": 2,
+        "price": 9.40
+      },
+      {
+        "name": "Smirnoff",
+        "quantity": 1,
+        "price": 4.50
+      },
+      {
+        "name": "& Dt coke",
+        "quantity": 1,
+        "price": 2.65
+      }
+    ],
+    "subtotal": null,
+    "discount": null,
+    "tax": null,
+    "total": 45.85
+  },
+  "test_07.jpeg": {
+    "store_name": "Dreamland Aqua Park",
+    "store_address": "P.O. Box 655, Umm Al-Quwain, United Arab Emirates",
+    "phone": "(+971)6 7681 888",
+    "date": "24/04/2014",
+    "time": "16:15",
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "Fanta Orange",
+        "quantity": 1,
+        "price": 10.00
+      },
+      {
+        "name": "Chicken Nuggets & Fries",
+        "quantity": 1,
+        "price": 30.00
+      },
+      {
+        "name": "Grilled Fish Fillet",
+        "quantity": 1,
+        "price": 45.00
+      }
+    ],
+    "subtotal": null,
+    "discount": null,
+    "tax": null,
+    "total": 85.00
+  },
+  "test_08.jpeg": {
+    "store_name": "Mission Beach Cafe",
+    "store_address": "198 Guerrero Street, San Francisco, CA 94132",
+    "phone": "(415) 861-0198",
+    "date": "2/19/2017",
+    "time": "12:12:40 PM",
+    "server": "Curt",
+    "table": "B 4",
+    "items": [
+      {
+        "name": "Huge Mimosa",
+        "quantity": 1,
+        "price": 12.00
+      },
+      {
+        "name": "Hash",
+        "quantity": 1,
+        "price": 16.00
+      }
+    ],
+    "subtotal": 28.00,
+    "discount": null,
+    "tax": 3.85,
+    "total": 31.85
+  },
+  "test_09.jpeg": {
+    "store_name": "Main Street Restaurant",
+    "store_address": "6332 Business Drive, Suite 528, Palo Alto California 94301",
+    "phone": "575-1628095",
+    "date": "04/07/2017",
+    "time": "3:57 PM",
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "Chocolate Chip Cooki",
+        "quantity": 1,
+        "price": 5.00
+      },
+      {
+        "name": "Apple Pie",
+        "quantity": 1,
+        "price": 3.00
+      },
+      {
+        "name": "Lava Cake",
+        "quantity": 1,
+        "price": 4.00
+      }
+    ],
+    "subtotal": 12.00,
+    "discount": null,
+    "tax": null,
+    "total": 12.00
+  },
+  "test_10.jpeg": {
+    "store_name": "FUJI SUSHI & HIBACHI",
+    "store_address": "1610 DEMING WAY, MIDDLETON, WI 53562",
+    "phone": "608-827-8898",
+    "date": "07-03-2016",
+    "time": "6:04PM",
+    "server": "IVAN-2",
+    "table": "T11",
+    "items": [
+      {
+        "name": "SU / SA Combo",
+        "quantity": 1,
+        "price": 29.95
+      },
+      {
+        "name": "Miso Soup",
+        "quantity": 1,
+        "price": 2.50
+      },
+      {
+        "name": "Garden Salad",
+        "quantity": 1,
+        "price": 3.00
+      },
+      {
+        "name": "KJ Cabernet--Bottle",
+        "quantity": 1,
+        "price": 36.00
+      },
+      {
+        "name": "A6 Gyoza",
+        "quantity": 1,
+        "price": 5.95
+      },
+      {
+        "name": "A15 Grilled Salmon",
+        "quantity": 1,
+        "price": 8.50
+      }
+    ],
+    "subtotal": 85.90,
+    "discount": null,
+    "tax": null,
+    "total": null
+  },
+  "test_11.jpeg": {
+    "store_name": "Bombay Blues Restaurant",
+    "store_address": "Zenway Blvd, Frigate Bay, Saint Kitts and Nevis, 0",
+    "phone": "869-466-0166",
+    "date": "November 8, 2015",
+    "time": "8:33 PM",
+    "server": null,
+    "table": "5",
+    "items": [
+      {
+        "name": "Samosa",
+        "quantity": 1,
+        "price": 16.00
+      },
+      {
+        "name": "Chicken Tikka",
+        "quantity": 1,
+        "price": 28.00
+      },
+      {
+        "name": "Shrimp Coconut",
+        "quantity": 1,
+        "price": 50.00
+      },
+      {
+        "name": "Vegetable Makhanwala",
+        "quantity": 1,
+        "price": 28.00
+      },
+      {
+        "name": "Garlic Naan",
+        "quantity": 1,
+        "price": 10.00
+      }
+    ],
+    "subtotal": 132.00,
+    "discount": null,
+    "tax": 15.84,
+    "total": 161.04
+  },
+  "test_12.jpeg": {
     "store_name": "Lone Star Cafe",
     "store_address": "237 Losoya",
     "phone": null,
     "date": "6/3/16",
     "time": "4:45 PM",
+    "server": "Isabel Don",
+    "table": "346",
     "items": [
       {
         "name": "Avion Silver",
-        "quantity": null,
+        "quantity": 1,
         "price": 9.50
       },
       {
         "name": "12oz Bud Light",
-        "quantity": null,
+        "quantity": 1,
         "price": 4.25
       },
       {
         "name": "Fried Pickles",
-        "quantity": null,
+        "quantity": 1,
         "price": 6.99
       },
       {
         "name": "D Onion Rings",
-        "quantity": null,
+        "quantity": 1,
         "price": 8.99
       },
       {
         "name": "D Chicken Wings",
-        "quantity": null,
+        "quantity": 1,
         "price": 9.99
       },
       {
         "name": "Bud Light Aluminum 16 oz",
-        "quantity": null,
+        "quantity": 1,
         "price": 5.00
       },
       {
         "name": "Bud Light Aluminum 16 oz",
-        "quantity": null,
+        "quantity": 1,
         "price": 5.00
       }
     ],
     "subtotal": 49.72,
-    "tax": 2.14,
-    "tips": null,
+    "discount": null,
+    "tax": 4.10,
     "total": 53.82
   },
-  "test_02.jpeg": {
+  "test_13.jpeg": {
     "store_name": "Subway#24037-0",
-    "store_address": "13097 S, Parker Rd. Unit B, Parker, CO, 80134",
+    "store_address": "13097 S. Parker Rd. Unit B, Parker, CO, 80134",
     "phone": "303-841-7917",
     "date": "2/4/2017",
     "time": "1:34:58 pm",
+    "server": "meagan",
+    "table": null,
     "items": [
       {
         "name": "6\" Spicy Italian Sub",
@@ -66,177 +495,137 @@
       }
     ],
     "subtotal": 8.50,
+    "discount": null,
     "tax": 0.68,
-    "tips": null,
     "total": 9.18
   },
-  "test_03.jpeg": {
+  "test_14.jpeg": {
     "store_name": "Koho Restaurant",
     "store_address": "Level 3, Vancouver Int'l Airport, Richmond, BC",
     "phone": "(604)231-9383",
     "date": "Mar 05, 2017",
     "time": "08:40PM",
+    "server": "Adela",
+    "table": "22",
     "items": [
       {
         "name": "Deluxe Hamburger",
-        "quantity": "1",
-        "price": "13.95"
+        "quantity": 1,
+        "price": 13.95
       },
       {
         "name": "$ Add Cheddar Cheese",
-        "quantity": "1",
-        "price": "1.99"
+        "quantity": 1,
+        "price": 1.99
       },
       {
         "name": "$ Add Mushrooms",
-        "quantity": "1",
-        "price": "1.99"
+        "quantity": 1,
+        "price": 1.99
       },
       {
         "name": "$ Add Bacon",
-        "quantity": "1",
-        "price": "1.99"
+        "quantity": 1,
+        "price": 1.99
       }
     ],
-    "subtotal": "19.92",
-    "tax": "1.00",
-    "tips": null,
-    "total": "20.92"
+    "subtotal": 19.92,
+    "discount": null,
+    "tax": 1.00,
+    "total": 20.92
   },
-  "test_04.jpeg": {
+  "test_15.jpeg": {
     "store_name": "New York Bagel",
     "store_address": "226 Ironwood Ave, Coeur d'Alene, Idaho 83814",
     "phone": null,
     "date": "09/02/12",
     "time": "09:54am",
+    "server": "Katie B",
+    "table": null,
     "items": [
       {
         "name": "BAGEL",
-        "quantity": "2",
+        "quantity": 2,
         "price": 2.50
       },
       {
         "name": "W/ LOX & CC",
-        "quantity": null,
+        "quantity": 1,
         "price": 13.40
       },
       {
         "name": "12 Oz. Coffee",
-        "quantity": "1",
+        "quantity": 1,
         "price": 1.50
       }
     ],
     "subtotal": 17.40,
+    "discount": null,
     "tax": 1.04,
-    "tips": null,
     "total": 18.44
   },
-  "test_05.jpeg": {
+  "test_16.jpeg": {
     "store_name": "Panda Express",
     "store_address": "Everett, WA",
     "phone": "(425)710-0278",
     "date": "3/16/2013",
     "time": "3:41:24 PM",
+    "server": "Tameka J",
+    "table": null,
     "items": [
       {
         "name": "PARTY PK 18-22",
-        "quantity": "1",
+        "quantity": 1,
         "price": 139.00
       },
       {
         "name": "CHOW MEIN",
-        "quantity": null,
+        "quantity": 1,
         "price": null
       },
       {
         "name": "FRIED RICE",
-        "quantity": null,
+        "quantity": 1,
         "price": null
       },
       {
         "name": "FRIED/C MEIN",
-        "quantity": null,
+        "quantity": 1,
         "price": null
       },
       {
         "name": "ORANGE CKN",
-        "quantity": null,
+        "quantity": 1,
         "price": null
       },
       {
-        "name": "GRILL TERIYAKI KICKN",
-        "quantity": null,
+        "name": "GRILL TERIYAKI CKN",
+        "quantity": 1,
         "price": null
       },
       {
         "name": "PEPPERCORN SHRIMP",
-        "quantity": null,
+        "quantity": 1,
         "price": 12.00
       }
     ],
     "subtotal": 151.00,
+    "discount": null,
     "tax": 13.89,
-    "tips": null,
     "total": 164.89
   },
-  "test_06.jpeg": {
-    "store_name": null,
-    "store_address": "7 Backus Ave, Danbury, CT 06811",
-    "phone": "203-748-0426",
-    "date": "Nov 15′14",
-    "time": "03:29PM",
-    "items": [
-      {
-        "name": "The Burger",
-        "quantity": "1",
-        "price": 6.99
-      },
-      {
-        "name": "$Pepper Jack",
-        "quantity": null,
-        "price": 0.99
-      },
-      {
-        "name": "$ Bacon",
-        "quantity": null,
-        "price": 0.99
-      },
-      {
-        "name": "$ Jalapenos",
-        "quantity": null,
-        "price": 0.99
-      },
-      {
-        "name": "$FriedEgg",
-        "quantity": null,
-        "price": 1.49
-      },
-      {
-        "name": "Regular Fry",
-        "quantity": "1",
-        "price": 2.99
-      },
-      {
-        "name": "Fountain Soda",
-        "quantity": "1",
-        "price": 2.60
-      }
-    ],
-    "subtotal": null,
-    "tax": null,
-    "tips": null,
-    "total": null
-  },
-  "test_07.jpeg": {
+  "test_17.jpeg": {
     "store_name": "Vihar Vegetarian Restaurant",
     "store_address": "Near Head Post Office, Panaji Goa",
     "phone": null,
     "date": "06/01/2018",
     "time": "04:53 PM",
+    "server": null,
+    "table": "5",
     "items": [
       {
         "name": "Banana Dosa",
-        "quantity": "1",
+        "quantity": 1,
         "price": 65.00
       },
       {
@@ -247,30 +636,32 @@
       {
         "name": "Chapati Thali",
         "quantity": 1,
-        "price": 110
+        "price": 110.00
       },
       {
         "name": "Mineral Water 1 Ltr",
         "quantity": 1,
-        "price": 25
+        "price": 25.00
       },
       {
         "name": "Sheera",
         "quantity": 1,
-        "price": 30
+        "price": 30.00
       }
     ],
-    "subtotal": null,
+    "subtotal": 245.00,
+    "discount": null,
     "tax": null,
-    "tips": null,
     "total": 245.00
   },
-  "test_08.jpeg": {
+  "test_18.jpeg": {
     "store_name": "Kinton Ramen 5",
-    "store_address": "396 Church St, Toronto,ON, M5B 2A2",
-    "phone": "(416)977-0999",
+    "store_address": "396 Church St, Toronto, ON, M5B 2A2",
+    "phone": "(416) 977-0999",
     "date": "03/09/17",
     "time": "21:19:31",
+    "server": "Christina",
+    "table": null,
     "items": [
       {
         "name": "Chicken Original",
@@ -294,16 +685,18 @@
       }
     ],
     "subtotal": 40.48,
+    "discount": null,
     "tax": 5.26,
-    "tips": null,
     "total": 45.74
   },
-  "test_09.jpeg": {
+  "test_19.jpeg": {
     "store_name": "SHIMBASHI SOBA",
     "store_address": "290 Orchard Road #B1-41, Paragon S'pore 238859",
     "phone": "67359882",
     "date": "02/03/2011",
     "time": "20:07",
+    "server": null,
+    "table": "C8C9",
     "items": [
       {
         "name": "Ocha",
@@ -316,17 +709,17 @@
         "price": 1.50
       },
       {
-        "name": "Pax (L)",
+        "name": "Pax ( L )",
         "quantity": 4,
         "price": null
       },
       {
-        "name": "Shoukadou B Set (Udon)",
+        "name": "Shoukadou B set (Udon)",
         "quantity": 1,
         "price": 26.80
       },
       {
-        "name": "Shoukadou B Set",
+        "name": "Shoukadou B set",
         "quantity": 1,
         "price": 26.80
       },
@@ -342,69 +735,1068 @@
       }
     ],
     "subtotal": 100.30,
+    "discount": null,
     "tax": 7.72,
-    "tips": null,
     "total": 118.05
   },
-  "test_10.jpeg": {
+  "test_20.jpeg": {
     "store_name": "The Pancake Parlour",
     "store_address": "Bourke St",
     "phone": null,
     "date": "08 May 17",
     "time": "01:46 PM",
+    "server": null,
+    "table": null,
     "items": [
       {
         "name": "Bavarian Apple",
-        "quantity": null,
+        "quantity": 1,
         "price": 18.90
       },
       {
         "name": "Chicken Tenders and Herb Fr",
-        "quantity": null,
+        "quantity": 1,
         "price": 24.90
       }
     ],
     "subtotal": 43.80,
+    "discount": null,
     "tax": 3.98,
-    "tips": null,
     "total": 43.80
   },
-  "test_11.jpeg": {
-    "store_name": null,
-    "store_address": "900 Seymour St., Vancouver",
-    "phone": "604-683-3806",
-    "date": "12/29/2014",
-    "time": "9:54:44 PM",
+  "test_21.jpg": {
+    "store_name": "QUICK LUBE EXPRESS",
+    "store_address": "567 Service Road, Autotown, USA 33333",
+    "phone": "(555) OIL-FAST",
+    "date": "03/18/2026",
+    "time": "10:52:41 PM",
+    "server": null,
+    "table": null,
     "items": [
       {
-        "name": "JT SELECT CAB SAUV",
-        "quantity": 1,
-        "price": 17.30
+        "name": "SYNTHETIC OIL 5W-30 @ $9.99",
+        "quantity": 5,
+        "price": 49.95
       },
       {
-        "name": "DEPOSIT 10c",
+        "name": "OIL FILTER",
         "quantity": 1,
-        "price": 0.10
+        "price": 12.99
       },
       {
-        "name": "SUMAC RIDGE MERLOT",
+        "name": "LABOR",
         "quantity": 1,
-        "price": 17.30
+        "price": 19.99
       },
       {
-        "name": "DEPOSIT 10c",
+        "name": "FLUID TOP-OFF",
         "quantity": 1,
-        "price": 0.10
-      },
-      {
-        "name": "PLASTIC BAG",
-        "quantity": 1,
-        "price": 0.10
+        "price": 0.00
       }
     ],
-    "subtotal": 34.90,
-    "tax": 3.00,
-    "tips": null,
-    "total": 34.90
+    "subtotal": 82.93,
+    "discount": null,
+    "tax": 5.81,
+    "total": 88.74
+  },
+  "test_22.jpeg": {
+    "store_name": "TABOO GREY GOOSE BAR",
+    "store_address": "24 FREDMAN DRIVE, SANDTON",
+    "phone": "011 783 2200",
+    "date": "29 November 2017",
+    "time": "15:23",
+    "server": "Blade",
+    "table": "100",
+    "items": [
+      {
+        "name": "Ace Gold @R11200.00",
+        "quantity": 4,
+        "price": 44800.00
+      },
+      {
+        "name": "Dom P Blanc @R5700.00",
+        "quantity": 7,
+        "price": 39900.00
+      },
+      {
+        "name": "Moet Nectar M @R3800.00",
+        "quantity": 5,
+        "price": 19000.00
+      },
+      {
+        "name": "Cristal Blan @R11200.00",
+        "quantity": 2,
+        "price": 22400.00
+      },
+      {
+        "name": "BTL Ciroc @R1650.00",
+        "quantity": 7,
+        "price": 11550.00
+      },
+      {
+        "name": "Luc Belaire R @R1500.00",
+        "quantity": 10,
+        "price": 15000.00
+      },
+      {
+        "name": "BTL Johnnie B @R9000.00",
+        "quantity": 4,
+        "price": 36000.00
+      },
+      {
+        "name": "Veuve Rich @R2500.00",
+        "quantity": 5,
+        "price": 12500.00
+      }
+    ],
+    "subtotal": 176447.38,
+    "discount": null,
+    "tax": 24702.63,
+    "total": 201150.00
+  },
+  "test_23.jpeg": {
+    "store_name": "ALDI",
+    "store_address": "2431 W. MONTROSE, CHICAGO, IL",
+    "phone": null,
+    "date": "04/18/15",
+    "time": "05:47PM",
+    "server": "Marquita",
+    "table": null,
+    "items": [
+      {
+        "name": "Old Fashioned Oats",
+        "quantity": 1,
+        "price": 2.29
+      },
+      {
+        "name": "Raspberries",
+        "quantity": 1,
+        "price": 1.39
+      },
+      {
+        "name": "Blueberries",
+        "quantity": 1,
+        "price": 1.89
+      },
+      {
+        "name": "Strawberries",
+        "quantity": 1,
+        "price": 1.19
+      },
+      {
+        "name": "Avocados",
+        "quantity": 1,
+        "price": 0.69
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 1,
+        "price": 2.99
+      },
+      {
+        "name": "Dates",
+        "quantity": 1,
+        "price": 1.89
+      }
+    ],
+    "subtotal": 12.33,
+    "discount": null,
+    "tax": 0.28,
+    "total": 12.61
+  },
+  "test_24.jpeg": {
+    "store_name": "The Old Spaghetti Factory",
+    "store_address": "600 S 700 E #189",
+    "phone": "801-521-0424",
+    "date": "06/01/2015",
+    "time": "8:15 PM",
+    "server": "Travis M.",
+    "table": "144/5",
+    "items": [
+      {
+        "name": "#3 Meat Lover's Treat",
+        "quantity": 1,
+        "price": 13.25
+      },
+      {
+        "name": "Strawberry Lemonade",
+        "quantity": 1,
+        "price": 3.25
+      }
+    ],
+    "subtotal": 16.50,
+    "discount": null,
+    "tax": 1.30,
+    "total": 17.80
+  },
+  "test_25.jpeg": {
+    "store_name": "Panda Express #2614",
+    "store_address": "Brooklyn, NY",
+    "phone": "(718)246-3898",
+    "date": "12/22/2017",
+    "time": "4:58:01 PM",
+    "server": "Cheryfia M",
+    "table": null,
+    "items": [
+      {
+        "name": "Plate",
+        "quantity": 1,
+        "price": 9.10
+      },
+      {
+        "name": "CHOW MEIN-1/2",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "CHOW MEIN-1/2",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "BROCCOLI BEEF",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "BEIJING BEEF",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "Plate",
+        "quantity": 1,
+        "price": 9.10
+      },
+      {
+        "name": "CHOW MEIN-1/2",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "CHOW MEIN-1/2",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "CKN EGG ROLL",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "KUNG PAO CKN",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "XTRA ENTREE",
+        "quantity": 1,
+        "price": 1.50
+      },
+      {
+        "name": "GRILL TERIYAKI CKN",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "XTRA ENTREE",
+        "quantity": 1,
+        "price": 1.50
+      },
+      {
+        "name": "GRILL TERIYAKI CKN",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "PEPSI 20 OZ",
+        "quantity": 1,
+        "price": 2.00
+      },
+      {
+        "name": "PEPSI 20 OZ",
+        "quantity": 1,
+        "price": 2.00
+      }
+    ],
+    "subtotal": 25.20,
+    "discount": null,
+    "tax": 2.24,
+    "total": 27.44
+  },
+  "test_26.jpeg": {
+    "store_name": "LEDO PIZZA #206",
+    "store_address": "577 Johnsville Road, Eldersburg, MD 21784",
+    "phone": "(410) 552-4000",
+    "date": "9/20/2014",
+    "time": "11:52:42 AM",
+    "server": "Micayla",
+    "table": "A4",
+    "items": [
+      {
+        "name": "SOUP,SALAD BREADSTICKS",
+        "quantity": 1,
+        "price": 7.99
+      },
+      {
+        "name": "SOUP,SALAD BREADSTICKS",
+        "quantity": 1,
+        "price": 7.99
+      }
+    ],
+    "subtotal": 15.98,
+    "discount": null,
+    "tax": 0.96,
+    "total": 16.94
+  },
+  "test_27.jpeg": {
+    "store_name": "Japengo Café",
+    "store_address": "Mall Of The Emirates",
+    "phone": "04-3411671",
+    "date": "Jul17'15",
+    "time": "05:53PM",
+    "server": "GAZZEL",
+    "table": null,
+    "items": [
+      {
+        "name": "Crab Cake",
+        "quantity": 1,
+        "price": 56.00
+      },
+      {
+        "name": "Edamame",
+        "quantity": 1,
+        "price": 28.00
+      },
+      {
+        "name": "Stir Fry Chicken",
+        "quantity": 1,
+        "price": 52.00
+      },
+      {
+        "name": "Delivery Charges",
+        "quantity": 1,
+        "price": 5.00
+      }
+    ],
+    "subtotal": null,
+    "discount": null,
+    "tax": null,
+    "total": 141.00
+  },
+  "test_28.jpeg": {
+    "store_name": "IKEA NORTH LAKES",
+    "store_address": "3 North Lakes Drive, North Lakes, QLD 4509",
+    "phone": null,
+    "date": null,
+    "time": null,
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "Meatballs/sml",
+        "quantity": 1,
+        "price": 3.69
+      },
+      {
+        "name": "Cinnamon bun",
+        "quantity": 1,
+        "price": 1.49
+      },
+      {
+        "name": "Garlic bread",
+        "quantity": 1,
+        "price": 2.00
+      },
+      {
+        "name": "KÄLLVATTEN water",
+        "quantity": 1,
+        "price": 2.00
+      },
+      {
+        "name": "Coffee",
+        "quantity": 1,
+        "price": 2.99
+      }
+    ],
+    "subtotal": 11.25,
+    "discount": null,
+    "tax": 0.92,
+    "total": 12.17
+  },
+  "test_29.jpeg": {
+    "store_name": "PIONNER",
+    "store_address": "822 FRANKLIN AVE., BROOKLYN NY. 11225",
+    "phone": "718-773-8448",
+    "date": "02/18/2011",
+    "time": "6:47 pm",
+    "server": "TYANNA",
+    "table": null,
+    "items": [
+      {
+        "name": "LEFFE BEER",
+        "quantity": 1,
+        "price": 12.99
+      },
+      {
+        "name": "KELLOGGS SPECILA K CHO",
+        "quantity": 1,
+        "price": 2.99
+      }
+    ],
+    "subtotal": 15.98,
+    "discount": null,
+    "tax": 1.15,
+    "total": 17.13
+  },
+  "test_30.jpeg": {
+    "store_name": "Black Diamond Car Wash",
+    "store_address": "1414 Hecla Way, Louisville, CO 80027",
+    "phone": "303-666-6696",
+    "date": "01/15/15",
+    "time": "10:49 AM",
+    "server": "WashCashier1",
+    "table": null,
+    "items": [
+      {
+        "name": "Express Wax Wash",
+        "quantity": 1,
+        "price": 29.95
+      },
+      {
+        "name": "Mini/SUV-ExpWaxWsh",
+        "quantity": 1,
+        "price": 3.00
+      },
+      {
+        "name": "Seats Lthr/Vinyl",
+        "quantity": 1,
+        "price": 9.00
+      },
+      {
+        "name": "Rims",
+        "quantity": 1,
+        "price": 6.00
+      }
+    ],
+    "subtotal": 47.95,
+    "discount": null,
+    "tax": 0.00,
+    "total": 47.95
+  },
+  "test_31.jpeg": {
+    "store_name": "SARI RATU Restaurant & Catering PTE LTD",
+    "store_address": "20 Pahang Street, Singapore 198617",
+    "phone": "62949983",
+    "date": "24/12/2014",
+    "time": "18:00",
+    "server": "Cashier 001",
+    "table": null,
+    "items": [
+      {
+        "name": "Alpokat Juice",
+        "quantity": 1,
+        "price": 5.00
+      },
+      {
+        "name": "Ayam Kg. Panggang",
+        "quantity": 1,
+        "price": 5.00
+      },
+      {
+        "name": "WHITE RICE",
+        "quantity": 2,
+        "price": 2.00
+      },
+      {
+        "name": "Telur Dadar",
+        "quantity": 1,
+        "price": 2.00
+      },
+      {
+        "name": "Sambal Grg",
+        "quantity": 1,
+        "price": 2.50
+      },
+      {
+        "name": "Sambal Hij/Merah",
+        "quantity": 1,
+        "price": 1.50
+      },
+      {
+        "name": "Sayur Lodeh",
+        "quantity": 1,
+        "price": 2.50
+      }
+    ],
+    "subtotal": null,
+    "discount": null,
+    "tax": null,
+    "total": 20.50
+  },
+  "test_32.jpeg": {
+    "store_name": "The National Underground",
+    "store_address": "105 Broadway Ste 101, Nashville, TN 37201",
+    "phone": "615-255-5522",
+    "date": "4/13/2013",
+    "time": "9:00:17 PM",
+    "server": "David R",
+    "table": "Inside 9",
+    "items": [
+      {
+        "name": "Miller Lite: B",
+        "quantity": 1,
+        "price": 4.00
+      },
+      {
+        "name": "Bud Light: B",
+        "quantity": 1,
+        "price": 4.00
+      },
+      {
+        "name": "Vanilla",
+        "quantity": 1,
+        "price": 8.00
+      },
+      {
+        "name": "Prep: Double",
+        "quantity": 1,
+        "price": 8.00
+      }
+    ],
+    "subtotal": 24.00,
+    "discount": null,
+    "tax": null,
+    "total": 24.00
+  },
+  "test_33.jpeg": {
+    "store_name": "Bistro Boudin at The Wharf",
+    "store_address": "160 Jefferson Street, San Francisco, CA 94133",
+    "phone": null,
+    "date": "Aug21'16",
+    "time": "01:56PM",
+    "server": "KimballH",
+    "table": "21/1",
+    "items": [
+      {
+        "name": "SODA --Coke",
+        "quantity": 1,
+        "price": 3.45
+      },
+      {
+        "name": "SODA --Coke",
+        "quantity": 1,
+        "price": 3.45
+      },
+      {
+        "name": "SODA --Coke",
+        "quantity": 1,
+        "price": 3.45
+      },
+      {
+        "name": "CRAB MAC. & CHEE",
+        "quantity": 1,
+        "price": 25.95
+      },
+      {
+        "name": "CLAM BB",
+        "quantity": 2,
+        "price": 31.90
+      },
+      {
+        "name": "PIZZA BASIL",
+        "quantity": 1,
+        "price": 15.95
+      }
+    ],
+    "subtotal": 84.15,
+    "discount": null,
+    "tax": 11.03,
+    "total": 95.18
+  },
+  "test_34.jpeg": {
+    "store_name": "Dollar Tree Stores, Inc.",
+    "store_address": "Everett St, Allston MA 021341953",
+    "phone": "(617) 254-0153",
+    "date": null,
+    "time": null,
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "SALTED PEANUTS",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "GROUND COFFEE",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "SUNFLOWR SEEDS",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "PRETZELS",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "SWEET POTATO CHIPS",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "GREEN TEA 80CT",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "CHUNK CHICKEN",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "CANNED TURKEY",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "CHUNK LIGHT TUNA",
+        "quantity": 1,
+        "price": 1.00
+      }
+    ],
+    "subtotal": 9.00,
+    "discount": null,
+    "tax": 0.00,
+    "total": 9.00
+  },
+  "test_35.jpeg": {
+    "store_name": "Subway",
+    "store_address": "Cranbourne Park Shopping Centre High Str, CRANBOURNE, VIC, 3977",
+    "phone": null,
+    "date": null,
+    "time": null,
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "6\" Egg & Cheese Bkfst Sub",
+        "quantity": 1,
+        "price": 4.55
+      },
+      {
+        "name": "Bottled Juice",
+        "quantity": 1,
+        "price": 3.50
+      }
+    ],
+    "subtotal": 7.64,
+    "discount": null,
+    "tax": 0.41,
+    "total": 8.05
+  },
+  "test_36.jpeg": {
+    "store_name": "TGI FRIDAYS UK",
+    "store_address": null,
+    "phone": "0344 692 0285",
+    "date": "31Jan'18",
+    "time": "18:45",
+    "server": "THOMAS D",
+    "table": "33/1",
+    "items": [
+      {
+        "name": "Endless Choice @ 12.99",
+        "quantity": 2,
+        "price": 25.98
+      },
+      {
+        "name": "RF Endless Choic",
+        "quantity": 9,
+        "price": 0.00
+      },
+      {
+        "name": "12oz Ribeye",
+        "quantity": 1,
+        "price": 18.99
+      },
+      {
+        "name": "NY Strip",
+        "quantity": 1,
+        "price": 16.99
+      },
+      {
+        "name": "Sal LF Balsm",
+        "quantity": 1,
+        "price": null
+      },
+      {
+        "name": "ULT LongIsl T @ 8.60",
+        "quantity": 3,
+        "price": 25.80
+      },
+      {
+        "name": "ULT Mojita Luk7 @ 9.60",
+        "quantity": 2,
+        "price": 19.20
+      }
+    ],
+    "subtotal": null,
+    "discount": null,
+    "tax": null,
+    "total": 106.96
+  },
+  "test_37.jpeg": {
+    "store_name": "PORTUGAL WINE BAR & GRILL",
+    "store_address": "15 Palm Harbor Village Way #A, Palm Coast, FL 32137",
+    "phone": "(386) 447-3872",
+    "date": "11/27/2016",
+    "time": "15:06:57",
+    "server": "JASON GOMES",
+    "table": "9",
+    "items": [
+      {
+        "name": "GRILL CHICKEN BREAST",
+        "quantity": 1,
+        "price": 14.95
+      },
+      {
+        "name": "CALAMARI (ARROZ) RICE STE",
+        "quantity": 1,
+        "price": 15.95
+      },
+      {
+        "name": "COD FISH (BRAS) STYLE",
+        "quantity": 1,
+        "price": 14.95
+      },
+      {
+        "name": "SERRADURA",
+        "quantity": 1,
+        "price": 4.95
+      },
+      {
+        "name": "FLAN",
+        "quantity": 1,
+        "price": 5.00
+      },
+      {
+        "name": "EXPRESSO",
+        "quantity": 1,
+        "price": 1.50
+      }
+    ],
+    "subtotal": 57.30,
+    "discount": null,
+    "tax": 4.03,
+    "total": 61.33
+  },
+  "test_38.jpeg": {
+    "store_name": "Follia Italian Restaurant",
+    "store_address": "3 Clover Way, Singapore 579078",
+    "phone": "+65 6353 3995",
+    "date": "01/04/2016",
+    "time": "19:25",
+    "server": "Fabio",
+    "table": "14",
+    "items": [
+      {
+        "name": "Cannona",
+        "quantity": 1,
+        "price": 76.00
+      },
+      {
+        "name": "P. Pizza all aglio",
+        "quantity": 1,
+        "price": 12.50
+      },
+      {
+        "name": "Panna cotta",
+        "quantity": 1,
+        "price": 12.50
+      },
+      {
+        "name": "Pollo Diavola",
+        "quantity": 1,
+        "price": 25.00
+      },
+      {
+        "name": "Risotto Mushroom",
+        "quantity": 1,
+        "price": 21.50
+      },
+      {
+        "name": "S.O. Meat Balls",
+        "quantity": 1,
+        "price": 9.00
+      },
+      {
+        "name": "Tiramisu",
+        "quantity": 1,
+        "price": 14.50
+      },
+      {
+        "name": "Vongole Soup",
+        "quantity": 1,
+        "price": 14.50
+      }
+    ],
+    "subtotal": 185.50,
+    "discount": null,
+    "tax": 14.28,
+    "total": 218.33
+  },
+  "test_39.jpeg": {
+    "store_name": "FIVE GUYS",
+    "store_address": "1413 Fourth St SE, Minneapolis, MN 55414",
+    "phone": "(612) 355-5600",
+    "date": "3/7/2017",
+    "time": "11:34:32 AM",
+    "server": "Desia D",
+    "table": null,
+    "items": [
+      {
+        "name": "Bacon Cheeseburger",
+        "quantity": 1,
+        "price": 8.69
+      },
+      {
+        "name": "Bacon",
+        "quantity": 1,
+        "price": 0.00
+      },
+      {
+        "name": "Mustard",
+        "quantity": 1,
+        "price": 0.00
+      },
+      {
+        "name": "Regular Soda",
+        "quantity": 1,
+        "price": 2.39
+      }
+    ],
+    "subtotal": 11.08,
+    "discount": null,
+    "tax": 0.87,
+    "total": 11.95
+  },
+  "test_40.jpeg": {
+    "store_name": "The Royal Hotel",
+    "store_address": null,
+    "phone": null,
+    "date": "30-DEC-2016",
+    "time": "12:58PM",
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "ChickAvocado Foc",
+        "quantity": 1,
+        "price": 16.90
+      },
+      {
+        "name": "Veggie Burger",
+        "quantity": 1,
+        "price": 14.90
+      },
+      {
+        "name": "Chicken Supreme",
+        "quantity": 1,
+        "price": 25.90
+      },
+      {
+        "name": "Lunch Special 2",
+        "quantity": 1,
+        "price": 11.90
+      }
+    ],
+    "subtotal": 69.60,
+    "discount": null,
+    "tax": 6.33,
+    "total": 69.60
+  },
+  "test_41.jpeg": {
+    "store_name": "FAMILY DOLLAR",
+    "store_address": "1329 S. York Street, Muskogee, OK",
+    "phone": "918-682-1561",
+    "date": null,
+    "time": null,
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "COCA COLA 1.25 LTR",
+        "quantity": 1,
+        "price": 1.00
+      },
+      {
+        "name": "RIP IT ENERGY DRINK CITRUS 16FL OZ",
+        "quantity": 1,
+        "price": 1.00
+      }
+    ],
+    "subtotal": 2.00,
+    "discount": null,
+    "tax": 0.18,
+    "total": 2.18
+  },
+  "test_42.jpeg": {
+    "store_name": "HOME HOUSE",
+    "store_address": "20 Portman Square, London W1H 9HF",
+    "phone": null,
+    "date": null,
+    "time": "22:55",
+    "server": "80",
+    "table": "123/1",
+    "items": [
+      {
+        "name": "HILDON",
+        "quantity": 1,
+        "price": 3.25
+      },
+      {
+        "name": "ARTI SOUP",
+        "quantity": 1,
+        "price": 5.95
+      },
+      {
+        "name": "TIGER PRAWNS",
+        "quantity": 1,
+        "price": 12.50
+      },
+      {
+        "name": "*********",
+        "quantity": 1,
+        "price": 0.00
+      },
+      {
+        "name": "BREAST OF DUCK",
+        "quantity": 1,
+        "price": 17.50
+      },
+      {
+        "name": "WELSH LAMB",
+        "quantity": 1,
+        "price": 18.75
+      },
+      {
+        "name": "DAUPHINOISE",
+        "quantity": 1,
+        "price": 2.75
+      },
+      {
+        "name": "ROAST PARSNIPS",
+        "quantity": 1,
+        "price": 2.75
+      },
+      {
+        "name": "HONORE DE BERTIC",
+        "quantity": 1,
+        "price": 19.50
+      },
+      {
+        "name": "PUDDING TROLLEY",
+        "quantity": 2,
+        "price": 11.90
+      },
+      {
+        "name": "Main Away",
+        "quantity": 1,
+        "price": 0.00
+      },
+      {
+        "name": "CAPPUCCINO",
+        "quantity": 2,
+        "price": 5.90
+      }
+    ],
+    "subtotal": 100.75,
+    "discount": null,
+    "tax": 15.01,
+    "total": 113.35
+  },
+  "test_43.jpeg": {
+    "store_name": "Dunkin Donuts/Baskin Robbins",
+    "store_address": "Sanford, FL",
+    "phone": null,
+    "date": "1/1/2016",
+    "time": "1:06:41 PM",
+    "server": "Kyle W.",
+    "table": null,
+    "items": [
+      {
+        "name": "Ht Cof MD OrigBlnd",
+        "quantity": 1,
+        "price": 1.99
+      },
+      {
+        "name": "Muffin",
+        "quantity": 1,
+        "price": 1.59
+      },
+      {
+        "name": "D708 Free Muffin w/p",
+        "quantity": 1,
+        "price": 1.59
+      }
+    ],
+    "subtotal": 1.99,
+    "discount": 1.59,
+    "tax": 0.14,
+    "total": 2.13
+  },
+  "test_44.jpeg": {
+    "store_name": "McDonald's Restaurant",
+    "store_address": "91-19 Queen Blvd, Elmhurst, NY, 11373",
+    "phone": "718 478 0023",
+    "date": "Oct.10'15",
+    "time": "11:01",
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "2 Apple Pies",
+        "quantity": 2,
+        "price": 2.78
+      }
+    ],
+    "subtotal": 2.78,
+    "discount": null,
+    "tax": 0.25,
+    "total": 3.03
+  },
+  "test_45.jpeg": {
+    "store_name": "GOLDILOCKS BAKESHOP, INC.",
+    "store_address": "SM MALL OF ASIA UNIT 103 SM CBP, BAY BLVD. PASAY CITY",
+    "phone": null,
+    "date": null,
+    "time": null,
+    "server": null,
+    "table": null,
+    "items": [
+      {
+        "name": "SPL BREAD-APPLE RAISIN",
+        "quantity": 1,
+        "price": 50.00
+      },
+      {
+        "name": "CAKE ROLL SLICE-DOUBLE DUTCH",
+        "quantity": 1,
+        "price": 46.00
+      },
+      {
+        "name": "CAKE ROLL SLICE-DOUBLE DUTCH",
+        "quantity": 1,
+        "price": 46.00
+      }
+    ],
+    "subtotal": null,
+    "discount": 46.00,
+    "tax": null,
+    "total": null
   }
 }
