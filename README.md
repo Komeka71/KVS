@@ -67,10 +67,10 @@ Fields below `0.72` are listed in `uncertain_fields`. Confidence is **never** pr
 - **Independent fee validation (`validation.py`):** Checks required fields, non-negative/non-zero amounts, `total_matches_fee_sum`, and future dates.
 - **Exact ID conflict detection (`conflicts.py`):** `roll_number`, `receipt_no`, `transaction_id`, `reference_no`, `phone`, `date`, `time`, and `academic_year` require exact match (so single-digit diffs like `2026-A14` vs `2026-A74` are always flagged as conflicts with both values & evidence kept).
 - **Verified results on 24 fee PDFs (`labels/fee_labels.json`, `outputs/fee_evaluation_report.json`):**
-  - Overall accuracy (6 key fields): **95.8% (`138/144`)** — `receipt_no` **24/24**, `date` **24/24**, `student_name` **23/24**, `roll_number` **23/24**, `college_name` **22/24**, `total_amount` **22/24**.
+  - Overall accuracy (**10 scored fields**, plus `fee_item_count` in labels): **85.4% (`205/240`)** — `receipt_no` **24/24**, `date` **24/24**, `student_name` **23/24**, `roll_number` **23/24**, `college_name` **22/24**, `total_amount` **22/24**, `fee_sum` **20/24**, `academic_year` **19/24**, `payment_mode` **15/24**, `course` **13/24**.
   - Math check (`total == sum(fee_items)`): **18/24 `ok`**, **4/24 `mismatch`**, **2/24 `incomplete`**.
   - Validation status: **17 `PASSED`**, **3 `WARNING`**, **4 `FAILED`**.
-  - High-confidence errors: **2** (both on `fee_4.pdf`, where a stamp partially obscured the total — read as `2185.0` vs fee sum `21,852.00` — and independent validation **caught it** with `status=FAILED`, `total_matches_fee_sum`).
+  - High-confidence errors: **8** (all 4 `fee_sum`/`total_amount` math errors on `fee_3.pdf`, `fee_4.pdf`, `fee_18.pdf`, and `fee_22.pdf` were **caught** as `FAILED`; `fee_14.pdf` was flagged `WARNING`; the remaining 3 are `course`/`college_name` label differences on `fee_1.pdf`, `fee_4.pdf`, `fee_7.pdf`).
   - Custom uploads verified in Flask (`app.py`): `my_custom_fee.pdf` (`overall_confidence=0.997`, `PASSED`), `my_custom_receipt.jpeg` (`overall_confidence=0.882`, `PASSED`), empty/corrupted PDFs (`422`), unsupported extension (`400`).
   - Known limitation: `fee_14.pdf` has an interleaved two-column PDF text stream (`Student Name Tuition Fee Prachi Shah $16,156.09`), accounting for the 4 missing fields.
   - Note on Python environments: `Flask`, `pypdf`, and `rapidocr-onnxruntime` are installed in the user Python (`C:\Users\SHREE\AppData\Local\Python\bin\python.exe`), while `pytest` is installed in `.venv\Scripts\python.exe`.

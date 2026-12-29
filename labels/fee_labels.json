@@ -5,6 +5,11 @@
     "roll_number": "1272240381",
     "receipt_no": "957",
     "date": "20/06/2024",
+    "academic_year": "2024-2025",
+    "course": "MCA Science",
+    "payment_mode": null,
+    "fee_sum": 100000.0,
+    "fee_item_count": 3,
     "total_amount": 100000.0
   },
   "fee_2.pdf": {
@@ -13,6 +18,11 @@
     "roll_number": "2400046317",
     "receipt_no": "2915014",
     "date": "13/08/2024",
+    "academic_year": "2024-2025",
+    "course": "M.Sc. Computer Science - I",
+    "payment_mode": "Online",
+    "fee_sum": 40919.0,
+    "fee_item_count": 1,
     "total_amount": 40919.0
   },
   "fee_3.pdf": {
@@ -21,6 +31,11 @@
     "roll_number": "17139",
     "receipt_no": "266",
     "date": "12/09/2024",
+    "academic_year": "2024-2025",
+    "course": "MSC COMP SCI -1",
+    "payment_mode": "Card Swipe",
+    "fee_sum": 4585.0,
+    "fee_item_count": 30,
     "total_amount": 4585.0
   },
   "fee_4.pdf": {
@@ -29,6 +44,11 @@
     "roll_number": "2425/NSIM/02969",
     "receipt_no": "NSIM2425/00949",
     "date": "3-9-2024",
+    "academic_year": "2024-2025",
+    "course": "MCA",
+    "payment_mode": "Cash",
+    "fee_sum": 21852.0,
+    "fee_item_count": 7,
     "total_amount": 21852.0
   },
   "fee_5.pdf": {
@@ -37,6 +57,11 @@
     "roll_number": null,
     "receipt_no": "073664-9-2024-841",
     "date": "10/09/2024",
+    "academic_year": "2024-25",
+    "course": "FY - MCA",
+    "payment_mode": "Cash",
+    "fee_sum": 30000.0,
+    "fee_item_count": 1,
     "total_amount": 30000.0
   },
   "fee_6.pdf": {
@@ -45,6 +70,11 @@
     "roll_number": "STMIOM24157",
     "receipt_no": "403",
     "date": "25th Aug, 2024",
+    "academic_year": "2024-25",
+    "course": "MCA First Year",
+    "payment_mode": "ONLINE",
+    "fee_sum": 15201.0,
+    "fee_item_count": 5,
     "total_amount": 15201.0
   },
   "fee_7.pdf": {
@@ -53,6 +83,11 @@
     "roll_number": "24704619955",
     "receipt_no": null,
     "date": "2024-08-01",
+    "academic_year": null,
+    "course": "MCAOL: Master of Computer Applications",
+    "payment_mode": null,
+    "fee_sum": 13200.0,
+    "fee_item_count": 3,
     "total_amount": 13200.0
   },
   "fee_8.pdf": {
@@ -61,6 +96,11 @@
     "roll_number": null,
     "receipt_no": "3819",
     "date": "13/11/2022",
+    "academic_year": "2022-2023",
+    "course": "M.Com.(with Credits) - Distance Education - CBCS 2019 - M.Com Part - I",
+    "payment_mode": "Online Payment",
+    "fee_sum": 7620.0,
+    "fee_item_count": 11,
     "total_amount": 7620.0
   },
   "fee_9.pdf": {
@@ -69,6 +109,11 @@
     "roll_number": "225300016",
     "receipt_no": "SLS/Receipt/Batch22-23/0005",
     "date": "02/07/2022",
+    "academic_year": "2022-2025",
+    "course": "Bachelor of Laws",
+    "payment_mode": "BillDesk Payment",
+    "fee_sum": 152000.0,
+    "fee_item_count": 2,
     "total_amount": 152000.0
   },
   "fee_10.pdf": {
@@ -77,6 +122,11 @@
     "roll_number": "2223/ASIM/06244",
     "receipt_no": "ASIM/2022/434382",
     "date": "15-11-2022",
+    "academic_year": null,
+    "course": "MBA",
+    "payment_mode": "e-Fund Transfer",
+    "fee_sum": 89930.0,
+    "fee_item_count": 9,
     "total_amount": 89930.0
   },
   "fee_11.pdf": {
@@ -85,6 +135,11 @@
     "roll_number": null,
     "receipt_no": "4863",
     "date": "14/11/2022",
+    "academic_year": "2022-2023",
+    "course": "M.Com.(with Credits) - Distance Education - CBCS 2019 - M.Com Part - I",
+    "payment_mode": "Online Payment",
+    "fee_sum": 7620.0,
+    "fee_item_count": 11,
     "total_amount": 7620.0
   },
   "fee_12.pdf": {
@@ -93,6 +148,11 @@
     "roll_number": "C20101PBF6108",
     "receipt_no": null,
     "date": "08/02/2021",
+    "academic_year": null,
+    "course": "PBF",
+    "payment_mode": "Online",
+    "fee_sum": null,
+    "fee_item_count": 0,
     "total_amount": 21100.0
   },
   "fee_13.pdf": {
@@ -101,6 +161,11 @@
     "roll_number": "MM2020PSY003",
     "receipt_no": "MM2020PSY003_92925",
     "date": "March 18, 2021",
+    "academic_year": "2020-2022",
+    "course": "Master of Philosophy in Applied Psychology",
+    "payment_mode": null,
+    "fee_sum": 18300.0,
+    "fee_item_count": 8,
     "total_amount": 18300.0
   },
   "fee_14.pdf": {
@@ -109,6 +174,11 @@
     "roll_number": "100840755",
     "receipt_no": null,
     "date": "2021/07/22",
+    "academic_year": null,
+    "course": "Addictions and Mental Health",
+    "payment_mode": null,
+    "fee_sum": 19318.88,
+    "fee_item_count": 3,
     "total_amount": 19318.88
   },
   "fee_15.pdf": {
@@ -117,6 +187,11 @@
     "roll_number": null,
     "receipt_no": "801549/2021",
     "date": "26 August, 2020",
+    "academic_year": "2020-21",
+    "course": "M.A. Part 2",
+    "payment_mode": "Card",
+    "fee_sum": 2913.0,
+    "fee_item_count": 17,
     "total_amount": 2913.0
   },
   "fee_16.pdf": {
@@ -125,6 +200,11 @@
     "roll_number": null,
     "receipt_no": "61194",
     "date": "23/12/2021",
+    "academic_year": "2021-2022",
+    "course": "M.A. Part I CBCS",
+    "payment_mode": "Online Payment",
+    "fee_sum": 6815.0,
+    "fee_item_count": 20,
     "total_amount": 6815.0
   },
   "fee_17.pdf": {
@@ -133,6 +213,11 @@
     "roll_number": "207290592200",
     "receipt_no": "2020-21/MF/0082308",
     "date": "03/03/2021",
+    "academic_year": "2020-21",
+    "course": "Mb (Mba)",
+    "payment_mode": "Online",
+    "fee_sum": 150.0,
+    "fee_item_count": 1,
     "total_amount": 150.0
   },
   "fee_18.pdf": {
@@ -141,6 +226,11 @@
     "roll_number": null,
     "receipt_no": "5013",
     "date": "23-09-2021",
+    "academic_year": "2021-2022",
+    "course": "MA-I ( PSYCHOLOGY )",
+    "payment_mode": "Cash",
+    "fee_sum": 35000.0,
+    "fee_item_count": 23,
     "total_amount": 35000.0
   },
   "fee_19.pdf": {
@@ -149,6 +239,11 @@
     "roll_number": null,
     "receipt_no": "20",
     "date": "19-05-2023",
+    "academic_year": "2023-2024",
+    "course": "P.G.DIPLOMA IN ARTS BASED THERAPY (1 YEAR)",
+    "payment_mode": "Cheque",
+    "fee_sum": 55000.0,
+    "fee_item_count": 7,
     "total_amount": 55000.0
   },
   "fee_20.pdf": {
@@ -157,6 +252,11 @@
     "roll_number": null,
     "receipt_no": "145446",
     "date": "26-09-2023",
+    "academic_year": null,
+    "course": "7819 M.B.A.CBCS(Distance Mode)",
+    "payment_mode": "UPI",
+    "fee_sum": 24525.0,
+    "fee_item_count": 15,
     "total_amount": 24525.0
   },
   "fee_21.pdf": {
@@ -165,6 +265,11 @@
     "roll_number": "22N0151",
     "receipt_no": "2022/1/2242010213",
     "date": "2022-08-11",
+    "academic_year": null,
+    "course": null,
+    "payment_mode": "ONLINE",
+    "fee_sum": 40450.0,
+    "fee_item_count": 22,
     "total_amount": 40450.0
   },
   "fee_22.pdf": {
@@ -173,6 +278,11 @@
     "roll_number": "22ECE1035",
     "receipt_no": "aa0acb1ac8b7fa98fdf1",
     "date": "03/01/2025",
+    "academic_year": null,
+    "course": "B.Tech.",
+    "payment_mode": "ONLINE PAYMENT",
+    "fee_sum": 36750.0,
+    "fee_item_count": 11,
     "total_amount": 36750.0
   },
   "fee_23.pdf": {
@@ -181,6 +291,11 @@
     "roll_number": "795692",
     "receipt_no": "FCP B21/SFC/BA/24-25/3084",
     "date": "30/07/2024",
+    "academic_year": null,
+    "course": "M.SC.COM. SCI NEP 1",
+    "payment_mode": null,
+    "fee_sum": 88146.0,
+    "fee_item_count": 4,
     "total_amount": 88146.0
   },
   "fee_24.pdf": {
@@ -189,7 +304,11 @@
     "roll_number": "512",
     "receipt_no": "DYP-M.Pharm/2024-2025/30",
     "date": "29/08/2024",
+    "academic_year": "2024-2025",
+    "course": "M Pharm (PQA) (COP)",
+    "payment_mode": "UTR",
+    "fee_sum": 151059.0,
+    "fee_item_count": 6,
     "total_amount": 151059.0
   }
 }
-

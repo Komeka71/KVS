@@ -171,7 +171,18 @@ def evaluate_pdf_results(results: list[dict[str, Any]], labels_path: str | Path)
     }
 
 
-FEE_FIELDS = ["college_name", "student_name", "roll_number", "receipt_no", "date", "total_amount"]
+FEE_FIELDS = [
+    "college_name",
+    "student_name",
+    "roll_number",
+    "receipt_no",
+    "date",
+    "academic_year",
+    "course",
+    "payment_mode",
+    "fee_sum",
+    "total_amount",
+]
 
 
 def evaluate_fee_results(results: list[dict[str, Any]], labels_path: str | Path) -> dict[str, Any]:
@@ -209,7 +220,7 @@ def evaluate_fee_results(results: list[dict[str, Any]], labels_path: str | Path)
                 continue
             pred_val = r["fields"].get(f)
             true_val = truth[f]
-            if f == "total_amount":
+            if f in ("total_amount", "fee_sum"):
                 if pred_val is None and true_val is None:
                     ok = True
                 elif pred_val is None or true_val is None:
