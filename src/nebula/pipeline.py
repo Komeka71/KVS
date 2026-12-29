@@ -116,34 +116,52 @@ def process_file(
     has_sc = _has_sc(primary.evidence, primary.fields)
     validation = extractor.validate(primary.fields, has_service_charge=has_sc)
 
-    # Validation-guided pass selection: if adaptive preprocessing hurt a receipt's math check
-    # (or missed total) while the raw pass already ran and validates cleanly, promote raw.
-    if (
-        secondary is not None
-        and secondary is not primary
-        and extractor.input_type == "receipt_image"
-        and (validation["status"] == "FAILED" or primary.fields.get("total") is None)
-    ):
-        sec_has_sc = _has_sc(secondary.evidence, secondary.fields)
-        sec_val = extractor.validate(secondary.fields, has_service_charge=sec_has_sc)
-        sec_better = (
-            (validation["status"] == "FAILED" and sec_val["status"] != "FAILED")
-            or (validation.get("math_check") == "mismatch" and sec_val.get("math_check") == "ok")
-            or (len(sec_val["failed_rules"]) < len(validation["failed_rules"]))
-            or (primary.fields.get("total") is None and secondary.fields.get("total") is not None and sec_val["status"] != "FAILED")
-        )
-        if sec_better:
-            for mk, mv in primary.fields.items():
-                if mk in ("items", "full_text") or mv is None:
-                    continue
-                if secondary.fields.get(mk) is None:
-                    secondary.fields[mk] = mv
-                    secondary.null_reasons.pop(mk, None)
-                    secondary.evidence[mk] = primary.evidence.get(mk)
-                    secondary.ocr_scores[mk] = primary.ocr_scores.get(mk)
-            secondary.preprocessing_applied = [*primary.preprocessing_applied, "promoted_raw_on_validation"]
-            primary, secondary = secondary, primary
-            has_sc, validation = sec_has_sc, sec_val
+    # Validation-guided pass selection & null backfill for receipt images (secondary raw pass already ran).
+    if secondary is not None and secondary is not primary and extractor.input_type == "receipt_image":
+        if validation["status"] == "FAILED" or primary.fields.get("total") is None or "items_sum_differs_from_subtotal" in validation.get("warnings", []):
+            sec_has_sc = _has_sc(secondary.evidence, secondary.fields)
+            sec_val = extractor.validate(secondary.fields, has_service_charge=sec_has_sc)
+            sec_better = (
+                (validation["status"] == "FAILED" and sec_val["status"] != "FAILED")
+                or (validation.get("math_check") == "mismatch" and sec_val.get("math_check") == "ok")
+                or (len(sec_val["failed_rules"]) < len(validation["failed_rules"]))
+                or (primary.fields.get("total") is None and secondary.fields.get("total") is not None and sec_val["status"] != "FAILED")
+            )
+            if sec_better:
+                for mk, mv in primary.fields.items():
+                    if mk in ("items", "full_text") or mv is None:
+                        continue
+                    if secondary.fields.get(mk) is None:
+                        secondary.fields[mk] = mv
+                        secondary.null_reasons.pop(mk, None)
+                        secondary.evidence[mk] = primary.evidence.get(mk)
+                        secondary.ocr_scores[mk] = primary.ocr_scores.get(mk)
+                secondary.preprocessing_applied = [*primary.preprocessing_applied, "promoted_raw_on_validation"]
+                primary, secondary = secondary, primary
+                has_sc, validation = sec_has_sc, sec_val
+            else:
+                # Reconcile corrupted $->5/8 total/subtotal using item_sum when raw pass agrees cleanly.
+                p_items = primary.fields.get("items") or []
+                priced = [float(it["price"]) for it in p_items if isinstance(it.get("price"), (int, float))]
+                if priced and len(priced) == len(p_items):
+                    isum = round(sum(priced), 2)
+                    sec_tot = secondary.fields.get("total")
+                    sec_sub = secondary.fields.get("subtotal")
+                    reconciled = False
+                    if isinstance(sec_tot, (int, float)) and abs(float(sec_tot) - isum) <= 0.50 and primary.fields.get("total") != sec_tot:
+                        primary.fields["total"] = sec_tot
+                        primary.evidence["total"] = secondary.evidence.get("total")
+                        primary.ocr_scores["total"] = secondary.ocr_scores.get("total")
+                        reconciled = True
+                    if isinstance(sec_sub, (int, float)) and abs(float(sec_sub) - isum) <= 0.50 and primary.fields.get("subtotal") != sec_sub:
+                        primary.fields["subtotal"] = sec_sub
+                        primary.evidence["subtotal"] = secondary.evidence.get("subtotal")
+                        primary.ocr_scores["subtotal"] = secondary.ocr_scores.get("subtotal")
+                        reconciled = True
+                    elif isinstance(primary.fields.get("subtotal"), (int, float)) and abs(float(primary.fields["subtotal"]) - isum) > 1.0 and reconciled:
+                        primary.fields["subtotal"] = isum
+                    if reconciled:
+                        validation = extractor.validate(primary.fields, has_service_charge=has_sc)
 
     is_embedded = bool(primary.quality.get("embedded_text", False))
     confidence, uncertain, breakdown = score_fields_detailed(

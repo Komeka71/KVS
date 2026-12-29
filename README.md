@@ -99,16 +99,16 @@ Datasets:
 
 | Dataset | Adaptive Accuracy | Raw Baseline | Validation | Avg Confidence | High-Conf Errors |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Receipt images (45) | **94.9% (`470/495`)**, items **86.7% (`195/225`)** | 83.6% (`414/495`), items 60.9% (`137/225`) | `36 PASSED / 9 WARNING / 0 FAILED` | `0.878` | `4` (was `23` raw) |
-| Fee receipt PDFs (26) | **93.8% (`244/260`)** | — | `19 PASSED / 3 WARNING / 4 FAILED` | `0.852` | `4` (all 4 caught as `FAILED`) |
-| **Combined (71)** | **94.6% (`714/755`)** | — | **`55 PASSED / 12 WARNING / 4 FAILED`** | **`0.868`** | **`8`** (`519/527` = **98.5%** high-conf precision) |
+| Receipt images (45) | **94.9% (`470/495`)**, items **86.7% (`195/225`)** | 84.8% (`420/495`), items 64.0% (`144/225`) | `37 PASSED / 8 WARNING / 0 FAILED` | `0.878` | `4` (was `21` raw) |
+| Fee receipt PDFs (26) | **96.2% (`250/260`)** | — | `20 PASSED / 2 WARNING / 4 FAILED` | `0.870` | `1` (caught as `FAILED`) |
+| **Combined (71)** | **95.4% (`720/755`)** | — | **`57 PASSED / 10 WARNING / 4 FAILED`** | **`0.875`** | **`5`** (`522/527` = **99.1%** high-conf precision) |
 
 Fee receipt PDF math check: **20 `ok` / 4 `mismatch` / 2 `incomplete`**.
-Per-field fee PDF scores: `date` `26/26`, `payment_mode` `26/26`, `student_name` `25/26`, `roll_number` `25/26`, `receipt_no` `25/26`, `total_amount` `25/26`, `academic_year` `24/26`, `course` `24/26`, `fee_sum` `23/26`, `college_name` `21/26`.
+Per-field fee PDF scores: `roll_number` `26/26`, `receipt_no` `26/26`, `date` `26/26`, `payment_mode` `26/26`, `college_name` `25/26`, `student_name` `25/26`, `total_amount` `25/26`, `academic_year` `24/26`, `course` `24/26`, `fee_sum` `23/26`.
 
 ### High-Confidence Errors (from `outputs/evaluation_report.json`)
 - **Images (4):** `test_26.jpeg` `store_name` (`LE00PIZZA` vs `LEDO PIZZA #206`, conf `0.909`, `PASSED`), `test_27.jpeg` `store_name` (`Cafe` vs `Japengo Café`, conf `0.849`, `PASSED`), `test_44.jpeg` `store_name` (`mcdvoicts` vs `McDonald's Restaurant`, conf `0.877`, `PASSED`), `test_45.jpeg` `store_address` (OCR noise, conf `0.908`, `WARNING`).
-- **Fee PDFs (4 — all flagged `FAILED` by independent validation):** `fee_11.pdf` `fee_sum` (`2000.0` vs `15974.0`, conf `0.815`), `fee_11.pdf` `total_amount` (`1587.0` vs `15974.0`, conf `0.815`), `fee_24.pdf` `fee_sum` (`11289.0` vs `11519.0`, conf `0.806`), `fee_25.pdf` `fee_sum` (`58000.0` vs `29000.0`, conf `0.840`).
+- **Fee PDFs (1 — flagged `FAILED` by independent validation):** `fee_24.pdf` `fee_sum` (`11289.0` vs `11519.0`, conf `0.856`).
 
 ## Adding a New Input Type (e.g., Audio in Week 3)
 

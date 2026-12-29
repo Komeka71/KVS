@@ -43,6 +43,7 @@ _FTR_ANCHORS = (
     "system generated", "systemgenerated", "computer generated", "computergenerated",
     "signature", "amount in words", "amounts in words", "rupees ", "thank you",
     "no signature", "visit again", "change due", "powered by",
+    "subtotal", "sub total", "grand total", "amount due",
 )
 
 
@@ -75,13 +76,13 @@ def _layout_orientation_factor(results: list[Any], img_h: int) -> float:
         m_hdr = float(np.mean(hdr_ys))
         if m_hdr < 0.45:
             score += 0.15
-        elif m_hdr > 0.55:
+        elif m_hdr > 0.60:
             score -= 0.25
     if ftr_ys:
         m_ftr = float(np.mean(ftr_ys))
         if m_ftr > 0.55:
             score += 0.15
-        elif m_ftr < 0.45:
+        elif m_ftr < 0.30:
             score -= 0.25
     return max(0.4, score)
 
@@ -206,6 +207,22 @@ def _unwrap_multicolumn_boxes(
     if any((amt_spans[i + 1][1] - amt_spans[i][1]) < 0.10 * img_w for i in range(len(amt_spans) - 1)):
         return None
 
+    # Require at least 2 of the numeric columns to have alphabetic label boxes to their left,
+    # so a single table with [Sr. No. | Fee Code | Amount] columns is never falsely split.
+    cols_with_labels: list[int] = []
+    for k, (ax0, _, _) in enumerate(amt_spans):
+        left_bound = 0.0 if k == 0 else amt_spans[k - 1][2] + 3.0
+        label_rows: list[float] = []
+        for b in horiz_boxes:
+            cx = (b["x"] + b["x1"]) / 2.0
+            if left_bound <= cx < ax0 - 5.0 and sum(ch.isalpha() for ch in b["text"]) >= 3:
+                if not label_rows or min(abs(b["y"] - ry) for ry in label_rows) > row_gap:
+                    label_rows.append(b["y"])
+        if len(label_rows) >= 2:
+            cols_with_labels.append(k)
+    if len(cols_with_labels) < 2:
+        return None
+
     grid_amt_boxes = [c for cl in valid_cols for c in cl]
     med_h = float(np.median([b["h"] for b in grid_amt_boxes]))
     y_min = min(b["y"] - b["h"] / 2.0 for b in grid_amt_boxes) - 0.8 * med_h
@@ -263,6 +280,72 @@ def _unwrap_multicolumn_boxes(
     if len(grid_lines) < 6:
         return None
     return _group_boxes_to_lines(above, row_gap) + grid_lines + _group_boxes_to_lines(below, row_gap)
+
+
+def _restore_word_spaces(img: np.ndarray, text: str, box: list[Any]) -> str:
+    """Restore missing word spaces in a glued OCR token using vertical ink gaps.
+
+    Uses RapidOCR's recognizer-only pass on gap-split crops purely to locate
+    word boundaries, then projects spaces onto the original OCR text so characters
+    are never altered.
+    """
+    if (
+        " " in text
+        or len(text) < 12
+        or sum(c.isalpha() for c in text) < 10
+        or re.search(r"[/\\@]|https?|www\.", text, re.I)
+    ):
+        return text
+    gray = img if img.ndim == 2 else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    xs = [p[0] for p in box]
+    ys = [p[1] for p in box]
+    x0, x1 = max(0, int(min(xs))), min(gray.shape[1], int(max(xs)))
+    y0, y1 = max(0, int(min(ys))), min(gray.shape[0], int(max(ys)))
+    w, h = x1 - x0, y1 - y0
+    if w < 120 or h < 12:
+        return text
+    crop = gray[y0:y1, x0:x1]
+    _, bw = cv2.threshold(crop, 0, 1, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
+    empty = bw.sum(axis=0) <= 1
+    runs: list[tuple[int, int, int]] = []
+    start: int | None = None
+    for i, is_e in enumerate(empty):
+        if is_e and start is None:
+            start = i
+        elif not is_e and start is not None:
+            if start > 4 and i < w - 4:
+                runs.append((start, i, i - start))
+            start = None
+    if len(runs) < 3:
+        return text
+    med_gap = float(np.median([r[2] for r in runs]))
+    min_wg = max(6.0, h * 0.25, med_gap * 2.1)
+    big = [r for r in runs if r[2] >= min_wg]
+    if not big:
+        return text
+    cuts = [0] + [(r[0] + r[1]) // 2 for r in big] + [w]
+    subs = [
+        cv2.copyMakeBorder(
+            cv2.cvtColor(crop[:, a:c], cv2.COLOR_GRAY2BGR),
+            2, 2, 4, 4, cv2.BORDER_CONSTANT, value=(255, 255, 255),
+        )
+        for a, c in zip(cuts, cuts[1:])
+        if c - a >= 8
+    ]
+    if len(subs) < 2:
+        return text
+    rec_out, _ = _get_ocr().text_recognizer(subs)
+    pieces = [t[0].strip() for t in rec_out if t[0].strip()]
+    tokens = [w_tok for p in pieces for w_tok in p.split() if w_tok]
+    if len(tokens) < 2 or sum(len(t) for t in tokens) != len(text):
+        return text
+    # Project word boundaries directly onto the original accurate OCR string.
+    out_parts: list[str] = []
+    pos = 0
+    for tok in tokens:
+        out_parts.append(text[pos : pos + len(tok)])
+        pos += len(tok)
+    return " ".join(out_parts)
 
 
 def run_ocr_lines(
@@ -348,7 +431,7 @@ def run_ocr_lines(
             "y": sum(p[1] for p in box) / 4,
             "h": max(p[1] for p in box) - min(p[1] for p in box),
             "box": [[round(float(px), 1), round(float(py), 1)] for px, py in box],
-            "text": text.strip(),
+            "text": _restore_word_spaces(work, text.strip(), box) if unwrap_multicolumn else text.strip(),
             "score": float(score),
         }
         for box, text, score in results

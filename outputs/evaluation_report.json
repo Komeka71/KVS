@@ -8,11 +8,11 @@
     "items_correct": "195/225",
     "items_accuracy_%": 86.7,
     "validation_counts": {
-      "PASSED": 36,
-      "WARNING": 9,
+      "PASSED": 37,
+      "WARNING": 8,
       "FAILED": 0
     },
-    "total_conflicts": 55,
+    "total_conflicts": 53,
     "high_conf_errors_count": 4,
     "high_conf_errors_sample": [
       {
@@ -53,17 +53,17 @@
     "mode": "baseline_raw",
     "docs_scored": 45,
     "avg_source_conf": 0.812,
-    "field_accuracy_%": 83.6,
-    "fields_correct": "414/495",
-    "items_correct": "137/225",
-    "items_accuracy_%": 60.9,
+    "field_accuracy_%": 84.8,
+    "fields_correct": "420/495",
+    "items_correct": "144/225",
+    "items_accuracy_%": 64.0,
     "validation_counts": {
-      "PASSED": 22,
-      "WARNING": 14,
-      "FAILED": 9
+      "PASSED": 23,
+      "WARNING": 17,
+      "FAILED": 5
     },
-    "total_conflicts": 15,
-    "high_conf_errors_count": 23,
+    "total_conflicts": 9,
+    "high_conf_errors_count": 21,
     "high_conf_errors_sample": [
       {
         "file": "test_05.jpeg",
@@ -71,7 +71,7 @@
         "pred": "ARIBELMSVr CK:1310/24/14",
         "true": "OLDCASTLE PUB",
         "confidence": 0.847,
-        "validation_status": "FAILED"
+        "validation_status": "WARNING"
       },
       {
         "file": "test_05.jpeg",
@@ -79,15 +79,7 @@
         "pred": "16O W54THSTREET OLDCASTLEPUB, O125TALE.5Party1",
         "true": "160 W 54TH STREET",
         "confidence": 0.849,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "test_05.jpeg",
-        "field": "tax",
-        "pred": 26.13,
-        "true": 2.13,
-        "confidence": 0.818,
-        "validation_status": "FAILED"
+        "validation_status": "WARNING"
       },
       {
         "file": "test_08.jpeg",
@@ -138,19 +130,19 @@
         "validation_status": "WARNING"
       },
       {
-        "file": "test_26.jpeg",
-        "field": "store_name",
-        "pred": "LE00PIZZA",
-        "true": "LEDO PIZZA #206",
-        "confidence": 0.859,
-        "validation_status": "FAILED"
-      },
-      {
         "file": "test_27.jpeg",
         "field": "store_name",
         "pred": "Cafe",
         "true": "Japengo Café",
         "confidence": 0.808,
+        "validation_status": "PASSED"
+      },
+      {
+        "file": "test_26.jpeg",
+        "field": "store_name",
+        "pred": "LE00PIZZA",
+        "true": "LEDO PIZZA #206",
+        "confidence": 0.859,
         "validation_status": "PASSED"
       },
       {
@@ -162,12 +154,12 @@
         "validation_status": "FAILED"
       },
       {
-        "file": "test_30.jpeg",
-        "field": "store_address",
-        "pred": "1414 Heola Way",
-        "true": "1414 Hecla Way, Louisville, CO 80027",
-        "confidence": 0.826,
-        "validation_status": "PASSED"
+        "file": "test_29.jpeg",
+        "field": "total",
+        "pred": 20.13,
+        "true": 17.13,
+        "confidence": 0.844,
+        "validation_status": "FAILED"
       },
       {
         "file": "test_31.jpeg",
@@ -178,25 +170,33 @@
         "validation_status": "PASSED"
       },
       {
-        "file": "test_29.jpeg",
+        "file": "test_33.jpeg",
         "field": "total",
-        "pred": 20.13,
-        "true": 17.13,
-        "confidence": 0.844,
+        "pred": 3.37,
+        "true": 95.18,
+        "confidence": 0.808,
         "validation_status": "FAILED"
+      },
+      {
+        "file": "test_36.jpeg",
+        "field": "store_address",
+        "pred": "Th133/1 Chk8377 Gst",
+        "true": null,
+        "confidence": 0.811,
+        "validation_status": "WARNING"
       }
     ]
   },
   "fee_pdf": {
     "mode": "fee_receipt_pdf",
     "docs_scored": 26,
-    "field_accuracy_%": 93.8,
-    "fields_correct": "244/260",
+    "field_accuracy_%": 96.2,
+    "fields_correct": "250/260",
     "per_field": {
-      "college_name": "21/26",
+      "college_name": "25/26",
       "student_name": "25/26",
-      "roll_number": "25/26",
-      "receipt_no": "25/26",
+      "roll_number": "26/26",
+      "receipt_no": "26/26",
       "date": "26/26",
       "academic_year": "24/26",
       "course": "24/26",
@@ -205,8 +205,8 @@
       "total_amount": "25/26"
     },
     "validation_counts": {
-      "PASSED": 19,
-      "WARNING": 3,
+      "PASSED": 20,
+      "WARNING": 2,
       "FAILED": 4
     },
     "math_check_counts": {
@@ -214,38 +214,14 @@
       "mismatch": 4,
       "incomplete": 2
     },
-    "high_conf_errors_count": 4,
+    "high_conf_errors_count": 1,
     "high_conf_errors_sample": [
-      {
-        "file": "fee_11.pdf",
-        "field": "fee_sum",
-        "pred": 2000.0,
-        "true": 15974.0,
-        "confidence": 0.815,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "fee_11.pdf",
-        "field": "total_amount",
-        "pred": 1587.0,
-        "true": 15974.0,
-        "confidence": 0.815,
-        "validation_status": "FAILED"
-      },
       {
         "file": "fee_24.pdf",
         "field": "fee_sum",
         "pred": 11289.0,
         "true": 11519.0,
-        "confidence": 0.806,
-        "validation_status": "FAILED"
-      },
-      {
-        "file": "fee_25.pdf",
-        "field": "fee_sum",
-        "pred": 58000.0,
-        "true": 29000.0,
-        "confidence": 0.84,
+        "confidence": 0.856,
         "validation_status": "FAILED"
       }
     ],
@@ -258,24 +234,10 @@
         "confidence": null
       },
       {
-        "file": "fee_08.pdf",
-        "field": "roll_number",
+        "file": "fee_01.pdf",
+        "field": "course",
         "pred": null,
-        "true": "YCCE/MTECH/2024-2518",
-        "confidence": null
-      },
-      {
-        "file": "fee_08.pdf",
-        "field": "receipt_no",
-        "pred": null,
-        "true": "YCCE/RCPT/ST/7118/2024-2025",
-        "confidence": null
-      },
-      {
-        "file": "fee_11.pdf",
-        "field": "college_name",
-        "pred": null,
-        "true": "Sinhgad Institute of Business Administration and Research",
+        "true": "MSC COMP SCI -1",
         "confidence": null
       },
       {
@@ -290,14 +252,14 @@
         "field": "fee_sum",
         "pred": 2000.0,
         "true": 15974.0,
-        "confidence": 0.815
+        "confidence": 0.705
       },
       {
         "file": "fee_11.pdf",
         "field": "total_amount",
         "pred": 1587.0,
         "true": 15974.0,
-        "confidence": 0.815
+        "confidence": 0.66
       },
       {
         "file": "fee_12.pdf",
@@ -314,27 +276,6 @@
         "confidence": null
       },
       {
-        "file": "fee_17.pdf",
-        "field": "college_name",
-        "pred": null,
-        "true": "JAIN ONLINE",
-        "confidence": null
-      },
-      {
-        "file": "fee_19.pdf",
-        "field": "course",
-        "pred": null,
-        "true": "MSC I - ANA CHEM",
-        "confidence": null
-      },
-      {
-        "file": "fee_24.pdf",
-        "field": "college_name",
-        "pred": null,
-        "true": "SHIVAJI UNIVRESITY, KOLHAPUR",
-        "confidence": null
-      },
-      {
         "file": "fee_24.pdf",
         "field": "student_name",
         "pred": null,
@@ -346,21 +287,14 @@
         "field": "fee_sum",
         "pred": 11289.0,
         "true": 11519.0,
-        "confidence": 0.806
-      },
-      {
-        "file": "fee_25.pdf",
-        "field": "college_name",
-        "pred": null,
-        "true": "KRISHNA INSTITUTE OF MEDICAL SCIENCES",
-        "confidence": null
+        "confidence": 0.856
       },
       {
         "file": "fee_25.pdf",
         "field": "fee_sum",
-        "pred": 58000.0,
+        "pred": 56000.0,
         "true": 29000.0,
-        "confidence": 0.84
+        "confidence": 0.717
       }
     ]
   }

@@ -226,3 +226,85 @@ def test_fee_retry_improved_prefers_ok_math_check():
     assert PDFExtractor._fee_retry_improved(orig_f, orig_v, retry_f, retry_v) is True
     assert PDFExtractor._fee_retry_improved(retry_f, retry_v, orig_f, orig_v) is False
 
+
+def test_normalize_fee_item_spacing():
+    from nebula.rules import _normalize_fee_item_spacing
+
+    assert _normalize_fee_item_spacing("TUTIONFEE") == "TUTION FEE"
+    assert _normalize_fee_item_spacing("STUDENTSERVICECHARGES") == "STUDENT SERVICE CHARGES"
+    assert _normalize_fee_item_spacing("S.U.FEES &MISCELLANEOUS") == "S.U. FEES & MISCELLANEOUS"
+    assert _normalize_fee_item_spacing("P.G.REGISTRATIONFEE") == "P.G. REGISTRATION FEE"
+    assert _normalize_fee_item_spacing("DIGITALICARD") == "DIGITAL I CARD"
+    assert _normalize_fee_item_spacing("ExaminationLateFee") == "Examination Late Fee"
+    assert _normalize_fee_item_spacing("Miscellaneous") == "Miscellaneous"
+
+
+def test_unwrap_multicolumn_boxes_grid_vs_coded_table():
+    from nebula.ocr import _unwrap_multicolumn_boxes
+
+    def _b(x, x1, y, text):
+        return {"x": x, "x1": x1, "y": y, "h": 20.0, "box": [[x, y - 10], [x1, y - 10], [x1, y + 10], [x, y + 10]], "text": text, "score": 0.95}
+
+    # True 2-column fee grid (both columns have alphabetic labels + numeric amounts; row 2 col 1 dropped '0')
+    grid = [
+        _b(100, 260, 200, "Tuition Fee"), _b(320, 380, 200, "500"),
+        _b(460, 620, 200, "Library Fee"), _b(680, 740, 200, "200"),
+        _b(100, 260, 240, "Exam Fee"), _b(320, 380, 240, "100"),
+        _b(460, 620, 240, "Sports Fee"),
+        _b(100, 260, 280, "Lab Fee"), _b(320, 380, 280, "300"),
+        _b(460, 620, 280, "Hostel Fee"), _b(680, 740, 280, "400"),
+        _b(460, 620, 320, "Other Fee"), _b(680, 740, 320, "50"),
+    ]
+    unwrapped = _unwrap_multicolumn_boxes(grid, img_w=1000, row_gap=14.0)
+    assert unwrapped is not None
+    texts = [ln.text for ln in unwrapped]
+    assert "Sports Fee 0" in texts
+    assert "Tuition Fee 500" in texts
+
+    # Single table with [Sr. No. | Fee Code | Amount] must NOT trigger multicolumn unwrapping
+    coded = [
+        _b(60, 90, 200, "1"), _b(140, 220, 200, "402001"), _b(300, 480, 200, "Tuition Fee"), _b(700, 780, 200, "500.00"),
+        _b(60, 90, 240, "2"), _b(140, 220, 240, "402005"), _b(300, 480, 240, "Dev Fee"), _b(700, 780, 240, "200.00"),
+        _b(60, 90, 280, "3"), _b(140, 220, 280, "402012"), _b(300, 480, 280, "Exam Fee"), _b(700, 780, 280, "100.00"),
+    ]
+    assert _unwrap_multicolumn_boxes(coded, img_w=1000, row_gap=14.0) is None
+
+
+def test_to_week2_output_strict_keys():
+    from nebula.schemas import to_week2_output
+
+    w2 = to_week2_output({
+        "file": "x.pdf",
+        "elapsed_ms": 123.4,
+        "fields": {"document_type": "fee_receipt", "full_text": "raw", "total_amount": 100.0},
+        "confidence": {"total_amount": 0.9},
+        "validation": {"status": "FAILED", "failed_rules": ["total_matches_fee_sum"], "math_check": "mismatch", "warnings": [], "messages": ["bad"]},
+        "conflicts": [{"type": "x", "field": "total_amount", "explanation": "Mismatch."}],
+        "evidence": {"total_amount": {"source_text": "Total: 100"}},
+    })
+    assert list(w2.keys()) == ["fields", "confidence", "validation", "conflicts", "evidence"]
+    assert w2["fields"] == {"total_amount": 100.0}
+    assert w2["validation"] == {"status": "FAILED", "failed_rules": ["total_matches_fee_sum"]}
+    assert w2["conflicts"] == ["Mismatch."]
+
+
+def test_restore_word_spaces_skips_short_spaced_and_urls():
+    import numpy as np
+    from nebula.ocr import _restore_word_spaces
+
+    blank = np.full((60, 200), 255, dtype=np.uint8)
+    box = [[0, 0], [180, 0], [180, 30], [0, 30]]
+    assert _restore_word_spaces(blank, "ALREADY SPACED", box) == "ALREADY SPACED"
+    assert _restore_word_spaces(blank, "SHORT", box) == "SHORT"
+    assert _restore_word_spaces(blank, "https://example.edu/receipt", box) == "https://example.edu/receipt"
+
+
+def test_fee_23_student_name_and_items_spaced():
+    fee_23 = Path(__file__).resolve().parent.parent / "dataset" / "test" / "pdf" / "fee_23.pdf"
+    if not fee_23.exists():
+        pytest.skip("fee_23.pdf not present")
+    res = get_extractor(fee_23).extract(fee_23, use_preprocessing=True)
+    assert res.fields["student_name"] == "JADHAV AADITI DILIP"
+    assert res.fields["fee_items"][0]["name"] == "TUTION FEE"
+    assert res.fields["fee_items"][3]["name"] == "STUDENT SERVICE CHARGES"
+

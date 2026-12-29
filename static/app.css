@@ -40,7 +40,9 @@ body {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: color-mix(in oklab, var(--color-paper) 92%, transparent);
+  background: color-mix(in oklab, var(--color-paper) 76%, transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
   border-bottom: var(--rule-hair) solid var(--color-rule);
 }
 
