@@ -288,14 +288,23 @@ def find_phone(lines: list[str]) -> tuple[str | None, int | None]:
     return None, None
 
 
+_ADDR_STOP_RE = re.compile(
+    r"\b(siret|siren|tva|naf|nif|cif|rcs|vat|gst|gstin|abn|acn|cin|tin|fssai|"
+    r"welcome|thank|thanks|copy|guest|member|merchant|customer|served|couvert|covers?|pax)\b",
+    re.I,
+)
+
+
 def find_store_address(lines: list[str]) -> tuple[str | None, int | None]:
     parts, idxs = [], []
 
     def is_locality(text: str) -> bool:
         return bool(
-            re.fullmatch(r"[A-Za-z][A-Za-z0-9.,'\- ]{1,34}", text)
+            re.fullmatch(r"(?:[A-Za-z]|#\s*[A-Z0-9\-]+|\d{1,6}\s*[A-Za-z])[A-Za-z0-9.,'\- #]{1,38}", text)
             and re.search(r"[A-Za-z]{2}[A-Za-z0-9.,'\- ]*[A-Za-z]", text)
+            and not _ADDR_STOP_RE.search(text)
         )
+
     for i, line in enumerate(lines[:10]):
         ung = unglue(line)
         is_biz = bool(BIZ_RE.search(ung) and not re.match(r"^\s*\d{1,5}\s+", ung))
@@ -305,6 +314,7 @@ def find_store_address(lines: list[str]) -> tuple[str | None, int | None]:
             and not is_biz
             and not has_price
             and not _STOP_LINE_RE.search(line)
+            and not _ADDR_STOP_RE.search(line)
             and not (ung.isupper() and re.search(r"\b(qty|price|total|item|desc|amount|tax|date|time)\b", ung))
         )
         if matched:
@@ -314,7 +324,7 @@ def find_store_address(lines: list[str]) -> tuple[str | None, int | None]:
             idxs.append(i)
         elif (
             parts
-            and len(parts) < 3
+            and len(parts) < 4
             and ung
             and not is_biz
             and not has_price
@@ -322,10 +332,10 @@ def find_store_address(lines: list[str]) -> tuple[str | None, int | None]:
             and find_date([line])[0] is None
             and not TIME_RE.search(line)
             and is_locality(ung)
-            and len(ung.split()) <= 5
+            and len(ung.split()) <= 6
         ):
-            # Locality continuation line directly below the street line (city / state / country).
-            parts.append(ung)
+            # Locality continuation line directly below the street line (postal / city / state / country).
+            parts.append(re.sub(r"^(\d{4,6})([A-Za-z]{2,})", r"\1 \2", ung))
         elif parts:
             break
 
@@ -1008,7 +1018,8 @@ def extract_receipt_fields(text_lines: list[TextLine]) -> tuple[dict[str, Any], 
             ocr_scores[k] = 0.65
         elif idx is not None and 0 <= idx < len(text_lines):
             tl = text_lines[idx]
-            evidence[k] = {"source_text": tl.text}
+            src_txt = store_address if k == "store_address" and store_address else tl.text
+            evidence[k] = {"source_text": src_txt}
             ocr_scores[k] = tl.confidence
         else:
             evidence[k] = None

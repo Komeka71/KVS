@@ -155,3 +155,37 @@ def test_implausible_ocr_tax_reconciles_from_subtotal_and_total():
     assert fields["tax"] == 0.96
     assert evidence["tax"]["derived"] is True
     assert "8.86" in evidence["tax"]["source_text"]
+
+
+def test_multiline_store_address_includes_postal_and_stops_at_tax_id():
+    from nebula.rules import find_store_address
+
+    fields, _, evidence, _ = extract_receipt_fields([
+        TextLine("DRUGSTORE PUBLICIS", 0.95),
+        TextLine("133 AUENUE DES CHAMPS ELYSEES", 0.92),
+        TextLine("75008PARIS FRANCE", 0.90),
+        TextLine("SIRET:39151732300013 NAF:5610A TVA:FR30391517323", 0.91),
+        TextLine("TABLE 211", 0.94),
+        TextLine("2 COUVERT Janiec christop", 0.90),
+    ])
+    assert fields["store_address"] == "133 AUENUE DES CHAMPS ELYSEES, 75008 PARIS FRANCE"
+    assert evidence["store_address"]["source_text"] == fields["store_address"]
+
+    addr_4line, _ = find_store_address([
+        "ACME DINER",
+        "123 Main Street",
+        "Suite 400",
+        "Austin, TX 78701",
+        "USA",
+        "Tel: 512-555-0100",
+    ])
+    assert addr_4line == "123 Main Street, Suite 400, Austin, TX 78701, USA"
+
+    addr_unit, _ = find_store_address([
+        "FOOD HALL",
+        "290 Orchard Road",
+        "#B1-41 Paragon",
+        "Singapore 238859",
+        "Tel: 67359882",
+    ])
+    assert addr_unit == "290 Orchard Road, #B1-41 Paragon, Singapore 238859"

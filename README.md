@@ -99,9 +99,9 @@ Datasets:
 
 | Dataset | Adaptive Accuracy | Raw Baseline | Validation | Avg Confidence | High-Conf Errors |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Receipt images (45) | **94.9% (`470/495`)**, items **86.7% (`195/225`)** | 84.8% (`420/495`), items 64.0% (`144/225`) | `37 PASSED / 8 WARNING / 0 FAILED` | `0.878` | `4` (was `21` raw) |
+| Receipt images (45) | **95.2% (`471/495`)**, items **86.7% (`195/225`)** | 84.8% (`420/495`), items 64.0% (`144/225`) | `37 PASSED / 8 WARNING / 0 FAILED` | `0.878` | `4` (was `21` raw) |
 | Fee receipt PDFs (26) | **96.2% (`250/260`)** | — | `20 PASSED / 2 WARNING / 4 FAILED` | `0.870` | `1` (caught as `FAILED`) |
-| **Combined (71)** | **95.4% (`720/755`)** | — | **`57 PASSED / 10 WARNING / 4 FAILED`** | **`0.875`** | **`5`** (`522/527` = **99.1%** high-conf precision) |
+| **Combined (71)** | **95.5% (`721/755`)** | — | **`57 PASSED / 10 WARNING / 4 FAILED`** | **`0.875`** | **`5`** (`522/527` = **99.1%** high-conf precision) |
 
 Fee receipt PDF math check: **20 `ok` / 4 `mismatch` / 2 `incomplete`**.
 Per-field fee PDF scores: `roll_number` `26/26`, `receipt_no` `26/26`, `date` `26/26`, `payment_mode` `26/26`, `college_name` `25/26`, `student_name` `25/26`, `total_amount` `25/26`, `academic_year` `24/26`, `course` `24/26`, `fee_sum` `23/26`.

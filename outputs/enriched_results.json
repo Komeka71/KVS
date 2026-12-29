@@ -13368,7 +13368,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 20,
-    "elapsed_ms": 25822.6,
+    "elapsed_ms": 4070.0,
     "avg_source_confidence": 0.762,
     "input_quality": {
       "width": 1600,
@@ -13390,7 +13390,7 @@
     ],
     "fields": {
       "store_name": "Dolla R TRee STo Res, Inc.",
-      "store_address": "yEverott St",
+      "store_address": "yEverott St, 11aton MA 021341953",
       "phone": "617)254-0153",
       "date": null,
       "time": null,
@@ -13459,7 +13459,7 @@
     },
     "confidence": {
       "store_name": 0.695,
-      "store_address": 0.732,
+      "store_address": 0.728,
       "phone": 0.884,
       "date": null,
       "time": null,
@@ -13471,7 +13471,7 @@
       "gratuity": null,
       "total": 0.898
     },
-    "overall_confidence": 0.824,
+    "overall_confidence": 0.823,
     "confidence_breakdown": {
       "store_name": {
         "source_ocr": 0.765,
@@ -13485,11 +13485,11 @@
       "store_address": {
         "source_ocr": 0.767,
         "format_match": 1.0,
-        "multi_pass_agreement": 0.286,
+        "multi_pass_agreement": 0.267,
         "input_quality": 0.784,
-        "final_score": 0.732,
+        "final_score": 0.728,
         "is_uncertain": false,
-        "reason": "multi-pass disagreement (0.29)"
+        "reason": "multi-pass disagreement (0.27)"
       },
       "phone": {
         "source_ocr": 0.79,
@@ -13559,14 +13559,14 @@
       {
         "type": "cross_attempt",
         "field": "store_address",
-        "explanation": "store_address differs between adaptive_preprocessed ('yEverott St') and baseline_raw ('DOLlAR TREE STORES, IN.').",
+        "explanation": "store_address differs between adaptive_preprocessed ('yEverott St, 11aton MA 021341953') and baseline_raw ('DOLlAR TREE STORES, IN.').",
         "values": {
-          "adaptive_preprocessed": "yEverott St",
+          "adaptive_preprocessed": "yEverott St, 11aton MA 021341953",
           "baseline_raw": "DOLlAR TREE STORES, IN."
         },
         "evidence": {
           "adaptive_preprocessed": {
-            "source_text": "yEverott St"
+            "source_text": "yEverott St, 11aton MA 021341953"
           },
           "baseline_raw": {
             "source_text": "DOLlAR TREE STORES, IN."
@@ -13579,7 +13579,7 @@
         "source_text": "DollaR TRee SToRes, Inc."
       },
       "store_address": {
-        "source_text": "yEverott St"
+        "source_text": "yEverott St, 11aton MA 021341953"
       },
       "phone": {
         "source_text": "pro# 3456 r(<617)254-0153"
@@ -15682,7 +15682,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 19263.6,
+    "elapsed_ms": 3889.2,
     "avg_source_confidence": 0.849,
     "input_quality": {
       "width": 1080,
@@ -15706,7 +15706,7 @@
     ],
     "fields": {
       "store_name": "GOLDILOCKS BAKESHOP,INC",
-      "store_address": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD",
+      "store_address": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD. PASAY CITY",
       "phone": null,
       "date": null,
       "time": null,
@@ -15808,7 +15808,7 @@
         "source_text": "GOLDILOCKS BAKESHOP,INC"
       },
       "store_address": {
-        "source_text": "SM MALL OF ASIA BRANCH"
+        "source_text": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD. PASAY CITY"
       },
       "phone": null,
       "date": null,

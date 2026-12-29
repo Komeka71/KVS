@@ -3,8 +3,8 @@
     "mode": "adaptive_preprocessed",
     "docs_scored": 45,
     "avg_source_conf": 0.81,
-    "field_accuracy_%": 94.9,
-    "fields_correct": "470/495",
+    "field_accuracy_%": 95.2,
+    "fields_correct": "471/495",
     "items_correct": "195/225",
     "items_accuracy_%": 86.7,
     "validation_counts": {
@@ -42,7 +42,7 @@
       {
         "file": "test_45.jpeg",
         "field": "store_address",
-        "pred": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD",
+        "pred": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD. PASAY CITY",
         "true": "SM MALL OF ASIA UNIT 103 SM CBP, BAY BLVD. PASAY CITY",
         "confidence": 0.908,
         "validation_status": "WARNING"
