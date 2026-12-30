@@ -5847,7 +5847,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 13260.4,
+    "elapsed_ms": 6684.8,
     "avg_source_confidence": 0.805,
     "input_quality": {
       "width": 338,
@@ -5871,7 +5871,7 @@
     ],
     "fields": {
       "store_name": "POTAMOS SEA FOOD RESTAURANT",
-      "store_address": null,
+      "store_address": "POTAMOSLIOPETRIOY",
       "phone": "99658243",
       "date": "05/04/2015",
       "time": "13:33:23",
@@ -5911,12 +5911,10 @@
       ],
       "full_text": "POTAMOS\nSEA FOOD RESTAURANT\nPOTAM05L10PETR10Y-TEL:99658243\nCashierCoshler\nVATNO:10246938W\nDate 05/04/2015 13:33:23Ttcket:0\nTable Statenent\nTABLE:54\nIten Qty/grPrice Total\nFreshFish250g 14.50 14.50\nFresh Kalamari La 15.90 15.90\nCyprlot Village S 6.50 6.50\nTahini 2.00 2.00\nKeo63cl 3.50 3.50\nGross Anmount: 42.40\nDiscount Ancunt: 0.00\nTOTALAMOUNT 42.40\nVATAmountInc.3.50"
     },
-    "null_reasons": {
-      "store_address": "not_found_in_document"
-    },
+    "null_reasons": {},
     "confidence": {
       "store_name": 0.889,
-      "store_address": null,
+      "store_address": 0.889,
       "phone": 0.889,
       "date": 0.903,
       "time": 0.903,
@@ -5931,6 +5929,15 @@
     "overall_confidence": 0.888,
     "confidence_breakdown": {
       "store_name": {
+        "source_ocr": 0.835,
+        "format_match": 1.0,
+        "multi_pass_agreement": 1.0,
+        "input_quality": 0.698,
+        "final_score": 0.889,
+        "is_uncertain": false,
+        "reason": "strong measurable signals"
+      },
+      "store_address": {
         "source_ocr": 0.835,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -6034,7 +6041,9 @@
       "store_name": {
         "source_text": "POTAMOS"
       },
-      "store_address": null,
+      "store_address": {
+        "source_text": "POTAMOSLIOPETRIOY"
+      },
       "phone": {
         "source_text": "POTAM05L10PETR10Y-TEL:99658243"
       },

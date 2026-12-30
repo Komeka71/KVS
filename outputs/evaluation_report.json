@@ -3,8 +3,8 @@
     "mode": "adaptive_preprocessed",
     "docs_scored": 45,
     "avg_source_conf": 0.809,
-    "field_accuracy_%": 95.8,
-    "fields_correct": "474/495",
+    "field_accuracy_%": 96.0,
+    "fields_correct": "475/495",
     "items_correct": "197/225",
     "items_accuracy_%": 87.6,
     "validation_counts": {

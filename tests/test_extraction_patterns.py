@@ -310,3 +310,24 @@ def test_low_res_retail_receipt_test_41_recovery():
     assert len(fields["items"]) == 2
     assert sum(it["price"] for it in fields["items"]) == 2.0
     assert res["validation"]["status"] == "FAILED"  # 2.00 + 0.13 != 2.18 must still be flagged honestly
+
+
+def test_locality_before_tel_header_address():
+    from nebula.rules import find_store_address
+
+    addr, idx = find_store_address([
+        "HARBOR GRILL",
+        "SEA FOOD RESTAURANT",
+        "HARBOR DISTRICT - TEL: 55512345",
+        "Cashier: Sam",
+    ])
+    assert addr == "HARBOR DISTRICT"
+    assert idx == 2
+
+    # Ensure OCR digit-for-letter confusions inside uppercase locality tokens are normalized cleanly.
+    addr_ocr, _ = find_store_address([
+        "POTAMOS",
+        "SEA FOOD RESTAURANT",
+        "POTAM05L10PETR10Y-TEL:99658243",
+    ])
+    assert addr_ocr == "POTAMOSLIOPETRIOY"

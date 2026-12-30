@@ -349,6 +349,42 @@ def find_store_address(lines: list[str]) -> tuple[str | None, int | None]:
                     merged[-1] = part  # keep the more detailed re-print
                 continue
         merged.append(part)
+    if not merged:
+        # Fallback for receipts carrying "<locality / branch> - TEL: <phone>" on a header line
+        # (e.g., "POTAMOS LIOPETRIOY - TEL: 99658243", "CITY BRANCH | Phone: ...").
+        for i, line in enumerate(lines[1:6], start=1):
+            m_pre = re.match(
+                r"^(.+?)\s*[\-|•·,/]\s*(?:tel|telephone|phone|ph)\b",
+                line.strip(),
+                re.I,
+            )
+            if not m_pre:
+                continue
+            cand = m_pre.group(1).strip(" ,.-|:/•·")
+            ung_c = unglue(cand)
+            alnum_c = sum(ch.isalnum() for ch in cand)
+            alpha_c = sum(ch.isalpha() for ch in cand)
+            if (
+                alpha_c >= 5
+                and find_price(cand) is None
+                and find_date([cand])[0] is None
+                and not _ADDR_STOP_RE.search(ung_c)
+                and not re.search(
+                    r"\b(tax|vat|abn|tin|gst|cashier|server|table|tbl|order|check|chk|ticket|receipt|invoice|register|date|time|total|subtotal|amount)\b",
+                    ung_c,
+                    re.I,
+                )
+            ):
+                # Fix OCR digit-for-letter confusions (0/1/5 -> O/I/S) only in uppercase locality tokens without numbers.
+                if (
+                    alnum_c > 0
+                    and alpha_c / alnum_c >= 0.60
+                    and cand == cand.upper()
+                    and not re.match(r"^\d", cand)
+                    and not re.search(r"\b\d+\b", cand)
+                ):
+                    cand = cand.translate(str.maketrans("015", "OIS"))
+                return cand, i
     return (", ".join(merged) or None), (idxs[0] if idxs else None)
 
 
