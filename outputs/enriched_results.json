@@ -32,7 +32,7 @@
       "payment_mode": "Card Swipe",
       "fee_items": [
         {
-          "name": "AdmissionFee",
+          "name": "Admission Fee",
           "amount": 50.0
         },
         {
@@ -56,7 +56,7 @@
           "amount": 100.0
         },
         {
-          "name": "Sem.&Workshop",
+          "name": "Sem. & Workshop",
           "amount": 50.0
         },
         {
@@ -80,7 +80,7 @@
           "amount": 100.0
         },
         {
-          "name": "Develop.Fund",
+          "name": "Develop. Fund",
           "amount": 250.0
         },
         {
@@ -100,7 +100,7 @@
           "amount": 200.0
         },
         {
-          "name": "AshwamedhFee",
+          "name": "Ashwamedh Fee",
           "amount": 30.0
         },
         {
@@ -144,7 +144,7 @@
           "amount": 100.0
         },
         {
-          "name": "LYFee Dues",
+          "name": "LY Fee Dues",
           "amount": 0.0
         },
         {
@@ -160,7 +160,7 @@
           "amount": 10.0
         },
         {
-          "name": "CollegeFacility",
+          "name": "College Facility",
           "amount": 525.0
         },
         {
@@ -345,7 +345,7 @@
       "payment_mode": "Cash",
       "fee_items": [
         {
-          "name": "EligibilityFee",
+          "name": "Eligibility Fee",
           "amount": 650.0
         },
         {
@@ -361,7 +361,7 @@
           "amount": 25.0
         },
         {
-          "name": "CreditBaseCourseFee",
+          "name": "Credit Base Course Fee",
           "amount": 200.0
         },
         {
@@ -369,7 +369,7 @@
           "amount": 5000.0
         },
         {
-          "name": "DevelopmentFees",
+          "name": "Development Fees",
           "amount": 13422.0
         }
       ],
@@ -553,7 +553,7 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "R.H. Sapat College Of Engineering",
-      "student_name": "AbhishekMaroti Samrit",
+      "student_name": "Abhishek Maroti Samrit",
       "roll_number": null,
       "receipt_no": "073664-9-2024-841",
       "date": "10/09/2024",
@@ -750,7 +750,7 @@
           "amount": 10056.0
         },
         {
-          "name": "UniversityFees",
+          "name": "University Fees",
           "amount": 3145.0
         },
         {
@@ -758,7 +758,7 @@
           "amount": 500.0
         },
         {
-          "name": "ActivityFees",
+          "name": "Activity Fees",
           "amount": 1000.0
         },
         {
@@ -930,7 +930,7 @@
     "mode": "adaptive_pdf_ocr",
     "num_pages": 1,
     "num_lines": 20,
-    "elapsed_ms": 15880.8,
+    "elapsed_ms": 13499.1,
     "avg_source_confidence": 0.855,
     "input_quality": {
       "overall_quality": 0.904,
@@ -945,13 +945,13 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "Dr.Bhanuben Nanavati Career Development Centre",
+      "college_name": "Dr. Bhanuben Nanavati Career Development Centre",
       "student_name": "RISHITAVINAYJAIN",
       "roll_number": null,
       "receipt_no": "20",
       "date": "19-05-2023",
       "academic_year": "2023-2024",
-      "course": "P.G.DIPLOMA IN ARTS BASED THERAPY (1YEAR)",
+      "course": "P.G. DIPLOMA IN ARTS BASED THE RAPY (1 YEAR)",
       "payment_mode": "Cheque",
       "fee_items": [
         {
@@ -963,30 +963,30 @@
           "amount": 22900.0
         },
         {
-          "name": "MAINTENANCE-DEVFEES",
+          "name": "MAINTENANCE - DEV FEES",
           "amount": 1500.0
         },
         {
-          "name": "IDENTITYCARDFEES",
+          "name": "IDENTITY CARD FEES",
           "amount": 100.0
         },
         {
-          "name": "SUPERVISIONCHARGES",
+          "name": "SUPERVISION CHARGES",
           "amount": 4000.0
         },
         {
-          "name": "MATERIALFEES",
+          "name": "MATERIAL FEES",
           "amount": 17500.0
         },
         {
-          "name": "MISCELLANEOUSFEES",
+          "name": "MISCELLANEOUS FEES",
           "amount": 7500.0
         }
       ],
       "fee_sum": 55000.0,
       "total_amount": 55000.0,
-      "full_text_preview": "Dr.Bhanuben Nanavati Career Development Centre Name:RISHITAVINAYJAIN Conducted by AcademicYear:2023-2024 Shree Chandulal Nanavati Women's Institute & Girls' High School Mobile:9819744554 Vallabhbhai Road, Vile Parle (West), Mumbai-400056 CIasS : P.G.DIPLOMA IN ARTS BASED THERAPY (1YEAR) FEES RECEIPT Receipt No. : 20 Date:19-05-2023 Heads Amount ADMISSION FEES 1500 TUITION FEES 22900 MAINTENANCE-DEVFEES 1500 IDENTITYCARDFEES 100 SUPERVISIONCHARGES 4000 MATERIALFEES 17500 MISCELLANEOUSFEES 7500 Fe",
-      "full_text": "Dr.Bhanuben Nanavati Career Development Centre Name:RISHITAVINAYJAIN\nConducted by AcademicYear:2023-2024\nShree Chandulal Nanavati Women's Institute & Girls' High School Mobile:9819744554\nVallabhbhai Road, Vile Parle (West), Mumbai-400056 CIasS : P.G.DIPLOMA IN ARTS BASED THERAPY (1YEAR)\nFEES RECEIPT\nReceipt No. : 20\nDate:19-05-2023\nHeads Amount\nADMISSION FEES 1500\nTUITION FEES 22900\nMAINTENANCE-DEVFEES 1500\nIDENTITYCARDFEES 100\nSUPERVISIONCHARGES 4000\nMATERIALFEES 17500\nMISCELLANEOUSFEES 7500\nFees Paid: 55000 Payment Type: Cheque Cheque No.: 001361 DR. B.\nCheque Date.: 19-05-2023 Bank Name:ICICI BANK\nBranch Name: D.C\nSEAL & SIGN\nBalance amount: 0",
+      "full_text_preview": "Dr.Bhanuben Nanavati Career Development Centre Name:RISHITAVINAYJAIN Conducted by AcademicYear:2023-2024 Shree Chandulal Nanavati Women's Institute & Girls' High School Mobile:9819744554 Vallabhbhai Road, Vile Parle (West), Mumbai-400056 CIasS : P.G.DIPLOMA IN ARTS BASED THERAPY (1YEAR) FEES RECEIPT Receipt No. : 20 Date:19-05-2023 Heads Amount ADMISSION FEES 1500 TUITION FEES 22900 MAINTENANCE - DEV FEES 1500 IDENTITY CARD FEES 100 SUPERVISION CHARGES 4000 MATERIAL FEES 17500 MISCELLANEOUS FEES",
+      "full_text": "Dr.Bhanuben Nanavati Career Development Centre Name:RISHITAVINAYJAIN\nConducted by AcademicYear:2023-2024\nShree Chandulal Nanavati Women's Institute & Girls' High School Mobile:9819744554\nVallabhbhai Road, Vile Parle (West), Mumbai-400056 CIasS : P.G.DIPLOMA IN ARTS BASED THERAPY (1YEAR)\nFEES RECEIPT\nReceipt No. : 20\nDate:19-05-2023\nHeads Amount\nADMISSION FEES 1500\nTUITION FEES 22900\nMAINTENANCE - DEV FEES 1500\nIDENTITY CARD FEES 100\nSUPERVISION CHARGES 4000\nMATERIAL FEES 17500\nMISCELLANEOUS FEES 7500\nFees Paid: 55000 Payment Type: Cheque Cheque No.: 001361 DR. B.\nCheque Date.: 19-05-2023 Bank Name:ICICI BANK\nBranch Name: D.C\nSEAL & SIGN\nBalance amount: 0",
       "page_sources": {
         "1": "ocr_fallback"
       }
@@ -1160,7 +1160,7 @@
       "receipt_no": "145446",
       "date": "26-09-2023",
       "academic_year": null,
-      "course": "7819 M.B.A.CBCS(Distance Mode)",
+      "course": "7819 M.B.A. CBCS (Distance Mode)",
       "payment_mode": "UPI",
       "fee_items": [
         {
@@ -1180,7 +1180,7 @@
           "amount": 20030.0
         },
         {
-          "name": "ExaminationLateFee",
+          "name": "Examination Late Fee",
           "amount": 0.0
         },
         {
@@ -1192,11 +1192,11 @@
           "amount": 20.0
         },
         {
-          "name": "Sale of S.I.M.Fee",
+          "name": "Sale of S.I.M. Fee",
           "amount": 0.0
         },
         {
-          "name": "ProspectusFee",
+          "name": "Prospectus Fee",
           "amount": 20.0
         },
         {
@@ -1204,7 +1204,7 @@
           "amount": 50.0
         },
         {
-          "name": "Study CentreFee",
+          "name": "Study Centre Fee",
           "amount": 775.0
         },
         {
@@ -1394,7 +1394,7 @@
       "payment_mode": "ONLINE",
       "fee_items": [
         {
-          "name": "StudentBenevolent Fund",
+          "name": "Student Benevolent Fund",
           "amount": 600.0
         },
         {
@@ -1418,15 +1418,15 @@
           "amount": 250.0
         },
         {
-          "name": "RefundableFee",
+          "name": "Refundable Fee",
           "amount": 3150.0
         },
         {
-          "name": "HostelAmenitiesFund",
+          "name": "Hostel Amenities Fund",
           "amount": 1800.0
         },
         {
-          "name": "AdmissionFees",
+          "name": "Admission Fees",
           "amount": 2550.0
         },
         {
@@ -1434,15 +1434,15 @@
           "amount": 850.0
         },
         {
-          "name": "MedicalExaminationFees",
+          "name": "Medical Examination Fees",
           "amount": 500.0
         },
         {
-          "name": "Modernisation&UpgradationFees",
+          "name": "Modernisation & Upgradation Fees",
           "amount": 2900.0
         },
         {
-          "name": "ExaminationFees",
+          "name": "Examination Fees",
           "amount": 1150.0
         },
         {
@@ -1450,11 +1450,11 @@
           "amount": 600.0
         },
         {
-          "name": "IdentityCardFees",
+          "name": "Identity Card Fees",
           "amount": 600.0
         },
         {
-          "name": "Provisional CertificateFees",
+          "name": "Provisional Certificate Fees",
           "amount": 600.0
         },
         {
@@ -1466,19 +1466,19 @@
           "amount": 2000.0
         },
         {
-          "name": "HostelSeatRent/PostGraduate",
+          "name": "Hostel Seat Rent/Post Graduate",
           "amount": 2300.0
         },
         {
-          "name": "Hostel EstablishmentCharges",
+          "name": "Hostel Establishment Charges",
           "amount": 3450.0
         },
         {
-          "name": "Mess EstablishmentCharges",
+          "name": "Mess Establishment Charges",
           "amount": 1800.0
         },
         {
-          "name": "Water&ElectricityCharges (Hostel)",
+          "name": "Water & Electricity Charges (Hostel)",
           "amount": 3450.0
         }
       ],
@@ -1649,7 +1649,7 @@
       "receipt_no": "YCCE/RCPT/ST/7118/2024-2025",
       "date": "Aug 14.2024",
       "academic_year": "2024-2025",
-      "course": "M.Tech.Structural Engineering",
+      "course": "M. Tech. Structural Engineering",
       "payment_mode": "DD",
       "fee_items": [
         {
@@ -2033,8 +2033,8 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "TRINITYACADEMYOFENGINEERING",
-      "student_name": "AakashGopal Meghavath",
+      "college_name": "TRINITY ACADEMY OF ENGINEERING",
+      "student_name": "Aakash Gopal Meghavath",
       "roll_number": null,
       "receipt_no": "040924/12186",
       "date": "04-Sep-2024",
@@ -2043,7 +2043,7 @@
       "payment_mode": "Online",
       "fee_items": [
         {
-          "name": "StudentPaid College Fee",
+          "name": "Student Paid College Fee",
           "amount": 30000.0
         }
       ],
@@ -2216,7 +2216,7 @@
       "payment_mode": "Fund Transtor",
       "fee_items": [
         {
-          "name": "CRAOIT BASE COURSE FEEMSS",
+          "name": "CRAOIT BASE COURSE FEE MSS",
           "amount": 2000.0
         },
         {
@@ -2507,7 +2507,7 @@
           "amount": 1000.0
         },
         {
-          "name": "AdmissionFees",
+          "name": "Admission Fees",
           "amount": 2000.0
         },
         {
@@ -2681,7 +2681,7 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "The Instituteof CharteredAccountants of India",
+      "college_name": "The Institute of Chartered Accountants of India",
       "student_name": "SHAHRISHIRAKESH",
       "roll_number": "APP3249484",
       "receipt_no": "900527380",
@@ -2691,7 +2691,7 @@
       "payment_mode": null,
       "fee_items": [
         {
-          "name": "PaymentAmount",
+          "name": "Payment Amount",
           "amount": 18000.0
         }
       ],
@@ -2859,13 +2859,13 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "PUN Zeal Institutes of Business Administration,Computer Application",
+      "college_name": "PUN Zeal Institutes of Business Administration, Computer Application",
       "student_name": "BAVDHANKARGAURAVPRAKASH",
       "roll_number": "524C10107",
       "receipt_no": "5MCA-F-241351",
       "date": "07October2024",
       "academic_year": null,
-      "course": "Masterof Computer Application",
+      "course": "Master of Computer Application",
       "payment_mode": "Online",
       "fee_items": [
         {
@@ -3083,7 +3083,7 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "Dr DYPatil School of Mianagement",
+      "college_name": "Dr DY Patil School of Mianagement",
       "student_name": "MARNE VAISHNAVI ABHIJEET",
       "roll_number": "MB24122957",
       "receipt_no": "1785",
@@ -3477,12 +3477,12 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "JAIN ONLINE",
-      "student_name": "MarlechaAkanksha",
+      "student_name": "Marlecha Akanksha",
       "roll_number": "OPEN24JUL116443",
       "receipt_no": null,
       "date": "19/08/2024",
       "academic_year": null,
-      "course": "MBA(OnlineMode)",
+      "course": "MBA (Online Mode)",
       "payment_mode": "Online",
       "fee_items": [
         {
@@ -3648,7 +3648,7 @@
     "fields": {
       "document_type": "fee_receipt",
       "college_name": "Jaysingpur College Jaysingpur, Sr. College",
-      "student_name": "PatilPratikDattalray",
+      "student_name": "Patil Pratik Dattalray",
       "roll_number": "20",
       "receipt_no": "84",
       "date": "20-11-2021",
@@ -3713,19 +3713,19 @@
           "amount": 30.0
         },
         {
-          "name": "LaboratoryFee",
+          "name": "Laboratory Fee",
           "amount": 7500.0
         },
         {
-          "name": "AlumniAsso.Fee",
+          "name": "Alumni Asso. Fee",
           "amount": 50.0
         },
         {
-          "name": "YouthFestival",
+          "name": "Youth Festival",
           "amount": 65.0
         },
         {
-          "name": "MedicalHelpScheme",
+          "name": "Medical Help Scheme",
           "amount": 20.0
         },
         {
@@ -3733,7 +3733,7 @@
           "amount": 100.0
         },
         {
-          "name": "Lead CollegeFee",
+          "name": "Lead College Fee",
           "amount": 25.0
         },
         {
@@ -3749,7 +3749,7 @@
           "amount": 100.0
         },
         {
-          "name": "AdmissionFee",
+          "name": "Admission Fee",
           "amount": 10.0
         },
         {
@@ -3757,7 +3757,7 @@
           "amount": 100.0
         },
         {
-          "name": "InternetFee",
+          "name": "Internet Fee",
           "amount": 200.0
         },
         {
@@ -3949,7 +3949,7 @@
       "payment_mode": "Cash",
       "fee_items": [
         {
-          "name": "TUITIONFEES",
+          "name": "TUITION FEES",
           "amount": 15000.0
         }
       ],
@@ -4107,9 +4107,9 @@
     "document_type": "fee_receipt",
     "mode": "adaptive_pdf_ocr",
     "num_pages": 1,
-    "num_lines": 41,
-    "elapsed_ms": 26104.4,
-    "avg_source_confidence": 0.804,
+    "num_lines": 36,
+    "elapsed_ms": 28945.0,
+    "avg_source_confidence": 0.819,
     "input_quality": {
       "overall_quality": 0.846,
       "pages": 1,
@@ -4119,30 +4119,25 @@
     },
     "preprocessing_applied": [
       "bilateral_denoise",
-      "clahe_contrast",
-      "multicolumn_grid"
+      "clahe_contrast"
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "ASHOKRAOMANEGROUPOFINSTITUTIONS",
+      "college_name": "ASHOKRAO MANE GROUP OF INSTI TUTIONS",
       "student_name": "DONGAREVIVEKVIJAY",
       "roll_number": "49",
       "receipt_no": "MU0111",
       "date": "21/12/2021",
       "academic_year": "2021-2022",
-      "course": "MBA-FIRSTYEAR",
+      "course": "MBA-FIRST YEAR",
       "payment_mode": "Cash",
       "fee_items": [
         {
-          "name": "Fee Name Amount (Rs.)",
-          "amount": 0.0
-        },
-        {
-          "name": "ELIGIBILITYFEE",
+          "name": "ELIGIBILITY FEE",
           "amount": 100.0
         },
         {
-          "name": "LEADCOLLEGEFEE",
+          "name": "LEAD COLLEGE FEE",
           "amount": 50.0
         },
         {
@@ -4150,15 +4145,15 @@
           "amount": 50.0
         },
         {
-          "name": "STUDENTINSURANCEFEE",
+          "name": "STUDENT INSURANCE FEE",
           "amount": 20.0
         },
         {
-          "name": "ASHWAMEDHFEE",
+          "name": "ASHWAMEDH FEE",
           "amount": 24.0
         },
         {
-          "name": "PRO-RATAFEE",
+          "name": "PRO-RATA FEE",
           "amount": 25.0
         },
         {
@@ -4166,7 +4161,7 @@
           "amount": 5.0
         },
         {
-          "name": "YOUTHFESTIVALFEE",
+          "name": "YOUTH FESTIVAL FEE",
           "amount": 65.0
         },
         {
@@ -4178,7 +4173,7 @@
           "amount": 10.0
         },
         {
-          "name": "REGISTRATIONFEE",
+          "name": "REGISTRATION FEE",
           "amount": 60.0
         },
         {
@@ -4186,18 +4181,18 @@
           "amount": 1350.0
         },
         {
-          "name": "STUDENTWELFAIREFUND",
+          "name": "STUDENT WELFAIRE FUND",
           "amount": 50.0
         },
         {
-          "name": "YOUTHHOSTELFEE",
+          "name": "YOU TH HOSTEL FEE",
           "amount": 50.0
         }
       ],
       "fee_sum": 1869.0,
       "total_amount": 1869.0,
-      "full_text_preview": "1920 2]-22 Shri Balassheb Mane Shikshan Prasarak Mandal's ASHOKRAOMANEGROUPOFINSTITUTIONS FACULTYOFMBA Vathar Tarf Vadgaon, Tal.Hatkanangle, Dist.Kolhapur 416112 Ph.(0230) 2407740 Website:www.amgoi.org Receipt (Student Copy) Reg.No.: 772 Roll No : 49 Receipt No. : MU0111 Name:DONGAREVIVEKVIJAY Date:21/12/2021 Gender: Male Year : 2021-2022 CIasS :MBA-FIRSTYEAR Paying Catagory: Paying Sr. No. 0 10 12 13 14 Fee Name Amount (Rs.) 0 ELIGIBILITYFEE 100.00 LEADCOLLEGEFEE 50.00 E-FACILITY FEE 50.00 STUD",
-      "full_text": "1920 2]-22\nShri Balassheb Mane Shikshan Prasarak Mandal's\nASHOKRAOMANEGROUPOFINSTITUTIONS\nFACULTYOFMBA\nVathar Tarf Vadgaon, Tal.Hatkanangle, Dist.Kolhapur 416112\nPh.(0230) 2407740 Website:www.amgoi.org\nReceipt (Student Copy)\nReg.No.: 772 Roll No : 49 Receipt No. : MU0111\nName:DONGAREVIVEKVIJAY Date:21/12/2021\nGender: Male Year : 2021-2022\nCIasS :MBA-FIRSTYEAR\nPaying Catagory: Paying\nSr. No. 0\n10\n12\n13\n14\nFee Name Amount (Rs.) 0\nELIGIBILITYFEE 100.00\nLEADCOLLEGEFEE 50.00\nE-FACILITY FEE 50.00\nSTUDENTINSURANCEFEE 20.00\nASHWAMEDHFEE 24.00\nPRO-RATAFEE 25.00\nDIV-PRO-RATA 5.00\nYOUTHFESTIVALFEE 65.00\nNSS FEE 10.00\nAPTKALIN FEE 10.00\nREGISTRATIONFEE 60.00\nEXAM FEE. 1,350.00\nSTUDENTWELFAIREFUND 50.00\nYOUTHHOSTELFEE 50.00\nReceivedByCash\nRsInWords:ONETHOUSANDEIGHTHUNDRED Total 1.869.00\nSIXTY-NINE ONLY May Group'\nNote:ReceiptsubjecttorealisationofDemandDraft.\nFees once paid will not be refunded. Tal. Hatkanangale\nDkoihapur\nNC.Section\nSigbtreOfStudent Signatureof.Cashier.e Seal\nlartVao",
+      "full_text_preview": "1920 2]-22 Shri Balassheb Mane Shikshan Prasarak Mandal's ASHOKRAO MANE GROUP OF INSTITUTIONS FACULTY OF MBA Vathar Tarf Vadgaon, Tal.Hatkanangle, Dist.Kolhapur 416112 Ph.(0230) 2407740 Website:www.amgoi.org Receipt (Student Copy) Reg.No.: 772 Roll No : 49 Receipt No. : MU0111 Name:DONGAREVIVEKVIJAY Date:21/12/2021 Gender: Male Year : 2021-2022 CIasS :MBA-FIRSTYEAR Paying Catagory: Paying Sr. No. Fee Name Amount (Rs.) ELIGIBILITY FEE 100.00 LEAD COLLEGE FEE 50.00 E-FACILITY FEE 50.00 STUDENT INS",
+      "full_text": "1920 2]-22\nShri Balassheb Mane Shikshan Prasarak Mandal's\nASHOKRAO MANE GROUP OF INSTITUTIONS\nFACULTY OF MBA\nVathar Tarf Vadgaon, Tal.Hatkanangle, Dist.Kolhapur 416112\nPh.(0230) 2407740 Website:www.amgoi.org\nReceipt (Student Copy)\nReg.No.: 772 Roll No : 49 Receipt No. : MU0111\nName:DONGAREVIVEKVIJAY Date:21/12/2021\nGender: Male Year : 2021-2022\nCIasS :MBA-FIRSTYEAR\nPaying Catagory: Paying\nSr. No. Fee Name Amount (Rs.)\nELIGIBILITY FEE 100.00\nLEAD COLLEGE FEE 50.00\nE-FACILITY FEE 50.00\nSTUDENT INSURANCE FEE 20.00\nASHWAMEDH FEE 24.00\nPRO-RATAFEE 25.00\nDIV-PRO-RATA 5.00\nYOUTH FESTIVAL FEE 65.00\nNSS FEE 10.00\n10 APTKALIN FEE 10.00\nREGISTRATION FEE 60.00\n12 EXAM FEE. 1,350.00\n13 STUDENT WELFAIRE FUND 50.00\n14 YOU TH HOSTEL FEE 50.00\nReceived By Cash\nRs In Words : ONE THOUSAND EIGHT HUNDRED Total 1.869.00\nSIXTY-NINE ONLY May Group'\nNote : Receipt subject to realisation of Demand Draft.\nFees once paid will not be refunded. Tal. Hatkanangale\nDkoihapur\nNC.Section\nSigbtreOfStudent Signatureof.Cashier.e Seal\nlartVao",
       "page_sources": {
         "1": "ocr_fallback"
       }
@@ -4212,7 +4207,7 @@
       "academic_year": 0.874,
       "course": 0.834,
       "payment_mode": 0.879,
-      "fee_sum": 0.849,
+      "fee_sum": 0.855,
       "total_amount": 0.831
     },
     "overall_confidence": 0.867,
@@ -4290,11 +4285,11 @@
         "reason": "strong measurable signals"
       },
       "fee_sum": {
-        "source_ocr": 0.804,
+        "source_ocr": 0.819,
         "format_match": 1.0,
         "multi_pass_agreement": 0.75,
         "input_quality": 0.846,
-        "final_score": 0.849,
+        "final_score": 0.855,
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
@@ -4319,7 +4314,7 @@
     "conflicts": [],
     "evidence": {
       "college_name": {
-        "source_text": "ASHOKRAOMANEGROUPOFINSTITUTIONS"
+        "source_text": "ASHOKRAO MANE GROUP OF INSTITUTIONS"
       },
       "student_name": {
         "source_text": "Name:DONGAREVIVEKVIJAY Date:21/12/2021"
@@ -4340,13 +4335,13 @@
         "source_text": "CIasS :MBA-FIRSTYEAR"
       },
       "payment_mode": {
-        "source_text": "ReceivedByCash"
+        "source_text": "Received By Cash"
       },
       "total_amount": {
-        "source_text": "RsInWords:ONETHOUSANDEIGHTHUNDRED Total 1.869.00"
+        "source_text": "Rs In Words : ONE THOUSAND EIGHT HUNDRED Total 1.869.00"
       },
       "fee_sum": {
-        "source_text": "sum of 15 fee items = 1869.00",
+        "source_text": "sum of 14 fee items = 1869.00",
         "derived": true
       }
     }
@@ -4392,7 +4387,7 @@
           "amount": 330.0
         },
         {
-          "name": "LibraryFee",
+          "name": "Library Fee",
           "amount": 100.0
         },
         {
@@ -4432,7 +4427,7 @@
           "amount": 30.0
         },
         {
-          "name": "AshwamedhFee",
+          "name": "Ashwamedh Fee",
           "amount": 30.0
         },
         {
@@ -4444,7 +4439,7 @@
           "amount": 25.0
         },
         {
-          "name": "SUKInsurance",
+          "name": "SUK Insurance",
           "amount": 70.0
         },
         {
@@ -4472,7 +4467,7 @@
           "amount": 50.0
         },
         {
-          "name": "OverHeadCharges",
+          "name": "Over Head Charges",
           "amount": 1000.0
         }
       ],
@@ -4645,7 +4640,7 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "YashwantraoChavan Warana Mahavidyalaya(PG)",
+      "college_name": "Yashwantrao Chavan Warana Mahavidyalaya (PG)",
       "student_name": "Madane Rutuja Raghunath",
       "roll_number": "86",
       "receipt_no": "149",
@@ -4655,15 +4650,15 @@
       "payment_mode": "Cash",
       "fee_items": [
         {
-          "name": "P.G.Center",
+          "name": "P.G. Center",
           "amount": 5000.0
         },
         {
-          "name": "P.G.Registration Fee",
+          "name": "P.G. Registration Fee",
           "amount": 10.0
         },
         {
-          "name": "UniversityExamFee",
+          "name": "University Exam Fee",
           "amount": 605.0
         }
       ],
@@ -4831,7 +4826,7 @@
     "mode": "adaptive_pdf_ocr",
     "num_pages": 1,
     "num_lines": 29,
-    "elapsed_ms": 6301.2,
+    "elapsed_ms": 22147.0,
     "avg_source_confidence": 0.835,
     "input_quality": {
       "overall_quality": 0.879,
@@ -4847,7 +4842,7 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "Rajarambapu Institute of Technology,(MBA)",
+      "college_name": "Rajarambapu Institute of Technology, (MBA)",
       "student_name": "JADHAV AADITI DILIP",
       "roll_number": "2240005",
       "receipt_no": "0000553",
@@ -4904,7 +4899,7 @@
       "fee_sum": 60166.0,
       "total_amount": 60166.0,
       "full_text_preview": "K.E.Society Rajarambapu Institute of Technology,(MBA) Rajaramnagar. Sakharale (Istampur). Tal.Wawa, Dist.Sanglt, Pin. 415414 Challan No:0000553 2022-2023 STUDENTCOPY Rajarambapu Sahakari Bank Ltd., Peth Extn. ension Counter RiT, Rajaramnagar Post Sakharale, Tal. Walwa, Dist. Sangli (M.S.) 415 4 AC No. 11 Date:29/10/2022 Received from JADHAV AADITI DILIP Roll No 2240005 Enroll No 2240005 Class : First Year M.B.A. Master of Business Administration No. Particular Rs. 402001 TUTIONFEE 41305.00 40200",
-      "full_text": "K.E.Society\nRajarambapu Institute of Technology,(MBA)\nRajaramnagar. Sakharale (Istampur). Tal.Wawa, Dist.Sanglt, Pin. 415414\nChallan No:0000553 2022-2023 STUDENTCOPY\nRajarambapu Sahakari Bank Ltd., Peth Extn.\nension Counter RiT, Rajaramnagar Post Sakharale, Tal. Walwa, Dist. Sangli (M.S.) 415 4\nAC No. 11 Date:29/10/2022\nReceived from JADHAV AADITI DILIP\nRoll No 2240005 Enroll No 2240005\nClass : First Year M.B.A. Master of Business\nAdministration\nNo. Particular Rs.\n402001 TUTIONFEE 41305.00\n402005 DEVELOPMENT FEE 12391.00\n402012 S.U.FEES &MISCELLANEOUS 325.00\n403002 STUDENT SERVICE CHARGES 665.00\n107029 ELIGIBILITY 100.00\n13 309005 EXAMFEE (AUTONOMUS) 3000.00\n15 213008 LIBRARY DEPOSIT 2000.00\n16 402028 P.G.REGISTRATION FEE 60.00\n107046 DIGITAL I CARD 200.00\n18 107052 SUK Students &Parents Kalyan Nidhi 100.00\n19 107053 SUK Students Accident & Medical 20.00\nRs. (ln words) : Total Rs. 60166.00\nRs. Sixty Thousand One Hundred Sixty Six Only\nADJalhgy :\ntudenr'sSignature\nParticulars of ChequelDDNo Rajaramnagar\nCheque/ D.D.No",
+      "full_text": "K.E.Society\nRajarambapu Institute of Technology,(MBA)\nRajaramnagar. Sakharale (Istampur). Tal.Wawa, Dist.Sanglt, Pin. 415414\nChallan No:0000553 2022-2023 STUDENTCOPY\nRajarambapu Sahakari Bank Ltd., Peth Extn.\nension Counter RiT, Rajaramnagar Post Sakharale, Tal. Walwa, Dist. Sangli (M.S.) 415 4\nAC No. 11 Date:29/10/2022\nReceived from JADHAV AADITI DILIP\nRoll No 2240005 Enroll No 2240005\nClass : First Year M.B.A. Master of Business\nAdministration\nNo. Particular Rs.\n402001 TUTIONFEE 41305.00\n402005 DEVELOPMENT FEE 12391.00\n402012 S.U.FEES &MISCELLANEOUS 325.00\n403002 STUDENT SERVICE CHARGES 665.00\n107029 ELIGIBILITY 100.00\n13 309005 EXAMFEE (AUTONOMUS) 3000.00\n15 213008 LIBRARY DEPOSIT 2000.00\n16 402028 P.G.REGISTRATION FEE 60.00\n107046 DIGITAL I CARD 200.00\n18 107052 SUK Students &Parents Kalyan Nidhi 100.00\n19 107053 SUKStudentsAccident&Medical 20.00\nRs. (ln words) : Total Rs. 60166.00\nRs. Sixty Thousand One Hundred Sixty Six Only\nADJalhgy :\ntudenr'sSignature\nParticulars of ChequelDDNo Rajaramnagar\nCheque/ D.D.No",
       "page_sources": {
         "1": "ocr_fallback"
       }
@@ -5072,7 +5067,7 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "SHIVAJI UNIVRESITY,KOLHAPUR",
+      "college_name": "SHIVAJI UNIVRESITY, KOLHAPUR",
       "student_name": null,
       "roll_number": null,
       "receipt_no": "64969",
@@ -5082,7 +5077,7 @@
       "payment_mode": "Debit/Credil Catd",
       "fee_items": [
         {
-          "name": "RECEIPT FOR STUDENT, PARENTS,TEACHERAND ADMINISTRATIVE STAFFWELFAREFUND",
+          "name": "RECEIPT FOR STUDENT, PARENTS, TEACHER AND ADMINISTRATIVE STAFF WELFARE FUND",
           "amount": 50.0
         },
         {
@@ -5122,11 +5117,11 @@
           "amount": 0.0
         },
         {
-          "name": "Fens farNSs SeitFinance Unit",
+          "name": "Fens far NSs Seit Finance Unit",
           "amount": 10.0
         },
         {
-          "name": "C,L.M.CFen",
+          "name": "C, L.M. CFen",
           "amount": 0.0
         },
         {
@@ -5158,7 +5153,7 @@
           "amount": 10.0
         },
         {
-          "name": "AstwamedhFee",
+          "name": "Astwamedh Fee",
           "amount": 0.0
         },
         {
@@ -5170,7 +5165,7 @@
           "amount": 20.0
         },
         {
-          "name": "YOUTHHOSTEL",
+          "name": "YOUTH HOSTEL",
           "amount": 50.0
         },
         {
@@ -5426,7 +5421,7 @@
           "amount": 0.0
         },
         {
-          "name": "Re fund(Refundable)",
+          "name": "Re fund (Refundable)",
           "amount": 29000.0
         }
       ],
@@ -5662,7 +5657,7 @@
     "mode": "adaptive_pdf_ocr",
     "num_pages": 1,
     "num_lines": 12,
-    "elapsed_ms": 8994.2,
+    "elapsed_ms": 14239.7,
     "avg_source_confidence": 0.85,
     "input_quality": {
       "overall_quality": 0.665,
@@ -5678,7 +5673,7 @@
     ],
     "fields": {
       "document_type": "fee_receipt",
-      "college_name": "KRISTUJYOTICOLLEGEOF TECHNOLOGIES",
+      "college_name": "KRISTUJYOTI COLLEGE OF TECHNOLOGIES",
       "student_name": "DEVIKA BABU",
       "roll_number": "1721",
       "receipt_no": "156700",
@@ -5688,14 +5683,14 @@
       "payment_mode": "Cash",
       "fee_items": [
         {
-          "name": "STOREADVANCE",
+          "name": "STORE ADVANCE",
           "amount": 5200.0
         }
       ],
       "fee_sum": 5200.0,
       "total_amount": 5200.0,
-      "full_text_preview": "KRISTUJYOTICOLLEGEOF TECHNOLOGIES KOTTYAM FeeReceipt CASH BIllNo:156700 BiDate:27/10/2021 Name :DEVIKA BABU(1721) Admn No:1721 Class : MCA Semester: 1 St No Particuiars Amount STOREADVANCE 5200.00 TOTAL 5.200.00 Rupees Five Thousand Two Hundred .only N.B:Fees once remitted will not berefunded Cashier/Accountat",
-      "full_text": "KRISTUJYOTICOLLEGEOF TECHNOLOGIES\nKOTTYAM\nFeeReceipt CASH\nBIllNo:156700 BiDate:27/10/2021\nName :DEVIKA BABU(1721) Admn No:1721\nClass : MCA Semester: 1\nSt No Particuiars Amount\nSTOREADVANCE 5200.00\nTOTAL 5.200.00\nRupees Five Thousand Two Hundred .only\nN.B:Fees once remitted will not berefunded\nCashier/Accountat",
+      "full_text_preview": "KRISTUJYOTICOLLEGEOF TECHNOLOGIES KOTTYAM FeeReceipt CASH BIllNo:156700 BiDate:27/10/2021 Name :DEVIKA BABU(1721) Admn No:1721 Class : MCA Semester: 1 St No Particuiars Amount STORE ADVANCE 5200.00 TOTAL 5.200.00 Rupees Five Thousand Two Hundred .only N.B:Fees once remitted will not berefunded Cashier/Accountat",
+      "full_text": "KRISTUJYOTICOLLEGEOF TECHNOLOGIES\nKOTTYAM\nFeeReceipt CASH\nBIllNo:156700 BiDate:27/10/2021\nName :DEVIKA BABU(1721) Admn No:1721\nClass : MCA Semester: 1\nSt No Particuiars Amount\nSTORE ADVANCE 5200.00\nTOTAL 5.200.00\nRupees Five Thousand Two Hundred .only\nN.B:Fees once remitted will not berefunded\nCashier/Accountat",
       "page_sources": {
         "1": "ocr_fallback"
       }
@@ -5847,7 +5842,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 13260.4,
+    "elapsed_ms": 14086.1,
     "avg_source_confidence": 0.805,
     "input_quality": {
       "width": 338,
@@ -5871,7 +5866,7 @@
     ],
     "fields": {
       "store_name": "POTAMOS SEA FOOD RESTAURANT",
-      "store_address": null,
+      "store_address": "POTAMOS LIOPETRIOY",
       "phone": "99658243",
       "date": "05/04/2015",
       "time": "13:33:23",
@@ -5885,7 +5880,7 @@
       "items": [
         {
           "quantity": 1,
-          "name": "FreshFish250g",
+          "name": "Fresh Fish 250g",
           "price": 14.5
         },
         {
@@ -5905,18 +5900,16 @@
         },
         {
           "quantity": 1,
-          "name": "Keo63cl",
+          "name": "Keo 63cl",
           "price": 3.5
         }
       ],
-      "full_text": "POTAMOS\nSEA FOOD RESTAURANT\nPOTAM05L10PETR10Y-TEL:99658243\nCashierCoshler\nVATNO:10246938W\nDate 05/04/2015 13:33:23Ttcket:0\nTable Statenent\nTABLE:54\nIten Qty/grPrice Total\nFreshFish250g 14.50 14.50\nFresh Kalamari La 15.90 15.90\nCyprlot Village S 6.50 6.50\nTahini 2.00 2.00\nKeo63cl 3.50 3.50\nGross Anmount: 42.40\nDiscount Ancunt: 0.00\nTOTALAMOUNT 42.40\nVATAmountInc.3.50"
+      "full_text": "POTAMOS\nSEA FOOD RESTAURANT\nPOTAM05 L10PETR10Y - TEL: 99658243\nCashierCoshler\nVATNO:10246938W\nDate 05/04/2015 13:33:23Ttcket:0\nTable Statenent\nTABLE:54\nIten Qty/grPrice Total\nFresh Fish 250g 14.50 14.50\nFresh Kalamari La 15.90 15.90\nCyprlot Village S 6.50 6.50\nTahini 2.00 2.00\nKeo63cl 3.50 3.50\nGross Anmount: 42.40\nDiscount Ancunt: 0.00\nTOTALAMOUNT 42.40\nVATAmountInc.3.50"
     },
-    "null_reasons": {
-      "store_address": "not_found_in_document"
-    },
+    "null_reasons": {},
     "confidence": {
       "store_name": 0.889,
-      "store_address": null,
+      "store_address": 0.889,
       "phone": 0.889,
       "date": 0.903,
       "time": 0.903,
@@ -5931,6 +5924,15 @@
     "overall_confidence": 0.888,
     "confidence_breakdown": {
       "store_name": {
+        "source_ocr": 0.835,
+        "format_match": 1.0,
+        "multi_pass_agreement": 1.0,
+        "input_quality": 0.698,
+        "final_score": 0.889,
+        "is_uncertain": false,
+        "reason": "strong measurable signals"
+      },
+      "store_address": {
         "source_ocr": 0.835,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
@@ -6034,9 +6036,11 @@
       "store_name": {
         "source_text": "POTAMOS"
       },
-      "store_address": null,
+      "store_address": {
+        "source_text": "POTAMOS LIOPETRIOY"
+      },
       "phone": {
-        "source_text": "POTAM05L10PETR10Y-TEL:99658243"
+        "source_text": "POTAM05 L10PETR10Y - TEL: 99658243"
       },
       "date": {
         "source_text": "Date 05/04/2015 13:33:23Ttcket:0"
@@ -6071,7 +6075,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 29,
-    "elapsed_ms": 22315.2,
+    "elapsed_ms": 24196.9,
     "avg_source_confidence": 0.84,
     "input_quality": {
       "width": 562,
@@ -6096,7 +6100,7 @@
     ],
     "fields": {
       "store_name": "Haveli Restaurant",
-      "store_address": "1900 Canterbury Red, Sacramento,CA, United States, 95815",
+      "store_address": "1900 Canterbury Red, Sacramento, CA, United States, 95815",
       "phone": "916-333-1186",
       "date": "July 9, 2016",
       "time": "9:43 PM",
@@ -6140,12 +6144,12 @@
         },
         {
           "quantity": 1,
-          "name": "Haveli MixGrill.Plater (tamily Style)",
+          "name": "Haveli Mix Grill. Plater (tamily Style)",
           "price": 39.99
         },
         {
           "quantity": 1,
-          "name": "ChickenSamosa",
+          "name": "Chicken Samosa",
           "price": 4.99
         },
         {
@@ -6166,7 +6170,7 @@
     },
     "confidence": {
       "store_name": 0.926,
-      "store_address": 0.842,
+      "store_address": 0.934,
       "phone": 0.95,
       "date": 0.946,
       "time": 0.946,
@@ -6178,7 +6182,7 @@
       "gratuity": null,
       "total": 0.93
     },
-    "overall_confidence": 0.928,
+    "overall_confidence": 0.938,
     "confidence_breakdown": {
       "store_name": {
         "source_ocr": 0.843,
@@ -6192,11 +6196,11 @@
       "store_address": {
         "source_ocr": 0.864,
         "format_match": 1.0,
-        "multi_pass_agreement": 0.54,
+        "multi_pass_agreement": 1.0,
         "input_quality": 0.924,
-        "final_score": 0.842,
+        "final_score": 0.934,
         "is_uncertain": false,
-        "reason": "multi-pass disagreement (0.54)"
+        "reason": "strong measurable signals"
       },
       "phone": {
         "source_ocr": 0.903,
@@ -6285,7 +6289,7 @@
         "source_text": "Haveli Restaurant"
       },
       "store_address": {
-        "source_text": "1900 Canterbury Red, Sacramento,CA, United States, 95815"
+        "source_text": "1900 Canterbury Red, Sacramento, CA, United States, 95815"
       },
       "phone": {
         "source_text": "Tel:916-333-1186"
@@ -6321,7 +6325,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 14771.1,
+    "elapsed_ms": 17516.0,
     "avg_source_confidence": 0.73,
     "input_quality": {
       "width": 222,
@@ -6344,7 +6348,7 @@
       "clahe_contrast"
     ],
     "fields": {
-      "store_name": "NOOJLEHOUSE",
+      "store_name": "NOOJLE HOUSE",
       "store_address": null,
       "phone": null,
       "date": null,
@@ -6525,7 +6529,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 17,
-    "elapsed_ms": 9057.5,
+    "elapsed_ms": 9755.4,
     "avg_source_confidence": 0.832,
     "input_quality": {
       "width": 343,
@@ -6752,7 +6756,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 29,
-    "elapsed_ms": 17585.6,
+    "elapsed_ms": 21031.7,
     "avg_source_confidence": 0.787,
     "input_quality": {
       "width": 337,
@@ -6806,7 +6810,7 @@
       "discount": "not_found_in_document"
     },
     "confidence": {
-      "store_name": 0.71,
+      "store_name": 0.703,
       "store_address": 0.759,
       "phone": null,
       "date": 0.746,
@@ -6819,16 +6823,16 @@
       "gratuity": null,
       "total": 0.876
     },
-    "overall_confidence": 0.783,
+    "overall_confidence": 0.782,
     "confidence_breakdown": {
       "store_name": {
         "source_ocr": 0.807,
         "format_match": 1.0,
-        "multi_pass_agreement": 0.125,
+        "multi_pass_agreement": 0.091,
         "input_quality": 0.746,
-        "final_score": 0.71,
+        "final_score": 0.703,
         "is_uncertain": true,
-        "reason": "multi-pass disagreement (0.12)"
+        "reason": "multi-pass disagreement (0.09)"
       },
       "store_address": {
         "source_ocr": 0.79,
@@ -6908,34 +6912,34 @@
       {
         "type": "cross_attempt",
         "field": "store_name",
-        "explanation": "store_name differs between adaptive_preprocessed ('OLDCASTLE PUB') and baseline_raw ('ARIBELMSVr CK:1310/24/14').",
+        "explanation": "store_name differs between adaptive_preprocessed ('OLDCASTLE PUB') and baseline_raw ('DININGROOM').",
         "values": {
           "adaptive_preprocessed": "OLDCASTLE PUB",
-          "baseline_raw": "ARIBELMSVr CK:1310/24/14"
+          "baseline_raw": "DININGROOM"
         },
         "evidence": {
           "adaptive_preprocessed": {
             "source_text": "OLDCASTLE PUB"
           },
           "baseline_raw": {
-            "source_text": "ARIBELMSVrCK:1310/24/14"
+            "source_text": "DININGROOM"
           }
         }
       },
       {
         "type": "cross_attempt",
         "field": "store_address",
-        "explanation": "store_address differs between adaptive_preprocessed ('160 5ATH STREET') and baseline_raw ('16O W54THSTREET OLDCASTLEPUB, O125TALE.5Party1').",
+        "explanation": "store_address differs between adaptive_preprocessed ('160 5ATH STREET') and baseline_raw ('16O W54TH STREET OLDCASTLEPUB, O125TALE.5Party1').",
         "values": {
           "adaptive_preprocessed": "160 5ATH STREET",
-          "baseline_raw": "16O W54THSTREET OLDCASTLEPUB, O125TALE.5Party1"
+          "baseline_raw": "16O W54TH STREET OLDCASTLEPUB, O125TALE.5Party1"
         },
         "evidence": {
           "adaptive_preprocessed": {
             "source_text": "160 5ATH STREET"
           },
           "baseline_raw": {
-            "source_text": "16O W54THSTREET OLDCASTLEPUB, O125TALE.5Party1"
+            "source_text": "16O W54TH STREET OLDCASTLEPUB, O125TALE.5Party1"
           }
         }
       },
@@ -7023,7 +7027,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 12136.9,
+    "elapsed_ms": 10121.4,
     "avg_source_confidence": 0.807,
     "input_quality": {
       "width": 337,
@@ -7248,7 +7252,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 8968.5,
+    "elapsed_ms": 14098.9,
     "avg_source_confidence": 0.825,
     "input_quality": {
       "width": 337,
@@ -7272,7 +7276,7 @@
     "fields": {
       "store_name": "Dreamland Aqua Park",
       "store_address": "P.0. Box 655, Unn A1-Quwain, nited Arab Emirates",
-      "phone": "+971)6. 7681 888",
+      "phone": "(+971)6. 7681 888",
       "date": "24/04/2014",
       "time": "16:15",
       "server": null,
@@ -7439,7 +7443,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 8546.7,
+    "elapsed_ms": 8659.1,
     "avg_source_confidence": 0.834,
     "input_quality": {
       "width": 348,
@@ -7463,8 +7467,8 @@
     ],
     "fields": {
       "store_name": "Mission Beach Cafe",
-      "store_address": "198 Guerrero Street, SanFrancisco,CA 94132",
-      "phone": "415)861-0198",
+      "store_address": "198 Guerrero Street, San Francisco, CA 94132",
+      "phone": "(415)861-0198",
       "date": "2/19/2017",
       "time": "12:12:40 PM",
       "server": "Curt",
@@ -7477,7 +7481,7 @@
       "items": [
         {
           "quantity": 1,
-          "name": "HugeMimosa",
+          "name": "Huge Mimosa",
           "price": 12.0
         },
         {
@@ -7692,7 +7696,7 @@
         "source_text": "Mission Beach Cafe"
       },
       "store_address": {
-        "source_text": "198 Guerrero Street, SanFrancisco,CA 94132"
+        "source_text": "198 Guerrero Street, San Francisco, CA 94132"
       },
       "phone": {
         "source_text": "（415)861-0198"
@@ -7728,7 +7732,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 58790.4,
+    "elapsed_ms": 61136.8,
     "avg_source_confidence": 0.815,
     "input_quality": {
       "width": 3024,
@@ -7920,7 +7924,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 13208.3,
+    "elapsed_ms": 15038.1,
     "avg_source_confidence": 0.812,
     "input_quality": {
       "width": 457,
@@ -7959,7 +7963,7 @@
       "items": [
         {
           "quantity": 1,
-          "name": "SU / SACombo",
+          "name": "SU / SA Combo",
           "price": 29.95
         },
         {
@@ -8169,7 +8173,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 12866.6,
+    "elapsed_ms": 17954.5,
     "avg_source_confidence": 0.839,
     "input_quality": {
       "width": 338,
@@ -8193,9 +8197,9 @@
     ],
     "fields": {
       "store_name": "Bombay Blues Restaurant",
-      "store_address": "ZenwayBlvd, Frigale Bay., Saint Kitts and Nevis,0",
+      "store_address": "Zenway Blvd, Frigale Bay., Saint Kitts and Nevis, 0",
       "phone": "869-466-0166",
-      "date": "November8,2015",
+      "date": "November 8. 2015",
       "time": "8:33 PM",
       "server": null,
       "table": "5..2",
@@ -8212,12 +8216,12 @@
         },
         {
           "quantity": 1,
-          "name": "ChickenTikka ECS",
+          "name": "Chicken Tikka ECS",
           "price": 28.0
         },
         {
           "quantity": 1,
-          "name": "ShrimpCoconut EC",
+          "name": "Shrimp Coconut EC",
           "price": 50.0
         },
         {
@@ -8231,7 +8235,7 @@
           "price": 10.0
         }
       ],
-      "full_text": "BombayBluesRestaurant\nZenwayBlvd\nFrigale Bay.\nSaint Kitts and Nevis,0\nTel:869-466-0166\nPrintedNovember8.2015at8.33PM\nNovember8,2015at8:33PM Order#：15301\nTable.5..2guests\nPartyName:26\nTax#：617477\nSamosa ECS16.00\nChickenTikka ECS28.00\nShrimpCoconut EC$50.00\nVegetable Makhanwala EC$28.00\nGarlic Naan EC$10.00\nFood Total ECS132.00\nSub Total ECS132.00\n10%VAT ECS13.20\n2%IET ECS2.64\nGratuity (10%) ECS13.20\nTotal ECS161.04"
+      "full_text": "Bombay Blues Restaurant\nZenwayBlvd\nFrigale Bay.\nSaint Kitts and Nevis,0\nTel:869-466-0166\nPrinted November 8. 2015 at 8.33 PM\nNovember 8, 2015 at 8:33 PM Order#：15301\nTable.5..2guests\nPartyName:26\nTax#：617477\nSamosa ECS16.00\nChicken Tikka ECS28.00\nShrimp Coconut EC$50.00\nVegetable Makhanwala EC$28.00\nGarlic Naan EC$10.00\nFood Total ECS132.00\nSub Total ECS132.00\n10%VAT ECS13.20\n2%IET ECS2.64\nGratuity (10%) ECS13.20\nTotal ECS161.04"
     },
     "null_reasons": {
       "server": "not_found_in_document",
@@ -8241,7 +8245,7 @@
       "store_name": 0.923,
       "store_address": 0.917,
       "phone": 0.91,
-      "date": 0.906,
+      "date": 0.927,
       "time": 0.906,
       "server": null,
       "table": 0.845,
@@ -8251,7 +8255,7 @@
       "gratuity": 0.781,
       "total": 0.874
     },
-    "overall_confidence": 0.886,
+    "overall_confidence": 0.888,
     "confidence_breakdown": {
       "store_name": {
         "source_ocr": 0.892,
@@ -8281,11 +8285,11 @@
         "reason": "strong measurable signals"
       },
       "date": {
-        "source_ocr": 0.851,
+        "source_ocr": 0.902,
         "format_match": 1.0,
         "multi_pass_agreement": 1.0,
         "input_quality": 0.773,
-        "final_score": 0.906,
+        "final_score": 0.927,
         "is_uncertain": false,
         "reason": "strong measurable signals"
       },
@@ -8355,19 +8359,19 @@
     "conflicts": [],
     "evidence": {
       "store_name": {
-        "source_text": "BombayBluesRestaurant"
+        "source_text": "Bombay Blues Restaurant"
       },
       "store_address": {
-        "source_text": "ZenwayBlvd, Frigale Bay., Saint Kitts and Nevis,0"
+        "source_text": "Zenway Blvd, Frigale Bay., Saint Kitts and Nevis, 0"
       },
       "phone": {
         "source_text": "Tel:869-466-0166"
       },
       "date": {
-        "source_text": "November8,2015at8:33PM Order#：15301"
+        "source_text": "Printed November 8. 2015 at 8.33 PM"
       },
       "time": {
-        "source_text": "November8,2015at8:33PM Order#：15301"
+        "source_text": "November 8, 2015 at 8:33 PM Order#：15301"
       },
       "server": null,
       "table": {
@@ -8392,7 +8396,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 13734.8,
+    "elapsed_ms": 16929.7,
     "avg_source_confidence": 0.831,
     "input_quality": {
       "width": 338,
@@ -8460,7 +8464,7 @@
         },
         {
           "quantity": 1,
-          "name": "Bud Light Alunirm16 oz",
+          "name": "Bud Light Alunirm 16 oz",
           "price": 5.0
         }
       ],
@@ -8662,7 +8666,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 13,
-    "elapsed_ms": 11927.0,
+    "elapsed_ms": 10831.8,
     "avg_source_confidence": 0.79,
     "input_quality": {
       "width": 348,
@@ -8686,7 +8690,7 @@
     ],
     "fields": {
       "store_name": "Subway",
-      "store_address": "13097 S.Parker Rd.Unit B, Parker,C0,80134",
+      "store_address": "13097 S. Parker Rd. Unit B, Parker, C0, 80134",
       "phone": "303-841-7917",
       "date": "2/4/2017",
       "time": "1:34:58 pm",
@@ -8843,7 +8847,7 @@
         "source_text": "Subway#24037-0 Phone 303-841-7917"
       },
       "store_address": {
-        "source_text": "13097 S.Parker Rd.Unit B, Parker,C0,80134"
+        "source_text": "13097 S. Parker Rd. Unit B, Parker, C0, 80134"
       },
       "phone": {
         "source_text": "Subway#24037-0 Phone 303-841-7917"
@@ -8877,7 +8881,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 10312.2,
+    "elapsed_ms": 12002.2,
     "avg_source_confidence": 0.817,
     "input_quality": {
       "width": 550,
@@ -8901,8 +8905,8 @@
     ],
     "fields": {
       "store_name": "Koho Restaurant",
-      "store_address": "Richmond,BC",
-      "phone": "604)231-9383",
+      "store_address": "Richmond, BC",
+      "phone": "(604)231-9383",
       "date": "Mar 05, 2017",
       "time": "08:40 PM",
       "server": "Adela",
@@ -9060,7 +9064,7 @@
         "source_text": "Koho Restaurant"
       },
       "store_address": {
-        "source_text": "Richmond,BC"
+        "source_text": "Richmond, BC"
       },
       "phone": {
         "source_text": "Phone (604)231-9383"
@@ -9096,7 +9100,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 11852.2,
+    "elapsed_ms": 11820.2,
     "avg_source_confidence": 0.81,
     "input_quality": {
       "width": 928,
@@ -9118,7 +9122,7 @@
     ],
     "fields": {
       "store_name": "New York Bagel",
-      "store_address": "226 Ironwood Aye, Coeur d'A1ene.Idaho83814",
+      "store_address": "226 Ironwood Aye, Coeur d'A1ene. Idaho 83814",
       "phone": null,
       "date": "09/02/12",
       "time": "09:54 am",
@@ -9256,7 +9260,7 @@
         "source_text": "New York Bagel"
       },
       "store_address": {
-        "source_text": "226 Ironwood Aye, Coeur d'A1ene.Idaho83814"
+        "source_text": "226 Ironwood Aye, Coeur d'A1ene. Idaho 83814"
       },
       "phone": null,
       "date": {
@@ -9288,7 +9292,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 13187.3,
+    "elapsed_ms": 13948.1,
     "avg_source_confidence": 0.834,
     "input_quality": {
       "width": 750,
@@ -9312,7 +9316,7 @@
     ],
     "fields": {
       "store_name": "Panda Express",
-      "store_address": "Everett,wA",
+      "store_address": "Everett, wA",
       "phone": "(425)710-0278",
       "date": "3/16/2013",
       "time": "3:41:24 PM",
@@ -9356,11 +9360,11 @@
         },
         {
           "quantity": 1,
-          "name": "PEPPERCORNSHRIMP",
+          "name": "PEPPERCORN SHRIMP",
           "price": 12.0
         }
       ],
-      "full_text": "Store #1291\nPanda Express\nEverett,wA\n3/16/2013 (425)710-0278\nOrder: 177437 3:41:24PM\nServer:TamekaJ\n1PARTYPK 18-22 139.00\nCHOW MEIN\nFRIED RICE\nFRIED/C MEIN\nORANGE CKN\nGRILL TERIYAKI CKN\nPEPPERCORNSHRIMP 12.00\nSubTotal 151.00\nTAX 13.89\nTotal 164.89\nCash 200.00\nChange 35.11\nFREE ENTREE ITEM!\nWEVALUE YOUR OPINION!\nCal1 1-888-51-PANDA(72632)0r\nVisit pandaexpress.com/guest"
+      "full_text": "Store #1291\nPanda Express\nEverett,wA\n3/16/2013 (425)710-0278\nOrder: 177437 3:41:24PM\nServer:TamekaJ\n1PARTYPK 18-22 139.00\nCHOW MEIN\nFRIED RICE\nFRIED/C MEIN\nORANGE CKN\nGRILL TERIYAKI CKN\nPEPPERCORN SHRIMP 12.00\nSubTotal 151.00\nTAX 13.89\nTotal 164.89\nCash 200.00\nChange 35.11\nFREE ENTREE ITEM!\nWEVALUE YOUR OPINION!\nCal1 1-888-51-PANDA(72632)0r\nVisit pandaexpress.com/guest"
     },
     "null_reasons": {
       "table": "not_found_in_document",
@@ -9478,7 +9482,7 @@
         "source_text": "Panda Express"
       },
       "store_address": {
-        "source_text": "Everett,wA"
+        "source_text": "Everett, wA"
       },
       "phone": {
         "source_text": "3/16/2013 (425)710-0278"
@@ -9512,7 +9516,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 24453.1,
+    "elapsed_ms": 22560.7,
     "avg_source_confidence": 0.782,
     "input_quality": {
       "width": 450,
@@ -9707,7 +9711,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 13500.1,
+    "elapsed_ms": 10402.1,
     "avg_source_confidence": 0.786,
     "input_quality": {
       "width": 338,
@@ -9731,8 +9735,8 @@
     ],
     "fields": {
       "store_name": "Kinton Ranen 5",
-      "store_address": "396 Church St, Toronto,ON, H5B 2A2",
-      "phone": "416) 977-0999",
+      "store_address": "396 Church St, Toronto, ON, H5B 2A2",
+      "phone": "(416) 977-0999",
       "date": "03/09/17",
       "time": "21:19:31",
       "server": "Christina",
@@ -9882,7 +9886,7 @@
         "source_text": "Kinton Ranen 5"
       },
       "store_address": {
-        "source_text": "396 Church St, Toronto,ON, H5B 2A2"
+        "source_text": "396 Church St, Toronto, ON, H5B 2A2"
       },
       "phone": {
         "source_text": "Tel :(416) 977-0999"
@@ -9916,7 +9920,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 20,
-    "elapsed_ms": 15993.9,
+    "elapsed_ms": 17336.1,
     "avg_source_confidence": 0.817,
     "input_quality": {
       "width": 765,
@@ -9973,7 +9977,7 @@
         },
         {
           "quantity": 1,
-          "name": "TemDon soba set",
+          "name": "Tem Don soba set",
           "price": 21.8
         },
         {
@@ -10143,7 +10147,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 36,
-    "elapsed_ms": 16285.1,
+    "elapsed_ms": 14911.6,
     "avg_source_confidence": 0.814,
     "input_quality": {
       "width": 900,
@@ -10188,7 +10192,7 @@
           "price": 24.9
         }
       ],
-      "full_text": "The Pancake Parlour\nBourke St\nWeb:PancakeParlour.com\nABN:56006426599\nBavarian Apple 18. 90\n* Chicken Tenders and Herb Fr 24.90\nNAB EFTPOS\nPANCAKEPARLOUR BSM\nMELBOURNE AU\nTID:BNOEC1 MID:32248247\nVersion:0.3.14B\nCUSTOMER COPY\nMAY 08, 17 13:46\nBATCH: 000262\nINV: 29992\nSTAN: 030683\nACCOUNT TYPE CREDIT\nRRN: 000262029992\nMASTERCARD\nA0000000041010\nMasterCard\n6572(t)\nSALE AUD $43. 80\nAPPROVED 00\nAPPROVAL CODE R78900\nARQC: E3E96B437D9F8A32\nPLEASERETAINRECEIPT\nFOR YOUR RECORDS\nSUBTOTAL 43. 80\nTOTAL $43. 80 43.80\nEFT\n$3. 98\nTOTAL INCLUDES GST\n* indicates item includes GST\n5472 98 RM 08May1701:46PM\n86# BS-P0S-02"
+      "full_text": "The Pancake Parlour\nBourke St\nWeb:PancakeParlour.com\nABN:56006426599\nBavarian Apple 18. 90\n* Chicken Tenders and Herb Fr 24.90\nNAB EFTPOS\nPANCAKEPARLOUR BSM\nMELBOURNE AU\nTID:BNOEC1 MID:32248247\nVersion:0.3.14B\nCUSTOMER COPY\nMAY 08, 17 13:46\nBATCH: 000262\nINV: 29992\nSTAN: 030683\nACCOUNT TYPE CREDIT\nRRN: 000262029992\nMASTERCARD\nA0000000041010\nMasterCard\n6572(t)\nSALE AUD $43. 80\nAPPROVED 00\nAPPROVAL CODE R78900\nARQC: E3E96B437D9F8A32\nPLEASE RETAIN RECEIPT\nFOR YOUR RECORDS\nSUBTOTAL 43. 80\nTOTAL $43. 80 43.80\nEFT\n$3. 98\nTOTAL INCLUDES GST\n* indicates item includes GST\n5472 98 RM 08May1701:46PM\n86# BS-P0S-02"
     },
     "null_reasons": {
       "phone": "not_found_in_document",
@@ -10338,7 +10342,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 13394.9,
+    "elapsed_ms": 9241.2,
     "avg_source_confidence": 0.824,
     "input_quality": {
       "width": 328,
@@ -10360,8 +10364,8 @@
       "clahe_contrast"
     ],
     "fields": {
-      "store_name": "QUICKLUBEEXPRESS",
-      "store_address": "567ServiceRoad, Autotown,USA33333, (555)0IL-FAST",
+      "store_name": "QUICK LUBE EXPRESS",
+      "store_address": "567 Service Road, Autotown, USA 33333, (555)0IL-FAST",
       "phone": "(555)0IL-FAST",
       "date": "03/18/2026",
       "time": "10:52:41 PM",
@@ -10390,11 +10394,11 @@
         },
         {
           "quantity": 1,
-          "name": "FLUIDTOP-OFF",
+          "name": "FLUID TOP-OFF",
           "price": 0.0
         }
       ],
-      "full_text": "QUICKLUBEEXPRESS\n567ServiceRoad\nAutotown,USA33333\n(555)0IL-FAST\nDATE:03/18/2026 TIME:10:52:41PM\nVEHICLE:2021Honda Accord\nLICENSE:ABC-1234\nMILEAGEIN:52,340\n5 X SYNTHETIC 0IL 5W-30@ $49.95\n$9.99\nOIL FILTER $12.99\nLABOR $19.99\nFLUIDTOP-OFF $0.00\nSUBTOTAL $82.93\nTAX (7%) $5.81\nTOTAL $88.74\nPAYMENT VISA\nCARD # ****7890\nAMOUNT $88.74\nNEXTSERVICE:55,340miles\nor 3 months\nTHANKYOUFORYOURBUSINESS!"
+      "full_text": "QUICK LUBE EXPRESS\n567 Service Road\nAutotown, USA 33333\n(555)0IL-FAST\nDATE:03/18/2026 TIME:10:52:41PM\nVEHICLE:2021Honda Accord\nLICENSE: ABC-1234\nMILEAGEIN:52,340\n5 X SYNTHETIC 0IL 5W-30@ $49.95\n$9.99\nOIL FILTER $12.99\nLABOR $19.99\nFLUID TOP-OFF $0.00\nSUBTOTAL $82.93\nTAX (7%) $5.81\nTOTAL $88.74\nPAYMENT VISA\nCARD # ****7890\nAMOUNT $88.74\nNEXT SERVICE: 55,340 miles\nor 3 months\nTHANK YOU FOR YOUR BUSINESS !"
     },
     "null_reasons": {
       "server": "not_found_in_document",
@@ -10502,29 +10506,13 @@
         "Phone '(555)0IL-FAST' has unusual digit count (4)."
       ]
     },
-    "conflicts": [
-      {
-        "type": "cross_attempt",
-        "field": "server",
-        "explanation": "server differs between adaptive_preprocessed (None) and baseline_raw ('FLUID T.').",
-        "values": {
-          "adaptive_preprocessed": null,
-          "baseline_raw": "FLUID T."
-        },
-        "evidence": {
-          "adaptive_preprocessed": null,
-          "baseline_raw": {
-            "source_text": "FLUID TOP-OFF $0.00"
-          }
-        }
-      }
-    ],
+    "conflicts": [],
     "evidence": {
       "store_name": {
-        "source_text": "QUICKLUBEEXPRESS"
+        "source_text": "QUICK LUBE EXPRESS"
       },
       "store_address": {
-        "source_text": "567ServiceRoad, Autotown,USA33333, (555)0IL-FAST"
+        "source_text": "567 Service Road, Autotown, USA 33333, (555)0IL-FAST"
       },
       "phone": {
         "source_text": "(555)0IL-FAST"
@@ -10556,7 +10544,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 14801.2,
+    "elapsed_ms": 14200.0,
     "avg_source_confidence": 0.842,
     "input_quality": {
       "width": 540,
@@ -10580,7 +10568,7 @@
     "fields": {
       "store_name": "TABOO GREY GOOSE BAR",
       "store_address": "24 FREDMAN DRIVE",
-      "phone": "0117832200",
+      "phone": "011 783 2200",
       "date": "29 November 2017",
       "time": "15:23",
       "server": "Blade",
@@ -10593,12 +10581,12 @@
       "items": [
         {
           "quantity": 4,
-          "name": "AceGold",
+          "name": "Ace Gold",
           "price": 44800.0
         },
         {
           "quantity": 7,
-          "name": "DomPB1anc",
+          "name": "Dom PB1anc",
           "price": 39900.0
         },
         {
@@ -10613,7 +10601,7 @@
         },
         {
           "quantity": 7,
-          "name": "BTLCir0c",
+          "name": "BTL Cir0c",
           "price": 11550.0
         },
         {
@@ -10628,11 +10616,11 @@
         },
         {
           "quantity": 5,
-          "name": "VeuveRich",
+          "name": "Veuve Rich",
           "price": 12500.0
         }
       ],
-      "full_text": "TABOO\nGREY GOOSE BAR\n24 FREDMAN DRIVE\nSANDTONTEL:0117832200\nTax Details\nTax Inv No :1\nCovers :1\nSTAFF : Blade\nTable 100\n29 November 2017 15:23\n4AceGold @R11200.00 R44800.00\n7DomPB1anc@R5700.00 R39900.00\n5 Moet Nectar M @R3800.00 R19000.00\n2 Cristal Blan @R11200.00 R22400.00\n7BTLCir0c @R1650.00 R11550.00\n10 Luc Belaire R @R1500.00 R15000.00\n4BTL Johnnie B @R9000.00 R36000.00\n5VeuveRich @R2500.00 R12500.00\nTotal:R201150.00\nR24 702.63 0utput Tax\nR176447.38 Total Excl\nGRATUITY"
+      "full_text": "TABOO\nGREY GOOSE BAR\n24 FREDMAN DRIVE\nSANDTON TEL:011 783 2200\nTax Details\nTax Inv No :1\nCovers :1\nSTAFF : Blade\nTable 100\n29 November 2017 15:23\n4AceGold @R11200.00 R44800.00\n7DomPB1anc@R5700.00 R39900.00\n5 Moet Nectar M @R3800.00 R19000.00\n2 Cristal Blan @R11200.00 R22400.00\n7BTLCir0c @R1650.00 R11550.00\n10 Luc Belaire R @R1500.00 R15000.00\n4BTL Johnnie B @R9000.00 R36000.00\n5VeuveRich @R2500.00 R12500.00\nTotal:R201150.00\nR24 702.63 0utput Tax\nR176447.38 Total Excl\nGRATUITY"
     },
     "null_reasons": {
       "discount": "not_found_in_document"
@@ -10781,7 +10769,7 @@
         "source_text": "24 FREDMAN DRIVE"
       },
       "phone": {
-        "source_text": "SANDTONTEL:0117832200"
+        "source_text": "SANDTON TEL:011 783 2200"
       },
       "date": {
         "source_text": "29 November 2017 15:23"
@@ -10814,7 +10802,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 23,
-    "elapsed_ms": 27568.5,
+    "elapsed_ms": 29114.7,
     "avg_source_confidence": 0.779,
     "input_quality": {
       "width": 1280,
@@ -10837,7 +10825,7 @@
     ],
     "fields": {
       "store_name": "ALDI",
-      "store_address": "2431W.MONTROSE,CHICAGO,IL",
+      "store_address": "2431 W. MONTROSE, CHICAGO, IL",
       "phone": null,
       "date": "04/18/15",
       "time": "05:47 PM",
@@ -10851,7 +10839,7 @@
       "items": [
         {
           "quantity": 1,
-          "name": "OldFashionedOats",
+          "name": "Old Fashioned Oats",
           "price": 2.29
         },
         {
@@ -10995,7 +10983,7 @@
         "source_text": "ALDI"
       },
       "store_address": {
-        "source_text": "2431W.MONTROSE,CHICAGO,IL"
+        "source_text": "2431 W. MONTROSE, CHICAGO, IL"
       },
       "phone": null,
       "date": {
@@ -11027,7 +11015,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 12,
-    "elapsed_ms": 10605.8,
+    "elapsed_ms": 10526.2,
     "avg_source_confidence": 0.819,
     "input_quality": {
       "width": 387,
@@ -11235,7 +11223,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 26,
-    "elapsed_ms": 11881.7,
+    "elapsed_ms": 13464.2,
     "avg_source_confidence": 0.828,
     "input_quality": {
       "width": 750,
@@ -11484,7 +11472,7 @@
     "mode": "baseline_raw",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 9350.7,
+    "elapsed_ms": 10795.3,
     "avg_source_confidence": 0.781,
     "input_quality": {
       "width": 337,
@@ -11509,7 +11497,7 @@
     ],
     "fields": {
       "store_name": "LE00PIZZA",
-      "store_address": "577Johnsvi1leRoad, Eldersburg,MD21784",
+      "store_address": "577 Johnsvi1le Road, Eldersburg, MD 21784",
       "phone": "(410)552-4000",
       "date": "9/20/2014",
       "time": "11:52:42 AM",
@@ -11523,16 +11511,16 @@
       "items": [
         {
           "quantity": 1,
-          "name": "SOUPSALADBREADSTICKS",
+          "name": "SOUPSALAD BREADSTICKS",
           "price": 7.99
         },
         {
           "quantity": 1,
-          "name": "TSOUPSALADBREADSTICKS",
+          "name": "T SOUPSALAD BREADSTICKS",
           "price": 7.99
         }
       ],
-      "full_text": "LE00PIZZA#206\n577Johnsvi1leRoad\nEldersburg,MD21784\n（410）552-4000\nServer:Micayla Station:24\nOrder#：229771 Dine in\nTable:A4 Guests:1\n1SOUPSALADBREADSTICKS 7.99\nSOD\nTSOUPSALADBREADSTICKS 7.99\nItalian Wedding\nSUB TOTAL: 15.98\nTax1: 8.86\nTax2: 0.00\nTOTAL: $16.94\nTicket86\n9/20/201411:52:42AM\nThank You for your bus iness"
+      "full_text": "LE00PIZZA#206\n577Johnsvi1leRoad\nEldersburg, MD 21784\n（410）552-4000\nServer:Micayla Station:24\nOrder#：229771 Dine in\nTable:A4 Guests:1\n1 SOUPSALAD BREADSTICKS 7.99\nSOD\nT SOUPSALAD BREADSTICKS 7.99\nItalian Wedding\nSUB TOTAL: 15.98\nTax1: 8.86\nTax2: 0.00\nTOTAL: $16.94\nTicket86\n9/20/201411:52:42AM\nThank You for your bus iness"
     },
     "null_reasons": {
       "discount": "not_found_in_document"
@@ -11730,7 +11718,7 @@
         "source_text": "LE00PIZZA#206"
       },
       "store_address": {
-        "source_text": "577Johnsvi1leRoad, Eldersburg,MD21784"
+        "source_text": "577 Johnsvi1le Road, Eldersburg, MD 21784"
       },
       "phone": {
         "source_text": "(410)552-4000"
@@ -11767,7 +11755,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 17,
-    "elapsed_ms": 10042.1,
+    "elapsed_ms": 12048.6,
     "avg_source_confidence": 0.823,
     "input_quality": {
       "width": 338,
@@ -11814,16 +11802,16 @@
         },
         {
           "quantity": 1,
-          "name": "Stir FryChicken",
+          "name": "Stir Fry Chicken",
           "price": 52.0
         },
         {
           "quantity": 1,
-          "name": "DeliveryCharges",
+          "name": "Delivery Charges",
           "price": 5.0
         }
       ],
-      "full_text": "Cafe\nMall Of The Emirates\nTelNo-04-3411671\nwww.binhendi.com\n1028 GAZZEL\nChk6652 JU1171505:53PM Gst 1\nDelivery\n1Crab Cake 56.80\n1Edamame 28.00\n1Stir FryChicken 52.00\n1DeliveryCharges 5.00\nAmountDue 141.00\nThank you for choosing us,\nLooking forward to happily\nserve you again\nIFITS NOTTHEBEST\nIT'SNOTFORUS."
+      "full_text": "Cafe\nMall Of The Emirates\nTelNo-04-3411671\nwww.binhendi.com\n1028 GAZZEL\nChk6652 JU1171505:53PM Gst 1\nDelivery\n1Crab Cake 56.80\n1Edamame 28.00\n1Stir FryChicken 52.00\n1 Delivery Charges 5.00\nAmountDue 141.00\nThank you for choosing us,\nLooking forward to happily\nserve you again\nIFITS NOTTHEBEST\nIT'S NOT FOR US."
     },
     "null_reasons": {
       "table": "not_found_in_document",
@@ -11955,7 +11943,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 12698.0,
+    "elapsed_ms": 14503.7,
     "avg_source_confidence": 0.768,
     "input_quality": {
       "width": 380,
@@ -12168,7 +12156,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 14962.6,
+    "elapsed_ms": 14773.9,
     "avg_source_confidence": 0.843,
     "input_quality": {
       "width": 531,
@@ -12192,11 +12180,11 @@
     ],
     "fields": {
       "store_name": "PIONNER",
-      "store_address": "822FRANKLINAVE., BR0OKLYN NY. 11225",
+      "store_address": "822 FRANKLIN AVE ., BR0OKLYN NY. 11225",
       "phone": "718-773-8448",
       "date": "02/18/2011",
       "time": "6:47 pm",
-      "server": "TYANNATrx 040260",
+      "server": "TYANNA Trx 040260",
       "table": null,
       "subtotal": 15.98,
       "discount": null,
@@ -12215,7 +12203,7 @@
           "price": 2.99
         }
       ],
-      "full_text": "PIONNER\n822FRANKLINAVE.\nBR0OKLYN NY. 11225\nTEL:718-773-8448\nShop At\" PIONNER SUPERMARKT \"\nFor Everyday $$ Savings $$\n02/18/2011 6:47 pm Store 001 Reg 003\nCashier 991/TYANNATrx 040260\nLEFFE BEER 12.99 -T\nKELLOGGS SPECILA K CHO 2.99 F\nSubtotal 15.98\nTax 8.875 % 1.15\nTotal 17.13\nCASH 20.13\nChange Due 3.00\nItem Count: 2\nThank you for shopping at\nPIONNER SUPERMARKT\nOpen 8am - 10pm everyday\n100% Satisfaction Guarantee\nThank You!"
+      "full_text": "PIONNER\n822 FRANKLIN AVE .\nBR0OKLYN NY. 11225\nTEL:718-773-8448\nShop At\" PIONNER SUPERMARKT \"\nFor Everyday $$ Savings $$\n02/18/2011 6:47 pm Store 001 Reg 003\nCashier 991/TYANNATrx 040260\nLEFFE BEER 12.99 -T\nKELLOGGS SPECILA K CHO 2.99 F\nSubtotal 15.98\nTax 8.875 % 1.15\nTotal 17.13\nCASH 20.13\nChange Due 3.00\nItem Count: 2\nThank you for shopping at\nPIONNER SUPERMARKT\nOpen 8am - 10pm everyday\n100% Satisfaction Guarantee\nThank You!"
     },
     "null_reasons": {
       "table": "not_found_in_document",
@@ -12351,7 +12339,7 @@
         "source_text": "PIONNER"
       },
       "store_address": {
-        "source_text": "822FRANKLINAVE., BR0OKLYN NY. 11225"
+        "source_text": "822 FRANKLIN AVE ., BR0OKLYN NY. 11225"
       },
       "phone": {
         "source_text": "TEL:718-773-8448"
@@ -12385,7 +12373,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 15,
-    "elapsed_ms": 12730.4,
+    "elapsed_ms": 15569.5,
     "avg_source_confidence": 0.797,
     "input_quality": {
       "width": 348,
@@ -12413,7 +12401,7 @@
       "phone": "303-666-6696",
       "date": "01/15/15",
       "time": "10:49 AM",
-      "server": "WashCashier1",
+      "server": "Wash Cashier1",
       "table": null,
       "subtotal": 47.95,
       "discount": null,
@@ -12594,7 +12582,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 15030.3,
+    "elapsed_ms": 14941.6,
     "avg_source_confidence": 0.808,
     "input_quality": {
       "width": 338,
@@ -12637,7 +12625,7 @@
         },
         {
           "quantity": 1,
-          "name": "Ayam Kg.Panggang",
+          "name": "Ayam Kg. Panggang",
           "price": 5.0
         },
         {
@@ -12657,7 +12645,7 @@
         },
         {
           "quantity": 1,
-          "name": "SambalHij/Merah",
+          "name": "Sambal Hij/Merah",
           "price": 1.5
         },
         {
@@ -12833,7 +12821,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 12129.1,
+    "elapsed_ms": 10316.7,
     "avg_source_confidence": 0.818,
     "input_quality": {
       "width": 337,
@@ -13104,7 +13092,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 12243.5,
+    "elapsed_ms": 15913.9,
     "avg_source_confidence": 0.778,
     "input_quality": {
       "width": 338,
@@ -13273,17 +13261,17 @@
       {
         "type": "cross_attempt",
         "field": "store_address",
-        "explanation": "store_address differs between adaptive_preprocessed ('San Francisco. CA 4130 tbo Jotterich eteet') and baseline_raw ('300992K18bo11M San Franessco.CA04120').",
+        "explanation": "store_address differs between adaptive_preprocessed ('San Francisco. CA 4130 tbo Jotterich eteet') and baseline_raw ('300992K18bo11M San Franessco.CA 04120').",
         "values": {
           "adaptive_preprocessed": "San Francisco. CA 4130 tbo Jotterich eteet",
-          "baseline_raw": "300992K18bo11M San Franessco.CA04120"
+          "baseline_raw": "300992K18bo11M San Franessco.CA 04120"
         },
         "evidence": {
           "adaptive_preprocessed": {
             "source_text": "San Francisco. CA 4130 tbo Jotterich eteet"
           },
           "baseline_raw": {
-            "source_text": "300992K18bo11M San Franessco.CA04120"
+            "source_text": "300992K18bo11M San Franessco.CA 04120"
           }
         }
       },
@@ -13385,7 +13373,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 20,
-    "elapsed_ms": 19719.0,
+    "elapsed_ms": 20770.5,
     "avg_source_confidence": 0.762,
     "input_quality": {
       "width": 1600,
@@ -13406,9 +13394,9 @@
       "deskew_-2.2deg"
     ],
     "fields": {
-      "store_name": "Dolla R TRee STo Res, Inc.",
-      "store_address": "yEverott St, 11aton MA 021341953",
-      "phone": "617)254-0153",
+      "store_name": "Dolla R TRee SToRes, Inc.",
+      "store_address": "yEverott St, 11 aton MA 021341953",
+      "phone": "(617)254-0153",
       "date": null,
       "time": null,
       "server": null,
@@ -13559,9 +13547,9 @@
       {
         "type": "cross_attempt",
         "field": "store_name",
-        "explanation": "store_name differs between adaptive_preprocessed ('Dolla R TRee STo Res, Inc.') and baseline_raw ('Spron3456 617)254-0153').",
+        "explanation": "store_name differs between adaptive_preprocessed ('Dolla R TRee SToRes, Inc.') and baseline_raw ('Spron3456 617)254-0153').",
         "values": {
-          "adaptive_preprocessed": "Dolla R TRee STo Res, Inc.",
+          "adaptive_preprocessed": "Dolla R TRee SToRes, Inc.",
           "baseline_raw": "Spron3456 617)254-0153"
         },
         "evidence": {
@@ -13576,14 +13564,14 @@
       {
         "type": "cross_attempt",
         "field": "store_address",
-        "explanation": "store_address differs between adaptive_preprocessed ('yEverott St, 11aton MA 021341953') and baseline_raw ('DOLlAR TREE STORES, IN.').",
+        "explanation": "store_address differs between adaptive_preprocessed ('yEverott St, 11 aton MA 021341953') and baseline_raw ('DOLlAR TREE STORES, IN.').",
         "values": {
-          "adaptive_preprocessed": "yEverott St, 11aton MA 021341953",
+          "adaptive_preprocessed": "yEverott St, 11 aton MA 021341953",
           "baseline_raw": "DOLlAR TREE STORES, IN."
         },
         "evidence": {
           "adaptive_preprocessed": {
-            "source_text": "yEverott St, 11aton MA 021341953"
+            "source_text": "yEverott St, 11 aton MA 021341953"
           },
           "baseline_raw": {
             "source_text": "DOLlAR TREE STORES, IN."
@@ -13596,7 +13584,7 @@
         "source_text": "DollaR TRee SToRes, Inc."
       },
       "store_address": {
-        "source_text": "yEverott St, 11aton MA 021341953"
+        "source_text": "yEverott St, 11 aton MA 021341953"
       },
       "phone": {
         "source_text": "pro# 3456 r(<617)254-0153"
@@ -13624,7 +13612,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 23,
-    "elapsed_ms": 24239.7,
+    "elapsed_ms": 19960.4,
     "avg_source_confidence": 0.845,
     "input_quality": {
       "width": 650,
@@ -13772,7 +13760,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 16,
-    "elapsed_ms": 11007.9,
+    "elapsed_ms": 14515.3,
     "avg_source_confidence": 0.825,
     "input_quality": {
       "width": 450,
@@ -13830,7 +13818,7 @@
         },
         {
           "quantity": 3,
-          "name": "ULT LongIs 1 T",
+          "name": "ULT Long Is 1 T",
           "price": 25.8
         },
         {
@@ -14017,7 +14005,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 13796.3,
+    "elapsed_ms": 20390.3,
     "avg_source_confidence": 0.82,
     "input_quality": {
       "width": 338,
@@ -14245,7 +14233,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 17634.2,
+    "elapsed_ms": 15384.7,
     "avg_source_confidence": 0.83,
     "input_quality": {
       "width": 741,
@@ -14269,7 +14257,7 @@
     ],
     "fields": {
       "store_name": "follia",
-      "store_address": "GS/ 3 CloverWay, Singapore 579078",
+      "store_address": "GS/ 3 Clover Way, Singapore 579078",
       "phone": "+65 6353 3995",
       "date": "01/04/2016",
       "time": "19:25",
@@ -14445,14 +14433,14 @@
       {
         "type": "cross_attempt",
         "field": "store_address",
-        "explanation": "store_address differs between adaptive_preprocessed ('GS/ 3 CloverWay, Singapore 579078') and baseline_raw (None).",
+        "explanation": "store_address differs between adaptive_preprocessed ('GS/ 3 Clover Way, Singapore 579078') and baseline_raw (None).",
         "values": {
-          "adaptive_preprocessed": "GS/ 3 CloverWay, Singapore 579078",
+          "adaptive_preprocessed": "GS/ 3 Clover Way, Singapore 579078",
           "baseline_raw": null
         },
         "evidence": {
           "adaptive_preprocessed": {
-            "source_text": "GS/ 3 CloverWay, Singapore 579078"
+            "source_text": "GS/ 3 Clover Way, Singapore 579078"
           },
           "baseline_raw": null
         }
@@ -14463,7 +14451,7 @@
         "source_text": "www. follia. asia"
       },
       "store_address": {
-        "source_text": "GS/ 3 CloverWay, Singapore 579078"
+        "source_text": "GS/ 3 Clover Way, Singapore 579078"
       },
       "phone": {
         "source_text": "Phone: +65 6353 3995"
@@ -14499,7 +14487,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 21,
-    "elapsed_ms": 31327.1,
+    "elapsed_ms": 42681.7,
     "avg_source_confidence": 0.824,
     "input_quality": {
       "width": 3024,
@@ -14705,7 +14693,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 9573.3,
+    "elapsed_ms": 10743.4,
     "avg_source_confidence": 0.763,
     "input_quality": {
       "width": 205,
@@ -14742,7 +14730,7 @@
       "items": [
         {
           "quantity": 1,
-          "name": "ChrckAvocado Foc",
+          "name": "Chrck Avocado Foc",
           "price": 16.9
         },
         {
@@ -14909,7 +14897,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 12,
-    "elapsed_ms": 14530.3,
+    "elapsed_ms": 14960.5,
     "avg_source_confidence": 0.752,
     "input_quality": {
       "width": 320,
@@ -14933,7 +14921,7 @@
     ],
     "fields": {
       "store_name": "FAMILY SDDLLAR",
-      "store_address": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551",
+      "store_address": "sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551",
       "phone": "918-682-1551",
       "date": null,
       "time": null,
@@ -14947,7 +14935,7 @@
       "items": [
         {
           "quantity": 1,
-          "name": "COCA COLA125LTR",
+          "name": "COCA COLA 125LTR",
           "price": 1.0
         },
         {
@@ -15077,14 +15065,14 @@
       {
         "type": "cross_attempt",
         "field": "store_address",
-        "explanation": "store_address differs between adaptive_preprocessed ('sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551') and baseline_raw ('Muskogee.ok.918-682-1551').",
+        "explanation": "store_address differs between adaptive_preprocessed ('sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551') and baseline_raw ('Muskogee.ok.918-682-1551').",
         "values": {
-          "adaptive_preprocessed": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551",
+          "adaptive_preprocessed": "sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551",
           "baseline_raw": "Muskogee.ok.918-682-1551"
         },
         "evidence": {
           "adaptive_preprocessed": {
-            "source_text": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551"
+            "source_text": "sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551"
           },
           "baseline_raw": {
             "source_text": "Muskogee.ok.918-682-1551"
@@ -15144,7 +15132,7 @@
         "source_text": "FAMILY SDDLLAR"
       },
       "store_address": {
-        "source_text": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551"
+        "source_text": "sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551"
       },
       "phone": {
         "source_text": "Huskoge8.ok.918-682-1551"
@@ -15172,7 +15160,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 31,
-    "elapsed_ms": 16227.7,
+    "elapsed_ms": 24692.3,
     "avg_source_confidence": 0.807,
     "input_quality": {
       "width": 444,
@@ -15229,7 +15217,7 @@
         },
         {
           "quantity": 1,
-          "name": "WELSH LAMBre",
+          "name": "WELSH LAM Bre",
           "price": 18.75
         },
         {
@@ -15239,7 +15227,7 @@
         },
         {
           "quantity": 1,
-          "name": "ROASIPARSNIPS",
+          "name": "ROASI PARSNIPS",
           "price": 2.75
         },
         {
@@ -15249,7 +15237,7 @@
         },
         {
           "quantity": 2,
-          "name": "PUDDINGTROLLEY",
+          "name": "PUDDING TROLLEY",
           "price": 11.9
         },
         {
@@ -15263,7 +15251,7 @@
           "price": 5.9
         }
       ],
-      "full_text": "HOME HOUSE\n20 Portman Square\nLondon W1H 9HF\nTHE RESTAURANT\nSRV 80 TABLE 123/1 TIME22:55\n1 HILDON 3.25\n1 ARTI SOUP 5.95\n1 TIGER PRAWNS 12.50\n********* 0.00\n1BREASTOF DUCK 17.50\n1 WELSH LAMBre 018.75\n1DAUPHINOISE 2.75\n1ROASIPARSNIPS 2.75\n1HONORE DEBERTIC 19.50\n2PUDDINGTROLLEY 11.90\n1 Main Away 0.00\n2CAPPUCCINO 5.90\nSERVICE CHARGE 12.60\nNETSALES 100.75 GRAND T0TAL 113.35\nTHIS ISNOTA VAT RECEIPT\nVAT ANALYSIS\nRATE % NET TAX TOTAL\n17.500 66.37 11.63 78.00\n17.500 2.77 0.48 3.25\n17.500 16.60 2.90 19.50\nSIGNATURE:\nfomme\nPRINT NAME:\nMEMBERSHIP NO:.\nADISCRETIONARY12.5%SERVICECHARGE\nHAS BEEN ADDED TO YOUR ACCOUNT"
+      "full_text": "HOME HOUSE\n20 Portman Square\nLondon W1H 9HF\nTHE RESTAURANT\nSRV 80 TABLE 123/1 TIME22:55\n1 HILDON 3.25\n1 ARTI SOUP 5.95\n1 TIGER PRAWNS 12.50\n********* 0.00\n1BREASTOF DUCK 17.50\n1 WELSH LAMBre 018.75\n1 DAUPHINOISE 2.75\n1 ROASI PARSNIPS 2.75\n1HONORE DEBERTIC 19.50\n2 PUDDING TROLLEY 11.90\n1 Main Away 0.00\n2CAPPUCCINO 5.90\nSERVICE CHARGE 12.60\nNETSALES 100.75 GRAND T0TAL 113.35\nTHIS ISNOTA VAT RECEIPT\nVAT ANALYSIS\nRATE % NET TAX TOTAL\n17.500 66.37 11.63 78.00\n17.500 2.77 0.48 3.25\n17.500 16.60 2.90 19.50\nSIGNATURE:\nfomme\nPRINT NAME:\nMEMBERSHIP NO:.\nA DISCRETIONARY 12.5% SERVICE CHARGE\nHAS BEEN ADDED TO YOUR ACCOUNT"
     },
     "null_reasons": {
       "phone": "not_found_in_document",
@@ -15441,7 +15429,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 28,
-    "elapsed_ms": 20160.4,
+    "elapsed_ms": 27185.7,
     "avg_source_confidence": 0.842,
     "input_quality": {
       "width": 750,
@@ -15465,7 +15453,7 @@
     ],
     "fields": {
       "store_name": "Duikin Donuts/Baskin Robbins",
-      "store_address": "Sanford.FL",
+      "store_address": "Sanford. FL",
       "phone": null,
       "date": "1/1/2016",
       "time": "1:06:41 PM",
@@ -15628,7 +15616,7 @@
         "source_text": "Welcome to Duikin Donuts/Baskin Robbins"
       },
       "store_address": {
-        "source_text": "Sanford.FL"
+        "source_text": "Sanford. FL"
       },
       "phone": null,
       "date": {
@@ -15662,7 +15650,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 22,
-    "elapsed_ms": 22346.5,
+    "elapsed_ms": 35983.0,
     "avg_source_confidence": 0.787,
     "input_quality": {
       "width": 2390,
@@ -15831,7 +15819,7 @@
     "mode": "adaptive_preprocessed",
     "num_pages": 1,
     "num_lines": 18,
-    "elapsed_ms": 19191.7,
+    "elapsed_ms": 31519.5,
     "avg_source_confidence": 0.849,
     "input_quality": {
       "width": 1080,
@@ -15854,8 +15842,8 @@
       "deskew_-1.2deg"
     ],
     "fields": {
-      "store_name": "GOLDILOCKS BAKESHOP,INC",
-      "store_address": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD. PASAY CITY",
+      "store_name": "GOLDILOCKS BAKESHOP, INC",
+      "store_address": "SM MALL OF ASIA BRANCH, SM MALL. UFASIA UNIT 103 SM CBP, BAY BLUD. PASAY CITY",
       "phone": null,
       "date": null,
       "time": null,
@@ -15957,7 +15945,7 @@
         "source_text": "GOLDILOCKS BAKESHOP,INC"
       },
       "store_address": {
-        "source_text": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD. PASAY CITY"
+        "source_text": "SM MALL OF ASIA BRANCH, SM MALL. UFASIA UNIT 103 SM CBP, BAY BLUD. PASAY CITY"
       },
       "phone": null,
       "date": null,
