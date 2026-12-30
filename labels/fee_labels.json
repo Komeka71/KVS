@@ -13,7 +13,7 @@
     "total_amount": 4585.0
   },
   "fee_02.pdf": {
-    "college_name": "SIMCA-NARHE",
+    "college_name": "Sinhgad Technical Education Society",
     "student_name": "Patil Kalyani Sunil",
     "roll_number": "2425/NSIM/02969",
     "receipt_no": "NSIM2425/00949",
@@ -216,7 +216,7 @@
     "academic_year": null,
     "course": "MBA (Online Mode)",
     "payment_mode": "Online",
-    "fee_sum": 36000.0,
+    "fee_sum": 27000.0,
     "fee_item_count": 1,
     "total_amount": null
   },
