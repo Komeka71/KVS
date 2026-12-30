@@ -12,7 +12,7 @@
       "WARNING": 7,
       "FAILED": 1
     },
-    "total_conflicts": 58,
+    "total_conflicts": 57,
     "high_conf_errors_count": 4,
     "high_conf_errors_sample": [
       {
@@ -42,7 +42,7 @@
       {
         "file": "test_45.jpeg",
         "field": "store_address",
-        "pred": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD. PASAY CITY",
+        "pred": "SM MALL OF ASIA BRANCH, SM MALL. UFASIA UNIT 103 SM CBP, BAY BLUD. PASAY CITY",
         "true": "SM MALL OF ASIA UNIT 103 SM CBP, BAY BLVD. PASAY CITY",
         "confidence": 0.908,
         "validation_status": "WARNING"

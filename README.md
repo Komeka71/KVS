@@ -22,7 +22,7 @@ src/nebula/
 └── evaluate.py                # Baseline (raw) vs Adaptive evaluation + high-confidence error report
 app.py                         # Flask web app (KVS UI, live preview, raw vs preprocessed boxes, /model)
 run.py                         # Executable CLI entry point
-tests/                         # Repeatable pytest suite (76 passed, 2 skipped)
+tests/                         # Repeatable pytest suite (79 passed, 2 skipped)
 ```
 
 Every PDF is routed directly to the `fee_receipt` extractor (notice classification/routing has been removed). Multi-table stacked PDFs are supported with `Grand Total` priority.

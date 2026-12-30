@@ -331,3 +331,53 @@ def test_locality_before_tel_header_address():
         "POTAM05L10PETR10Y-TEL:99658243",
     ])
     assert addr_ocr == "POTAMOSLIOPETRIOY"
+
+
+def test_visual_word_spacing_test_01_store_address():
+    from pathlib import Path
+    from nebula.pipeline import process_file
+
+    img = Path(__file__).resolve().parent.parent / "dataset" / "test" / "img" / "test_01.jpeg"
+    if not img.exists():
+        return
+    res = process_file(img, use_cache=False)
+    assert res["fields"]["store_address"] == "POTAMOS LIOPETRIOY"
+    assert res["validation"]["status"] == "PASSED"
+
+
+def test_normalize_spacing_general_patterns():
+    from nebula.rules import normalize_spacing
+
+    assert normalize_spacing("198 Guerrero Street, SanFrancisco,CA 94132", mode="address") == (
+        "198 Guerrero Street, San Francisco, CA 94132"
+    )
+    assert normalize_spacing("13097 S.Parker Rd.Unit B, Parker,C0,80134", mode="address") == (
+        "13097 S. Parker Rd. Unit B, Parker, C0, 80134"
+    )
+    assert normalize_spacing("2431W.MONTROSE,CHICAGO,IL", mode="address") == "2431 W. MONTROSE, CHICAGO, IL"
+    assert normalize_spacing("567ServiceRoad, Autotown,USA33333", mode="address") == (
+        "567 Service Road, Autotown, USA 33333"
+    )
+    assert normalize_spacing("822FRANKLINAVE., UNIT103", mode="address") == "822 FRANKLIN AVE., UNIT 103"
+    assert normalize_spacing("GOLDILOCKS BAKESHOP,INC", mode="store") == "GOLDILOCKS BAKESHOP, INC"
+    assert normalize_spacing("QUICKLUBEEXPRESS", mode="store") == "QUICK LUBE EXPRESS"
+    assert normalize_spacing("FreshFish250g", mode="item") == "Fresh Fish 250g"
+    assert normalize_spacing("The Instituteof CharteredAccountants of India", mode="fee") == (
+        "The Institute of Chartered Accountants of India"
+    )
+    assert normalize_spacing("PARENTS,TEACHERAND STAFFWELFAREFUND", mode="fee") == (
+        "PARENTS, TEACHER AND STAFF WELFARE FUND"
+    )
+    # Preserve decimals, thousands commas, and URLs untouched.
+    assert normalize_spacing("Total 4,330.00", mode="general") == "Total 4,330.00"
+    assert normalize_spacing("www.example.com", mode="general") == "www.example.com"
+
+
+def test_find_phone_preserves_and_restores_opening_paren():
+    from nebula.rules import find_phone
+
+    assert find_phone(["Tel:(+971)6. 7681 888"])[0] == "(+971)6. 7681 888"
+    assert find_phone(["Phone (604)231-9383"])[0] == "(604)231-9383"
+    assert find_phone(["Tel :(416) 977-0999"])[0] == "(416) 977-0999"
+    assert find_phone(["（415)861-0198"])[0] == "(415)861-0198"
+    assert find_phone(["pro# 3456 r(<617)254-0153"])[0] == "(617)254-0153"

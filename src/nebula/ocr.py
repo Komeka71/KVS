@@ -283,11 +283,11 @@ def _unwrap_multicolumn_boxes(
 
 
 def _restore_word_spaces(img: np.ndarray, text: str, box: list[Any]) -> str:
-    """Restore missing word spaces in a glued OCR token using vertical ink gaps.
+    """Restore missing word spaces in a glued OCR token using perspective-rectified ink gaps.
 
-    Uses RapidOCR's recognizer-only pass on gap-split crops purely to locate
-    word boundaries, then projects spaces onto the original OCR text so characters
-    are never altered.
+    Uses RapidOCR's recognizer-only pass on each gap-split crop separately purely to
+    locate word boundaries, then projects one space per visual gap onto the original
+    OCR text so characters are never altered.
     """
     if (
         " " in text
@@ -297,15 +297,16 @@ def _restore_word_spaces(img: np.ndarray, text: str, box: list[Any]) -> str:
     ):
         return text
     gray = img if img.ndim == 2 else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-    xs = [p[0] for p in box]
-    ys = [p[1] for p in box]
-    x0, x1 = max(0, int(min(xs))), min(gray.shape[1], int(max(xs)))
-    y0, y1 = max(0, int(min(ys))), min(gray.shape[0], int(max(ys)))
-    w, h = x1 - x0, y1 - y0
-    if w < 120 or h < 12:
+    src = np.array(box, dtype=np.float32)
+    w = int(round(max(np.linalg.norm(src[1] - src[0]), np.linalg.norm(src[2] - src[3]))))
+    h = int(round(max(np.linalg.norm(src[3] - src[0]), np.linalg.norm(src[2] - src[1]))))
+    if w < 120 or h < 12 or w > gray.shape[1] or h > gray.shape[0]:
         return text
-    crop = gray[y0:y1, x0:x1]
-    _, bw = cv2.threshold(crop, 0, 1, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
+    M = cv2.getPerspectiveTransform(
+        src, np.array([[0, 0], [w - 1, 0], [w - 1, h - 1], [0, h - 1]], dtype=np.float32)
+    )
+    wp = cv2.warpPerspective(gray, M, (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    _, bw = cv2.threshold(wp, 0, 1, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
     empty = bw.sum(axis=0) <= 1
     runs: list[tuple[int, int, int]] = []
     start: int | None = None
@@ -313,31 +314,38 @@ def _restore_word_spaces(img: np.ndarray, text: str, box: list[Any]) -> str:
         if is_e and start is None:
             start = i
         elif not is_e and start is not None:
-            if start > 4 and i < w - 4:
+            if start > 3 and i < w - 3:
                 runs.append((start, i, i - start))
             start = None
     if len(runs) < 3:
         return text
     med_gap = float(np.median([r[2] for r in runs]))
     min_wg = max(6.0, h * 0.25, med_gap * 2.1)
-    big = [r for r in runs if r[2] >= min_wg]
+    big = sorted((r for r in runs if r[2] >= min_wg), key=lambda r: r[0])
     if not big:
         return text
     cuts = [0] + [(r[0] + r[1]) // 2 for r in big] + [w]
     subs = [
         cv2.copyMakeBorder(
-            cv2.cvtColor(crop[:, a:c], cv2.COLOR_GRAY2BGR),
-            2, 2, 4, 4, cv2.BORDER_CONSTANT, value=(255, 255, 255),
+            cv2.cvtColor(wp[:, a:c], cv2.COLOR_GRAY2BGR),
+            4, 4, 8, 8, cv2.BORDER_CONSTANT, value=(255, 255, 255),
         )
         for a, c in zip(cuts, cuts[1:])
         if c - a >= 8
     ]
     if len(subs) < 2:
         return text
-    rec_out, _ = _get_ocr().text_recognizer(subs)
-    pieces = [t[0].strip() for t in rec_out if t[0].strip()]
-    tokens = [w_tok for p in pieces for w_tok in p.split() if w_tok]
+    ocr = _get_ocr()
+    tokens: list[str] = []
+    for sub in subs:
+        rec_out, _ = ocr.text_recognizer([sub])
+        piece = re.sub(r"\s+", "", (rec_out[0][0] if rec_out else "").strip())
+        if piece:
+            tokens.append(piece)
     if len(tokens) < 2 or sum(len(t) for t in tokens) != len(text):
+        return text
+    # Avoid breaking words on a single stray kerning gap producing a 1-letter alpha fragment (e.g. 'ELIGIBILIT Y').
+    if any(len(t) == 1 and t.isalpha() and t.upper() not in ("A", "I") for t in tokens):
         return text
     # Project word boundaries directly onto the original accurate OCR string.
     out_parts: list[str] = []
@@ -721,7 +729,7 @@ def run_ocr_lines(
             "y": sum(p[1] for p in box) / 4,
             "h": max(p[1] for p in box) - min(p[1] for p in box),
             "box": [[round(float(px), 1), round(float(py), 1)] for px, py in box],
-            "text": _restore_word_spaces(work, text.strip(), box) if unwrap_multicolumn else text.strip(),
+            "text": _restore_word_spaces(work, text.strip(), box),
             "score": float(score),
         }
         for box, text, score in results

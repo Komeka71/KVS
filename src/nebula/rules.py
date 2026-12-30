@@ -57,13 +57,81 @@ _STOP_LINE_RE = re.compile(
     r"served\s*by|term|trans|pos|email|www|receipt|invoice|date|time|tax|subtotal|total|tender|card)\b",
     re.I,
 )
-_CAMEL_RE = re.compile(r"(?<=[a-z])(?=[A-Z])")
+_CAMEL_RE = re.compile(r"(?<=[a-z]{2})(?=[A-Z])")
+_ACRONYM_WORD_RE = re.compile(r"(?<=[A-Z]{2})(?=[A-Z][a-z]{2,})")
+_URL_EMAIL_RE = re.compile(r"(?:https?://|www\.|@|\.(?:com|net|org|edu|gov|in|au|uk|co)\b)", re.I)
+
+_ADDR_GLUED_BEFORE_RE = re.compile(
+    r"(?<=[A-Za-z])(STREET|ROAD|AVENUE|BOULEVARD|DRIVE|LANE|HIGHWAY|PARKWAY|BLVD|AVE|HWY|PKWY|"
+    r"UNIT|SUITE|CITY|MALL|PARK|PLAZA|CENTER|CENTRE|BRANCH|DISTRICT)(?!(?-i:[a-z]))",
+    re.I,
+)
+_STORE_GLUED_BEFORE_RE = re.compile(
+    r"(?<=[A-Za-z])(RESTAURANT|BAKESHOP|BAKERY|COFFEE|CAFE|PIZZA|EXPRESS|LUBE|HOUSE|HOTEL|"
+    r"GRILL|MARKET|FOODS|STORE|(?<!BAKE)SHOP|MART|CENTER|CENTRE|DELI|BISTRO|SUSHI|BURGER|LOUNGE|INC|LTD|LLC|PVT)(?!(?-i:[a-z]))",
+    re.I,
+)
 
 
 def unglue(line: str) -> str:
     """Split OCR-glued camelCase tokens without spaces ('BombayBluesRestaurant' -> 'Bombay Blues Restaurant')."""
     s = line.strip()
     return _CAMEL_RE.sub(" ", s) if _CAMEL_RE.search(s) else s
+
+
+def normalize_spacing(text: str | None, *, mode: str = "general") -> str | None:
+    """Restore missing spaces in OCR-glued addresses, names, items, and institutional headers.
+
+    Preserves decimal numbers, thousands-separated numbers, URLs/emails, dotted acronyms
+    (e.g. 'M.B.A.', 'P.G.'), and ordinal numbers (e.g. '3rd', '4th').
+    """
+    if text is None:
+        return None
+    s = re.sub(r"\s+", " ", str(text)).strip()
+    if not s or _URL_EMAIL_RE.search(s):
+        return s
+
+    # Punctuation boundaries (safe for numbers like 4,330.00 and decimals like 1.25).
+    s = re.sub(r"(?<=[A-Za-z]),(?=[A-Za-z0-9(])", ", ", s)
+    s = re.sub(r"(?<=\d),(?=[A-Za-z(])", ", ", s)
+    s = re.sub(r"(?<=\d),(?=\d{5}\b)", ", ", s)
+    s = re.sub(r"(?<=[A-Za-z]{2})\.(?=[A-Z][a-z]{2,})", ". ", s)
+    s = re.sub(r"(?<=\b[A-Z])\.(?=[A-Z][a-z]{2,})", ". ", s)
+    s = re.sub(r"(?<=[A-Za-z]{2})\.(?=[A-Z]{2,}\b)", ". ", s)
+    s = re.sub(r"(?<=\.[A-Za-z]\.)(?=[A-Za-z]{2,})", " ", s)
+    s = re.sub(r"(?<=[A-Za-z])\(", " (", s)
+    s = re.sub(r"(?<=[A-Za-z])&(?=[A-Za-z])", " & ", s)
+
+    # CamelCase and acronym-to-word transitions.
+    s = _CAMEL_RE.sub(" ", s)
+    s = _ACRONYM_WORD_RE.sub(" ", s)
+
+    if mode == "address":
+        # Split leading street number from compass direction or street name (skip ordinals like 3rd/4th and leading OCR '0').
+        s = re.sub(r"(?:^|(?<=, ))([1-9]\d{0,4})([NSEW]\.)(?=[A-Za-z])", r"\1 \2 ", s)
+        s = re.sub(r"(?:^|(?<=, ))([1-9]\d{0,4})([NSEW]\.)(?=\s|$)", r"\1 \2", s)
+        s = re.sub(r"(?:^|(?<=, ))([1-9]\d{0,4})(?!(?:st|nd|rd|th)\b)([A-Za-z]{4,})", r"\1 \2", s, flags=re.I)
+        s = re.sub(r"(?<![A-Za-z])([NSEW])(?=[A-Z][a-z]{2,})", r"\1 ", s)
+        # Split state/country code glued to 5-digit ZIP code.
+        s = re.sub(r"(?<=[A-Za-z]{2})(\d{5})(?!\d)", r" \1", s)
+        # Split glued uppercase street/branch suffixes (e.g. 'FRANKLINAVE.' -> 'FRANKLIN AVE.', 'SMMALL' -> 'SM MALL').
+        s = _ADDR_GLUED_BEFORE_RE.sub(r" \1", s)
+        # Keep unit/suite keyword separated from trailing code (e.g. 'UNIT103' -> 'UNIT 103').
+        s = re.sub(r"\b(UNIT|SUITE|STE|APT|BOX)(\d{1,5})\b", r"\1 \2", s, flags=re.I)
+    elif mode == "store":
+        s = _STORE_GLUED_BEFORE_RE.sub(r" \1", s)
+    elif mode == "item":
+        # Separate word glued to trailing pack/weight/volume unit (e.g. 'FreshFish250g' -> 'Fresh Fish 250g').
+        s = re.sub(
+            r"(?<=[A-Za-z])(\d{1,4}\s?(?:g|gm|gms|kg|ml|cl|oz|lb|ltr?|pk|pcs?))\b",
+            r" \1",
+            s,
+            flags=re.I,
+        )
+    elif mode == "fee":
+        s = _normalize_fee_item_spacing(s)
+
+    return re.sub(r"\s+", " ", s).strip()
 DATE_RES = [
     re.compile(r"(?<!\d)((?:20\d{2}|19\d{2})[/\-]\d{1,2}[/\-]\d{1,2})(?!\d)"),
     re.compile(r"(?<!\d)(\d{1,2}[/\-]\d{1,2}[/\-](?:20\d{2}|19\d{2}|\d{2}))"),
@@ -261,8 +329,28 @@ def find_time(lines: list[str]) -> tuple[str | None, int | None]:
     return best
 
 
+def _balance_phone_parens(num: str) -> str:
+    """Restore a missing opening '(' when a phone number contains an unmatched area-code ')'."""
+    s = num.strip(" #.:-,")
+    # Drop unmatched outer wrapper parens (e.g. '((415) 861-0198)' or '(555-1234').
+    while s.startswith("(") and s.endswith(")") and s.count("(") == s.count(")"):
+        inner = s[1:-1].strip()
+        if "(" in inner or ")" in inner:
+            s = inner
+        else:
+            break
+    if ")" in s and "(" not in s and re.match(r"^\+?\d{1,4}\)", s):
+        s = "(" + s
+    elif s.startswith("(") and ")" not in s:
+        s = s[1:].strip()
+    elif s.endswith(")") and s.count(")") > s.count("("):
+        s = s[:-1].strip()
+    return s
+
+
 def find_phone(lines: list[str]) -> tuple[str | None, int | None]:
-    for i, line in enumerate(lines):
+    for i, raw_line in enumerate(lines):
+        line = raw_line.replace("（", "(").replace("）", ")")
         if PHONE_SKIP_RE.search(line) and not TEL_LABEL_RE.search(line):
             continue
         if re.search(r"\b(date|time|subtotal|total|tax)\b", line, re.I) and not TEL_LABEL_RE.search(line):
@@ -271,13 +359,13 @@ def find_phone(lines: list[str]) -> tuple[str | None, int | None]:
         m_tel = TEL_LABEL_RE.search(line)
         if m_tel:
             tail = re.split(r"\b(store|branch|fax|tel|reg|abn|date|time|email|sales)\b", line[m_tel.end():], flags=re.I)[0]
-            tail = tail.strip(" ()#.:-,")
+            tail = _balance_phone_parens(tail)
             digits = re.sub(r"\D", "", tail)
             if 7 <= len(digits) <= 13 and re.fullmatch(r"[\d\s().+\-]{7,}", tail):
                 return tail, i
         m = PHONE_RE.search(line)
         if m:
-            num = m.group(0).strip()
+            num = _balance_phone_parens(m.group(0))
             digits = re.sub(r"\D", "", num)
             is_vanity = bool(re.fullmatch(r"\(\d{3}\)\s*[A-Z0]{3}[\- ][A-Z0]{4,5}", num, re.I))
             if not is_vanity and (re.fullmatch(r"[^\d]*\d{1,7}[.,]\s?\d{2}", num) or re.search(r"\d+[.,]\d{2}\s+\d+[.,]\d{2}", num) or not (7 <= len(digits) <= 13)):
@@ -462,7 +550,7 @@ def find_server(lines: list[str]) -> tuple[str | None, int | None]:
             cand = clean_name(m_srv.group(1))
             if usable(cand) and not BIZ_WORD_RE.search(cand):
                 return cand, i
-        m_initial = SERVER_INITIAL_RE.search(line)
+        m_initial = SERVER_INITIAL_RE.search(line) if find_price(line) is None else None
         if m_initial:
             cand = clean_name(f"{m_initial.group(1)} {m_initial.group(2)}.")
             if usable(cand) and not BIZ_WORD_RE.search(cand):
@@ -1037,6 +1125,13 @@ def extract_receipt_fields(text_lines: list[TextLine]) -> tuple[dict[str, Any], 
             total, tot_idx = alt, pay_idx
 
     items = find_items(lines)
+    store_name = normalize_spacing(store_name, mode="store")
+    store_address = normalize_spacing(store_address, mode="address")
+    server = normalize_spacing(server, mode="general")
+    date = normalize_spacing(date, mode="general")
+    for it in items:
+        if it.get("name"):
+            it["name"] = normalize_spacing(it["name"], mode="item")
     fields: dict[str, Any] = {
         "store_name": store_name,
         "store_address": store_address,
@@ -1309,15 +1404,22 @@ _FEE_BUDGET_CODE_RE = re.compile(
 
 _FEE_GLUED_BEFORE_RE = re.compile(
     r"(?<=[A-Za-z])(FEES?|DEPOSIT|CHARGES?|FUND|SERVICE|REGISTRATION|EXAMINATION|EXAM|"
-    r"ACTIVITY|DEVELOPMENT|LIBRARY|TUITION|TUTION|WELFARE|ACCIDENT|MEDICAL|INSURANCE|"
+    r"ACTIVITY|DEVELOPMENT|LIBRARY|TUITION|TUTION|WELFARE|WELFAIRE|ACCIDENT|MEDICAL|INSURANCE|"
     r"HOSTEL|SPORTS?|GYMKHANA|MAGAZINE|MISCELLANEOUS|MISC|ELIGIBILITY|ADMISSION|"
-    r"FACILITY|BREAKAGE|CENTRE|CENTER|CARD|NIDHI|LATE|WORKSHOP|COURSE|FORM|DUES)(?!(?-i:[a-z]))",
+    r"FACILITY|BREAKAGE|CENTRE|CENTER|CARD|NIDHI|LATE|WORKSHOP|COURSE|FORM|DUES|"
+    r"COLLEGE|ACADEMY|INSTITUTE|INSTITUTIONS?|ENGINEERING|UNIVERSITY|GROUP|SCHOOL|"
+    r"ADVANCE|PAYMENT|AMOUNT|IDENTITY|SUPERVISION|MATERIAL|MAINTENANCE|UPGRADATION|"
+    r"MODERNISATION|ESTABLISHMENT|ELECTRICITY|WATER|(?<!PA)RENT|GRADUATE|FESTIVAL|SCHEME|"
+    r"ALUMNI|CHARTERED|ACCOUNTANTS?|PROVISIONAL|CERTIFICATE|ONLINE|MODE|YEARS?|"
+    r"PARENTS?|TEACHERS?|STAFF|ADMINISTRATIVE|HEAD|TECHNOLOGIES|TECHNOLOGY)(?!(?-i:[a-z]))",
     flags=re.IGNORECASE,
 )
 _FEE_GLUED_AFTER_RE = re.compile(
     r"(?<![a-zA-Z])(FEES?|DEPOSIT|CHARGES?|FUND|SERVICE|REGISTRATION|EXAMINATION|EXAM(?!INATION)|"
     r"STUDENTS?|LIBRARY|TUITION|TUTION|DEVELOPMENT|DIGITAL|COLLEGE|STUDY|HOSTEL|"
-    r"SPORTS?|MEDICAL|ACCIDENT|LATE|SUPER|CREDIT|BASE|OTHER|YOUTH)(?=(?-i:[A-Z][A-Za-z]))",
+    r"SPORTS?|MEDICAL|ACCIDENT|LATE|SUPER(?!VISION)|CREDIT|BASE|OTHER|YOUTH|OVER|"
+    r"TRINITY|ACADEMY|INSTITUTE|GROUP|STORE|PROVISIONAL|IDENTITY|MAINTENANCE|"
+    r"HOSTEL|MESS|WATER|ELECTRICITY|POST|ONLINE|DISTANCE|MASTER|BACHELOR|DIPLOMA)(?=(?-i:[A-Z][A-Za-z]))",
     flags=re.IGNORECASE,
 )
 
@@ -1328,14 +1430,23 @@ def _normalize_fee_item_spacing(name: str) -> str:
     if not s:
         return s
     # Split camelCase & acronym-to-word transitions (e.g. 'SUKStudentsAccident' -> 'SUK Students Accident').
-    s = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", s)
-    s = re.sub(r"(?<=[A-Z]{2})(?=[A-Z][a-z])", " ", s)
-    # Spaces around '&' and after dotted abbreviations like 'S.U.FEES' / 'P.G.REGISTRATION'.
+    s = re.sub(r"(?<=[a-z]{2})(?=[A-Z])", " ", s)
+    s = re.sub(r"(?<=[A-Z]{2})(?=[A-Z][a-z]{2,})", " ", s)
+    # Spaces around '&', commas, opening parens, and after dotted abbreviations like 'S.U.FEES' / 'P.G.REGISTRATION'.
     s = re.sub(r"\s*&\s*", " & ", s)
-    s = re.sub(r"(\.[A-Za-z]\.)([A-Za-z]{2,})", r"\1 \2", s)
-    # Split glued uppercase fee-domain words without altering acronyms.
+    s = re.sub(r"(?<=[A-Za-z]),(?=[A-Za-z0-9(])", ", ", s)
+    s = re.sub(r"(?<=[A-Za-z])\(", " (", s)
+    s = re.sub(r"(?<=\.[A-Za-z]\.)(?=[A-Za-z]{2,})", " ", s)
+    s = re.sub(r"(?<=[A-Za-z]{2})\.(?=[A-Z][a-z]{2,})", ". ", s)
+    s = re.sub(r"(?<=\d)(YEAR|YEARS|MONTH|MONTHS)\b", r" \1", s, flags=re.IGNORECASE)
+    # Split glued academic/fee-domain words and 'OF' between long words (e.g. 'ACADEMYOFENGINEERING').
     s = _FEE_GLUED_BEFORE_RE.sub(r" \1", s)
     s = _FEE_GLUED_AFTER_RE.sub(r"\1 ", s)
+    s = re.sub(r"(?<=[A-Za-z]{4})(of)(?=[A-Za-z]{4,})", r" \1 ", s, flags=re.IGNORECASE)
+    s = re.sub(r"(?<=[A-Za-z]{6})(of)(?=\s)", r" \1", s, flags=re.IGNORECASE)
+    s = re.sub(r"(?<=[A-Za-z]{4})(OF)\b", r" \1", s)
+    s = re.sub(r"\b(AND|THE)(?=[A-Z]{4,})", r"\1 ", s)
+    s = re.sub(r"(?<=[A-Z]{4})(AND)(?=[A-Z\s])", r" \1", s)
     s = re.sub(r"\bDIGITAL\s*I\s*CARD\b", "DIGITAL I CARD", s, flags=re.IGNORECASE)
     return re.sub(r"\s+", " ", s).strip()
 
@@ -1780,6 +1891,10 @@ def extract_fee_receipt_fields(
                     break
 
     # Keep only the most common, reliable fee receipt fields (null when missing).
+    college_name = normalize_spacing(college_name, mode="fee")
+    student_name = normalize_spacing(student_name, mode="general")
+    course = normalize_spacing(course, mode="fee")
+    payment_mode = normalize_spacing(payment_mode, mode="general")
     fields: dict[str, Any] = {
         "document_type": "fee_receipt",
         "college_name": college_name,
