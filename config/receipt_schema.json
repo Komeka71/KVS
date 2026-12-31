@@ -1,0 +1,39 @@
+{
+  "default": {
+    "description": "Flexible receipt profile. Add fields without changing extractor architecture.",
+    "fields": {
+      "store_name": "string",
+      "store_address": "string",
+      "date": "date",
+      "phone": "phone",
+      "subtotal": "money",
+      "tax": "money",
+      "discount": "money",
+      "gratuity": "money",
+      "total": "money",
+      "items": "list"
+    },
+    "required": [
+      "total"
+    ]
+  },
+  "fee_receipt": {
+    "description": "Institutional fee receipt fields.",
+    "fields": {
+      "college_name": "string",
+      "student_name": "string",
+      "roll_number": "string",
+      "receipt_no": "string",
+      "date": "date",
+      "academic_year": "string",
+      "course": "string",
+      "payment_mode": "string",
+      "fee_items": "list",
+      "fee_sum": "money",
+      "total_amount": "money"
+    },
+    "required": [
+      "total_amount"
+    ]
+  }
+}

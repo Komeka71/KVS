@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KVS: Document Extraction and Verification</title>
+  <meta name="description" content="Upload a receipt image or PDF to extract structured fields, verify math and confidence, and download verified JSON.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="/">KVS</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#visuals-section">Visuals</a>
+        <a href="#fields-section">Fields</a>
+        <a href="#text-section">Text</a>
+        <a href="#json-section">JSON</a>
+        <a href="/model" class="nav-tab--model">Model</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="stage">
+      <div class="wrap stage-grid">
+        <div class="stage-head">
+          <h1>Extract and verify any document.</h1>
+          <p class="lede">Upload a receipt image or PDF to inspect every extracted field, check validation and conflicts, and download clean JSON.</p>
+
+          <form id="extract-form">
+            <label class="dropzone" id="dropzone" for="file-input">
+              <input id="file-input" name="file" type="file" accept=".jpg,.jpeg,.png,.bmp,.webp,.pdf">
+              <span class="drop-title">Drop an image or PDF here, or click to choose</span>
+              <span class="drop-hint">Supported: {{ extensions | join(', ') }} up to 20 MB</span>
+              <span class="file-chosen" id="file-chosen"></span>
+            </label>
+
+            <div class="sample-row">
+              <div>
+                <label class="field-label" for="sample-img">Or test a receipt image</label>
+                <select id="sample-img">
+                  <option value="">Choose image sample</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="sample-pdf">Or test a fee receipt PDF</label>
+                <select id="sample-pdf">
+                  <option value="">Choose PDF sample</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="options-row">
+              <label class="toggle">
+                <input type="checkbox" id="opt-prep" checked>
+                <span>Adaptive preprocessing</span>
+              </label>
+              <label class="toggle">
+                <input type="checkbox" id="opt-multipass" checked>
+                <span>Multi-pass conflict check</span>
+              </label>
+            </div>
+
+            <div class="actions-row">
+              <button type="submit" class="btn btn--primary" id="btn-extract">Extract JSON</button>
+              <button type="button" class="btn" id="btn-download-top" disabled>Download JSON</button>
+            </div>
+            <p class="status-line" id="status-line" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <section class="panel-surface" aria-label="Extraction inspector">
+          <div class="panel-head">
+            <h2 class="panel-title" id="inspector-file">Inspector ready</h2>
+            <span class="chip chip--cool" id="inspector-status">waiting</span>
+          </div>
+          <div class="metrics-strip">
+            <div class="metric-cell">
+              <span class="metric-label">Mode</span>
+              <span class="metric-value" id="m-mode">--</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Confidence</span>
+              <span class="metric-value" id="m-conf">--</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Lines</span>
+              <span class="metric-value" id="m-lines">--</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-label">Time</span>
+              <span class="metric-value" id="m-time">--</span>
+            </div>
+          </div>
+          <div class="prep-list" id="prep-list">
+            <span>Preprocessing steps appear here after extraction.</span>
+          </div>
+          <div id="hero-summary" class="empty-state">
+            Select a receipt image, a PDF document, or upload your own file to run extraction and inspect validation results.
+          </div>
+          <div id="preview-wrap" class="preview-wrap hidden">
+            <div class="preview-bar">
+              <span id="preview-caption">Input preview</span>
+              <button type="button" class="btn" id="btn-expand-preview" style="min-height: 32px; padding: 0 var(--space-sm); font-size: 0.8125rem;">Expand</button>
+            </div>
+            <div class="preview-frame" id="preview-frame"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section-block" id="visuals-section">
+      <div class="wrap">
+        <h2>Raw vs preprocessed detection</h2>
+        <p class="section-sub">Compare the original input against the adaptively preprocessed pass with every detected OCR bounding box. Click either image to inspect full size.</p>
+        <div class="split-2">
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h3 class="panel-title">Raw input</h3>
+              <span class="chip chip--cool" id="raw-box-chip">--</span>
+            </div>
+            <div class="visual-frame" id="raw-visual-frame">
+              <p class="empty-state" style="padding: var(--space-md); margin: 0;">Run extraction to view the raw pass with OCR boxes.</p>
+            </div>
+            <p class="visual-note" id="raw-visual-note">Waiting for extraction.</p>
+          </div>
+          <div class="panel-surface">
+            <div class="panel-head">
+              <h3 class="panel-title">Preprocessed input</h3>
+              <span class="chip chip--cool" id="prep-box-chip">--</span>
+            </div>
+            <div class="visual-frame" id="prep-visual-frame">
+              <p class="empty-state" style="padding: var(--space-md); margin: 0;">Run extraction to view the preprocessed pass with OCR boxes.</p>
+            </div>
+            <p class="visual-note" id="prep-visual-note">Waiting for extraction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="fields-section">
+      <div class="wrap">
+        <h2>Extracted fields and evidence</h2>
+        <p class="section-sub">Every non-null field reports its measured confidence score and the exact line it came from. Missing fields remain null with an explicit reason.</p>
+        <div class="panel-surface">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width: 22%;">Field</th>
+                  <th style="width: 26%;">Value</th>
+                  <th class="th-num" style="width: 18%;">Confidence</th>
+                  <th style="width: 34%;">Evidence</th>
+                </tr>
+              </thead>
+              <tbody id="fields-tbody">
+                <tr>
+                  <td colspan="4" class="empty-state">No document processed yet.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="items-wrap" class="hidden" style="margin-top: var(--space-lg);">
+          <h2 style="font-size: 1.375rem;">Line items</h2>
+          <p class="section-sub">Detected item names, quantities, and unit or line prices.</p>
+          <div class="panel-surface">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="th-num" style="width: 14%;">Qty</th>
+                    <th style="width: 64%;">Item</th>
+                    <th class="th-num" style="width: 22%;">Price</th>
+                  </tr>
+                </thead>
+                <tbody id="items-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="calc-wrap" class="hidden" style="margin-top: var(--space-lg);">
+          <h2 style="font-size: 1.375rem;">Total check</h2>
+          <div class="panel-surface">
+            <div class="validation-badges" id="validation-badges"></div>
+            <p id="calc-verdict" class="validation-verdict" role="status"></p>
+            <div id="calc-grid" class="calc-grid hidden"></div>
+            <div id="validation-failures" class="validation-list hidden"></div>
+            <div id="validation-warnings" class="validation-list hidden"></div>
+          </div>
+        </div>
+
+        <div id="conflicts-wrap" class="hidden" style="margin-top: var(--space-lg);">
+          <h2 style="font-size: 1.375rem;">Validation messages and conflicts</h2>
+          <div class="panel-surface">
+            <div id="conflicts-list" class="conflicts-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="text-section">
+      <div class="wrap">
+        <div class="panel-surface">
+          <div class="panel-head">
+            <h2 class="panel-title">Detected text</h2>
+            <button type="button" class="btn" id="btn-copy-text" disabled>Copy text</button>
+          </div>
+          <pre class="code-pane" id="full-text-out">Full extracted text appears here after running a PDF or image.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="json-section">
+      <div class="wrap">
+        <div class="panel-surface">
+          <div class="panel-head">
+            <h2 class="panel-title">Verified JSON output</h2>
+            <div style="display:flex; gap: var(--space-xs); flex-wrap: wrap;">
+              <button type="button" class="btn" id="btn-copy-json" disabled>Copy JSON</button>
+              <button type="button" class="btn btn--primary" id="btn-download-json" disabled>Download JSON</button>
+            </div>
+          </div>
+          <pre class="code-pane" id="json-out">{}</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="eval-section">
+      <div class="wrap">
+        <h2>Benchmark summary</h2>
+        <p class="section-sub">Latest recorded run from outputs/evaluation_report.json comparing raw and adaptive pipelines plus fee receipt PDFs.</p>
+        <div class="panel-surface">
+          <pre class="code-pane" id="eval-out">Loading evaluation report...</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>KVS Document Extraction Engine</span>
+      <span>Local Flask server running src/nebula pipeline</span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Full-size image viewer">
+    <div class="lightbox-head">
+      <span class="panel-title" id="lightbox-title">Image preview</span>
+      <button type="button" class="btn" id="lightbox-close" style="min-height: 34px; padding: 0 var(--space-sm); font-size: 0.8125rem;">Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="Full-size document preview">
+    </div>
+  </dialog>
+
+  <script>
+    const fileInput = document.getElementById("file-input");
+    const dropzone = document.getElementById("dropzone");
+    const fileChosen = document.getElementById("file-chosen");
+    const sampleImg = document.getElementById("sample-img");
+    const samplePdf = document.getElementById("sample-pdf");
+    const optPrep = document.getElementById("opt-prep");
+    const optMulti = document.getElementById("opt-multipass");
+    const statusLine = document.getElementById("status-line");
+    const btnExtract = document.getElementById("btn-extract");
+    const btnDownloadTop = document.getElementById("btn-download-top");
+    const btnDownloadJson = document.getElementById("btn-download-json");
+    const btnCopyJson = document.getElementById("btn-copy-json");
+    const btnCopyText = document.getElementById("btn-copy-text");
+
+    let lastResult = null;
+    let lastFullText = "";
+    let currentPreviewUrl = null;
+    let currentPreviewIsImage = false;
+    let currentPreviewLabel = "";
+
+    const previewWrap = document.getElementById("preview-wrap");
+    const previewCaption = document.getElementById("preview-caption");
+    const previewFrame = document.getElementById("preview-frame");
+    const btnExpandPreview = document.getElementById("btn-expand-preview");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxTitle = document.getElementById("lightbox-title");
+    const lightboxClose = document.getElementById("lightbox-close");
+
+    function openLightbox(src, title) {
+      if (!src) return;
+      lightboxTitle.textContent = title || "Image preview";
+      lightboxImg.src = src;
+      lightbox.showModal();
+    }
+
+    lightboxClose.addEventListener("click", () => lightbox.close());
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) lightbox.close();
+    });
+    btnExpandPreview.addEventListener("click", () => {
+      if (currentPreviewUrl && currentPreviewIsImage) {
+        openLightbox(currentPreviewUrl, currentPreviewLabel);
+      } else if (currentPreviewUrl) {
+        window.open(currentPreviewUrl, "_blank", "noopener");
+      }
+    });
+
+    function clearPreviewObjectUrl() {
+      if (currentPreviewUrl && currentPreviewUrl.startsWith("blob:")) {
+        URL.revokeObjectURL(currentPreviewUrl);
+      }
+      currentPreviewUrl = null;
+    }
+
+    function showPreview({ url, isPdf = false, label = "Input preview", caption = "" }) {
+      previewWrap.classList.remove("hidden");
+      previewCaption.textContent = caption || label;
+      currentPreviewUrl = url;
+      currentPreviewIsImage = !isPdf;
+      currentPreviewLabel = label;
+      btnExpandPreview.textContent = isPdf ? "Open PDF" : "Expand";
+      if (isPdf) {
+        previewFrame.innerHTML = `<iframe class="preview-pdf" src="${escapeHtml(url)}" title="${escapeHtml(label)}"></iframe>`;
+      } else {
+        previewFrame.innerHTML = `<button type="button" class="preview-img-btn" id="preview-img-btn" aria-label="Expand ${escapeHtml(label)}"><img class="preview-img" src="${escapeHtml(url)}" alt="${escapeHtml(label)}"></button>`;
+        const btn = document.getElementById("preview-img-btn");
+        if (btn) btn.addEventListener("click", () => openLightbox(url, label));
+      }
+    }
+
+    function renderVisuals(visuals, fileLabel) {
+      const rawFrame = document.getElementById("raw-visual-frame");
+      const prepFrame = document.getElementById("prep-visual-frame");
+      const rawChip = document.getElementById("raw-box-chip");
+      const prepChip = document.getElementById("prep-box-chip");
+      const rawNote = document.getElementById("raw-visual-note");
+      const prepNote = document.getElementById("prep-visual-note");
+
+      if (!visuals) {
+        rawChip.textContent = "--";
+        prepChip.textContent = "--";
+        rawNote.textContent = "No visual data returned.";
+        prepNote.textContent = "No visual data returned.";
+        return;
+      }
+
+      if (visuals.raw_boxed) {
+        const label = `Raw input: ${fileLabel}`;
+        rawChip.textContent = visuals.embedded_pdf ? "embedded" : `${visuals.raw_box_count} boxes`;
+        rawFrame.innerHTML = `<button type="button" class="visual-img-btn" id="raw-img-btn" aria-label="Expand ${escapeHtml(label)}"><img class="visual-img" src="${escapeHtml(visuals.raw_boxed)}" alt="${escapeHtml(label)}"></button>`;
+        document.getElementById("raw-img-btn").addEventListener("click", () => openLightbox(visuals.raw_boxed, label));
+      } else {
+        rawChip.textContent = "skipped";
+        rawFrame.innerHTML = `<p class="empty-state" style="padding: var(--space-md); margin: 0;">${escapeHtml(visuals.raw_note || "Raw pass was not run.")}</p>`;
+      }
+      rawNote.textContent = visuals.raw_note || "";
+
+      if (visuals.prep_boxed) {
+        const label = `Preprocessed input: ${fileLabel}`;
+        prepChip.textContent = `${visuals.prep_box_count} boxes`;
+        prepFrame.innerHTML = `<button type="button" class="visual-img-btn" id="prep-img-btn" aria-label="Expand ${escapeHtml(label)}"><img class="visual-img" src="${escapeHtml(visuals.prep_boxed)}" alt="${escapeHtml(label)}"></button>`;
+        document.getElementById("prep-img-btn").addEventListener("click", () => openLightbox(visuals.prep_boxed, label));
+      } else {
+        prepChip.textContent = visuals.embedded_pdf ? "n/a" : "skipped";
+        prepFrame.innerHTML = `<p class="empty-state" style="padding: var(--space-md); margin: 0;">${escapeHtml(visuals.prep_note || "Preprocessed pass was not run.")}</p>`;
+      }
+      prepNote.textContent = visuals.prep_note || "";
+    }
+
+    function setStatus(msg, kind = "") {
+      statusLine.textContent = msg;
+      statusLine.className = "status-line" + (kind ? ` is-${kind}` : "");
+    }
+
+    function escapeHtml(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function statusChipClass(stat) {
+      if (stat === "PASSED") return "chip chip--ok";
+      if (stat === "FAILED") return "chip chip--bad";
+      if (stat === "WARNING") return "chip chip--warn";
+      return "chip chip--cool";
+    }
+
+    function renderResult(data) {
+      const visuals = data.visuals || null;
+      const cleanData = Object.assign({}, data);
+      delete cleanData.visuals;
+      lastResult = cleanData;
+      renderVisuals(visuals, data.file || "document");
+      const vstat = data.validation?.status || "UNKNOWN";
+      document.getElementById("inspector-file").textContent = data.file || "result";
+      const st = document.getElementById("inspector-status");
+      st.textContent = vstat;
+      st.className = statusChipClass(vstat);
+
+      document.getElementById("m-mode").textContent = data.mode || "--";
+      const confDisplay = typeof data.overall_confidence === "number"
+        ? data.overall_confidence
+        : data.avg_source_confidence;
+      document.getElementById("m-conf").textContent =
+        typeof confDisplay === "number" ? `${(confDisplay * 100).toFixed(1)}%` : "--";
+      document.getElementById("m-lines").textContent = data.num_lines ?? "--";
+      document.getElementById("m-time").textContent =
+        typeof data.elapsed_ms === "number" ? `${Math.round(data.elapsed_ms)} ms` : "--";
+
+      const prepEl = document.getElementById("prep-list");
+      const steps = data.preprocessing_applied || [];
+      prepEl.innerHTML = steps.length
+        ? `<span>Preprocessing:</span>` + steps.map((s) => `<span class="prep-tag">${escapeHtml(s)}</span>`).join("")
+        : `<span>Preprocessing: none</span>`;
+
+      const uncertain = data.uncertain_fields || [];
+      const nConf = (data.conflicts || []).length;
+      const heroSum = document.getElementById("hero-summary");
+      heroSum.className = "";
+      heroSum.style.padding = "var(--space-md)";
+      const previewText =
+        data.fields?.store_name ||
+        data.fields?.college_name ||
+        data.fields?.document_title ||
+        data.file ||
+        "Document processed";
+      heroSum.innerHTML = `
+        <div style="font-size:1.125rem; font-weight:500; color:var(--color-ink); margin-bottom:var(--space-xs);">${escapeHtml(previewText)}</div>
+        <div style="color:var(--color-muted); font-size:0.9rem;">
+          ${data.document_type ? `Type: ${escapeHtml(data.document_type)}. ` : ""}${data.num_pages || 1} page(s). ${uncertain.length} uncertain field(s). ${nConf} conflict(s) detected.
+        </div>`;
+
+      // Fields table
+      const tbody = document.getElementById("fields-tbody");
+      const fields = data.fields || {};
+      const confMap = data.confidence || {};
+      const breakdownMap = data.confidence_breakdown || {};
+      const evMap = data.evidence || {};
+      const nullMap = data.null_reasons || {};
+      const rows = [];
+
+      for (const [k, v] of Object.entries(fields)) {
+        if (k === "items" || k === "fee_items" || k === "full_text" || k === "full_text_preview" || k === "page_sources") continue;
+        const conf = confMap[k];
+        const brk = breakdownMap[k];
+        const isUncertain = uncertain.includes(k);
+        const cls = isUncertain ? "row--warn" : "";
+        const isNull = v === null || v === undefined;
+        const displayVal = Array.isArray(v)
+          ? (v.length ? v.join(", ") : "[]")
+          : (isNull ? `null (${nullMap[k] || "missing"})` : String(v));
+        const valHtml = isNull
+          ? `<span class="val-null">${escapeHtml(displayVal)}</span>`
+          : escapeHtml(displayVal);
+        const ev = evMap[k];
+        const evText = ev ? ev.source_text : "--";
+        const confCell = typeof conf === "number"
+          ? `<span title="${escapeHtml(brk ? `OCR=${brk.source_ocr}, fmt=${brk.format_match}, agr=${brk.multi_pass_agreement}, q=${brk.input_quality} (${brk.reason})` : "")}">${conf.toFixed(3)}${brk && brk.reason ? `<br><small style="color:var(--color-muted)">${escapeHtml(brk.reason)}</small>` : ""}</span>`
+          : "--";
+        rows.push(`
+          <tr class="${cls}">
+            <td class="td-field">${escapeHtml(k)}</td>
+            <td class="td-measured">${valHtml}</td>
+            <td class="td-measured td-num">${confCell}</td>
+            <td class="td-evidence">${escapeHtml(evText)}</td>
+          </tr>`);
+      }
+      tbody.innerHTML = rows.join("") || `<tr><td colspan="4" class="empty-state">No fields extracted.</td></tr>`;
+
+      // Items table (supports both retail receipt `items` and PDF `fee_items`)
+      const itemsWrap = document.getElementById("items-wrap");
+      const items = fields.items || [];
+      const feeItems = fields.fee_items || [];
+      if (items.length) {
+        itemsWrap.classList.remove("hidden");
+        document.getElementById("items-tbody").innerHTML = items.map((it) => `
+          <tr>
+            <td class="td-measured td-num">${escapeHtml(it.quantity ?? 1)}</td>
+            <td class="td-measured">${escapeHtml(it.name || "")}</td>
+            <td class="td-measured td-num">${it.price !== null && it.price !== undefined ? Number(it.price).toFixed(2) : "--"}</td>
+          </tr>`).join("");
+      } else if (feeItems.length) {
+        itemsWrap.classList.remove("hidden");
+        document.getElementById("items-tbody").innerHTML = feeItems.map((it) => `
+          <tr>
+            <td class="td-measured td-num">1</td>
+            <td class="td-measured">${escapeHtml(it.name || "")}</td>
+            <td class="td-measured td-num">${it.amount !== null && it.amount !== undefined ? Number(it.amount).toFixed(2) : "--"}</td>
+          </tr>`).join("");
+      } else {
+        itemsWrap.classList.add("hidden");
+      }
+
+      // Validation & Total check
+      const valObj = data.validation || {};
+      const calc = valObj.calculation;
+      const mathCheck = valObj.math_check || "incomplete";
+      const calcWrap = document.getElementById("calc-wrap");
+      calcWrap.classList.remove("hidden");
+
+      const mathChipCls = mathCheck === "passed" || mathCheck === "tax_inclusive"
+        ? "chip chip--ok"
+        : mathCheck === "mismatch" || mathCheck === "failed"
+          ? "chip chip--bad"
+          : "chip chip--warn";
+      document.getElementById("validation-badges").innerHTML = `
+        <span class="${statusChipClass(vstat)}">Status: ${escapeHtml(vstat)}</span>
+        <span class="${mathChipCls}">Math check: ${escapeHtml(mathCheck)}</span>
+      `;
+
+      const calcGrid = document.getElementById("calc-grid");
+      if (calc) {
+        const bad = calc.status === "mismatch";
+        document.getElementById("calc-verdict").textContent = bad
+          ? `Totals do not match: printed total is ${Math.abs(calc.difference).toFixed(2)} ${calc.difference > 0 ? "higher" : "lower"} than calculated.`
+          : calc.status === "service_charge_present" ? "Difference may be a service charge. Please verify."
+          : "Totals match.";
+        calcGrid.classList.remove("hidden");
+        const gridRow = (label, amt, isBad = false) => `
+          <div class="calc-label">${escapeHtml(label)}</div>
+          <div class="calc-val${isBad ? " is-bad" : ""}">${Number(amt).toFixed(2)}</div>`;
+        calcGrid.innerHTML =
+          (calc.lines || []).map((l) => gridRow(l.label, l.amount)).join("") +
+          gridRow("Calculated total", calc.expected) +
+          gridRow("Printed total", calc.printed, bad) +
+          gridRow("Difference", calc.difference, bad);
+      } else {
+        document.getElementById("calc-verdict").textContent = "The total could not be checked.";
+        calcGrid.classList.add("hidden");
+        calcGrid.innerHTML = "";
+      }
+
+      const failedRules = valObj.failed_rules || [];
+      const valMessages = valObj.messages || [];
+      const failEl = document.getElementById("validation-failures");
+      if (failedRules.length || (vstat === "FAILED" && valMessages.length)) {
+        failEl.classList.remove("hidden");
+        const itemsHtml = failedRules.length
+          ? failedRules.map((rule, idx) => `
+              <div class="validation-item validation-item--fail">
+                <div class="validation-item-title">${escapeHtml(rule)}</div>
+                <div>${escapeHtml(valMessages[idx] || rule)}</div>
+              </div>`).join("")
+          : valMessages.map((msg) => `
+              <div class="validation-item validation-item--fail">
+                <div class="validation-item-title">Validation failure</div>
+                <div>${escapeHtml(msg)}</div>
+              </div>`).join("");
+        failEl.innerHTML = itemsHtml;
+      } else {
+        failEl.classList.add("hidden");
+        failEl.innerHTML = "";
+      }
+
+      const valWarnings = valObj.warnings || [];
+      const warnEl = document.getElementById("validation-warnings");
+      if (valWarnings.length) {
+        warnEl.classList.remove("hidden");
+        warnEl.innerHTML = valWarnings.map((w) => `
+          <div class="validation-item validation-item--warn">
+            <div class="validation-item-title">Warning</div>
+            <div>${escapeHtml(w)}</div>
+          </div>`).join("");
+      } else {
+        warnEl.classList.add("hidden");
+        warnEl.innerHTML = "";
+      }
+
+      // Conflicts
+      const confWrap = document.getElementById("conflicts-wrap");
+      const confListEl = document.getElementById("conflicts-list");
+      const conflicts = data.conflicts || [];
+      confWrap.classList.remove("hidden");
+      if (conflicts.length) {
+        confListEl.innerHTML = conflicts.map((c) => {
+          const vals = c.values && typeof c.values === "object"
+            ? Object.entries(c.values).map(([k, v]) => `<div><strong>${escapeHtml(k)}:</strong> ${escapeHtml(v)}</div>`).join("")
+            : "";
+          const ev = c.evidence ? `<div class="conflict-evidence">Evidence: ${escapeHtml(typeof c.evidence === "string" ? c.evidence : JSON.stringify(c.evidence))}</div>` : "";
+          return `
+            <div class="conflict-card">
+              <div class="conflict-card-head">
+                <span class="chip chip--warn">${escapeHtml(c.type || "conflict")}</span>
+                ${c.field ? `<span class="chip chip--cool">${escapeHtml(c.field)}</span>` : ""}
+              </div>
+              <div class="conflict-card-msg">${escapeHtml(c.explanation || JSON.stringify(c.values || c))}</div>
+              ${vals ? `<div class="conflict-values">${vals}</div>` : ""}
+              ${ev}
+            </div>`;
+        }).join("");
+      } else {
+        confListEl.innerHTML = `<p class="empty-state" style="margin:0;">No conflicts found</p>`;
+      }
+
+      // Detected text (full text for PDFs, evidence lines for receipts)
+      if (fields.full_text) {
+        lastFullText = fields.full_text;
+      } else {
+        const seen = new Set();
+        const evLines = [];
+        for (const ev of Object.values(evMap)) {
+          if (ev && ev.source_text && !seen.has(ev.source_text)) {
+            seen.add(ev.source_text);
+            evLines.push(ev.source_text);
+          }
+        }
+        lastFullText = evLines.join("\n") || "No text lines captured.";
+      }
+      document.getElementById("full-text-out").textContent = lastFullText;
+
+      // Strict Week 2 expected JSON output (no extra metadata)
+      lastWeek2Json = toWeek2Output(lastResult);
+      document.getElementById("json-out").textContent = JSON.stringify(lastWeek2Json, null, 2);
+
+      btnDownloadTop.disabled = false;
+      btnDownloadJson.disabled = false;
+      btnCopyJson.disabled = false;
+      btnCopyText.disabled = false;
+    }
+
+    let lastWeek2Json = null;
+
+    function toWeek2Output(rec) {
+      const rawFields = rec.fields || {};
+      const fields = {};
+      for (const [k, v] of Object.entries(rawFields)) {
+        if (k === "document_type" || k === "full_text" || k === "full_text_preview" || k === "page_sources") continue;
+        fields[k] = v;
+      }
+      const val = rec.validation || {};
+      const conflicts = (rec.conflicts || [])
+        .map((c) => (typeof c === "string" ? c : c.explanation || ""))
+        .filter(Boolean);
+      return {
+        fields,
+        confidence: rec.confidence || {},
+        validation: {
+          status: val.status || "PASSED",
+          failed_rules: Array.isArray(val.failed_rules) ? val.failed_rules : [],
+          warnings: val.warnings || [],
+          messages: val.messages || [],
+          calculation: val.calculation || null,
+        },
+        conflicts,
+        evidence: rec.evidence || {},
+      };
+    }
+
+    function downloadJson() {
+      if (!lastWeek2Json) return;
+      const blob = new Blob([JSON.stringify(lastWeek2Json, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      const stem = (lastResult?.file || "nebula_result").replace(/\.[^.]+$/, "");
+      a.href = url;
+      a.download = `${stem}.extracted.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    btnDownloadTop.addEventListener("click", downloadJson);
+    btnDownloadJson.addEventListener("click", downloadJson);
+    btnCopyJson.addEventListener("click", async () => {
+      if (!lastWeek2Json) return;
+      await navigator.clipboard.writeText(JSON.stringify(lastWeek2Json, null, 2));
+      setStatus("Copied JSON to clipboard.", "ok");
+    });
+    btnCopyText.addEventListener("click", async () => {
+      if (!lastFullText) return;
+      await navigator.clipboard.writeText(lastFullText);
+      setStatus("Copied detected text to clipboard.", "ok");
+    });
+
+    fileInput.addEventListener("change", () => {
+      const f = fileInput.files[0];
+      if (f) {
+        sampleImg.value = "";
+        samplePdf.value = "";
+        fileChosen.textContent = `${f.name} (${(f.size / 1024).toFixed(1)} KB)`;
+        clearPreviewObjectUrl();
+        const isPdf = f.type === "application/pdf" || /\.pdf$/i.test(f.name);
+        const objUrl = URL.createObjectURL(f);
+        showPreview({
+          url: objUrl,
+          isPdf,
+          label: f.name,
+          caption: `Preview: ${f.name} (${(f.size / 1024).toFixed(1)} KB)`,
+        });
+      }
+    });
+    sampleImg.addEventListener("change", () => {
+      if (sampleImg.value) {
+        fileInput.value = "";
+        samplePdf.value = "";
+        fileChosen.textContent = `sample: img/${sampleImg.value}`;
+        clearPreviewObjectUrl();
+        showPreview({
+          url: `/api/sample-preview/img/${encodeURIComponent(sampleImg.value)}`,
+          isPdf: false,
+          label: sampleImg.value,
+          caption: `Preview: img/${sampleImg.value}`,
+        });
+      }
+    });
+    samplePdf.addEventListener("change", () => {
+      if (samplePdf.value) {
+        fileInput.value = "";
+        sampleImg.value = "";
+        const parts = samplePdf.value.split(":");
+        const kind = parts.length === 2 ? parts[0] : "pdf";
+        const name = parts.length === 2 ? parts[1] : samplePdf.value;
+        fileChosen.textContent = `sample: ${samplePdf.value}`;
+        clearPreviewObjectUrl();
+        showPreview({
+          url: `/api/sample-preview/${encodeURIComponent(kind)}/${encodeURIComponent(name)}`,
+          isPdf: false,
+          label: name,
+          caption: `Preview (page 1): ${name}`,
+        });
+      }
+    });
+
+    ["dragover", "dragenter"].forEach((ev) =>
+      dropzone.addEventListener(ev, (e) => {
+        e.preventDefault();
+        dropzone.classList.add("is-dragover");
+      })
+    );
+    ["dragleave", "drop"].forEach((ev) =>
+      dropzone.addEventListener(ev, () => dropzone.classList.remove("is-dragover"))
+    );
+
+    document.getElementById("extract-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!fileInput.files[0] && !sampleImg.value && !samplePdf.value) {
+        setStatus("Choose a file or sample first.", "error");
+        return;
+      }
+
+      btnExtract.disabled = true;
+      const t0 = performance.now();
+      const timeEl = document.getElementById("m-time");
+      const timerId = setInterval(() => {
+        timeEl.textContent = `${((performance.now() - t0) / 1000).toFixed(1)} s`;
+      }, 100);
+      setStatus("Running extraction...");
+
+      try {
+        let resp;
+        if (fileInput.files[0]) {
+          const fd = new FormData();
+          fd.append("file", fileInput.files[0]);
+          fd.append("use_preprocessing", optPrep.checked ? "1" : "0");
+          fd.append("multi_pass", optMulti.checked ? "1" : "0");
+          resp = await fetch("/api/extract", { method: "POST", body: fd });
+        } else {
+          let kind = "img";
+          let name = sampleImg.value;
+          if (!sampleImg.value && samplePdf.value) {
+            const parts = samplePdf.value.split(":");
+            kind = parts.length === 2 ? parts[0] : "pdf";
+            name = parts.length === 2 ? parts[1] : samplePdf.value;
+          }
+          resp = await fetch("/api/extract-sample", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              kind,
+              name,
+              use_preprocessing: optPrep.checked,
+              multi_pass: optMulti.checked,
+            }),
+          });
+        }
+
+        const data = await resp.json();
+        if (!resp.ok) {
+          setStatus(data.error || "Extraction failed.", "error");
+          return;
+        }
+        renderResult(data);
+        const totalMs = Math.round(performance.now() - t0);
+        const serverMs = Math.round(data.elapsed_ms || 0);
+        timeEl.textContent = `${(totalMs / 1000).toFixed(2)} s`;
+        setStatus(
+          `Done in ${(totalMs / 1000).toFixed(2)} s total (pipeline: ${serverMs} ms, ${data.validation?.status}).`,
+          "ok"
+        );
+      } catch (err) {
+        setStatus(`Request failed: ${err.message}`, "error");
+      } finally {
+        clearInterval(timerId);
+        btnExtract.disabled = false;
+      }
+    });
+
+    async function loadInitial() {
+      try {
+        const s = await fetch("/api/samples").then((r) => r.json());
+        (s.img || []).forEach((n) => {
+          const o = document.createElement("option");
+          o.value = n;
+          o.textContent = n;
+          sampleImg.appendChild(o);
+        });
+        (s.pdf || []).forEach((n) => {
+          const o = document.createElement("option");
+          o.value = `pdf:${n}`;
+          o.textContent = n;
+          samplePdf.appendChild(o);
+        });
+      } catch (_) {}
+
+      try {
+        const rep = await fetch("/api/report").then((r) => r.json());
+        document.getElementById("eval-out").textContent = rep.available
+          ? JSON.stringify(rep.report, null, 2)
+          : "No evaluation_report.json found yet. Run: py -3.14 run.py --compare-raw";
+      } catch (_) {
+        document.getElementById("eval-out").textContent = "Could not load evaluation report.";
+      }
+    }
+    loadInitial();
+  </script>
+</body>
+</html>

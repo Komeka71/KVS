@@ -1,0 +1,352 @@
+{
+  "adaptive": {
+    "mode": "adaptive_preprocessed",
+    "docs_scored": 45,
+    "avg_source_conf": 0.81,
+    "field_accuracy_%": 95.6,
+    "fields_correct": "473/495",
+    "items_correct": "187/225",
+    "items_accuracy_%": 83.1,
+    "validation_counts": {
+      "PASSED": 26,
+      "WARNING": 4,
+      "FAILED": 15
+    },
+    "total_conflicts": 50,
+    "high_conf_errors_count": 4,
+    "high_conf_errors_sample": [
+      {
+        "file": "test_26.jpeg",
+        "field": "store_name",
+        "pred": "LE00PIZZA",
+        "true": "LEDO PIZZA #206",
+        "confidence": 0.909,
+        "validation_status": "PASSED"
+      },
+      {
+        "file": "test_27.jpeg",
+        "field": "store_name",
+        "pred": "Cafe",
+        "true": "Japengo Caf\u00e9",
+        "confidence": 0.858,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_44.jpeg",
+        "field": "store_name",
+        "pred": "mcdvoicts",
+        "true": "McDonald's Restaurant",
+        "confidence": 0.877,
+        "validation_status": "PASSED"
+      },
+      {
+        "file": "test_45.jpeg",
+        "field": "store_address",
+        "pred": "SM MALL OF ASIA BRANCH, SM MALLUF ASIA UNIT 103 SMCBP, BAY BLUD. PASAY CITY",
+        "true": "SM MALL OF ASIA UNIT 103 SM CBP, BAY BLVD. PASAY CITY",
+        "confidence": 0.898,
+        "validation_status": "FAILED"
+      }
+    ]
+  },
+  "baseline_raw": {
+    "mode": "baseline_raw",
+    "docs_scored": 45,
+    "avg_source_conf": 0.808,
+    "field_accuracy_%": 85.7,
+    "fields_correct": "424/495",
+    "items_correct": "142/225",
+    "items_accuracy_%": 63.1,
+    "validation_counts": {
+      "PASSED": 16,
+      "WARNING": 7,
+      "FAILED": 22
+    },
+    "total_conflicts": 38,
+    "high_conf_errors_count": 19,
+    "high_conf_errors_sample": [
+      {
+        "file": "test_05.jpeg",
+        "field": "store_name",
+        "pred": "DININGROOM",
+        "true": "OLDCASTLE PUB",
+        "confidence": 0.824,
+        "validation_status": "WARNING"
+      },
+      {
+        "file": "test_05.jpeg",
+        "field": "store_address",
+        "pred": "16O W54TH STREET OLDCASTLEPUB, O125TALE.5Party1",
+        "true": "160 W 54TH STREET",
+        "confidence": 0.849,
+        "validation_status": "WARNING"
+      },
+      {
+        "file": "test_08.jpeg",
+        "field": "subtotal",
+        "pred": 16.0,
+        "true": 28.0,
+        "confidence": 0.839,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_08.jpeg",
+        "field": "total",
+        "pred": 3.85,
+        "true": 31.85,
+        "confidence": 0.824,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_10.jpeg",
+        "field": "time",
+        "pred": "0:04 PM",
+        "true": "6:04PM",
+        "confidence": 0.843,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_23.jpeg",
+        "field": "server",
+        "pred": "cashier",
+        "true": "Marquita",
+        "confidence": 0.862,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_23.jpeg",
+        "field": "tax",
+        "pred": 12.33,
+        "true": 0.28,
+        "confidence": 0.862,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_26.jpeg",
+        "field": "store_name",
+        "pred": "LE00PIZZA",
+        "true": "LEDO PIZZA #206",
+        "confidence": 0.859,
+        "validation_status": "PASSED"
+      },
+      {
+        "file": "test_27.jpeg",
+        "field": "store_name",
+        "pred": "Cafe",
+        "true": "Japengo Caf\u00e9",
+        "confidence": 0.808,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_28.jpeg",
+        "field": "total",
+        "pred": 0.92,
+        "true": 12.17,
+        "confidence": 0.846,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_29.jpeg",
+        "field": "total",
+        "pred": 20.13,
+        "true": 17.13,
+        "confidence": 0.844,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_31.jpeg",
+        "field": "store_name",
+        "pred": "Restaurant & Catering PTE LTD SARIRATU",
+        "true": "SARI RATU Restaurant & Catering PTE LTD",
+        "confidence": 0.836,
+        "validation_status": "PASSED"
+      },
+      {
+        "file": "test_33.jpeg",
+        "field": "total",
+        "pred": 3.37,
+        "true": 95.18,
+        "confidence": 0.808,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "test_34.jpeg",
+        "field": "store_name",
+        "pred": "Spron3456 617)254-0153",
+        "true": "Dollar Tree Stores, Inc.",
+        "confidence": 0.826,
+        "validation_status": "WARNING"
+      },
+      {
+        "file": "test_34.jpeg",
+        "field": "store_address",
+        "pred": "DOLlAR TREE STORES, IN.",
+        "true": "Everett St, Allston MA 021341953",
+        "confidence": 0.825,
+        "validation_status": "WARNING"
+      }
+    ]
+  },
+  "fee_pdf": {
+    "mode": "fee_receipt_pdf",
+    "docs_scored": 26,
+    "field_accuracy_%": 94.2,
+    "fields_correct": "245/260",
+    "per_field": {
+      "college_name": "24/26",
+      "student_name": "25/26",
+      "roll_number": "26/26",
+      "receipt_no": "25/26",
+      "date": "26/26",
+      "academic_year": "24/26",
+      "course": "23/26",
+      "payment_mode": "25/26",
+      "fee_sum": "22/26",
+      "total_amount": "25/26"
+    },
+    "validation_counts": {
+      "PASSED": 16,
+      "WARNING": 1,
+      "FAILED": 9
+    },
+    "math_check_counts": {
+      "ok": 20,
+      "mismatch": 4,
+      "incomplete": 2
+    },
+    "high_conf_errors_count": 3,
+    "high_conf_errors_sample": [
+      {
+        "file": "fee_02.pdf",
+        "field": "college_name",
+        "pred": "SIMCA-NARHE (FROM 1-APR-24 TO 31-MAR-25)",
+        "true": "Sinhgad Technical Education Society",
+        "confidence": 0.86,
+        "validation_status": "PASSED"
+      },
+      {
+        "file": "fee_17.pdf",
+        "field": "fee_sum",
+        "pred": 36000.0,
+        "true": 27000.0,
+        "confidence": 0.913,
+        "validation_status": "FAILED"
+      },
+      {
+        "file": "fee_24.pdf",
+        "field": "fee_sum",
+        "pred": 11289.0,
+        "true": 11519.0,
+        "confidence": 0.856,
+        "validation_status": "FAILED"
+      }
+    ],
+    "mismatches_sample": [
+      {
+        "file": "fee_01.pdf",
+        "field": "academic_year",
+        "pred": null,
+        "true": "2024-2025",
+        "confidence": null
+      },
+      {
+        "file": "fee_01.pdf",
+        "field": "course",
+        "pred": null,
+        "true": "MSC COMP SCI -1",
+        "confidence": null
+      },
+      {
+        "file": "fee_02.pdf",
+        "field": "college_name",
+        "pred": "SIMCA-NARHE (FROM 1-APR-24 TO 31-MAR-25)",
+        "true": "Sinhgad Technical Education Society",
+        "confidence": 0.86
+      },
+      {
+        "file": "fee_03.pdf",
+        "field": "payment_mode",
+        "pred": null,
+        "true": "Cash",
+        "confidence": null
+      },
+      {
+        "file": "fee_11.pdf",
+        "field": "academic_year",
+        "pred": null,
+        "true": "2024-2025",
+        "confidence": null
+      },
+      {
+        "file": "fee_11.pdf",
+        "field": "fee_sum",
+        "pred": 2000.0,
+        "true": 15974.0,
+        "confidence": 0.705
+      },
+      {
+        "file": "fee_11.pdf",
+        "field": "total_amount",
+        "pred": 1587.0,
+        "true": 15974.0,
+        "confidence": 0.66
+      },
+      {
+        "file": "fee_12.pdf",
+        "field": "college_name",
+        "pred": null,
+        "true": "TILAK MAHARASHTRA VIDYAPEETH, PUNE",
+        "confidence": null
+      },
+      {
+        "file": "fee_12.pdf",
+        "field": "course",
+        "pred": null,
+        "true": "MASTER OF BUSINESS ADMINISTRATION - R - FIRST YEAR",
+        "confidence": null
+      },
+      {
+        "file": "fee_17.pdf",
+        "field": "course",
+        "pred": null,
+        "true": "MBA (Online Mode)",
+        "confidence": null
+      },
+      {
+        "file": "fee_17.pdf",
+        "field": "fee_sum",
+        "pred": 36000.0,
+        "true": 27000.0,
+        "confidence": 0.913
+      },
+      {
+        "file": "fee_20.pdf",
+        "field": "receipt_no",
+        "pred": null,
+        "true": "MU0111",
+        "confidence": null
+      },
+      {
+        "file": "fee_24.pdf",
+        "field": "student_name",
+        "pred": null,
+        "true": "KHOT SALONI SANJAY",
+        "confidence": null
+      },
+      {
+        "file": "fee_24.pdf",
+        "field": "fee_sum",
+        "pred": 11289.0,
+        "true": 11519.0,
+        "confidence": 0.856
+      },
+      {
+        "file": "fee_25.pdf",
+        "field": "fee_sum",
+        "pred": 56000.0,
+        "true": 29000.0,
+        "confidence": 0.717
+      }
+    ]
+  }
+}
