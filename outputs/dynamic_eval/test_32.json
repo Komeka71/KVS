@@ -1,0 +1,641 @@
+{
+  "file": "test_32.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 3191.5,
+  "avg_source_confidence": 0.818,
+  "input_quality": {
+    "width": 337,
+    "height": 450,
+    "mean_brightness": 105.55,
+    "contrast": 80.69,
+    "bg_std": 55.58,
+    "blur_var": 1665.43,
+    "noise_est": 40.81,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.716
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten"
+  ],
+  "fields": {
+    "nashv11le_tn": {
+      "value": "37201",
+      "type": "id",
+      "raw_label": "Nashv11le. TN",
+      "confidence": 0.842
+    },
+    "table": {
+      "value": "Inside 9 - 1 Guest",
+      "type": "string",
+      "raw_label": "TABiE",
+      "confidence": 0.827
+    },
+    "subtotal": {
+      "value": 24.0,
+      "type": "money",
+      "raw_label": "Subtotal",
+      "confidence": 0.797
+    },
+    "total": {
+      "value": 24.0,
+      "type": "money",
+      "raw_label": "Grand Total",
+      "confidence": 0.813
+    },
+    "store_address": {
+      "value": "105 8roadway Ste 101, Nashv11le. TN 37201",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.888
+    },
+    "store_name": {
+      "value": "The Nat ional Underground",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.895
+    },
+    "phone": {
+      "value": "615-255-5522",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.861
+    },
+    "date": {
+      "value": "4/13/2013",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.876
+    },
+    "time": {
+      "value": "9:00",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.876
+    },
+    "server": {
+      "value": "Davd R.",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.883
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Mtller Lite: B",
+          "price": 4.0
+        },
+        {
+          "qty": 1,
+          "name": "Bud Ltght: B",
+          "price": 4.0
+        },
+        {
+          "qty": 1,
+          "name": "Yantlia",
+          "price": 8.0
+        },
+        {
+          "qty": 1,
+          "name": "Prep: Dable",
+          "price": 8.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.73,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "sequence": {
+      "value": "：0000210",
+      "type": "string",
+      "raw_label": "Sequence",
+      "confidence": 0.872
+    },
+    "to": {
+      "value": "：0101840",
+      "type": "string",
+      "raw_label": "TO",
+      "confidence": 0.806
+    },
+    "grandjotat": {
+      "value": 24.0,
+      "type": "money",
+      "raw_label": "GrandJotat",
+      "confidence": 0.797
+    }
+  },
+  "generated_schema": {
+    "nashv11le_tn": "id",
+    "table": "string",
+    "subtotal": "money",
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "sequence": "string",
+    "to": "string",
+    "grandjotat": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "nashv11le_tn": 0.739,
+    "table": 0.88,
+    "subtotal": 0.876,
+    "total": 0.883,
+    "store_address": 0.907,
+    "store_name": 0.915,
+    "phone": 0.902,
+    "date": 0.908,
+    "time": 0.828,
+    "server": 0.781,
+    "sequence": 0.881,
+    "to": 0.855,
+    "grandjotat": 0.876
+  },
+  "overall_confidence": 0.864,
+  "confidence_breakdown": {
+    "nashv11le_tn": {
+      "source_ocr": 0.842,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.716,
+      "final_score": 0.739,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "table": {
+      "source_ocr": 0.827,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.96,
+      "input_quality": 0.716,
+      "final_score": 0.88,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.797,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.716,
+      "final_score": 0.876,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.813,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.716,
+      "final_score": 0.883,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.888,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.97,
+      "input_quality": 0.716,
+      "final_score": 0.907,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.895,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.716,
+      "final_score": 0.915,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.861,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.716,
+      "final_score": 0.902,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.876,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.716,
+      "final_score": 0.908,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.876,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.6,
+      "input_quality": 0.716,
+      "final_score": 0.828,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.60)"
+    },
+    "server": {
+      "source_ocr": 0.883,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.716,
+      "final_score": 0.781,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "sequence": {
+      "source_ocr": 0.872,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.716,
+      "final_score": 0.881,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "to": {
+      "source_ocr": 0.806,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.716,
+      "final_score": 0.855,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "grandjotat": {
+      "source_ocr": 0.797,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.716,
+      "final_score": 0.876,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 24.0
+        }
+      ],
+      "expected": 24.0,
+      "printed": 24.0,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "time",
+      "explanation": "time differs between adaptive_preprocessed ('9:00') and baseline_raw ('9:00:17 PM').",
+      "values": {
+        "adaptive_preprocessed": "9:00",
+        "baseline_raw": "9:00:17 PM"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "9:00",
+          "extraction_method": "pattern"
+        },
+        "baseline_raw": {
+          "source_text": "9:00:17 PM",
+          "extraction_method": "pattern"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "nashv11le_tn": {
+      "source_text": "Nashv11le. TN 37201",
+      "raw_label": "Nashv11le. TN",
+      "extraction_method": "label_trailing_value"
+    },
+    "table": {
+      "source_text": "TABiE: Inside 9 - 1 Guest",
+      "raw_label": "TABiE",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Subtotal $24.00",
+      "raw_label": "Subtotal",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Grand Total $24.00",
+      "raw_label": "Grand Total",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "105 8roadway Ste 101, Nashv11le. TN 37201",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "The Nat ional Underground",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "615-255-5522",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "4/13/2013",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "9:00",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "Davd R.",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "4 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "sequence": {
+      "source_text": "Sequence#：0000210",
+      "raw_label": "Sequence",
+      "extraction_method": "inline_kv"
+    },
+    "to": {
+      "source_text": "TO#：0101840",
+      "raw_label": "TO",
+      "extraction_method": "inline_kv"
+    },
+    "grandjotat": {
+      "source_text": "GrandJotat $24.00",
+      "raw_label": "GrandJotat",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 11.536,
+      "breakdown": {
+        "ocr_confidence": 1.636,
+        "field_completeness": 5.0,
+        "line_items": 2.4,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.536,
+        "non_null_fields": 10,
+        "priced_items": 4,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "nashv11le_tn": {
+          "value": "37201",
+          "type": "id",
+          "raw_label": "Nashv11le. TN",
+          "confidence": 0.842
+        },
+        "table": {
+          "value": "Inside 9 - 1 Guest",
+          "type": "string",
+          "raw_label": "TABiE",
+          "confidence": 0.827
+        },
+        "subtotal": {
+          "value": 24.0,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.797
+        },
+        "total": {
+          "value": 24.0,
+          "type": "money",
+          "raw_label": "Grand Total",
+          "confidence": 0.813
+        },
+        "store_address": {
+          "value": "105 8roadway Ste 101, Nashv11le. TN 37201",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.888
+        },
+        "store_name": {
+          "value": "The Nat ional Underground",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.895
+        },
+        "phone": {
+          "value": "615-255-5522",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.861
+        },
+        "date": {
+          "value": "4/13/2013",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "time": {
+          "value": "9:00",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "server": {
+          "value": "Davd R.",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.883
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Mtller Lite: B",
+              "price": 4.0
+            },
+            {
+              "qty": 1,
+              "name": "Bud Ltght: B",
+              "price": 4.0
+            },
+            {
+              "qty": 1,
+              "name": "Yantlia",
+              "price": 8.0
+            },
+            {
+              "qty": 1,
+              "name": "Prep: Dable",
+              "price": 8.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.73,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 10.324,
+      "breakdown": {
+        "ocr_confidence": 1.624,
+        "field_completeness": 5.5,
+        "line_items": 1.2,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": -0.5,
+        "total": 10.324,
+        "non_null_fields": 11,
+        "priced_items": 2,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "table": {
+          "value": "Inside9Guest",
+          "type": "id",
+          "raw_label": "TABLE",
+          "confidence": 0.858
+        },
+        "sequence": {
+          "value": "：0000210",
+          "type": "string",
+          "raw_label": "Sequence",
+          "confidence": 0.872
+        },
+        "to": {
+          "value": "：0101840",
+          "type": "string",
+          "raw_label": "TO",
+          "confidence": 0.806
+        },
+        "subtotal": {
+          "value": 24.0,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.817
+        },
+        "grandjotat": {
+          "value": 24.0,
+          "type": "money",
+          "raw_label": "GrandJotat",
+          "confidence": 0.797
+        },
+        "total": {
+          "value": 24.0,
+          "type": "money",
+          "raw_label": "AsountDue",
+          "confidence": 0.851
+        },
+        "store_address": {
+          "value": "105 Broadway Ste 101, Nashv11le.TN 37201",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.879
+        },
+        "store_name": {
+          "value": "The National Underground",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.866
+        },
+        "phone": {
+          "value": "615-255-5522",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.849
+        },
+        "date": {
+          "value": "4/13/2013",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.837
+        },
+        "time": {
+          "value": "9:00:17 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.837
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "miller Lite:B",
+              "price": 4.0
+            },
+            {
+              "qty": 1,
+              "name": "Bud Light:B Ventla Prep; Dauble",
+              "price": 4.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.738,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 11.536 vs raw 10.324 (margin -1.212 <= 0.5 threshold).",
+    "merged_fields": [
+      "sequence",
+      "to",
+      "grandjotat"
+    ]
+  },
+  "extraction_confidence": 0.864,
+  "ocr_confidence": 0.818
+}

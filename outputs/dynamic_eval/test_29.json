@@ -1,0 +1,706 @@
+{
+  "file": "test_29.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 21,
+  "elapsed_ms": 4815.3,
+  "avg_source_confidence": 0.843,
+  "input_quality": {
+    "width": 531,
+    "height": 1000,
+    "mean_brightness": 216.01,
+    "contrast": 42.49,
+    "bg_std": 10.88,
+    "blur_var": 2652.86,
+    "noise_est": 51.51,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.901
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "deskew_-2.3deg"
+  ],
+  "fields": {
+    "br0oklyn_ny": {
+      "value": "11225",
+      "type": "id",
+      "raw_label": "BR0OKLYN NY.",
+      "confidence": 0.845
+    },
+    "phone": {
+      "value": "718-773-8448",
+      "type": "phone",
+      "raw_label": "TEL",
+      "confidence": 0.868
+    },
+    "cashier_991_tyannatrx": {
+      "value": "040260",
+      "type": "id",
+      "raw_label": "Cashier 991/TYANNATrx",
+      "confidence": 0.897
+    },
+    "subtotal": {
+      "value": 15.98,
+      "type": "money",
+      "raw_label": "Subtotal",
+      "confidence": 0.828
+    },
+    "tax_8_875": {
+      "value": 1.15,
+      "type": "money",
+      "raw_label": "Tax 8.875 %",
+      "confidence": 0.801
+    },
+    "total": {
+      "value": 17.13,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.78
+    },
+    "cash_tendered": {
+      "value": 20.13,
+      "type": "money",
+      "raw_label": "CASH",
+      "confidence": 0.805
+    },
+    "change": {
+      "value": 3.0,
+      "type": "money",
+      "raw_label": "Change Due",
+      "confidence": 0.764
+    },
+    "item_count": {
+      "value": "2",
+      "type": "id",
+      "raw_label": "Item Count",
+      "confidence": 0.873
+    },
+    "store_address": {
+      "value": "822 FRANKLIN AVE ., BR0OKLYN NY. 11225",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.901
+    },
+    "store_name": {
+      "value": "PIONNER",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.847
+    },
+    "date": {
+      "value": "02/18/2011",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.898
+    },
+    "time": {
+      "value": "6:47 pm",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.898
+    },
+    "server": {
+      "value": "TYANNATrx 040260",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.897
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "LEFFE BEE",
+          "price": 12.99
+        },
+        {
+          "qty": 1,
+          "name": "KELLOGGS SPECILA K CHO",
+          "price": 2.99
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.825,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "br0oklyn_ny": "id",
+    "phone": "phone",
+    "cashier_991_tyannatrx": "id",
+    "subtotal": "money",
+    "tax_8_875": "money",
+    "total": "money",
+    "cash_tendered": "money",
+    "change": "money",
+    "item_count": "id",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "br0oklyn_ny": 0.768,
+    "phone": 0.932,
+    "cashier_991_tyannatrx": 0.919,
+    "subtotal": 0.916,
+    "tax_8_875": 0.906,
+    "total": 0.831,
+    "cash_tendered": 0.777,
+    "change": 0.891,
+    "item_count": 0.909,
+    "store_address": 0.946,
+    "store_name": 0.924,
+    "date": 0.944,
+    "time": 0.944,
+    "server": 0.944
+  },
+  "overall_confidence": 0.896,
+  "confidence_breakdown": {
+    "br0oklyn_ny": {
+      "source_ocr": 0.845,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.901,
+      "final_score": 0.768,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "phone": {
+      "source_ocr": 0.868,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.932,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "cashier_991_tyannatrx": {
+      "source_ocr": 0.897,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.919,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.828,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.916,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax_8_875": {
+      "source_ocr": 0.801,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.78,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.667,
+      "input_quality": 0.901,
+      "final_score": 0.831,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.67)"
+    },
+    "cash_tendered": {
+      "source_ocr": 0.805,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.901,
+      "final_score": 0.777,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "change": {
+      "source_ocr": 0.764,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.891,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "item_count": {
+      "source_ocr": 0.873,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.901,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.946,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.847,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.924,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.898,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.944,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.898,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.944,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.897,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.901,
+      "final_score": 0.944,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 15.98
+        }
+      ],
+      "expected": 15.98,
+      "printed": 17.13,
+      "difference": 1.15,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax"
+    ],
+    "warnings": [],
+    "messages": [
+      "Total 17.13 does not match the calculated 15.98 (difference +1.15)."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 17.13 does not match the calculated 15.98 (difference +1.15).",
+      "values": {
+        "subtotal": {
+          "value": 15.98,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.828
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 17.13,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.78
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Subtotal 15.98",
+          "raw_label": "Subtotal",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "Total 17.13",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "total",
+      "explanation": "total differs between adaptive_preprocessed (17.13) and baseline_raw ('17.13 20.13').",
+      "values": {
+        "adaptive_preprocessed": 17.13,
+        "baseline_raw": "17.13 20.13"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "Total 17.13",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        },
+        "baseline_raw": {
+          "source_text": "Total 17.13 20.13",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "br0oklyn_ny": {
+      "source_text": "BR0OKLYN NY. 11225",
+      "raw_label": "BR0OKLYN NY.",
+      "extraction_method": "label_trailing_value"
+    },
+    "phone": {
+      "source_text": "TEL:718-773-8448",
+      "raw_label": "TEL",
+      "extraction_method": "inline_kv"
+    },
+    "cashier_991_tyannatrx": {
+      "source_text": "Cashier 991/TYANNATrx 040260",
+      "raw_label": "Cashier 991/TYANNATrx",
+      "extraction_method": "label_trailing_value"
+    },
+    "subtotal": {
+      "source_text": "Subtotal 15.98",
+      "raw_label": "Subtotal",
+      "extraction_method": "spatial_columns"
+    },
+    "tax_8_875": {
+      "source_text": "Tax 8.875 % 1.15",
+      "raw_label": "Tax 8.875 %",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total 17.13",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "cash_tendered": {
+      "source_text": "CASH 20.13",
+      "raw_label": "CASH",
+      "extraction_method": "spatial_columns"
+    },
+    "change": {
+      "source_text": "Change Due 3.00",
+      "raw_label": "Change Due",
+      "extraction_method": "spatial_columns"
+    },
+    "item_count": {
+      "source_text": "Item Count: 2",
+      "raw_label": "Item Count",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "822 FRANKLIN AVE ., BR0OKLYN NY. 11225",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "PIONNER",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "02/18/2011",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "6:47 pm",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "TYANNATrx 040260",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 6.386,
+      "breakdown": {
+        "ocr_confidence": 1.686,
+        "field_completeness": 7.0,
+        "line_items": 1.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 6.386,
+        "non_null_fields": 14,
+        "priced_items": 2,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "br0oklyn_ny": {
+          "value": "11225",
+          "type": "id",
+          "raw_label": "BR0OKLYN NY.",
+          "confidence": 0.845
+        },
+        "phone": {
+          "value": "718-773-8448",
+          "type": "phone",
+          "raw_label": "TEL",
+          "confidence": 0.868
+        },
+        "cashier_991_tyannatrx": {
+          "value": "040260",
+          "type": "id",
+          "raw_label": "Cashier 991/TYANNATrx",
+          "confidence": 0.897
+        },
+        "subtotal": {
+          "value": 15.98,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.828
+        },
+        "tax_8_875": {
+          "value": 1.15,
+          "type": "money",
+          "raw_label": "Tax 8.875 %",
+          "confidence": 0.801
+        },
+        "total": {
+          "value": 17.13,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.78
+        },
+        "cash_tendered": {
+          "value": 20.13,
+          "type": "money",
+          "raw_label": "CASH",
+          "confidence": 0.805
+        },
+        "change": {
+          "value": 3.0,
+          "type": "money",
+          "raw_label": "Change Due",
+          "confidence": 0.764
+        },
+        "item_count": {
+          "value": "2",
+          "type": "id",
+          "raw_label": "Item Count",
+          "confidence": 0.873
+        },
+        "store_address": {
+          "value": "822 FRANKLIN AVE ., BR0OKLYN NY. 11225",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.901
+        },
+        "store_name": {
+          "value": "PIONNER",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.847
+        },
+        "date": {
+          "value": "02/18/2011",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.898
+        },
+        "time": {
+          "value": "6:47 pm",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.898
+        },
+        "server": {
+          "value": "TYANNATrx 040260",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.897
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "LEFFE BEE",
+              "price": 12.99
+            },
+            {
+              "qty": 1,
+              "name": "KELLOGGS SPECILA K CHO",
+              "price": 2.99
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.825,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 5.742,
+      "breakdown": {
+        "ocr_confidence": 1.642,
+        "field_completeness": 6.0,
+        "line_items": 0.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": -0.5,
+        "total": 5.742,
+        "non_null_fields": 12,
+        "priced_items": 1,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "cashier_991_tyannatrx": {
+          "value": "040260",
+          "type": "id",
+          "raw_label": "Cashier 991/TYANNATrx",
+          "confidence": 0.907
+        },
+        "subtotal": {
+          "value": 15.98,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.846
+        },
+        "tax_8_875": {
+          "value": 1.15,
+          "type": "money",
+          "raw_label": "Tax 8.875 %",
+          "confidence": 0.751
+        },
+        "total": {
+          "value": "17.13 20.13",
+          "type": "string",
+          "raw_label": "Total",
+          "confidence": 0.771
+        },
+        "change": {
+          "value": 3.0,
+          "type": "money",
+          "raw_label": "CASH Change Due",
+          "confidence": 0.752
+        },
+        "item_count": {
+          "value": "2",
+          "type": "id",
+          "raw_label": "Item Count",
+          "confidence": 0.781
+        },
+        "store_address": {
+          "value": "822 FRANKLIN AVE., BR0OKLYN NY.11225",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.901
+        },
+        "store_name": {
+          "value": "PIONNER",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.788
+        },
+        "phone": {
+          "value": "718-773-8448",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.866
+        },
+        "date": {
+          "value": "02/18/2011",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.875
+        },
+        "time": {
+          "value": "6:47 pm",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.875
+        },
+        "server": {
+          "value": "TYANNATrx 040260",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.907
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "LEFFE BEER KELLOGGS SPECILA K CHO",
+              "price": 2.99
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.793,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 6.386 vs raw 5.742 (margin -0.644 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.896,
+  "ocr_confidence": 0.843
+}

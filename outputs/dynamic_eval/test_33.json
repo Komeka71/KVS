@@ -1,0 +1,532 @@
+{
+  "file": "test_33.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 21,
+  "elapsed_ms": 3695.0,
+  "avg_source_confidence": 0.778,
+  "input_quality": {
+    "width": 338,
+    "height": 450,
+    "mean_brightness": 146.77,
+    "contrast": 88.67,
+    "bg_std": 59.7,
+    "blur_var": 4156.72,
+    "noise_est": 64.47,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.699
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten"
+  ],
+  "fields": {
+    "total": {
+      "value": 95.18,
+      "type": "money",
+      "raw_label": "Total Due",
+      "confidence": 0.819
+    },
+    "store_address": {
+      "value": "San Francisco. CA 4130 tbo Jotterich eteet",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.644
+    },
+    "store_name": {
+      "value": "olstro bodin a! The i!",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.529
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "S00A --Coke SODA --COKE",
+          "price": 3.45
+        },
+        {
+          "qty": 2,
+          "name": "CLAM",
+          "price": 3.45
+        },
+        {
+          "qty": 88,
+          "name": "CRAB MAC. & CHEE"
+        },
+        {
+          "qty": 1,
+          "name": "PIZZA BASIL",
+          "price": 15.95
+        },
+        {
+          "qty": 1,
+          "name": "Subtota!",
+          "price": 84.15
+        },
+        {
+          "qty": 1,
+          "name": "SF Emp Mnds",
+          "price": 3.37
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.791,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "soda_coke_restaurant_soca_cok": {
+      "value": 3.45,
+      "type": "money",
+      "raw_label": "SODA--Coke RESTAURANT SOCA-Cok",
+      "confidence": 0.726
+    },
+    "tcrabmac_schee_1so0a_coke": {
+      "value": "25.95 3:45 3.45",
+      "type": "string",
+      "raw_label": "TCRABMAC.SCHEE 1SO0A-Coke",
+      "confidence": 0.745
+    },
+    "2clambb_1pizzabasil": {
+      "value": "31.90 15.85",
+      "type": "string",
+      "raw_label": "2CLAMBB 1PIZZABASIL",
+      "confidence": 0.779
+    },
+    "tax_subtota": {
+      "value": "84.15 7.66",
+      "type": "string",
+      "raw_label": "Tax Subtota!",
+      "confidence": 0.746
+    },
+    "sfenpmnds_totaldue": {
+      "value": "95.18 3.37",
+      "type": "string",
+      "raw_label": "SFEnpMnds* TotalDue",
+      "confidence": 0.758
+    },
+    "date": {
+      "value": "Aug21-16",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.543
+    },
+    "time": {
+      "value": "01:50",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.543
+    }
+  },
+  "generated_schema": {
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "soda_coke_restaurant_soca_cok": "money",
+    "tcrabmac_schee_1so0a_coke": "string",
+    "2clambb_1pizzabasil": "string",
+    "tax_subtota": "string",
+    "sfenpmnds_totaldue": "string",
+    "date": "date",
+    "time": "time"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "total": 0.752,
+    "store_address": 0.701,
+    "store_name": 0.499,
+    "soda_coke_restaurant_soca_cok": 0.845,
+    "tcrabmac_schee_1so0a_coke": 0.828,
+    "2clambb_1pizzabasil": 0.841,
+    "tax_subtota": 0.828,
+    "sfenpmnds_totaldue": 0.833,
+    "date": 0.772,
+    "time": 0.772
+  },
+  "overall_confidence": 0.767,
+  "confidence_breakdown": {
+    "total": {
+      "source_ocr": 0.819,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.699,
+      "final_score": 0.752,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_address": {
+      "source_ocr": 0.644,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.441,
+      "input_quality": 0.699,
+      "final_score": 0.701,
+      "is_uncertain": true,
+      "reason": "low OCR score (0.64); multi-pass disagreement (0.44)"
+    },
+    "store_name": {
+      "source_ocr": 0.529,
+      "format_match": 0.45,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.699,
+      "final_score": 0.499,
+      "is_uncertain": true,
+      "reason": "low OCR score (0.53); weak format match (0.45); multi-pass disagreement (0.35)"
+    },
+    "soda_coke_restaurant_soca_cok": {
+      "source_ocr": 0.726,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.699,
+      "final_score": 0.845,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tcrabmac_schee_1so0a_coke": {
+      "source_ocr": 0.745,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.699,
+      "final_score": 0.828,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "2clambb_1pizzabasil": {
+      "source_ocr": 0.779,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.699,
+      "final_score": 0.841,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax_subtota": {
+      "source_ocr": 0.746,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.699,
+      "final_score": 0.828,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "sfenpmnds_totaldue": {
+      "source_ocr": 0.758,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.699,
+      "final_score": 0.833,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.543,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.699,
+      "final_score": 0.772,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.54)"
+    },
+    "time": {
+      "source_ocr": 0.543,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.699,
+      "final_score": 0.772,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.54)"
+    }
+  },
+  "uncertain_fields": [
+    "store_address",
+    "store_name"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [
+      "date_invalid_format"
+    ],
+    "warnings": [],
+    "messages": [
+      "Date 'Aug21-16' could not be parsed; check the printed date."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "date_invalid_format",
+      "explanation": "Date 'Aug21-16' could not be parsed; check the printed date.",
+      "values": {
+        "date": {
+          "value": "Aug21-16",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.543
+        }
+      },
+      "evidence": {
+        "date": {
+          "source_text": "Aug21-16",
+          "extraction_method": "pattern"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "store_address",
+      "explanation": "store_address differs between adaptive_preprocessed ('San Francisco. CA 4130 tbo Jotterich eteet') and baseline_raw ('300992K18bo11M San Franessco.CA 04120').",
+      "values": {
+        "adaptive_preprocessed": "San Francisco. CA 4130 tbo Jotterich eteet",
+        "baseline_raw": "300992K18bo11M San Franessco.CA 04120"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "San Francisco. CA 4130 tbo Jotterich eteet",
+          "extraction_method": "position_pattern"
+        },
+        "baseline_raw": {
+          "source_text": "300992K18bo11M San Franessco.CA04120",
+          "extraction_method": "position_pattern"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "total": {
+      "source_text": "Total Due 95.18",
+      "raw_label": "Total Due",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "San Francisco. CA 4130 tbo Jotterich eteet",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "olstro bodin a! The i!",
+      "extraction_method": "position_pattern"
+    },
+    "items": {
+      "source_text": "6 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "soda_coke_restaurant_soca_cok": {
+      "source_text": "SODA--Coke RESTAURANT SOCA-Cok 3.45",
+      "raw_label": "SODA--Coke RESTAURANT SOCA-Cok",
+      "extraction_method": "spatial_columns"
+    },
+    "tcrabmac_schee_1so0a_coke": {
+      "source_text": "TCRABMAC.SCHEE 1SO0A-Coke 25.95 3:45 3.45",
+      "raw_label": "TCRABMAC.SCHEE 1SO0A-Coke",
+      "extraction_method": "spatial_columns"
+    },
+    "2clambb_1pizzabasil": {
+      "source_text": "2CLAMBB 1PIZZABASIL 31.90 15.85",
+      "raw_label": "2CLAMBB 1PIZZABASIL",
+      "extraction_method": "spatial_columns"
+    },
+    "tax_subtota": {
+      "source_text": "Tax Subtota! 84.15 7.66",
+      "raw_label": "Tax Subtota!",
+      "extraction_method": "spatial_columns"
+    },
+    "sfenpmnds_totaldue": {
+      "source_text": "SFEnpMnds* TotalDue 95.18 3.37",
+      "raw_label": "SFEnpMnds* TotalDue",
+      "extraction_method": "spatial_columns"
+    },
+    "date": {
+      "source_text": "Aug21-16",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "01:50",
+      "extraction_method": "pattern"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 6.556,
+      "breakdown": {
+        "ocr_confidence": 1.556,
+        "field_completeness": 1.5,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 6.556,
+        "non_null_fields": 3,
+        "priced_items": 5,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "total": {
+          "value": 95.18,
+          "type": "money",
+          "raw_label": "Total Due",
+          "confidence": 0.819
+        },
+        "store_address": {
+          "value": "San Francisco. CA 4130 tbo Jotterich eteet",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.644
+        },
+        "store_name": {
+          "value": "olstro bodin a! The i!",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.529
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "S00A --Coke SODA --COKE",
+              "price": 3.45
+            },
+            {
+              "qty": 2,
+              "name": "CLAM",
+              "price": 3.45
+            },
+            {
+              "qty": 88,
+              "name": "CRAB MAC. & CHEE"
+            },
+            {
+              "qty": 1,
+              "name": "PIZZA BASIL",
+              "price": 15.95
+            },
+            {
+              "qty": 1,
+              "name": "Subtota!",
+              "price": 84.15
+            },
+            {
+              "qty": 1,
+              "name": "SF Emp Mnds",
+              "price": 3.37
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.791,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 2.02,
+      "breakdown": {
+        "ocr_confidence": 1.52,
+        "field_completeness": 4.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": -1.0,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 2.02,
+        "non_null_fields": 8,
+        "priced_items": 0,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": false
+      },
+      "fields": {
+        "soda_coke_restaurant_soca_cok": {
+          "value": 3.45,
+          "type": "money",
+          "raw_label": "SODA--Coke RESTAURANT SOCA-Cok",
+          "confidence": 0.726
+        },
+        "tcrabmac_schee_1so0a_coke": {
+          "value": "25.95 3:45 3.45",
+          "type": "string",
+          "raw_label": "TCRABMAC.SCHEE 1SO0A-Coke",
+          "confidence": 0.745
+        },
+        "2clambb_1pizzabasil": {
+          "value": "31.90 15.85",
+          "type": "string",
+          "raw_label": "2CLAMBB 1PIZZABASIL",
+          "confidence": 0.779
+        },
+        "tax_subtota": {
+          "value": "84.15 7.66",
+          "type": "string",
+          "raw_label": "Tax Subtota!",
+          "confidence": 0.746
+        },
+        "sfenpmnds_totaldue": {
+          "value": "95.18 3.37",
+          "type": "string",
+          "raw_label": "SFEnpMnds* TotalDue",
+          "confidence": 0.758
+        },
+        "store_address": {
+          "value": "300992K18bo11M San Franessco.CA 04120",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.663
+        },
+        "date": {
+          "value": "Aug21-16",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.543
+        },
+        "time": {
+          "value": "01:50",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.543
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 6.556 vs raw 2.02 (margin -4.536 <= 0.5 threshold).",
+    "merged_fields": [
+      "soda_coke_restaurant_soca_cok",
+      "tcrabmac_schee_1so0a_coke",
+      "2clambb_1pizzabasil",
+      "tax_subtota",
+      "sfenpmnds_totaldue",
+      "date",
+      "time"
+    ]
+  },
+  "extraction_confidence": 0.767,
+  "ocr_confidence": 0.778
+}

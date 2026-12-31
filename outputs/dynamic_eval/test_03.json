@@ -1,0 +1,568 @@
+{
+  "file": "test_03.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 4768.5,
+  "avg_source_confidence": 0.73,
+  "input_quality": {
+    "width": 222,
+    "height": 450,
+    "mean_brightness": 179.46,
+    "contrast": 34.2,
+    "bg_std": 25.78,
+    "blur_var": 3439.35,
+    "noise_est": 58.65,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.746
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "sezbas": {
+      "value": 180.0,
+      "type": "money",
+      "raw_label": "Sezbas",
+      "confidence": 0.742
+    },
+    "cash_tendered": {
+      "value": 500.0,
+      "type": "money",
+      "raw_label": "Cash",
+      "confidence": 0.77
+    },
+    "subtotal": {
+      "value": 383.0,
+      "type": "money",
+      "raw_label": "Sut Total",
+      "confidence": 0.786
+    },
+    "payient": {
+      "value": 383.0,
+      "type": "money",
+      "raw_label": "payient",
+      "confidence": 0.746
+    },
+    "change": {
+      "value": 117.0,
+      "type": "money",
+      "raw_label": "Change Due",
+      "confidence": 0.83
+    },
+    "store_name": {
+      "value": "NOOJLE HOUSE",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.788
+    },
+    "time": {
+      "value": "05:01",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.68
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Lrg Waseo",
+          "price": 68.0
+        },
+        {
+          "qty": 2,
+          "name": "Sm Ton Soup",
+          "price": 70.0
+        },
+        {
+          "qty": 2,
+          "name": "Sezbas Thit?",
+          "price": 180.0
+        },
+        {
+          "qty": 1,
+          "name": "Veg Sp-ing Rolls",
+          "price": 32.0
+        },
+        {
+          "qty": 1,
+          "name": "San Peile",
+          "price": 18.0
+        },
+        {
+          "qty": 1,
+          "name": "Coke Diet Can",
+          "price": 15.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.763,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "tb1": {
+      "value": "31/1 Chk8683",
+      "type": "string",
+      "raw_label": "Tb1",
+      "confidence": 0.707
+    },
+    "change_due_payuent": {
+      "value": "383.00 117.00",
+      "type": "string",
+      "raw_label": "Change Due Payuent",
+      "confidence": 0.787
+    },
+    "table": {
+      "value": "31/1",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.707
+    }
+  },
+  "generated_schema": {
+    "sezbas": "money",
+    "cash_tendered": "money",
+    "subtotal": "money",
+    "payient": "money",
+    "change": "money",
+    "store_name": "string",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "tb1": "string",
+    "change_due_payuent": "string",
+    "table": "id"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "sezbas": 0.729,
+    "cash_tendered": 0.87,
+    "subtotal": 0.876,
+    "payient": 0.73,
+    "change": 0.764,
+    "store_name": 0.868,
+    "time": 0.691,
+    "tb1": 0.82,
+    "change_due_payuent": 0.852,
+    "table": 0.845
+  },
+  "overall_confidence": 0.804,
+  "confidence_breakdown": {
+    "sezbas": {
+      "source_ocr": 0.742,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.729,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "cash_tendered": {
+      "source_ocr": 0.77,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.746,
+      "final_score": 0.87,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.786,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.746,
+      "final_score": 0.876,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "payient": {
+      "source_ocr": 0.746,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.73,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "change": {
+      "source_ocr": 0.83,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.764,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_name": {
+      "source_ocr": 0.788,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.952,
+      "input_quality": 0.746,
+      "final_score": 0.868,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.68,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.286,
+      "input_quality": 0.746,
+      "final_score": 0.691,
+      "is_uncertain": true,
+      "reason": "low OCR score (0.68); multi-pass disagreement (0.29)"
+    },
+    "tb1": {
+      "source_ocr": 0.707,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.746,
+      "final_score": 0.82,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.71)"
+    },
+    "change_due_payuent": {
+      "source_ocr": 0.787,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.746,
+      "final_score": 0.852,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.707,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.746,
+      "final_score": 0.845,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.71)"
+    }
+  },
+  "uncertain_fields": [
+    "time"
+  ],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "time",
+      "explanation": "time differs between adaptive_preprocessed ('05:01') and baseline_raw ('1:31').",
+      "values": {
+        "adaptive_preprocessed": "05:01",
+        "baseline_raw": "1:31"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "05:01",
+          "extraction_method": "pattern"
+        },
+        "baseline_raw": {
+          "source_text": "1:31",
+          "extraction_method": "pattern"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "sezbas": {
+      "source_text": "2 Sezbas: 180.00",
+      "raw_label": "Sezbas",
+      "extraction_method": "inline_kv"
+    },
+    "cash_tendered": {
+      "source_text": "Cash 500.00",
+      "raw_label": "Cash",
+      "extraction_method": "spatial_columns"
+    },
+    "subtotal": {
+      "source_text": "Sut Total 383.00",
+      "raw_label": "Sut Total",
+      "extraction_method": "spatial_columns"
+    },
+    "payient": {
+      "source_text": "payient 383.00",
+      "raw_label": "payient",
+      "extraction_method": "spatial_columns"
+    },
+    "change": {
+      "source_text": "Change Due 117.00",
+      "raw_label": "Change Due",
+      "extraction_method": "spatial_columns"
+    },
+    "store_name": {
+      "source_text": "NOOJLEHOUSE",
+      "extraction_method": "position_pattern"
+    },
+    "time": {
+      "source_text": "05:01",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "6 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "tb1": {
+      "source_text": "Tb1:31/1 Chk8683",
+      "raw_label": "Tb1",
+      "extraction_method": "inline_kv"
+    },
+    "change_due_payuent": {
+      "source_text": "Change Due Payuent 383.00 117.00",
+      "raw_label": "Change Due Payuent",
+      "extraction_method": "spatial_columns"
+    },
+    "table": {
+      "source_text": "31/1",
+      "extraction_method": "pattern"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 9.06,
+      "breakdown": {
+        "ocr_confidence": 1.46,
+        "field_completeness": 3.5,
+        "line_items": 3.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 9.06,
+        "non_null_fields": 7,
+        "priced_items": 6,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "sezbas": {
+          "value": 180.0,
+          "type": "money",
+          "raw_label": "Sezbas",
+          "confidence": 0.742
+        },
+        "cash_tendered": {
+          "value": 500.0,
+          "type": "money",
+          "raw_label": "Cash",
+          "confidence": 0.77
+        },
+        "subtotal": {
+          "value": 383.0,
+          "type": "money",
+          "raw_label": "Sut Total",
+          "confidence": 0.786
+        },
+        "payient": {
+          "value": 383.0,
+          "type": "money",
+          "raw_label": "payient",
+          "confidence": 0.746
+        },
+        "change": {
+          "value": 117.0,
+          "type": "money",
+          "raw_label": "Change Due",
+          "confidence": 0.83
+        },
+        "store_name": {
+          "value": "NOOJLE HOUSE",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.788
+        },
+        "time": {
+          "value": "05:01",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.68
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Lrg Waseo",
+              "price": 68.0
+            },
+            {
+              "qty": 2,
+              "name": "Sm Ton Soup",
+              "price": 70.0
+            },
+            {
+              "qty": 2,
+              "name": "Sezbas Thit?",
+              "price": 180.0
+            },
+            {
+              "qty": 1,
+              "name": "Veg Sp-ing Rolls",
+              "price": 32.0
+            },
+            {
+              "qty": 1,
+              "name": "San Peile",
+              "price": 18.0
+            },
+            {
+              "qty": 1,
+              "name": "Coke Diet Can",
+              "price": 15.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.763,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 9.094,
+      "breakdown": {
+        "ocr_confidence": 1.494,
+        "field_completeness": 3.5,
+        "line_items": 3.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 9.094,
+        "non_null_fields": 7,
+        "priced_items": 6,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "tb1": {
+          "value": "31/1 Chk8683",
+          "type": "string",
+          "raw_label": "Tb1",
+          "confidence": 0.707
+        },
+        "cash_tendered": {
+          "value": 500.0,
+          "type": "money",
+          "raw_label": "Cash",
+          "confidence": 0.781
+        },
+        "subtotal": {
+          "value": 383.0,
+          "type": "money",
+          "raw_label": "SubTotal",
+          "confidence": 0.806
+        },
+        "change_due_payuent": {
+          "value": "383.00 117.00",
+          "type": "string",
+          "raw_label": "Change Due Payuent",
+          "confidence": 0.787
+        },
+        "store_name": {
+          "value": "NOOLE HOUSE",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.686
+        },
+        "time": {
+          "value": "1:31",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.707
+        },
+        "table": {
+          "value": "31/1",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.707
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "LrgWasabi In",
+              "price": 68.0
+            },
+            {
+              "qty": 1,
+              "name": "Sn Tom Yan Soup",
+              "price": 70.0
+            },
+            {
+              "qty": 2,
+              "name": "Seabas",
+              "price": 180.0
+            },
+            {
+              "qty": 1,
+              "name": "Veg Sp-ing Rolls Knit",
+              "price": 32.0
+            },
+            {
+              "qty": 1,
+              "name": "SanPelles",
+              "price": 18.0
+            },
+            {
+              "qty": 1,
+              "name": "T Coke Diet Can",
+              "price": 15.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.751,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 9.06 vs raw 9.094 (margin 0.034 <= 0.5 threshold).",
+    "merged_fields": [
+      "tb1",
+      "change_due_payuent",
+      "table"
+    ]
+  },
+  "extraction_confidence": 0.804,
+  "ocr_confidence": 0.73
+}

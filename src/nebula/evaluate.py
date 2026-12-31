@@ -18,14 +18,25 @@ def clean_text(val: Any) -> str:
     return re.sub(r"[^a-z0-9]", "", str(val or "").lower())
 
 
+def _unwrap_val(entry: Any) -> Any:
+    if isinstance(entry, dict) and "value" in entry:
+        return entry["value"]
+    return entry
+
+
 def is_match(field: str, pred: Any, truth: Any) -> bool:
+    pred = _unwrap_val(pred)
     if pred is None and truth is None:
         return True
     if pred is None or truth is None:
         return False
-    if field in MONEY_FIELDS or field == "total_amount":
-        truth_num = re.sub(r"[^0-9.]", "", str(truth).replace(",", ""))
-        return abs(float(pred) - float(truth_num)) <= 0.05
+    if field in MONEY_FIELDS or field == "total_amount" or isinstance(pred, (int, float)):
+        try:
+            truth_num = re.sub(r"[^0-9.\-]", "", str(truth).replace(",", ""))
+            if truth_num:
+                return abs(float(pred) - float(truth_num)) <= 0.05
+        except (TypeError, ValueError):
+            pass
     p, t = clean_text(pred), clean_text(truth)
     if p == t or t in p or p in t:
         return True
@@ -95,8 +106,8 @@ def text_quality_summary(
         for f in fields:
             if f not in truth or truth[f] is None:
                 continue
-            cers.append(character_error_rate(r["fields"].get(f), truth[f]))
-            wers.append(word_error_rate(r["fields"].get(f), truth[f]))
+            cers.append(character_error_rate(_unwrap_val(r["fields"].get(f)), truth[f]))
+            wers.append(word_error_rate(_unwrap_val(r["fields"].get(f)), truth[f]))
     return {
         "cer_mean": round(float(np.mean(cers)), 4) if cers else 0.0,
         "wer_mean": round(float(np.mean(wers)), 4) if wers else 0.0,
@@ -133,10 +144,11 @@ def count_items(pred_items: list[dict[str, Any]], true_items: list[dict[str, Any
 
 
 def evaluate_results(results: list[dict[str, Any]], labels_path: str | Path, label_name: str = "adaptive") -> dict[str, Any]:
-    """Score receipt predictions against ground-truth JSON labels and surface high-conf errors."""
+    """Score receipt predictions against ground-truth JSON labels with key precision/recall and value accuracy."""
     labels = json.loads(Path(labels_path).read_text(encoding="utf-8"))
-    correct = {f: 0 for f in RECEIPT_FIELDS}
-    scored = items_ok = items_total = docs_scored = 0
+    val_correct = val_matched = val_total_truth = 0
+    tp_keys = fp_keys = fn_keys = 0
+    items_ok = items_total = docs_scored = predicted_items = 0
     high_conf_errors: list[dict[str, Any]] = []
     val_counts = {"PASSED": 0, "WARNING": 0, "FAILED": 0}
     total_conflicts = 0
@@ -155,14 +167,30 @@ def evaluate_results(results: list[dict[str, Any]], labels_path: str | Path, lab
             val_counts[val_status] += 1
         total_conflicts += len(r.get("conflicts") or [])
 
-        for f in RECEIPT_FIELDS:
-            if f not in truth:
+        raw_fields = r.get("fields") or {}
+        pred_keys = {
+            k for k, v in raw_fields.items()
+            if k not in ("full_text", "full_text_preview", "document_type", "page_sources")
+            and _unwrap_val(v) not in (None, "", [])
+        }
+        true_keys = {
+            k for k, v in truth.items()
+            if v not in (None, "", [])
+        }
+
+        tp_keys += len(pred_keys & true_keys)
+        fp_keys += len(pred_keys - true_keys)
+        fn_keys += len(true_keys - pred_keys)
+
+        for f in sorted(true_keys - {"items"}):
+            val_total_truth += 1
+            if f not in pred_keys:
                 continue
-            pred_val = r["fields"].get(f)
+            val_matched += 1
+            pred_val = _unwrap_val(raw_fields.get(f))
             true_val = truth[f]
             ok = is_match(f, pred_val, true_val)
-            correct[f] += int(ok)
-            scored += 1
+            val_correct += int(ok)
             conf = (r.get("confidence") or {}).get(f)
             if not ok and conf is not None and conf >= 0.80:
                 high_conf_errors.append(
@@ -176,23 +204,30 @@ def evaluate_results(results: list[dict[str, Any]], labels_path: str | Path, lab
                     }
                 )
 
-        items_ok += count_items(r["fields"].get("items") or [], truth.get("items") or [])
+        pred_items = _unwrap_val(raw_fields.get("items")) or []
+        if not isinstance(pred_items, list):
+            pred_items = []
+        predicted_items += len(pred_items)
+        items_ok += count_items(pred_items, truth.get("items") or [])
         items_total += len(truth.get("items") or [])
 
-    acc = round(sum(correct.values()) / scored * 100, 1) if scored else 0.0
-    # Line-item precision / recall (recall = items_accuracy, precision
-    # divides by the number of predicted items instead of the truth count).
-    predicted_items = sum(
-        len(r["fields"].get("items") or [])
-        for r in results
-        if r.get("status") != "ERROR" and r.get("input_type") == "receipt_image" and labels.get(r["file"])
-    )
+    key_p = round(tp_keys / (tp_keys + fp_keys) * 100, 1) if (tp_keys + fp_keys) else 0.0
+    key_r = round(tp_keys / (tp_keys + fn_keys) * 100, 1) if (tp_keys + fn_keys) else 0.0
+    key_f1 = round(2 * key_p * key_r / (key_p + key_r), 1) if (key_p + key_r) else 0.0
+    val_acc_matched = round(val_correct / val_matched * 100, 1) if val_matched else 0.0
+    acc = round(val_correct / val_total_truth * 100, 1) if val_total_truth else 0.0
+
     return {
         "mode": label_name,
         "docs_scored": docs_scored,
         "avg_source_conf": round(float(np.mean(source_confs)), 3) if source_confs else 0.0,
+        "key_precision_%": key_p,
+        "key_recall_%": key_r,
+        "key_f1_%": key_f1,
+        "keys_tp_fp_fn": f"{tp_keys}/{fp_keys}/{fn_keys}",
+        "value_accuracy_on_matched_%": val_acc_matched,
         "field_accuracy_%": acc,
-        "fields_correct": f"{sum(correct.values())}/{scored}",
+        "fields_correct": f"{val_correct}/{val_total_truth}",
         "items_correct": f"{items_ok}/{items_total}",
         "items_accuracy_%": round(items_ok / items_total * 100, 1) if items_total else 0.0,
         "items_recall_%": round(items_ok / items_total * 100, 1) if items_total else 0.0,

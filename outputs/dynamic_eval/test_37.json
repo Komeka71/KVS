@@ -1,0 +1,938 @@
+{
+  "file": "test_37.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "baseline_raw",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 4588.5,
+  "avg_source_confidence": 0.819,
+  "input_quality": {
+    "width": 338,
+    "height": 450,
+    "mean_brightness": 145.73,
+    "contrast": 82.87,
+    "bg_std": 46.62,
+    "blur_var": 6523.67,
+    "noise_est": 80.77,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.754
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "promoted_raw_on_score"
+  ],
+  "fields": {
+    "table": {
+      "value": "9",
+      "type": "id",
+      "raw_label": "Table",
+      "confidence": 0.842
+    },
+    "server": {
+      "value": "JASONGOMES",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.9
+    },
+    "subtotal": {
+      "value": 57.3,
+      "type": "money",
+      "raw_label": "Sub Total",
+      "confidence": 0.791
+    },
+    "tax": {
+      "value": 4.03,
+      "type": "money",
+      "raw_label": "Tax",
+      "confidence": 0.774
+    },
+    "total": {
+      "value": 61.33,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.803
+    },
+    "print": {
+      "value": "1",
+      "type": "id",
+      "raw_label": "PRINT",
+      "confidence": 0.841
+    },
+    "tips": {
+      "value": "NOT INCLUDED",
+      "type": "string",
+      "raw_label": "TIPS",
+      "confidence": 0.758
+    },
+    "suggestedtipsamounts": {
+      "value": "15%$8.59",
+      "type": "string",
+      "raw_label": "Suggestedtipsamounts",
+      "confidence": 0.84
+    },
+    "areprovided_foryour": {
+      "value": "18%-$10.31",
+      "type": "string",
+      "raw_label": "areprovided foryour",
+      "confidence": 0.855
+    },
+    "convenence": {
+      "value": "20%-$11.46",
+      "type": "string",
+      "raw_label": "convenence.",
+      "confidence": 0.859
+    },
+    "store_address": {
+      "value": "15 Palm Harbor Village Way A, Palm Coast, FL 32137",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.908
+    },
+    "store_name": {
+      "value": "PORTUGAL WINE BAR & GRILL",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.901
+    },
+    "phone": {
+      "value": "(386)447-3872",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.834
+    },
+    "date": {
+      "value": "11/27/2016",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.929
+    },
+    "time": {
+      "value": "15:06:57",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.929
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "GRILL CHICKEN BREAST",
+          "price": 814.95
+        },
+        {
+          "qty": 1,
+          "name": "CALAMARI(ARROZ)RICESTE",
+          "price": 15.95
+        },
+        {
+          "qty": 1,
+          "name": "CODFISH(BRAS)STYLE",
+          "price": 814.95
+        },
+        {
+          "qty": 1,
+          "name": "SERRADURA",
+          "price": 4.95
+        },
+        {
+          "qty": 1,
+          "name": "FLAN",
+          "price": 5.0
+        },
+        {
+          "qty": 1,
+          "name": "EXPRESS0O",
+          "price": 1.5
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.792,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "suggested_tips_amounts": {
+      "value": "15% ~ $ 8. 59",
+      "type": "string",
+      "raw_label": "Suggested tips amounts",
+      "confidence": 0.869
+    },
+    "are_provided_for_your": {
+      "value": "18% - $10. 31",
+      "type": "string",
+      "raw_label": "are provided for your",
+      "confidence": 0.862
+    },
+    "convenience": {
+      "value": "20% - $11. 46",
+      "type": "string",
+      "raw_label": "convenience.",
+      "confidence": 0.892
+    }
+  },
+  "generated_schema": {
+    "table": "id",
+    "server": "string",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "print": "id",
+    "tips": "string",
+    "suggestedtipsamounts": "string",
+    "areprovided_foryour": "string",
+    "convenence": "string",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "table": 0.9,
+    "server": 0.923,
+    "subtotal": 0.851,
+    "tax": 0.873,
+    "total": 0.884,
+    "print": 0.875,
+    "tips": 0.711,
+    "suggestedtipsamounts": 0.744,
+    "areprovided_foryour": 0.75,
+    "convenence": 0.752,
+    "store_address": 0.921,
+    "store_name": 0.923,
+    "phone": 0.897,
+    "date": 0.935,
+    "time": 0.935,
+    "suggested_tips_amounts": 0.886,
+    "are_provided_for_your": 0.883,
+    "convenience": 0.895
+  },
+  "overall_confidence": 0.863,
+  "confidence_breakdown": {
+    "table": {
+      "source_ocr": 0.842,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.9,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.791,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.857,
+      "input_quality": 0.754,
+      "final_score": 0.851,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.774,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.873,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.803,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.884,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "print": {
+      "source_ocr": 0.841,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.875,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tips": {
+      "source_ocr": 0.758,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.754,
+      "final_score": 0.711,
+      "is_uncertain": true,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "suggestedtipsamounts": {
+      "source_ocr": 0.84,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.754,
+      "final_score": 0.744,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "areprovided_foryour": {
+      "source_ocr": 0.855,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.754,
+      "final_score": 0.75,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "convenence": {
+      "source_ocr": 0.859,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.754,
+      "final_score": 0.752,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_address": {
+      "source_ocr": 0.908,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.974,
+      "input_quality": 0.754,
+      "final_score": 0.921,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.901,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.834,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.897,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.929,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.935,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.929,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.935,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "suggested_tips_amounts": {
+      "source_ocr": 0.869,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.886,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "are_provided_for_your": {
+      "source_ocr": 0.862,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.883,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "convenience": {
+      "source_ocr": 0.892,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.895,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "tips"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 57.3
+        },
+        {
+          "label": "Tax",
+          "amount": 4.03
+        }
+      ],
+      "expected": 61.33,
+      "printed": 61.33,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [
+      "tips_invalid_type"
+    ],
+    "warnings": [
+      "items_sum_differs_from_subtotal"
+    ],
+    "messages": [
+      "tips is not a number: 'NOT INCLUDED'.",
+      "Item sum 1657.30 differs from subtotal 57.30."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "tips_invalid_type",
+      "explanation": "tips is not a number: 'NOT INCLUDED'.",
+      "values": {
+        "subtotal": {
+          "value": 57.3,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.791
+        },
+        "tax": {
+          "value": 4.03,
+          "type": "money",
+          "raw_label": "Tax",
+          "confidence": 0.774
+        },
+        "discount": null,
+        "total": {
+          "value": 61.33,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.803
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Sub Total: 57.30",
+          "raw_label": "Sub Total",
+          "extraction_method": "inline_kv"
+        },
+        "tax": {
+          "source_text": "Tax: 4.03",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        },
+        "total": {
+          "source_text": "TOTAL: 61.33",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "subtotal",
+      "explanation": "subtotal differs between baseline_raw (57.3) and adaptive_preprocessed ('57. 30').",
+      "values": {
+        "baseline_raw": 57.3,
+        "adaptive_preprocessed": "57. 30"
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "Sub Total: 57.30",
+          "raw_label": "Sub Total",
+          "extraction_method": "inline_kv"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "Sub Total: 57. 30",
+          "raw_label": "Sub Total",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "tax",
+      "explanation": "tax differs between baseline_raw (4.03) and adaptive_preprocessed ('4. 03').",
+      "values": {
+        "baseline_raw": 4.03,
+        "adaptive_preprocessed": "4. 03"
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "Tax: 4.03",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "Tax: 4. 03",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "total",
+      "explanation": "total differs between baseline_raw (61.33) and adaptive_preprocessed ('61. 33').",
+      "values": {
+        "baseline_raw": 61.33,
+        "adaptive_preprocessed": "61. 33"
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "TOTAL: 61.33",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "TOTAL : 61. 33",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "table": {
+      "source_text": "Table:9",
+      "raw_label": "Table",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "Server:JASONGOMES",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub Total: 57.30",
+      "raw_label": "Sub Total",
+      "extraction_method": "inline_kv"
+    },
+    "tax": {
+      "source_text": "Tax: 4.03",
+      "raw_label": "Tax",
+      "extraction_method": "inline_kv"
+    },
+    "total": {
+      "source_text": "TOTAL: 61.33",
+      "raw_label": "TOTAL",
+      "extraction_method": "inline_kv"
+    },
+    "print": {
+      "source_text": "PRINT:1",
+      "raw_label": "PRINT",
+      "extraction_method": "inline_kv"
+    },
+    "tips": {
+      "source_text": "TIPS NOT INCLUDED",
+      "raw_label": "TIPS",
+      "extraction_method": "spatial_columns"
+    },
+    "suggestedtipsamounts": {
+      "source_text": "Suggestedtipsamounts 15%$8.59",
+      "raw_label": "Suggestedtipsamounts",
+      "extraction_method": "spatial_columns"
+    },
+    "areprovided_foryour": {
+      "source_text": "areprovided foryour 18%-$10.31",
+      "raw_label": "areprovided foryour",
+      "extraction_method": "spatial_columns"
+    },
+    "convenence": {
+      "source_text": "convenence. 20%-$11.46",
+      "raw_label": "convenence.",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "15PalmHarbor VillageWayA, PalmCoast,FL32137",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "PORTUGAL WINE BAR & GRILL",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(386)447-3872",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "11/27/2016",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "15:06:57",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "6 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "suggested_tips_amounts": {
+      "source_text": "Suggested tips amounts 15% ~ $ 8. 59",
+      "raw_label": "Suggested tips amounts",
+      "extraction_method": "spatial_columns"
+    },
+    "are_provided_for_your": {
+      "source_text": "are provided for your 18% - $10. 31",
+      "raw_label": "are provided for your",
+      "extraction_method": "spatial_columns"
+    },
+    "convenience": {
+      "source_text": "convenience. 20% - $11. 46",
+      "raw_label": "convenience.",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "baseline_raw",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 5.24,
+      "breakdown": {
+        "ocr_confidence": 1.64,
+        "field_completeness": 7.0,
+        "line_items": 3.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -7.5,
+        "warning_penalty": 0.0,
+        "total": 5.24,
+        "non_null_fields": 14,
+        "priced_items": 6,
+        "math_check_status": "not_applicable",
+        "failed_rules": 3,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "table": {
+          "value": "9",
+          "type": "id",
+          "raw_label": "Table",
+          "confidence": 0.811
+        },
+        "server": {
+          "value": "JASON GOMES",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.914
+        },
+        "subtotal": {
+          "value": "57. 30",
+          "type": "string",
+          "raw_label": "Sub Total",
+          "confidence": 0.822
+        },
+        "tax": {
+          "value": "4. 03",
+          "type": "string",
+          "raw_label": "Tax",
+          "confidence": 0.761
+        },
+        "total": {
+          "value": "61. 33",
+          "type": "string",
+          "raw_label": "TOTAL",
+          "confidence": 0.773
+        },
+        "print": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "PRINT",
+          "confidence": 0.848
+        },
+        "suggested_tips_amounts": {
+          "value": "15% ~ $ 8. 59",
+          "type": "string",
+          "raw_label": "Suggested tips amounts",
+          "confidence": 0.869
+        },
+        "are_provided_for_your": {
+          "value": "18% - $10. 31",
+          "type": "string",
+          "raw_label": "are provided for your",
+          "confidence": 0.862
+        },
+        "convenience": {
+          "value": "20% - $11. 46",
+          "type": "string",
+          "raw_label": "convenience.",
+          "confidence": 0.892
+        },
+        "store_address": {
+          "value": "15 Palm Harbor Viliage Way A, Palm Coast, FL 32137",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.921
+        },
+        "store_name": {
+          "value": "PORTUGAL WINE BAR & GRILL",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.885
+        },
+        "phone": {
+          "value": "(386) 447-3872",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.88
+        },
+        "date": {
+          "value": "11/27/2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.907
+        },
+        "time": {
+          "value": "15:06:57",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.907
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 14,
+              "name": "GRILL CHICKEN BREAST 8",
+              "price": 14.95
+            },
+            {
+              "qty": 8,
+              "name": "CALANARI (ARROZ)RICE STE 1",
+              "price": 15.95
+            },
+            {
+              "qty": 1,
+              "name": "COD FISH (BRAS) STYLE",
+              "price": 14.95
+            },
+            {
+              "qty": 1,
+              "name": "SERRADURA",
+              "price": 4.95
+            },
+            {
+              "qty": 5,
+              "name": "FLAN",
+              "price": 5.0
+            },
+            {
+              "qty": 1,
+              "name": "EXPRESSO",
+              "price": 1.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.807,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 12.238,
+      "breakdown": {
+        "ocr_confidence": 1.638,
+        "field_completeness": 7.5,
+        "line_items": 3.6,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": -0.5,
+        "total": 12.238,
+        "non_null_fields": 15,
+        "priced_items": 6,
+        "math_check_status": "ok",
+        "failed_rules": 1,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "table": {
+          "value": "9",
+          "type": "id",
+          "raw_label": "Table",
+          "confidence": 0.842
+        },
+        "server": {
+          "value": "JASONGOMES",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.9
+        },
+        "subtotal": {
+          "value": 57.3,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.791
+        },
+        "tax": {
+          "value": 4.03,
+          "type": "money",
+          "raw_label": "Tax",
+          "confidence": 0.774
+        },
+        "total": {
+          "value": 61.33,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.803
+        },
+        "print": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "PRINT",
+          "confidence": 0.841
+        },
+        "tips": {
+          "value": "NOT INCLUDED",
+          "type": "string",
+          "raw_label": "TIPS",
+          "confidence": 0.758
+        },
+        "suggestedtipsamounts": {
+          "value": "15%$8.59",
+          "type": "string",
+          "raw_label": "Suggestedtipsamounts",
+          "confidence": 0.84
+        },
+        "areprovided_foryour": {
+          "value": "18%-$10.31",
+          "type": "string",
+          "raw_label": "areprovided foryour",
+          "confidence": 0.855
+        },
+        "convenence": {
+          "value": "20%-$11.46",
+          "type": "string",
+          "raw_label": "convenence.",
+          "confidence": 0.859
+        },
+        "store_address": {
+          "value": "15 Palm Harbor Village Way A, Palm Coast, FL 32137",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.908
+        },
+        "store_name": {
+          "value": "PORTUGAL WINE BAR & GRILL",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.901
+        },
+        "phone": {
+          "value": "(386)447-3872",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.834
+        },
+        "date": {
+          "value": "11/27/2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.929
+        },
+        "time": {
+          "value": "15:06:57",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.929
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "GRILL CHICKEN BREAST",
+              "price": 814.95
+            },
+            {
+              "qty": 1,
+              "name": "CALAMARI(ARROZ)RICESTE",
+              "price": 15.95
+            },
+            {
+              "qty": 1,
+              "name": "CODFISH(BRAS)STYLE",
+              "price": 814.95
+            },
+            {
+              "qty": 1,
+              "name": "SERRADURA",
+              "price": 4.95
+            },
+            {
+              "qty": 1,
+              "name": "FLAN",
+              "price": 5.0
+            },
+            {
+              "qty": 1,
+              "name": "EXPRESS0O",
+              "price": 1.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.792,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Raw pass scored 12.238 vs preprocessed 5.24 (margin 6.998 > 0.5): more usable line items, higher OCR confidence and/or a passing math check.",
+    "merged_fields": [
+      "suggested_tips_amounts",
+      "are_provided_for_your",
+      "convenience"
+    ]
+  },
+  "extraction_confidence": 0.863,
+  "ocr_confidence": 0.819
+}

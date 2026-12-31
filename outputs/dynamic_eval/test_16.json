@@ -1,0 +1,633 @@
+{
+  "file": "test_16.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 3849.0,
+  "avg_source_confidence": 0.834,
+  "input_quality": {
+    "width": 750,
+    "height": 1000,
+    "mean_brightness": 151.47,
+    "contrast": 30.94,
+    "bg_std": 20.6,
+    "blur_var": 567.12,
+    "noise_est": 23.81,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.849
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "deskew_+1.2deg"
+  ],
+  "fields": {
+    "store": {
+      "value": "1291",
+      "type": "id",
+      "raw_label": "Store",
+      "confidence": 0.858
+    },
+    "receipt_no": {
+      "value": "177437",
+      "type": "id",
+      "raw_label": "Order",
+      "confidence": 0.842
+    },
+    "server": {
+      "value": "TamekaJ",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.879
+    },
+    "subtotal": {
+      "value": 151.0,
+      "type": "money",
+      "raw_label": "SubTotal",
+      "confidence": 0.804
+    },
+    "tax": {
+      "value": 13.89,
+      "type": "money",
+      "raw_label": "TAX",
+      "confidence": 0.772
+    },
+    "total": {
+      "value": 164.89,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.77
+    },
+    "cash_tendered": {
+      "value": 200.0,
+      "type": "money",
+      "raw_label": "Cash",
+      "confidence": 0.751
+    },
+    "change": {
+      "value": 35.11,
+      "type": "money",
+      "raw_label": "Change",
+      "confidence": 0.815
+    },
+    "store_address": {
+      "value": "Everett, wA",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.843
+    },
+    "store_name": {
+      "value": "Panda Express",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.893
+    },
+    "phone": {
+      "value": "(425)710-0278",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.859
+    },
+    "date": {
+      "value": "3/16/2013",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.859
+    },
+    "time": {
+      "value": "3:41:24 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.842
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "PARTYPK 18-22 CHOW MEIN FRIED RICE FRIED/C MEIN ORANGE CKN GRILL TERIYAKI CKN",
+          "price": 139.0
+        },
+        {
+          "qty": 1,
+          "name": "PEPPERCORN SHRIMP",
+          "price": 12.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.847,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "store": "id",
+    "receipt_no": "id",
+    "server": "string",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "cash_tendered": "money",
+    "change": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "store": 0.896,
+    "receipt_no": 0.914,
+    "server": 0.929,
+    "subtotal": 0.899,
+    "tax": 0.886,
+    "total": 0.885,
+    "cash_tendered": 0.856,
+    "change": 0.903,
+    "store_address": 0.915,
+    "store_name": 0.935,
+    "phone": 0.921,
+    "date": 0.921,
+    "time": 0.914
+  },
+  "overall_confidence": 0.906,
+  "confidence_breakdown": {
+    "store": {
+      "source_ocr": 0.858,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.896,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "receipt_no": {
+      "source_ocr": 0.842,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.914,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.879,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.929,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.804,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.899,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.772,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.886,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.77,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.885,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "cash_tendered": {
+      "source_ocr": 0.751,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.889,
+      "input_quality": 0.849,
+      "final_score": 0.856,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "change": {
+      "source_ocr": 0.815,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.903,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.843,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.915,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.893,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.935,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.859,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.921,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.859,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.921,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.842,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.849,
+      "final_score": 0.914,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 151.0
+        },
+        {
+          "label": "Tax",
+          "amount": 13.89
+        }
+      ],
+      "expected": 164.89,
+      "printed": 164.89,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "store": {
+      "source_text": "Store #1291",
+      "raw_label": "Store",
+      "extraction_method": "inline_kv"
+    },
+    "receipt_no": {
+      "source_text": "Order: 177437 3:41:24PM",
+      "raw_label": "Order",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "Server:TamekaJ",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SubTotal 151.00",
+      "raw_label": "SubTotal",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "TAX 13.89",
+      "raw_label": "TAX",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total 164.89",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "cash_tendered": {
+      "source_text": "Cash 200.00",
+      "raw_label": "Cash",
+      "extraction_method": "spatial_columns"
+    },
+    "change": {
+      "source_text": "Change 35.11",
+      "raw_label": "Change",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "Everett,wA",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Panda Express",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(425)710-0278",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "3/16/2013",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "3:41:24 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 11.868,
+      "breakdown": {
+        "ocr_confidence": 1.668,
+        "field_completeness": 6.5,
+        "line_items": 1.2,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.868,
+        "non_null_fields": 13,
+        "priced_items": 2,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "store": {
+          "value": "1291",
+          "type": "id",
+          "raw_label": "Store",
+          "confidence": 0.858
+        },
+        "receipt_no": {
+          "value": "177437",
+          "type": "id",
+          "raw_label": "Order",
+          "confidence": 0.842
+        },
+        "server": {
+          "value": "TamekaJ",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.879
+        },
+        "subtotal": {
+          "value": 151.0,
+          "type": "money",
+          "raw_label": "SubTotal",
+          "confidence": 0.804
+        },
+        "tax": {
+          "value": 13.89,
+          "type": "money",
+          "raw_label": "TAX",
+          "confidence": 0.772
+        },
+        "total": {
+          "value": 164.89,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.77
+        },
+        "cash_tendered": {
+          "value": 200.0,
+          "type": "money",
+          "raw_label": "Cash",
+          "confidence": 0.751
+        },
+        "change": {
+          "value": 35.11,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.815
+        },
+        "store_address": {
+          "value": "Everett, wA",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.843
+        },
+        "store_name": {
+          "value": "Panda Express",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.893
+        },
+        "phone": {
+          "value": "(425)710-0278",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.859
+        },
+        "date": {
+          "value": "3/16/2013",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.859
+        },
+        "time": {
+          "value": "3:41:24 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.842
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "PARTYPK 18-22 CHOW MEIN FRIED RICE FRIED/C MEIN ORANGE CKN GRILL TERIYAKI CKN",
+              "price": 139.0
+            },
+            {
+              "qty": 1,
+              "name": "PEPPERCORN SHRIMP",
+              "price": 12.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.847,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 11.856,
+      "breakdown": {
+        "ocr_confidence": 1.656,
+        "field_completeness": 6.5,
+        "line_items": 1.2,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.856,
+        "non_null_fields": 13,
+        "priced_items": 2,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "store": {
+          "value": "1291",
+          "type": "id",
+          "raw_label": "Store",
+          "confidence": 0.807
+        },
+        "receipt_no": {
+          "value": "177437",
+          "type": "id",
+          "raw_label": "Order",
+          "confidence": 0.848
+        },
+        "server": {
+          "value": "Tameka J",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.848
+        },
+        "subtotal": {
+          "value": 151.0,
+          "type": "money",
+          "raw_label": "SubTotal",
+          "confidence": 0.816
+        },
+        "tax": {
+          "value": 13.89,
+          "type": "money",
+          "raw_label": "TAX",
+          "confidence": 0.744
+        },
+        "total": {
+          "value": 164.89,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.79
+        },
+        "cash_tendered": {
+          "value": 2000.0,
+          "type": "money",
+          "raw_label": "Cash",
+          "confidence": 0.744
+        },
+        "change": {
+          "value": 35.11,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.796
+        },
+        "store_address": {
+          "value": "Everett, wA",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.792
+        },
+        "store_name": {
+          "value": "Panda Express",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.85
+        },
+        "phone": {
+          "value": "(425)710-0278",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.835
+        },
+        "date": {
+          "value": "3/16/2013",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.835
+        },
+        "time": {
+          "value": "3:41:24 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.848
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "PARTY PK 18-22 CHOW MEIN FRIED RICE FRIED/C MEIN ORANGE CKN GRILL TERIYAKI CKN",
+              "price": 139.0
+            },
+            {
+              "qty": 1,
+              "name": "PEPPERCORN SHRIMP",
+              "price": 12.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.847,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 11.868 vs raw 11.856 (margin -0.012 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.906,
+  "ocr_confidence": 0.834
+}

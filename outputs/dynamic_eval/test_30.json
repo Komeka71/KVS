@@ -1,0 +1,670 @@
+{
+  "file": "test_30.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 15,
+  "elapsed_ms": 3475.0,
+  "avg_source_confidence": 0.797,
+  "input_quality": {
+    "width": 348,
+    "height": 348,
+    "mean_brightness": 193.15,
+    "contrast": 64.71,
+    "bg_std": 27.01,
+    "blur_var": 3478.64,
+    "noise_est": 58.98,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.814
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "deskew_-1.7deg"
+  ],
+  "fields": {
+    "louisv111e_c0": {
+      "value": "80027",
+      "type": "id",
+      "raw_label": "Louisv111e. C0",
+      "confidence": 0.783
+    },
+    "washcashier1": {
+      "value": "01/15/15. 10:49 AM",
+      "type": "string",
+      "raw_label": "WashCashier1.",
+      "confidence": 0.852
+    },
+    "shift_1_enpl_1_sale": {
+      "value": "52882706688",
+      "type": "id",
+      "raw_label": "Shift 1. Enpl 1. Sale",
+      "confidence": 0.849
+    },
+    "subtotal": {
+      "value": 47.95,
+      "type": "money",
+      "raw_label": "Subtotal",
+      "confidence": 0.839
+    },
+    "tax": {
+      "value": 0.0,
+      "type": "money",
+      "raw_label": "Sales Tax",
+      "confidence": 0.717
+    },
+    "total": {
+      "value": 47.95,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.708
+    },
+    "discover": {
+      "value": 47.95,
+      "type": "money",
+      "raw_label": "DISCOVER",
+      "confidence": 0.819
+    },
+    "store_address": {
+      "value": "1414 Heola Way, Louisv111e. C0 80027",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.793
+    },
+    "store_name": {
+      "value": "Black Dianond Car Yath",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.815
+    },
+    "phone": {
+      "value": "303-666-6696",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.88
+    },
+    "date": {
+      "value": "01/15/15",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.852
+    },
+    "time": {
+      "value": "10:49 AM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.852
+    },
+    "server": {
+      "value": "WashCashier1",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.852
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Express Wax wash",
+          "price": 29.95
+        },
+        {
+          "qty": 1,
+          "name": "Mini/SUV-Expwaxwsh",
+          "price": 3.0
+        },
+        {
+          "qty": 1,
+          "name": "Seats Lthr/Vinyl",
+          "price": 9.0
+        },
+        {
+          "qty": 1,
+          "name": "Rims",
+          "price": 6.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.77,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "sale": {
+      "value": "52882706688",
+      "type": "id",
+      "raw_label": "Sale",
+      "confidence": 0.876
+    }
+  },
+  "generated_schema": {
+    "louisv111e_c0": "id",
+    "washcashier1": "string",
+    "shift_1_enpl_1_sale": "id",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "discover": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "sale": "id"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "louisv111e_c0": 0.73,
+    "washcashier1": 0.758,
+    "shift_1_enpl_1_sale": 0.757,
+    "subtotal": 0.908,
+    "tax": 0.859,
+    "total": 0.855,
+    "discover": 0.9,
+    "store_address": 0.869,
+    "store_name": 0.877,
+    "phone": 0.924,
+    "date": 0.913,
+    "time": 0.913,
+    "server": 0.913,
+    "sale": 0.898
+  },
+  "overall_confidence": 0.862,
+  "confidence_breakdown": {
+    "louisv111e_c0": {
+      "source_ocr": 0.783,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.814,
+      "final_score": 0.73,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "washcashier1": {
+      "source_ocr": 0.852,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.814,
+      "final_score": 0.758,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "shift_1_enpl_1_sale": {
+      "source_ocr": 0.849,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.814,
+      "final_score": 0.757,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "subtotal": {
+      "source_ocr": 0.839,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.908,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.717,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.859,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.72)"
+    },
+    "total": {
+      "source_ocr": 0.708,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.855,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.71)"
+    },
+    "discover": {
+      "source_ocr": 0.819,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.793,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.897,
+      "input_quality": 0.814,
+      "final_score": 0.869,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.815,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.895,
+      "input_quality": 0.814,
+      "final_score": 0.877,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.88,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.924,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.852,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.913,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.852,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.913,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.852,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.913,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "sale": {
+      "source_ocr": 0.876,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.814,
+      "final_score": 0.898,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 47.95
+        }
+      ],
+      "expected": 47.95,
+      "printed": 47.95,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "louisv111e_c0": {
+      "source_text": "Louisv111e. C0 80027",
+      "raw_label": "Louisv111e. C0",
+      "extraction_method": "label_trailing_value"
+    },
+    "washcashier1": {
+      "source_text": "WashCashier1. 01/15/15. 10:49 AM",
+      "raw_label": "WashCashier1.",
+      "extraction_method": "spatial_columns"
+    },
+    "shift_1_enpl_1_sale": {
+      "source_text": "Shift 1. Enpl 1. Sale # 52882706688",
+      "raw_label": "Shift 1. Enpl 1. Sale",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Subtotal 47.95",
+      "raw_label": "Subtotal",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "Sales Tax 0.00",
+      "raw_label": "Sales Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total 47.95",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "discover": {
+      "source_text": "DISCOVER 47.95",
+      "raw_label": "DISCOVER",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "1414 Heola Way, Louisv111e. C0 80027",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Black Dianond Car Yath",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "303-666-6696",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "01/15/15",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "10:49 AM",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "WashCashier1",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "4 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "sale": {
+      "source_text": "WashCashier1, 01/15/15.10:49AM Sale#52882706688",
+      "raw_label": "Sale",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 12.994,
+      "breakdown": {
+        "ocr_confidence": 1.594,
+        "field_completeness": 6.5,
+        "line_items": 2.4,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 12.994,
+        "non_null_fields": 13,
+        "priced_items": 4,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "louisv111e_c0": {
+          "value": "80027",
+          "type": "id",
+          "raw_label": "Louisv111e. C0",
+          "confidence": 0.783
+        },
+        "washcashier1": {
+          "value": "01/15/15. 10:49 AM",
+          "type": "string",
+          "raw_label": "WashCashier1.",
+          "confidence": 0.852
+        },
+        "shift_1_enpl_1_sale": {
+          "value": "52882706688",
+          "type": "id",
+          "raw_label": "Shift 1. Enpl 1. Sale",
+          "confidence": 0.849
+        },
+        "subtotal": {
+          "value": 47.95,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.839
+        },
+        "tax": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.717
+        },
+        "total": {
+          "value": 47.95,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.708
+        },
+        "discover": {
+          "value": 47.95,
+          "type": "money",
+          "raw_label": "DISCOVER",
+          "confidence": 0.819
+        },
+        "store_address": {
+          "value": "1414 Heola Way, Louisv111e. C0 80027",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.793
+        },
+        "store_name": {
+          "value": "Black Dianond Car Yath",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.815
+        },
+        "phone": {
+          "value": "303-666-6696",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.88
+        },
+        "date": {
+          "value": "01/15/15",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.852
+        },
+        "time": {
+          "value": "10:49 AM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.852
+        },
+        "server": {
+          "value": "WashCashier1",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.852
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Express Wax wash",
+              "price": 29.95
+            },
+            {
+              "qty": 1,
+              "name": "Mini/SUV-Expwaxwsh",
+              "price": 3.0
+            },
+            {
+              "qty": 1,
+              "name": "Seats Lthr/Vinyl",
+              "price": 9.0
+            },
+            {
+              "qty": 1,
+              "name": "Rims",
+              "price": 6.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.77,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 12.008,
+      "breakdown": {
+        "ocr_confidence": 1.608,
+        "field_completeness": 5.5,
+        "line_items": 2.4,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 12.008,
+        "non_null_fields": 11,
+        "priced_items": 4,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "sale": {
+          "value": "52882706688",
+          "type": "id",
+          "raw_label": "Sale",
+          "confidence": 0.876
+        },
+        "subtotal": {
+          "value": 47.95,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.835
+        },
+        "tax": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.796
+        },
+        "total": {
+          "value": 47.95,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.786
+        },
+        "discover": {
+          "value": 47.95,
+          "type": "money",
+          "raw_label": "DISCOVER",
+          "confidence": 0.767
+        },
+        "store_address": {
+          "value": "1414 Heola Way, Loulsvfl1e, c080027",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.759
+        },
+        "store_name": {
+          "value": "Black Dianond Car Hash",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.784
+        },
+        "phone": {
+          "value": "303-666-6696",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.89
+        },
+        "date": {
+          "value": "01/15/15",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "time": {
+          "value": "10:49 AM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "server": {
+          "value": "WashCashier1",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Express Waxwash",
+              "price": 29.95
+            },
+            {
+              "qty": 1,
+              "name": "Mini/SUV-ExpwaxWsh",
+              "price": 3.0
+            },
+            {
+              "qty": 1,
+              "name": "SeatsLthr/Vinyl",
+              "price": 9.0
+            },
+            {
+              "qty": 1,
+              "name": "Rims",
+              "price": 6.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.791,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 12.994 vs raw 12.008 (margin -0.986 <= 0.5 threshold).",
+    "merged_fields": [
+      "sale"
+    ]
+  },
+  "extraction_confidence": 0.862,
+  "ocr_confidence": 0.797
+}

@@ -1,0 +1,858 @@
+{
+  "file": "test_25.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 26,
+  "elapsed_ms": 3963.1,
+  "avg_source_confidence": 0.828,
+  "input_quality": {
+    "width": 750,
+    "height": 1000,
+    "mean_brightness": 136.26,
+    "contrast": 57.65,
+    "bg_std": 47.25,
+    "blur_var": 1062.41,
+    "noise_est": 32.59,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.866
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "deskew_+1.6deg"
+  ],
+  "fields": {
+    "panda_express": {
+      "value": "2614",
+      "type": "id",
+      "raw_label": "Panda Express",
+      "confidence": 0.92
+    },
+    "receipt_no": {
+      "value": "196812 -TO GO-",
+      "type": "string",
+      "raw_label": "Order",
+      "confidence": 0.856
+    },
+    "server": {
+      "value": "Cheryfia M",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.901
+    },
+    "subtotal": {
+      "value": "25 .20",
+      "type": "string",
+      "raw_label": "SubTotal",
+      "confidence": 0.842
+    },
+    "tax": {
+      "value": 2.24,
+      "type": "money",
+      "raw_label": "TAX",
+      "confidence": 0.772
+    },
+    "total": {
+      "value": 27.44,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.812
+    },
+    "visa": {
+      "value": 27.44,
+      "type": "money",
+      "raw_label": "Visa",
+      "confidence": 0.767
+    },
+    "acct": {
+      "value": "XXXXXXXX0103",
+      "type": "id",
+      "raw_label": "Acct",
+      "confidence": 0.833
+    },
+    "authcode": {
+      "value": "02776A",
+      "type": "id",
+      "raw_label": "AuthCode",
+      "confidence": 0.902
+    },
+    "store_address": {
+      "value": "Brooklyn, Ny",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.819
+    },
+    "store_name": {
+      "value": "Panda Express",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.92
+    },
+    "phone": {
+      "value": "(718)246-3898",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.873
+    },
+    "date": {
+      "value": "12/22/2017",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.944
+    },
+    "time": {
+      "value": "4:58:01 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.944
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Plate CHOW MEIN-1/2",
+          "price": 9.1
+        },
+        {
+          "name": "CHOW MEIN-1/2"
+        },
+        {
+          "name": "BROCCOLI BEEF"
+        },
+        {
+          "name": "BEIJING BEEF"
+        },
+        {
+          "qty": 1,
+          "name": "Plate",
+          "price": 9.1
+        },
+        {
+          "name": "CHOW MEIN-1/2"
+        },
+        {
+          "name": "CHOW MEIN-1/2"
+        },
+        {
+          "name": "CKN EGG ROLL"
+        },
+        {
+          "name": "KUNG PAO CKN"
+        },
+        {
+          "qty": 1,
+          "name": "TRA ENTREE GRILL TERIYAKI CKN",
+          "price": 1.5
+        },
+        {
+          "qty": 1,
+          "name": "TRA ENTREE GRIUL TERIYAKI CKN",
+          "price": 1.5
+        },
+        {
+          "qty": 1,
+          "name": "PEPSI 20 02 1 PEPSI 20 OZ",
+          "price": 2.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.832,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "chow_mein_1_2": {
+      "value": 9.1,
+      "type": "money",
+      "raw_label": "CHOW MEIN-1/2",
+      "confidence": 0.853
+    },
+    "1pepsi2002_griu_teriyaki_ckn": {
+      "value": 1.5,
+      "type": "money",
+      "raw_label": "1PEPSI2002 GRIU TERIYAKI CKN",
+      "confidence": 0.786
+    },
+    "1pepsi20oz": {
+      "value": "2.00 2.00",
+      "type": "string",
+      "raw_label": "1PEPSI20OZ",
+      "confidence": 0.794
+    }
+  },
+  "generated_schema": {
+    "panda_express": "id",
+    "receipt_no": "string",
+    "server": "string",
+    "subtotal": "string",
+    "tax": "money",
+    "total": "money",
+    "visa": "money",
+    "acct": "id",
+    "authcode": "id",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "chow_mein_1_2": "money",
+    "1pepsi2002_griu_teriyaki_ckn": "money",
+    "1pepsi20oz": "string"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "panda_express": 0.923,
+    "receipt_no": 0.872,
+    "server": 0.904,
+    "subtotal": 0.587,
+    "tax": 0.759,
+    "total": 0.775,
+    "visa": 0.887,
+    "acct": 0.888,
+    "authcode": 0.916,
+    "store_address": 0.841,
+    "store_name": 0.948,
+    "phone": 0.929,
+    "date": 0.957,
+    "time": 0.957,
+    "chow_mein_1_2": 0.921,
+    "1pepsi2002_griu_teriyaki_ckn": 0.894,
+    "1pepsi20oz": 0.873
+  },
+  "overall_confidence": 0.872,
+  "confidence_breakdown": {
+    "panda_express": {
+      "source_ocr": 0.92,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "receipt_no": {
+      "source_ocr": 0.856,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.75,
+      "input_quality": 0.866,
+      "final_score": 0.872,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.75)"
+    },
+    "server": {
+      "source_ocr": 0.901,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.818,
+      "input_quality": 0.866,
+      "final_score": 0.904,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.82)"
+    },
+    "subtotal": {
+      "source_ocr": 0.842,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.866,
+      "final_score": 0.587,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.35)"
+    },
+    "tax": {
+      "source_ocr": 0.772,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.866,
+      "final_score": 0.759,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.812,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.866,
+      "final_score": 0.775,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "visa": {
+      "source_ocr": 0.767,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.887,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "acct": {
+      "source_ocr": 0.833,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.888,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "authcode": {
+      "source_ocr": 0.902,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.916,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.819,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.667,
+      "input_quality": 0.866,
+      "final_score": 0.841,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.67)"
+    },
+    "store_name": {
+      "source_ocr": 0.92,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.948,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.873,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.929,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.944,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.957,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.944,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.957,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "chow_mein_1_2": {
+      "source_ocr": 0.853,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.921,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "1pepsi2002_griu_teriyaki_ckn": {
+      "source_ocr": 0.786,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.894,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "1pepsi20oz": {
+      "source_ocr": 0.794,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.866,
+      "final_score": 0.873,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "subtotal"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [
+      "subtotal_invalid_type"
+    ],
+    "warnings": [],
+    "messages": [
+      "subtotal is not a number: '25 .20'."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "subtotal_invalid_type",
+      "explanation": "subtotal is not a number: '25 .20'.",
+      "values": {
+        "subtotal": {
+          "value": "25 .20",
+          "type": "string",
+          "raw_label": "SubTotal",
+          "confidence": 0.842
+        },
+        "tax": {
+          "value": 2.24,
+          "type": "money",
+          "raw_label": "TAX",
+          "confidence": 0.772
+        },
+        "discount": null,
+        "total": {
+          "value": 27.44,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.812
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SubTotal 25 .20",
+          "raw_label": "SubTotal",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": {
+          "source_text": "TAX 2.24",
+          "raw_label": "TAX",
+          "extraction_method": "spatial_columns"
+        },
+        "total": {
+          "source_text": "Total 27.44",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "receipt_no",
+      "explanation": "receipt_no differs between adaptive_preprocessed ('196812 -TO GO-') and baseline_raw ('196812').",
+      "values": {
+        "adaptive_preprocessed": "196812 -TO GO-",
+        "baseline_raw": "196812"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "Order: 196812 -TO GO-",
+          "raw_label": "Order",
+          "extraction_method": "inline_kv"
+        },
+        "baseline_raw": {
+          "source_text": "Order:196812 Server:Cheryfia M -TO GO-",
+          "raw_label": "Order",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "panda_express": {
+      "source_text": "Panda Express #2614",
+      "raw_label": "Panda Express",
+      "extraction_method": "inline_kv"
+    },
+    "receipt_no": {
+      "source_text": "Order: 196812 -TO GO-",
+      "raw_label": "Order",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "Server: Cheryfia M",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SubTotal 25 .20",
+      "raw_label": "SubTotal",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "TAX 2.24",
+      "raw_label": "TAX",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total 27.44",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "visa": {
+      "source_text": "Visa 27.44",
+      "raw_label": "Visa",
+      "extraction_method": "spatial_columns"
+    },
+    "acct": {
+      "source_text": "Acct : XXXXXXXX0103",
+      "raw_label": "Acct",
+      "extraction_method": "inline_kv"
+    },
+    "authcode": {
+      "source_text": "AuthCode : 02776A",
+      "raw_label": "AuthCode",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "Brooklyn, Ny",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Panda Express",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(718)246-3898",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "12/22/2017",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "4:58:01 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "12 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "chow_mein_1_2": {
+      "source_text": "CHOW MEIN-1/2 9.10",
+      "raw_label": "CHOW MEIN-1/2",
+      "extraction_method": "spatial_columns"
+    },
+    "1pepsi2002_griu_teriyaki_ckn": {
+      "source_text": "1PEPSI2002 GRIU TERIYAKI CKN 1.50",
+      "raw_label": "1PEPSI2002 GRIU TERIYAKI CKN",
+      "extraction_method": "spatial_columns"
+    },
+    "1pepsi20oz": {
+      "source_text": "1PEPSI20OZ 2.00 2.00",
+      "raw_label": "1PEPSI20OZ",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 9.656,
+      "breakdown": {
+        "ocr_confidence": 1.656,
+        "field_completeness": 7.0,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 9.656,
+        "non_null_fields": 14,
+        "priced_items": 5,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "panda_express": {
+          "value": "2614",
+          "type": "id",
+          "raw_label": "Panda Express",
+          "confidence": 0.92
+        },
+        "receipt_no": {
+          "value": "196812 -TO GO-",
+          "type": "string",
+          "raw_label": "Order",
+          "confidence": 0.856
+        },
+        "server": {
+          "value": "Cheryfia M",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.901
+        },
+        "subtotal": {
+          "value": "25 .20",
+          "type": "string",
+          "raw_label": "SubTotal",
+          "confidence": 0.842
+        },
+        "tax": {
+          "value": 2.24,
+          "type": "money",
+          "raw_label": "TAX",
+          "confidence": 0.772
+        },
+        "total": {
+          "value": 27.44,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.812
+        },
+        "visa": {
+          "value": 27.44,
+          "type": "money",
+          "raw_label": "Visa",
+          "confidence": 0.767
+        },
+        "acct": {
+          "value": "XXXXXXXX0103",
+          "type": "id",
+          "raw_label": "Acct",
+          "confidence": 0.833
+        },
+        "authcode": {
+          "value": "02776A",
+          "type": "id",
+          "raw_label": "AuthCode",
+          "confidence": 0.902
+        },
+        "store_address": {
+          "value": "Brooklyn, Ny",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.819
+        },
+        "store_name": {
+          "value": "Panda Express",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.92
+        },
+        "phone": {
+          "value": "(718)246-3898",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.873
+        },
+        "date": {
+          "value": "12/22/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.944
+        },
+        "time": {
+          "value": "4:58:01 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.944
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Plate CHOW MEIN-1/2",
+              "price": 9.1
+            },
+            {
+              "name": "CHOW MEIN-1/2"
+            },
+            {
+              "name": "BROCCOLI BEEF"
+            },
+            {
+              "name": "BEIJING BEEF"
+            },
+            {
+              "qty": 1,
+              "name": "Plate",
+              "price": 9.1
+            },
+            {
+              "name": "CHOW MEIN-1/2"
+            },
+            {
+              "name": "CHOW MEIN-1/2"
+            },
+            {
+              "name": "CKN EGG ROLL"
+            },
+            {
+              "name": "KUNG PAO CKN"
+            },
+            {
+              "qty": 1,
+              "name": "TRA ENTREE GRILL TERIYAKI CKN",
+              "price": 1.5
+            },
+            {
+              "qty": 1,
+              "name": "TRA ENTREE GRIUL TERIYAKI CKN",
+              "price": 1.5
+            },
+            {
+              "qty": 1,
+              "name": "PEPSI 20 02 1 PEPSI 20 OZ",
+              "price": 2.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.832,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 9.14,
+      "breakdown": {
+        "ocr_confidence": 1.64,
+        "field_completeness": 7.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 9.14,
+        "non_null_fields": 14,
+        "priced_items": 0,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "panda_express": {
+          "value": "2614",
+          "type": "id",
+          "raw_label": "Panda Express",
+          "confidence": 0.906
+        },
+        "receipt_no": {
+          "value": "196812",
+          "type": "id",
+          "raw_label": "Order",
+          "confidence": 0.851
+        },
+        "server": {
+          "value": "Cheryfia M -TO GO-",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.851
+        },
+        "chow_mein_1_2": {
+          "value": 9.1,
+          "type": "money",
+          "raw_label": "CHOW MEIN-1/2",
+          "confidence": 0.853
+        },
+        "1pepsi2002_griu_teriyaki_ckn": {
+          "value": 1.5,
+          "type": "money",
+          "raw_label": "1PEPSI2002 GRIU TERIYAKI CKN",
+          "confidence": 0.786
+        },
+        "1pepsi20oz": {
+          "value": "2.00 2.00",
+          "type": "string",
+          "raw_label": "1PEPSI20OZ",
+          "confidence": 0.794
+        },
+        "visa": {
+          "value": 27.44,
+          "type": "money",
+          "raw_label": "Visa",
+          "confidence": 0.759
+        },
+        "acct": {
+          "value": "XXXXXXXX0103",
+          "type": "id",
+          "raw_label": "Acct",
+          "confidence": 0.835
+        },
+        "authcode": {
+          "value": "02776A",
+          "type": "id",
+          "raw_label": "AuthCode",
+          "confidence": 0.877
+        },
+        "store_address": {
+          "value": "(718)246-3898 Brooklyn, Ny",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.853
+        },
+        "store_name": {
+          "value": "Panda Express",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.906
+        },
+        "phone": {
+          "value": "(718)246-3898",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.853
+        },
+        "date": {
+          "value": "12/22/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.916
+        },
+        "time": {
+          "value": "4:58:01 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.916
+        },
+        "items": {
+          "value": [
+            {
+              "sub": "Total",
+              "25_20_2_24": 27.44
+            }
+          ],
+          "type": "table",
+          "raw_label": "SubTotal TAX 25.20 2.24",
+          "confidence": 0.793,
+          "columns": {
+            "sub": "string",
+            "25_20_2_24": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 9.656 vs raw 9.14 (margin -0.516 <= 0.5 threshold).",
+    "merged_fields": [
+      "chow_mein_1_2",
+      "1pepsi2002_griu_teriyaki_ckn",
+      "1pepsi20oz"
+    ]
+  },
+  "extraction_confidence": 0.872,
+  "ocr_confidence": 0.828
+}

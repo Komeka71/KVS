@@ -1,0 +1,843 @@
+{
+  "file": "test_12.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 3247.5,
+  "avg_source_confidence": 0.831,
+  "input_quality": {
+    "width": 338,
+    "height": 450,
+    "mean_brightness": 146.08,
+    "contrast": 60.96,
+    "bg_std": 35.56,
+    "blur_var": 2702.45,
+    "noise_est": 51.99,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.8
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "deskew_+0.7deg"
+  ],
+  "fields": {
+    "don_table": {
+      "value": "346",
+      "type": "id",
+      "raw_label": "Don Table",
+      "confidence": 0.887
+    },
+    "check": {
+      "value": "8829",
+      "type": "id",
+      "raw_label": "Check",
+      "confidence": 0.887
+    },
+    "guest": {
+      "value": "1",
+      "type": "id",
+      "raw_label": "Guest",
+      "confidence": 0.802
+    },
+    "f1cket": {
+      "value": "17469",
+      "type": "id",
+      "raw_label": "f1cket",
+      "confidence": 0.802
+    },
+    "guest_1_sub_total": {
+      "value": 49.72,
+      "type": "money",
+      "raw_label": "Guest 1 Sub-Total",
+      "confidence": 0.878
+    },
+    "subtotal": {
+      "value": 49.72,
+      "type": "money",
+      "raw_label": "Sub-Total",
+      "confidence": 0.824
+    },
+    "tax": {
+      "value": 2.14,
+      "type": "money",
+      "raw_label": "Sales Tax",
+      "confidence": 0.832
+    },
+    "liyuor_sales_tax": {
+      "value": 1.96,
+      "type": "money",
+      "raw_label": "Liyuor Sales Tax",
+      "confidence": 0.838
+    },
+    "total": {
+      "value": 53.82,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.8
+    },
+    "store_address": {
+      "value": "237 Los0ya",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.806
+    },
+    "store_name": {
+      "value": "Lone Star Cafe",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.884
+    },
+    "date": {
+      "value": "6/3/16",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.826
+    },
+    "time": {
+      "value": "4:45 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.826
+    },
+    "server": {
+      "value": "Isabel Don",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.887
+    },
+    "table": {
+      "value": "346",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.887
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Avion Silver",
+          "price": 9.5
+        },
+        {
+          "qty": 1,
+          "name": "1202 Bud L1ght",
+          "price": 4.25
+        },
+        {
+          "qty": 1,
+          "name": "Fried Pickies",
+          "price": 6.99
+        },
+        {
+          "qty": 1,
+          "name": "D Onion Rings",
+          "price": 8.99
+        },
+        {
+          "qty": 1,
+          "name": "D Chicken wings",
+          "price": 9.99
+        },
+        {
+          "qty": 1,
+          "name": "Bud L1ght Alum1num16 02",
+          "price": 5.0
+        },
+        {
+          "qty": 1,
+          "name": "Bud Light Alunirm16 oz",
+          "price": 5.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.818,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "t1cket": {
+      "value": "17469",
+      "type": "id",
+      "raw_label": "T1cket",
+      "confidence": 0.819
+    },
+    "guest1sub_total": {
+      "value": 49.72,
+      "type": "money",
+      "raw_label": "Guest1Sub-Total",
+      "confidence": 0.862
+    },
+    "liquorsalestax": {
+      "value": 1.96,
+      "type": "money",
+      "raw_label": "LiquorSalesTax",
+      "confidence": 0.769
+    }
+  },
+  "generated_schema": {
+    "don_table": "id",
+    "check": "id",
+    "guest": "id",
+    "f1cket": "id",
+    "guest_1_sub_total": "money",
+    "subtotal": "money",
+    "tax": "money",
+    "liyuor_sales_tax": "money",
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "table": "id",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "t1cket": "id",
+    "guest1sub_total": "money",
+    "liquorsalestax": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "don_table": 0.77,
+    "check": 0.77,
+    "guest": 0.866,
+    "f1cket": 0.736,
+    "guest_1_sub_total": 0.791,
+    "subtotal": 0.9,
+    "tax": 0.903,
+    "liyuor_sales_tax": 0.775,
+    "total": 0.89,
+    "store_address": 0.762,
+    "store_name": 0.924,
+    "date": 0.9,
+    "time": 0.9,
+    "server": 0.795,
+    "table": 0.795,
+    "t1cket": 0.873,
+    "guest1sub_total": 0.915,
+    "liquorsalestax": 0.878
+  },
+  "overall_confidence": 0.841,
+  "confidence_breakdown": {
+    "don_table": {
+      "source_ocr": 0.887,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.8,
+      "final_score": 0.77,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "check": {
+      "source_ocr": 0.887,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.8,
+      "final_score": 0.77,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "guest": {
+      "source_ocr": 0.802,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.866,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "f1cket": {
+      "source_ocr": 0.802,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.8,
+      "final_score": 0.736,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "guest_1_sub_total": {
+      "source_ocr": 0.878,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.8,
+      "final_score": 0.791,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "subtotal": {
+      "source_ocr": 0.824,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.832,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.903,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "liyuor_sales_tax": {
+      "source_ocr": 0.838,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.8,
+      "final_score": 0.775,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.8,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.89,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.806,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.8,
+      "final_score": 0.762,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_name": {
+      "source_ocr": 0.884,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.924,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.826,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.826,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.887,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.8,
+      "final_score": 0.795,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "table": {
+      "source_ocr": 0.887,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.8,
+      "final_score": 0.795,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "t1cket": {
+      "source_ocr": 0.819,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.873,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "guest1sub_total": {
+      "source_ocr": 0.862,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.915,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "liquorsalestax": {
+      "source_ocr": 0.769,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.8,
+      "final_score": 0.878,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 49.72
+        },
+        {
+          "label": "Tax",
+          "amount": 2.14
+        }
+      ],
+      "expected": 51.86,
+      "printed": 53.82,
+      "difference": 1.96,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax"
+    ],
+    "warnings": [],
+    "messages": [
+      "Total 53.82 does not match the calculated 51.86 (difference +1.96)."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 53.82 does not match the calculated 51.86 (difference +1.96).",
+      "values": {
+        "subtotal": {
+          "value": 49.72,
+          "type": "money",
+          "raw_label": "Sub-Total",
+          "confidence": 0.824
+        },
+        "tax": {
+          "value": 2.14,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.832
+        },
+        "discount": null,
+        "total": {
+          "value": 53.82,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.8
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Sub-Total $49.72",
+          "raw_label": "Sub-Total",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": {
+          "source_text": "Sales Tax $2.14",
+          "raw_label": "Sales Tax",
+          "extraction_method": "spatial_columns"
+        },
+        "total": {
+          "source_text": "Total $53.82",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "don_table": {
+      "source_text": "1sabe1 Don Table:346 Check:8829",
+      "raw_label": "Don Table",
+      "extraction_method": "inline_kv"
+    },
+    "check": {
+      "source_text": "1sabe1 Don Table:346 Check:8829",
+      "raw_label": "Check",
+      "extraction_method": "inline_kv"
+    },
+    "guest": {
+      "source_text": "Guest: 1 f1cket: 17469",
+      "raw_label": "Guest",
+      "extraction_method": "inline_kv"
+    },
+    "f1cket": {
+      "source_text": "Guest: 1 f1cket: 17469",
+      "raw_label": "f1cket",
+      "extraction_method": "inline_kv"
+    },
+    "guest_1_sub_total": {
+      "source_text": "Guest 1 Sub-Total $49.72",
+      "raw_label": "Guest 1 Sub-Total",
+      "extraction_method": "spatial_columns"
+    },
+    "subtotal": {
+      "source_text": "Sub-Total $49.72",
+      "raw_label": "Sub-Total",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "Sales Tax $2.14",
+      "raw_label": "Sales Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "liyuor_sales_tax": {
+      "source_text": "Liyuor Sales Tax $1.96",
+      "raw_label": "Liyuor Sales Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total $53.82",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "237 Los0ya",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Lone Star Cafe",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "6/3/16",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "4:45 PM",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "Isabel Don",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "346",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "7 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "t1cket": {
+      "source_text": "Guest: 1 T1cket: 17469",
+      "raw_label": "T1cket",
+      "extraction_method": "inline_kv"
+    },
+    "guest1sub_total": {
+      "source_text": "Guest1Sub-Total $49.72",
+      "raw_label": "Guest1Sub-Total",
+      "extraction_method": "spatial_columns"
+    },
+    "liquorsalestax": {
+      "source_text": "LiquorSalesTax $1.96",
+      "raw_label": "LiquorSalesTax",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 9.862,
+      "breakdown": {
+        "ocr_confidence": 1.662,
+        "field_completeness": 7.5,
+        "line_items": 4.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 9.862,
+        "non_null_fields": 15,
+        "priced_items": 7,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "don_table": {
+          "value": "346",
+          "type": "id",
+          "raw_label": "Don Table",
+          "confidence": 0.887
+        },
+        "check": {
+          "value": "8829",
+          "type": "id",
+          "raw_label": "Check",
+          "confidence": 0.887
+        },
+        "guest": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "Guest",
+          "confidence": 0.802
+        },
+        "f1cket": {
+          "value": "17469",
+          "type": "id",
+          "raw_label": "f1cket",
+          "confidence": 0.802
+        },
+        "guest_1_sub_total": {
+          "value": 49.72,
+          "type": "money",
+          "raw_label": "Guest 1 Sub-Total",
+          "confidence": 0.878
+        },
+        "subtotal": {
+          "value": 49.72,
+          "type": "money",
+          "raw_label": "Sub-Total",
+          "confidence": 0.824
+        },
+        "tax": {
+          "value": 2.14,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.832
+        },
+        "liyuor_sales_tax": {
+          "value": 1.96,
+          "type": "money",
+          "raw_label": "Liyuor Sales Tax",
+          "confidence": 0.838
+        },
+        "total": {
+          "value": 53.82,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.8
+        },
+        "store_address": {
+          "value": "237 Los0ya",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.806
+        },
+        "store_name": {
+          "value": "Lone Star Cafe",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "date": {
+          "value": "6/3/16",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.826
+        },
+        "time": {
+          "value": "4:45 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.826
+        },
+        "server": {
+          "value": "Isabel Don",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.887
+        },
+        "table": {
+          "value": "346",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.887
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Avion Silver",
+              "price": 9.5
+            },
+            {
+              "qty": 1,
+              "name": "1202 Bud L1ght",
+              "price": 4.25
+            },
+            {
+              "qty": 1,
+              "name": "Fried Pickies",
+              "price": 6.99
+            },
+            {
+              "qty": 1,
+              "name": "D Onion Rings",
+              "price": 8.99
+            },
+            {
+              "qty": 1,
+              "name": "D Chicken wings",
+              "price": 9.99
+            },
+            {
+              "qty": 1,
+              "name": "Bud L1ght Alum1num16 02",
+              "price": 5.0
+            },
+            {
+              "qty": 1,
+              "name": "Bud Light Alunirm16 oz",
+              "price": 5.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.818,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 4.454,
+      "breakdown": {
+        "ocr_confidence": 1.654,
+        "field_completeness": 5.0,
+        "line_items": 1.8,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": -0.5,
+        "total": 4.454,
+        "non_null_fields": 10,
+        "priced_items": 3,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "guest": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "Guest",
+          "confidence": 0.819
+        },
+        "t1cket": {
+          "value": "17469",
+          "type": "id",
+          "raw_label": "T1cket",
+          "confidence": 0.819
+        },
+        "guest1sub_total": {
+          "value": 49.72,
+          "type": "money",
+          "raw_label": "Guest1Sub-Total",
+          "confidence": 0.862
+        },
+        "subtotal": {
+          "value": 49.72,
+          "type": "money",
+          "raw_label": "Sub-Total",
+          "confidence": 0.837
+        },
+        "tax": {
+          "value": 2.14,
+          "type": "money",
+          "raw_label": "SalesTax",
+          "confidence": 0.815
+        },
+        "liquorsalestax": {
+          "value": 1.96,
+          "type": "money",
+          "raw_label": "LiquorSalesTax",
+          "confidence": 0.769
+        },
+        "total": {
+          "value": 53.82,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.779
+        },
+        "store_name": {
+          "value": "Lone Star Cafe",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.818
+        },
+        "date": {
+          "value": "6/3/16",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.863
+        },
+        "time": {
+          "value": "4:45 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.863
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "D ChickenWings",
+              "price": 9.99
+            },
+            {
+              "qty": 1,
+              "name": "Bud L1ghtAlumfnum 1602",
+              "price": 5.0
+            },
+            {
+              "qty": 1,
+              "name": "BudL1ght Alumtnun16oz",
+              "price": 5.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.821,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 9.862 vs raw 4.454 (margin -5.408 <= 0.5 threshold).",
+    "merged_fields": [
+      "t1cket",
+      "guest1sub_total",
+      "liquorsalestax"
+    ]
+  },
+  "extraction_confidence": 0.841,
+  "ocr_confidence": 0.831
+}

@@ -6,10 +6,9 @@ import re
 from pathlib import Path
 from typing import Any
 
+from ..dynamic_extractor import extract_dynamic_receipt
 from ..ocr import run_ocr_lines
-from ..alias_extraction import apply_receipt_alias_fallback
 from ..preprocess import IMAGE_EXTS, load_image, measure_quality, preprocess_adaptive
-from ..rules import extract_receipt_fields
 from ..schemas import ExtractionPass
 from ..validation import validate_receipt
 from .base import BaseExtractor
@@ -51,15 +50,12 @@ class ImageReceiptExtractor(BaseExtractor):
             visual_out[f"{key}_lines"] = text_lines
             visual_out[f"{key}_notes"] = applied + ocr_notes if ocr_notes else applied
         all_applied = applied + ocr_notes if ocr_notes else applied
-        fields, null_reasons, evidence, ocr_scores = extract_receipt_fields(text_lines)
-        alias_fields = apply_receipt_alias_fallback(fields, null_reasons, evidence, ocr_scores, text_lines)
-        if alias_fields:
-            ocr_notes = [*ocr_notes, "label_alias_fallback:" + ",".join(alias_fields)]
+        fields, generated_schema, evidence, ocr_scores = extract_dynamic_receipt(text_lines)
 
         return ExtractionPass(
             mode="adaptive_preprocessed" if use_preprocessing else "baseline_raw",
             fields=fields,
-            null_reasons=null_reasons,
+            null_reasons={},
             evidence=evidence,
             ocr_scores=ocr_scores,
             avg_source_confidence=avg_conf,
@@ -67,6 +63,7 @@ class ImageReceiptExtractor(BaseExtractor):
             preprocessing_applied=all_applied,
             num_pages=1,
             num_lines=len(text_lines),
+            generated_schema=generated_schema,
         )
 
     def validate(self, fields: dict[str, Any], *, has_service_charge: bool = False) -> dict[str, Any]:

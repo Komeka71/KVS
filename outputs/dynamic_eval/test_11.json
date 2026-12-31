@@ -1,0 +1,863 @@
+{
+  "file": "test_11.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 21,
+  "elapsed_ms": 4173.3,
+  "avg_source_confidence": 0.839,
+  "input_quality": {
+    "width": 338,
+    "height": 450,
+    "mean_brightness": 171.76,
+    "contrast": 39.35,
+    "bg_std": 12.66,
+    "blur_var": 3433.81,
+    "noise_est": 58.6,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.773
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "deskew_+0.9deg"
+  ],
+  "fields": {
+    "phone": {
+      "value": "869-466-0166",
+      "type": "phone",
+      "raw_label": "Tel",
+      "confidence": 0.86
+    },
+    "at_order": {
+      "value": "：15301",
+      "type": "string",
+      "raw_label": "at   Order",
+      "confidence": 0.851
+    },
+    "partyname": {
+      "value": "26",
+      "type": "id",
+      "raw_label": "PartyName",
+      "confidence": 0.833
+    },
+    "tax": {
+      "value": "：617477",
+      "type": "string",
+      "raw_label": "Tax",
+      "confidence": 0.848
+    },
+    "subtotal": {
+      "value": "ECS132.00",
+      "type": "id",
+      "raw_label": "Food Total",
+      "confidence": 0.873
+    },
+    "10_vat": {
+      "value": "ECS13.20",
+      "type": "id",
+      "raw_label": "10%VAT",
+      "confidence": 0.781
+    },
+    "2_iet": {
+      "value": "ECS2.64",
+      "type": "id",
+      "raw_label": "2%IET",
+      "confidence": 0.787
+    },
+    "gratuity_10": {
+      "value": "ECS13.20",
+      "type": "id",
+      "raw_label": "Gratuity (10%)",
+      "confidence": 0.835
+    },
+    "total": {
+      "value": "ECS161.04",
+      "type": "id",
+      "raw_label": "Total",
+      "confidence": 0.769
+    },
+    "store_address": {
+      "value": "Zenway Blvd, Frigale Bay., Saint Kitts and Nevis, 0",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.884
+    },
+    "store_name": {
+      "value": "Bombay Blues Restaurant",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.892
+    },
+    "date": {
+      "value": "November 8. 2015",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.902
+    },
+    "time": {
+      "value": "8:33 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.851
+    },
+    "table": {
+      "value": "5..2",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.865
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Samosa ECS",
+          "price": 16.0
+        },
+        {
+          "qty": 1,
+          "name": "Chicken Tikka ECS",
+          "price": 28.0
+        },
+        {
+          "qty": 1,
+          "name": "Shrimp Coconut EC",
+          "price": 50.0
+        },
+        {
+          "qty": 1,
+          "name": "Vegetable Makhanwala EC",
+          "price": 28.0
+        },
+        {
+          "qty": 1,
+          "name": "Garlic Naan EC",
+          "price": 10.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.844,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "printednovember8_2015at8": {
+      "value": "33PM",
+      "type": "id",
+      "raw_label": "PrintedNovember8.2015at8",
+      "confidence": 0.869
+    }
+  },
+  "generated_schema": {
+    "phone": "phone",
+    "at_order": "string",
+    "partyname": "id",
+    "tax": "string",
+    "subtotal": "id",
+    "10_vat": "id",
+    "2_iet": "id",
+    "gratuity_10": "id",
+    "total": "id",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "table": "id",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "printednovember8_2015at8": "id"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "phone": 0.91,
+    "at_order": 0.751,
+    "partyname": 0.874,
+    "tax": 0.545,
+    "subtotal": 0.555,
+    "10_vat": 0.853,
+    "2_iet": 0.856,
+    "gratuity_10": 0.875,
+    "total": 0.514,
+    "store_address": 0.917,
+    "store_name": 0.923,
+    "date": 0.927,
+    "time": 0.906,
+    "table": 0.792,
+    "printednovember8_2015at8": 0.889
+  },
+  "overall_confidence": 0.806,
+  "confidence_breakdown": {
+    "phone": {
+      "source_ocr": 0.86,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.91,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "at_order": {
+      "source_ocr": 0.851,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.773,
+      "final_score": 0.751,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "partyname": {
+      "source_ocr": 0.833,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.874,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.848,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.773,
+      "final_score": 0.545,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "subtotal": {
+      "source_ocr": 0.873,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.773,
+      "final_score": 0.555,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "10_vat": {
+      "source_ocr": 0.781,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.853,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "2_iet": {
+      "source_ocr": 0.787,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.856,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "gratuity_10": {
+      "source_ocr": 0.835,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.875,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.769,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.773,
+      "final_score": 0.514,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "store_address": {
+      "source_ocr": 0.884,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.987,
+      "input_quality": 0.773,
+      "final_score": 0.917,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.892,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.902,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.927,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.851,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.865,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.4,
+      "input_quality": 0.773,
+      "final_score": 0.792,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.40)"
+    },
+    "printednovember8_2015at8": {
+      "source_ocr": 0.869,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "tax",
+    "subtotal",
+    "total"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [
+      "subtotal_invalid_type",
+      "tax_invalid_type",
+      "total_invalid_type"
+    ],
+    "warnings": [],
+    "messages": [
+      "subtotal is not a number: 'ECS132.00'.",
+      "tax is not a number: '：617477'.",
+      "total is not a number: 'ECS161.04'."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "subtotal_invalid_type",
+      "explanation": "subtotal is not a number: 'ECS132.00'.",
+      "values": {
+        "subtotal": {
+          "value": "ECS132.00",
+          "type": "id",
+          "raw_label": "Food Total",
+          "confidence": 0.873
+        },
+        "tax": {
+          "value": "：617477",
+          "type": "string",
+          "raw_label": "Tax",
+          "confidence": 0.848
+        },
+        "discount": null,
+        "total": {
+          "value": "ECS161.04",
+          "type": "id",
+          "raw_label": "Total",
+          "confidence": 0.769
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Food Total ECS132.00",
+          "raw_label": "Food Total",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": {
+          "source_text": "Tax#：617477",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        },
+        "total": {
+          "source_text": "Total ECS161.04",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "validation_rule",
+      "field": "tax_invalid_type",
+      "explanation": "tax is not a number: '：617477'.",
+      "values": {
+        "subtotal": {
+          "value": "ECS132.00",
+          "type": "id",
+          "raw_label": "Food Total",
+          "confidence": 0.873
+        },
+        "tax": {
+          "value": "：617477",
+          "type": "string",
+          "raw_label": "Tax",
+          "confidence": 0.848
+        },
+        "discount": null,
+        "total": {
+          "value": "ECS161.04",
+          "type": "id",
+          "raw_label": "Total",
+          "confidence": 0.769
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Food Total ECS132.00",
+          "raw_label": "Food Total",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": {
+          "source_text": "Tax#：617477",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        },
+        "total": {
+          "source_text": "Total ECS161.04",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "validation_rule",
+      "field": "total_invalid_type",
+      "explanation": "subtotal is not a number: 'ECS132.00'.",
+      "values": {
+        "subtotal": {
+          "value": "ECS132.00",
+          "type": "id",
+          "raw_label": "Food Total",
+          "confidence": 0.873
+        },
+        "tax": {
+          "value": "：617477",
+          "type": "string",
+          "raw_label": "Tax",
+          "confidence": 0.848
+        },
+        "discount": null,
+        "total": {
+          "value": "ECS161.04",
+          "type": "id",
+          "raw_label": "Total",
+          "confidence": 0.769
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Food Total ECS132.00",
+          "raw_label": "Food Total",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": {
+          "source_text": "Tax#：617477",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        },
+        "total": {
+          "source_text": "Total ECS161.04",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "phone": {
+      "source_text": "Tel:869-466-0166",
+      "raw_label": "Tel",
+      "extraction_method": "inline_kv"
+    },
+    "at_order": {
+      "source_text": "November 8, 2015 at 8:33 PM Order#：15301",
+      "raw_label": "at   Order",
+      "extraction_method": "inline_kv"
+    },
+    "partyname": {
+      "source_text": "PartyName:26",
+      "raw_label": "PartyName",
+      "extraction_method": "inline_kv"
+    },
+    "tax": {
+      "source_text": "Tax#：617477",
+      "raw_label": "Tax",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Food Total ECS132.00",
+      "raw_label": "Food Total",
+      "extraction_method": "spatial_columns"
+    },
+    "10_vat": {
+      "source_text": "10%VAT ECS13.20",
+      "raw_label": "10%VAT",
+      "extraction_method": "spatial_columns"
+    },
+    "2_iet": {
+      "source_text": "2%IET ECS2.64",
+      "raw_label": "2%IET",
+      "extraction_method": "spatial_columns"
+    },
+    "gratuity_10": {
+      "source_text": "Gratuity (10%) ECS13.20",
+      "raw_label": "Gratuity (10%)",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total ECS161.04",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "ZenwayBlvd, Frigale Bay., Saint Kitts and Nevis,0",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Bombay Blues Restaurant",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "November 8. 2015",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "8:33 PM",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "5..2",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "5 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "printednovember8_2015at8": {
+      "source_text": "PrintedNovember8.2015at8:33PM",
+      "raw_label": "PrintedNovember8.2015at8",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 4.678,
+      "breakdown": {
+        "ocr_confidence": 1.678,
+        "field_completeness": 7.0,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -7.5,
+        "warning_penalty": 0.0,
+        "total": 4.678,
+        "non_null_fields": 14,
+        "priced_items": 5,
+        "math_check_status": "not_applicable",
+        "failed_rules": 3,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "phone": {
+          "value": "869-466-0166",
+          "type": "phone",
+          "raw_label": "Tel",
+          "confidence": 0.86
+        },
+        "at_order": {
+          "value": "：15301",
+          "type": "string",
+          "raw_label": "at   Order",
+          "confidence": 0.851
+        },
+        "partyname": {
+          "value": "26",
+          "type": "id",
+          "raw_label": "PartyName",
+          "confidence": 0.833
+        },
+        "tax": {
+          "value": "：617477",
+          "type": "string",
+          "raw_label": "Tax",
+          "confidence": 0.848
+        },
+        "subtotal": {
+          "value": "ECS132.00",
+          "type": "id",
+          "raw_label": "Food Total",
+          "confidence": 0.873
+        },
+        "10_vat": {
+          "value": "ECS13.20",
+          "type": "id",
+          "raw_label": "10%VAT",
+          "confidence": 0.781
+        },
+        "2_iet": {
+          "value": "ECS2.64",
+          "type": "id",
+          "raw_label": "2%IET",
+          "confidence": 0.787
+        },
+        "gratuity_10": {
+          "value": "ECS13.20",
+          "type": "id",
+          "raw_label": "Gratuity (10%)",
+          "confidence": 0.835
+        },
+        "total": {
+          "value": "ECS161.04",
+          "type": "id",
+          "raw_label": "Total",
+          "confidence": 0.769
+        },
+        "store_address": {
+          "value": "Zenway Blvd, Frigale Bay., Saint Kitts and Nevis, 0",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "store_name": {
+          "value": "Bombay Blues Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.892
+        },
+        "date": {
+          "value": "November 8. 2015",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.902
+        },
+        "time": {
+          "value": "8:33 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.851
+        },
+        "table": {
+          "value": "5..2",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.865
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Samosa ECS",
+              "price": 16.0
+            },
+            {
+              "qty": 1,
+              "name": "Chicken Tikka ECS",
+              "price": 28.0
+            },
+            {
+              "qty": 1,
+              "name": "Shrimp Coconut EC",
+              "price": 50.0
+            },
+            {
+              "qty": 1,
+              "name": "Vegetable Makhanwala EC",
+              "price": 28.0
+            },
+            {
+              "qty": 1,
+              "name": "Garlic Naan EC",
+              "price": 10.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.844,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 0.69,
+      "breakdown": {
+        "ocr_confidence": 1.69,
+        "field_completeness": 7.0,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": -1.0,
+        "failed_rule_penalty": -10.0,
+        "warning_penalty": 0.0,
+        "total": 0.69,
+        "non_null_fields": 14,
+        "priced_items": 5,
+        "math_check_status": "not_applicable",
+        "failed_rules": 4,
+        "warnings": 0,
+        "date_valid": false
+      },
+      "fields": {
+        "phone": {
+          "value": "869-466-0166",
+          "type": "phone",
+          "raw_label": "Tel",
+          "confidence": 0.899
+        },
+        "printednovember8_2015at8": {
+          "value": "33PM",
+          "type": "id",
+          "raw_label": "PrintedNovember8.2015at8",
+          "confidence": 0.869
+        },
+        "table": {
+          "value": "5,,2guests",
+          "type": "string",
+          "raw_label": "Table",
+          "confidence": 0.865
+        },
+        "partyname": {
+          "value": "26",
+          "type": "id",
+          "raw_label": "PartyName",
+          "confidence": 0.838
+        },
+        "tax": {
+          "value": "：617477",
+          "type": "string",
+          "raw_label": "Tax",
+          "confidence": 0.834
+        },
+        "subtotal": {
+          "value": "ECS132.00",
+          "type": "id",
+          "raw_label": "Food Total",
+          "confidence": 0.81
+        },
+        "10_vat": {
+          "value": "ECS13.20",
+          "type": "id",
+          "raw_label": "10%VAT",
+          "confidence": 0.818
+        },
+        "2_iet": {
+          "value": "ECS2.64",
+          "type": "id",
+          "raw_label": "2%IET",
+          "confidence": 0.772
+        },
+        "gratuity_10": {
+          "value": "ECS13.20",
+          "type": "id",
+          "raw_label": "Gratuity (10%)",
+          "confidence": 0.842
+        },
+        "total": {
+          "value": "ECS161.04",
+          "type": "id",
+          "raw_label": "Total",
+          "confidence": 0.839
+        },
+        "store_address": {
+          "value": "Zenway Blvd, Frigale Bay,, Saint Kittsand Nevis,",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.858
+        },
+        "store_name": {
+          "value": "Bombay Blues Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.9
+        },
+        "date": {
+          "value": "November8,2015",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.907
+        },
+        "time": {
+          "value": "8:33 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.869
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Samosa ECS",
+              "price": 16.0
+            },
+            {
+              "qty": 1,
+              "name": "ChickenTikka ECS",
+              "price": 28.0
+            },
+            {
+              "qty": 1,
+              "name": "ShrimpCoconut EC",
+              "price": 50.0
+            },
+            {
+              "qty": 1,
+              "name": "VegetableMakhanwala EC",
+              "price": 28.0
+            },
+            {
+              "qty": 1,
+              "name": "Garlic Naan EC",
+              "price": 10.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.849,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 4.678 vs raw 0.69 (margin -3.988 <= 0.5 threshold).",
+    "merged_fields": [
+      "printednovember8_2015at8"
+    ]
+  },
+  "extraction_confidence": 0.806,
+  "ocr_confidence": 0.839
+}

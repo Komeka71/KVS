@@ -1,0 +1,670 @@
+{
+  "file": "test_31.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 18,
+  "elapsed_ms": 3478.8,
+  "avg_source_confidence": 0.808,
+  "input_quality": {
+    "width": 338,
+    "height": 450,
+    "mean_brightness": 140.83,
+    "contrast": 20.37,
+    "bg_std": 11.61,
+    "blur_var": 585.24,
+    "noise_est": 24.19,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.686
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "deskew_+3.5deg"
+  ],
+  "fields": {
+    "singapore": {
+      "value": "198617",
+      "type": "id",
+      "raw_label": "Singapore",
+      "confidence": 0.88
+    },
+    "tm": {
+      "value": "T001Shift201412241",
+      "type": "id",
+      "raw_label": "Tm",
+      "confidence": 0.895
+    },
+    "table_svr": {
+      "value": "Cashler 001",
+      "type": "string",
+      "raw_label": "Table Svr",
+      "confidence": 0.836
+    },
+    "total": {
+      "value": 20.5,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.796
+    },
+    "visa": {
+      "value": 20.5,
+      "type": "money",
+      "raw_label": "VISA",
+      "confidence": 0.794
+    },
+    "store_address": {
+      "value": "20 Pahang Street, Singapore 198617",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.816
+    },
+    "store_name": {
+      "value": "SARIRATU Restaurant & Catering PTE LTD",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.788
+    },
+    "phone": {
+      "value": "62949913",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.857
+    },
+    "date": {
+      "value": "24/12/2014",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.895
+    },
+    "time": {
+      "value": "18:00",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.895
+    },
+    "server": {
+      "value": "Cashler 001",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.836
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Aipokat Juice",
+          "price": 5.0
+        },
+        {
+          "qty": 1,
+          "name": "Ayam Kg.Panggang",
+          "price": 5.0
+        },
+        {
+          "qty": 2,
+          "name": "HHITE RICE",
+          "price": 2.0
+        },
+        {
+          "qty": 1,
+          "name": "Yelur Dadar",
+          "price": 2.0
+        },
+        {
+          "qty": 1,
+          "name": "Sambal Grg",
+          "price": 2.5
+        },
+        {
+          "qty": 1,
+          "name": "SambalHij/Merah",
+          "price": 1.5
+        },
+        {
+          "qty": 1,
+          "name": "Sayur Loden",
+          "price": 2.5
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.798,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "visa_total": {
+      "value": 20.5,
+      "type": "money",
+      "raw_label": "VISA TOTAL",
+      "confidence": 0.766
+    }
+  },
+  "generated_schema": {
+    "singapore": "id",
+    "tm": "id",
+    "table_svr": "string",
+    "total": "money",
+    "visa": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "visa_total": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "singapore": 0.75,
+    "tm": 0.886,
+    "table_svr": 0.805,
+    "total": 0.741,
+    "visa": 0.741,
+    "store_address": 0.809,
+    "store_name": 0.818,
+    "phone": 0.896,
+    "date": 0.911,
+    "time": 0.911,
+    "server": 0.829,
+    "visa_total": 0.859
+  },
+  "overall_confidence": 0.83,
+  "confidence_breakdown": {
+    "singapore": {
+      "source_ocr": 0.88,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.686,
+      "final_score": 0.75,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "tm": {
+      "source_ocr": 0.895,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.686,
+      "final_score": 0.886,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table_svr": {
+      "source_ocr": 0.836,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.714,
+      "input_quality": 0.686,
+      "final_score": 0.805,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.71)"
+    },
+    "total": {
+      "source_ocr": 0.796,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.686,
+      "final_score": 0.741,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "visa": {
+      "source_ocr": 0.794,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.686,
+      "final_score": 0.741,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_address": {
+      "source_ocr": 0.816,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.651,
+      "input_quality": 0.686,
+      "final_score": 0.809,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.65)"
+    },
+    "store_name": {
+      "source_ocr": 0.788,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.75,
+      "input_quality": 0.686,
+      "final_score": 0.818,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.75)"
+    },
+    "phone": {
+      "source_ocr": 0.857,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.686,
+      "final_score": 0.896,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.895,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.686,
+      "final_score": 0.911,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.895,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.686,
+      "final_score": 0.911,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.836,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.706,
+      "input_quality": 0.686,
+      "final_score": 0.829,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.71)"
+    },
+    "visa_total": {
+      "source_ocr": 0.766,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.686,
+      "final_score": 0.859,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "store_name",
+      "explanation": "store_name differs between adaptive_preprocessed ('SARIRATU Restaurant & Catering PTE LTD') and baseline_raw ('Restaurant & Catering PTE LTD SARIRATU').",
+      "values": {
+        "adaptive_preprocessed": "SARIRATU Restaurant & Catering PTE LTD",
+        "baseline_raw": "Restaurant & Catering PTE LTD SARIRATU"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "SARIRATU Restaurant & Catering PTE LTD",
+          "extraction_method": "position_pattern"
+        },
+        "baseline_raw": {
+          "source_text": "Restaurant & Catering PTE LTD SARIRATU",
+          "extraction_method": "position_pattern"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "server",
+      "explanation": "server differs between adaptive_preprocessed ('Cashler 001') and baseline_raw ('Cashier').",
+      "values": {
+        "adaptive_preprocessed": "Cashler 001",
+        "baseline_raw": "Cashier"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "Cashler 001",
+          "extraction_method": "pattern"
+        },
+        "baseline_raw": {
+          "source_text": "Cashier",
+          "extraction_method": "pattern"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "singapore": {
+      "source_text": "Singapore 198617",
+      "raw_label": "Singapore",
+      "extraction_method": "label_trailing_value"
+    },
+    "tm": {
+      "source_text": "24/12/2014 18:00 Tm:T001Shift201412241",
+      "raw_label": "Tm",
+      "extraction_method": "inline_kv"
+    },
+    "table_svr": {
+      "source_text": "Table Svr:Cashler 001",
+      "raw_label": "Table Svr",
+      "extraction_method": "inline_kv"
+    },
+    "total": {
+      "source_text": "TOTAL 20.50",
+      "raw_label": "TOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "visa": {
+      "source_text": "VISA 20.50",
+      "raw_label": "VISA",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "20 Pahang Street, Singapore 198617",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "SARIRATU Restaurant & Catering PTE LTD",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "62949913",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "24/12/2014",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "18:00",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "Cashler 001",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "7 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "visa_total": {
+      "source_text": "VISA TOTAL 20.50",
+      "raw_label": "VISA TOTAL",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 11.816,
+      "breakdown": {
+        "ocr_confidence": 1.616,
+        "field_completeness": 5.5,
+        "line_items": 4.2,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.816,
+        "non_null_fields": 11,
+        "priced_items": 7,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "singapore": {
+          "value": "198617",
+          "type": "id",
+          "raw_label": "Singapore",
+          "confidence": 0.88
+        },
+        "tm": {
+          "value": "T001Shift201412241",
+          "type": "id",
+          "raw_label": "Tm",
+          "confidence": 0.895
+        },
+        "table_svr": {
+          "value": "Cashler 001",
+          "type": "string",
+          "raw_label": "Table Svr",
+          "confidence": 0.836
+        },
+        "total": {
+          "value": 20.5,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.796
+        },
+        "visa": {
+          "value": 20.5,
+          "type": "money",
+          "raw_label": "VISA",
+          "confidence": 0.794
+        },
+        "store_address": {
+          "value": "20 Pahang Street, Singapore 198617",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.816
+        },
+        "store_name": {
+          "value": "SARIRATU Restaurant & Catering PTE LTD",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.788
+        },
+        "phone": {
+          "value": "62949913",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.857
+        },
+        "date": {
+          "value": "24/12/2014",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.895
+        },
+        "time": {
+          "value": "18:00",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.895
+        },
+        "server": {
+          "value": "Cashler 001",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.836
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Aipokat Juice",
+              "price": 5.0
+            },
+            {
+              "qty": 1,
+              "name": "Ayam Kg.Panggang",
+              "price": 5.0
+            },
+            {
+              "qty": 2,
+              "name": "HHITE RICE",
+              "price": 2.0
+            },
+            {
+              "qty": 1,
+              "name": "Yelur Dadar",
+              "price": 2.0
+            },
+            {
+              "qty": 1,
+              "name": "Sambal Grg",
+              "price": 2.5
+            },
+            {
+              "qty": 1,
+              "name": "SambalHij/Merah",
+              "price": 1.5
+            },
+            {
+              "qty": 1,
+              "name": "Sayur Loden",
+              "price": 2.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.798,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 10.22,
+      "breakdown": {
+        "ocr_confidence": 1.62,
+        "field_completeness": 4.5,
+        "line_items": 3.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 10.22,
+        "non_null_fields": 9,
+        "priced_items": 6,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "table_svr": {
+          "value": "Cashler 001 24/12/2014",
+          "type": "string",
+          "raw_label": "Table Svr",
+          "confidence": 0.873
+        },
+        "tm": {
+          "value": "T001Shift201412241",
+          "type": "id",
+          "raw_label": "Tm",
+          "confidence": 0.873
+        },
+        "visa_total": {
+          "value": 20.5,
+          "type": "money",
+          "raw_label": "VISA TOTAL",
+          "confidence": 0.766
+        },
+        "store_address": {
+          "value": "20 Pahang Street",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.887
+        },
+        "store_name": {
+          "value": "Restaurant & Catering PTE LTD SARIRATU",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.832
+        },
+        "phone": {
+          "value": "62949913",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.865
+        },
+        "date": {
+          "value": "24/12/2014",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.873
+        },
+        "time": {
+          "value": "18:00",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.873
+        },
+        "server": {
+          "value": "Cashier",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.873
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Ayan Kg.Panggang 1Alpokat Juice",
+              "price": 5.0
+            },
+            {
+              "qty": 2,
+              "name": "HHITE RICE",
+              "price": 5.0
+            },
+            {
+              "qty": 1,
+              "name": "Yelur Dadar",
+              "price": 2.0
+            },
+            {
+              "qty": 1,
+              "name": "Sambal Grg",
+              "price": 2.0
+            },
+            {
+              "qty": 1,
+              "name": "SambalHij/Merah",
+              "price": 1.5
+            },
+            {
+              "qty": 1,
+              "name": "Sayur Loden",
+              "price": 2.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.79,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 11.816 vs raw 10.22 (margin -1.596 <= 0.5 threshold).",
+    "merged_fields": [
+      "visa_total"
+    ]
+  },
+  "extraction_confidence": 0.83,
+  "ocr_confidence": 0.808
+}

@@ -1,0 +1,534 @@
+{
+  "file": "test_28.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 15,
+  "elapsed_ms": 3669.3,
+  "avg_source_confidence": 0.768,
+  "input_quality": {
+    "width": 380,
+    "height": 450,
+    "mean_brightness": 172.68,
+    "contrast": 57.03,
+    "bg_std": 33.77,
+    "blur_var": 7580.41,
+    "noise_est": 87.07,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.807
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "deskew_-1.8deg"
+  ],
+  "fields": {
+    "qld_45c": {
+      "value": ".",
+      "type": "string",
+      "raw_label": "QLD 45C",
+      "confidence": 0.829
+    },
+    "abn": {
+      "value": "84006270757",
+      "type": "id",
+      "raw_label": "ABN",
+      "confidence": 0.829
+    },
+    "total": {
+      "value": 11.25,
+      "type": "money",
+      "raw_label": "Net SubTotal",
+      "confidence": 0.824
+    },
+    "eft": {
+      "value": 12.17,
+      "type": "money",
+      "raw_label": "EFT",
+      "confidence": 0.779
+    },
+    "invoice_332157": {
+      "value": "0RIGINAL",
+      "type": "id",
+      "raw_label": "Invoice 332157",
+      "confidence": 0.854
+    },
+    "store_address": {
+      "value": "3 North Lakes Drive. North Lakes",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.895
+    },
+    "store_name": {
+      "value": "IKEA NORTH LAKES",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.845
+    },
+    "items": {
+      "value": [
+        {
+          "name": "Meatbal is/sml",
+          "pri": "69",
+          "price": 3.69
+        },
+        {
+          "name": "Cinnamon bun",
+          "pri": 1.49,
+          "price": 1.49
+        },
+        {
+          "name": "Garlic bread",
+          "pri": 2.0,
+          "price": 2.0
+        },
+        {
+          "name": "KALLVATTEN Water",
+          "pri": 2.0,
+          "price": 2.0
+        },
+        {
+          "name": "Coffee",
+          "pri": 2.99,
+          "price": 2.99
+        },
+        {
+          "qty": "Total",
+          "price": 12.17
+        },
+        {
+          "qty": "GST",
+          "price": 0.92
+        }
+      ],
+      "type": "table",
+      "raw_label": "Qty Name Pri Total",
+      "confidence": 0.746,
+      "columns": {
+        "name": "string",
+        "pri": "id",
+        "price": "money",
+        "qty": "string"
+      }
+    },
+    "qld_45abn": {
+      "value": "84006270757",
+      "type": "id",
+      "raw_label": "QLD 45ABN",
+      "confidence": 0.803
+    },
+    "received": {
+      "value": 12.17,
+      "type": "money",
+      "raw_label": "Received",
+      "confidence": 0.763
+    }
+  },
+  "generated_schema": {
+    "qld_45c": "string",
+    "abn": "id",
+    "total": "money",
+    "eft": "money",
+    "invoice_332157": "id",
+    "store_address": "string",
+    "store_name": "string",
+    "items": {
+      "name": "string",
+      "pri": "id",
+      "price": "money",
+      "qty": "string"
+    },
+    "qld_45abn": "id",
+    "received": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "qld_45c": 0.748,
+    "abn": 0.748,
+    "total": 0.773,
+    "eft": 0.753,
+    "invoice_332157": 0.863,
+    "store_address": 0.929,
+    "store_name": 0.909,
+    "qld_45abn": 0.867,
+    "received": 0.876
+  },
+  "overall_confidence": 0.83,
+  "confidence_breakdown": {
+    "qld_45c": {
+      "source_ocr": 0.829,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.807,
+      "final_score": 0.748,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "abn": {
+      "source_ocr": 0.829,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.807,
+      "final_score": 0.748,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.824,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.364,
+      "input_quality": 0.807,
+      "final_score": 0.773,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.36)"
+    },
+    "eft": {
+      "source_ocr": 0.779,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.807,
+      "final_score": 0.753,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "invoice_332157": {
+      "source_ocr": 0.854,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.875,
+      "input_quality": 0.807,
+      "final_score": 0.863,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.895,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.807,
+      "final_score": 0.929,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.845,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.807,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "qld_45abn": {
+      "source_ocr": 0.803,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.807,
+      "final_score": 0.867,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "received": {
+      "source_ocr": 0.763,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.807,
+      "final_score": 0.876,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "total",
+      "explanation": "total differs between adaptive_preprocessed (11.25) and baseline_raw ('12.17 0.92').",
+      "values": {
+        "adaptive_preprocessed": 11.25,
+        "baseline_raw": "12.17 0.92"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "Net SubTotal 11.25",
+          "raw_label": "Net SubTotal",
+          "extraction_method": "spatial_columns"
+        },
+        "baseline_raw": {
+          "source_text": "Total 12.17 0.92",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "qld_45c": {
+      "source_text": "QLD 45C:. ABN: 84006270757",
+      "raw_label": "QLD 45C",
+      "extraction_method": "inline_kv"
+    },
+    "abn": {
+      "source_text": "QLD 45C:. ABN: 84006270757",
+      "raw_label": "ABN",
+      "extraction_method": "inline_kv"
+    },
+    "total": {
+      "source_text": "Net SubTotal 11.25",
+      "raw_label": "Net SubTotal",
+      "extraction_method": "spatial_columns"
+    },
+    "eft": {
+      "source_text": "EFT 12.17",
+      "raw_label": "EFT",
+      "extraction_method": "spatial_columns"
+    },
+    "invoice_332157": {
+      "source_text": "Invoice 332157 #0RIGINAL",
+      "raw_label": "Invoice 332157",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "3 North Lakes Drive. North Lakes",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "IKEA NORTH LAKES",
+      "extraction_method": "position_pattern"
+    },
+    "items": {
+      "source_text": "7 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "qld_45abn": {
+      "source_text": "QLD 45ABN:84006270757",
+      "raw_label": "QLD 45ABN",
+      "extraction_method": "inline_kv"
+    },
+    "received": {
+      "source_text": "Received: 12.17",
+      "raw_label": "Received",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 8.536,
+      "breakdown": {
+        "ocr_confidence": 1.536,
+        "field_completeness": 3.5,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 8.536,
+        "non_null_fields": 7,
+        "priced_items": 7,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "qld_45c": {
+          "value": ".",
+          "type": "string",
+          "raw_label": "QLD 45C",
+          "confidence": 0.829
+        },
+        "abn": {
+          "value": "84006270757",
+          "type": "id",
+          "raw_label": "ABN",
+          "confidence": 0.829
+        },
+        "total": {
+          "value": 11.25,
+          "type": "money",
+          "raw_label": "Net SubTotal",
+          "confidence": 0.824
+        },
+        "eft": {
+          "value": 12.17,
+          "type": "money",
+          "raw_label": "EFT",
+          "confidence": 0.779
+        },
+        "invoice_332157": {
+          "value": "0RIGINAL",
+          "type": "id",
+          "raw_label": "Invoice 332157",
+          "confidence": 0.854
+        },
+        "store_address": {
+          "value": "3 North Lakes Drive. North Lakes",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.895
+        },
+        "store_name": {
+          "value": "IKEA NORTH LAKES",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.845
+        },
+        "items": {
+          "value": [
+            {
+              "name": "Meatbal is/sml",
+              "pri": "69",
+              "price": 3.69
+            },
+            {
+              "name": "Cinnamon bun",
+              "pri": 1.49,
+              "price": 1.49
+            },
+            {
+              "name": "Garlic bread",
+              "pri": 2.0,
+              "price": 2.0
+            },
+            {
+              "name": "KALLVATTEN Water",
+              "pri": 2.0,
+              "price": 2.0
+            },
+            {
+              "name": "Coffee",
+              "pri": 2.99,
+              "price": 2.99
+            },
+            {
+              "qty": "Total",
+              "price": 12.17
+            },
+            {
+              "qty": "GST",
+              "price": 0.92
+            }
+          ],
+          "type": "table",
+          "raw_label": "Qty Name Pri Total",
+          "confidence": 0.746,
+          "columns": {
+            "name": "string",
+            "pri": "id",
+            "price": "money",
+            "qty": "string"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 3.782,
+      "breakdown": {
+        "ocr_confidence": 1.582,
+        "field_completeness": 3.0,
+        "line_items": 1.2,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 3.782,
+        "non_null_fields": 6,
+        "priced_items": 2,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "qld_45abn": {
+          "value": "84006270757",
+          "type": "id",
+          "raw_label": "QLD 45ABN",
+          "confidence": 0.803
+        },
+        "total": {
+          "value": "12.17 0.92",
+          "type": "string",
+          "raw_label": "Total",
+          "confidence": 0.813
+        },
+        "received": {
+          "value": 12.17,
+          "type": "money",
+          "raw_label": "Received",
+          "confidence": 0.763
+        },
+        "invoice_332157": {
+          "value": "ORIGINAL",
+          "type": "string",
+          "raw_label": "InVoice 332157",
+          "confidence": 0.867
+        },
+        "store_address": {
+          "value": "3 North Lakes Drive. North Lakes",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.869
+        },
+        "store_name": {
+          "value": "IKEA NORTHLAKES",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.855
+        },
+        "items": {
+          "value": [
+            {
+              "name": "Meatballs/sml",
+              "price": ".49 69",
+              "price_2": 1.49
+            },
+            {
+              "name": "Cinnamon bun Garlic bread",
+              "price": 2.0,
+              "price_2": 2.0
+            },
+            {
+              "name": "KALLVAT TEN water",
+              "price": 2.99,
+              "price_2": 2.99
+            }
+          ],
+          "type": "table",
+          "raw_label": "Qty Name Price Total",
+          "confidence": 0.791,
+          "columns": {
+            "name": "string",
+            "price": "string",
+            "price_2": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 8.536 vs raw 3.782 (margin -4.754 <= 0.5 threshold).",
+    "merged_fields": [
+      "qld_45abn",
+      "received"
+    ]
+  },
+  "extraction_confidence": 0.83,
+  "ocr_confidence": 0.768
+}

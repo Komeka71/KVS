@@ -1,0 +1,885 @@
+{
+  "file": "test_02.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 29,
+  "elapsed_ms": 7408.2,
+  "avg_source_confidence": 0.84,
+  "input_quality": {
+    "width": 562,
+    "height": 1000,
+    "mean_brightness": 206.68,
+    "contrast": 52.26,
+    "bg_std": 30.24,
+    "blur_var": 2476.04,
+    "noise_est": 49.76,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.924
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast",
+    "deskew_+2.3deg"
+  ],
+  "fields": {
+    "phone": {
+      "value": "916-333-1186",
+      "type": "phone",
+      "raw_label": "Tel",
+      "confidence": 0.903
+    },
+    "july_9_2016_at_9_43_pm": {
+      "value": "Order #: 976",
+      "type": "string",
+      "raw_label": "July 9, 2016 at 9:43 PM",
+      "confidence": 0.868
+    },
+    "table": {
+      "value": "F3 (Family), , 6",
+      "type": "string",
+      "raw_label": "Table",
+      "confidence": 0.882
+    },
+    "guests_waiter": {
+      "value": "Adil",
+      "type": "string",
+      "raw_label": "guests Waiter",
+      "confidence": 0.882
+    },
+    "subtotal": {
+      "value": 99.91,
+      "type": "money",
+      "raw_label": "Food Total",
+      "confidence": 0.856
+    },
+    "tax": {
+      "value": 8.49,
+      "type": "money",
+      "raw_label": "Sales Tax",
+      "confidence": 0.853
+    },
+    "total": {
+      "value": 108.4,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.853
+    },
+    "store_address": {
+      "value": "1900 Canterbury Red, Sacramento, CA, United States, 95815",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.864
+    },
+    "store_name": {
+      "value": "Haveli Restaurant",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.843
+    },
+    "date": {
+      "value": "July 9, 2016",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.894
+    },
+    "time": {
+      "value": "9:43 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.894
+    },
+    "server": {
+      "value": "Adil",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.882
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Lassi",
+          "price": 2.99
+        },
+        {
+          "qty": 1,
+          "name": "Soda",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "Tandoori Paraiha",
+          "price": 2.99
+        },
+        {
+          "qty": 2,
+          "name": "Bulter Tandoori Naan",
+          "price": 3.0
+        },
+        {
+          "qty": 2,
+          "name": "Chicken Tikka Masala",
+          "price": 19.98
+        },
+        {
+          "qty": 1,
+          "name": "Chicken Karahi",
+          "price": 18.99
+        },
+        {
+          "qty": 1,
+          "name": "Haveli MixGrill.Plater (tamily Style)",
+          "price": 39.99
+        },
+        {
+          "qty": 1,
+          "name": "ChickenSamosa",
+          "price": 4.99
+        },
+        {
+          "qty": 1,
+          "name": "Soda Refill",
+          "price": 0.99
+        },
+        {
+          "qty": 2,
+          "name": "Paan",
+          "price": 4.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.799,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "july9_2016at9": {
+      "value": "43PM",
+      "type": "id",
+      "raw_label": "July9.2016at9",
+      "confidence": 0.84
+    },
+    "lassi": {
+      "value": 2.99,
+      "type": "money",
+      "raw_label": "Lassi",
+      "confidence": 0.814
+    },
+    "soda": {
+      "value": 1.99,
+      "type": "money",
+      "raw_label": "Soda",
+      "confidence": 0.746
+    },
+    "tandoori_paratha": {
+      "value": 2.99,
+      "type": "money",
+      "raw_label": "Tandoori Paratha",
+      "confidence": 0.829
+    },
+    "2xbultertandoori_naan": {
+      "value": 3.0,
+      "type": "money",
+      "raw_label": "2xBulterTandoori Naan",
+      "confidence": 0.834
+    },
+    "soda_refill_0_99_adult": {
+      "value": 0.99,
+      "type": "money",
+      "raw_label": "Soda Refill +$0.99:Adult",
+      "confidence": 0.8
+    },
+    "2xpaan": {
+      "value": 4.0,
+      "type": "money",
+      "raw_label": "2xPaan",
+      "confidence": 0.769
+    }
+  },
+  "generated_schema": {
+    "phone": "phone",
+    "july_9_2016_at_9_43_pm": "string",
+    "table": "string",
+    "guests_waiter": "string",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "july9_2016at9": "id",
+    "lassi": "money",
+    "soda": "money",
+    "tandoori_paratha": "money",
+    "2xbultertandoori_naan": "money",
+    "soda_refill_0_99_adult": "money",
+    "2xpaan": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "phone": 0.95,
+    "july_9_2016_at_9_43_pm": 0.781,
+    "table": 0.814,
+    "guests_waiter": 0.786,
+    "subtotal": 0.931,
+    "tax": 0.787,
+    "total": 0.93,
+    "store_address": 0.934,
+    "store_name": 0.926,
+    "date": 0.946,
+    "time": 0.946,
+    "server": 0.941,
+    "july9_2016at9": 0.9,
+    "lassi": 0.914,
+    "soda": 0.887,
+    "tandoori_paratha": 0.92,
+    "2xbultertandoori_naan": 0.922,
+    "soda_refill_0_99_adult": 0.909,
+    "2xpaan": 0.896
+  },
+  "overall_confidence": 0.896,
+  "confidence_breakdown": {
+    "phone": {
+      "source_ocr": 0.903,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.95,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "july_9_2016_at_9_43_pm": {
+      "source_ocr": 0.868,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.924,
+      "final_score": 0.781,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "table": {
+      "source_ocr": 0.882,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.364,
+      "input_quality": 0.924,
+      "final_score": 0.814,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.36)"
+    },
+    "guests_waiter": {
+      "source_ocr": 0.882,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.924,
+      "final_score": 0.786,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "subtotal": {
+      "source_ocr": 0.856,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.931,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.853,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.286,
+      "input_quality": 0.924,
+      "final_score": 0.787,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.29)"
+    },
+    "total": {
+      "source_ocr": 0.853,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.93,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.864,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.934,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.843,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.926,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.894,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.946,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.894,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.946,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.882,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.941,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "july9_2016at9": {
+      "source_ocr": 0.84,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "lassi": {
+      "source_ocr": 0.814,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.914,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "soda": {
+      "source_ocr": 0.746,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.887,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tandoori_paratha": {
+      "source_ocr": 0.829,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.92,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "2xbultertandoori_naan": {
+      "source_ocr": 0.834,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.922,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "soda_refill_0_99_adult": {
+      "source_ocr": 0.8,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "2xpaan": {
+      "source_ocr": 0.769,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.924,
+      "final_score": 0.896,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 99.91
+        },
+        {
+          "label": "Tax",
+          "amount": 8.49
+        }
+      ],
+      "expected": 108.4,
+      "printed": 108.4,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "tax",
+      "explanation": "tax differs between adaptive_preprocessed (8.49) and baseline_raw ('R0123456789').",
+      "values": {
+        "adaptive_preprocessed": 8.49,
+        "baseline_raw": "R0123456789"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "Sales Tax $8.49",
+          "raw_label": "Sales Tax",
+          "extraction_method": "spatial_columns"
+        },
+        "baseline_raw": {
+          "source_text": "Sales Tax #R0123456789",
+          "raw_label": "Sales Tax",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "phone": {
+      "source_text": "Tel:916-333-1186",
+      "raw_label": "Tel",
+      "extraction_method": "inline_kv"
+    },
+    "july_9_2016_at_9_43_pm": {
+      "source_text": "July 9, 2016 at 9:43 PM Order #: 976",
+      "raw_label": "July 9, 2016 at 9:43 PM",
+      "extraction_method": "spatial_columns"
+    },
+    "table": {
+      "source_text": "Table: F3 (Family), , 6 guests Waiter: Adil",
+      "raw_label": "Table",
+      "extraction_method": "inline_kv"
+    },
+    "guests_waiter": {
+      "source_text": "Table: F3 (Family), , 6 guests Waiter: Adil",
+      "raw_label": "guests Waiter",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Food Total $99.91",
+      "raw_label": "Food Total",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "Sales Tax $8.49",
+      "raw_label": "Sales Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total $108.40",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "1900 Canterbury Red, Sacramento,CA, United States, 95815",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Haveli Restaurant",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "July 9, 2016",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "9:43 PM",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "Adil",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "10 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "july9_2016at9": {
+      "source_text": "July9.2016at9:43PM Order#:976",
+      "raw_label": "July9.2016at9",
+      "extraction_method": "inline_kv"
+    },
+    "lassi": {
+      "source_text": "Lassi $2.99",
+      "raw_label": "Lassi",
+      "extraction_method": "spatial_columns"
+    },
+    "soda": {
+      "source_text": "Soda $1.99",
+      "raw_label": "Soda",
+      "extraction_method": "spatial_columns"
+    },
+    "tandoori_paratha": {
+      "source_text": "Tandoori Paratha $2.99",
+      "raw_label": "Tandoori Paratha",
+      "extraction_method": "spatial_columns"
+    },
+    "2xbultertandoori_naan": {
+      "source_text": "2xBulterTandoori Naan $3.00",
+      "raw_label": "2xBulterTandoori Naan",
+      "extraction_method": "spatial_columns"
+    },
+    "soda_refill_0_99_adult": {
+      "source_text": "Soda Refill +$0.99:Adult $0.99",
+      "raw_label": "Soda Refill +$0.99:Adult",
+      "extraction_method": "spatial_columns"
+    },
+    "2xpaan": {
+      "source_text": "2xPaan $4.00",
+      "raw_label": "2xPaan",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 16.18,
+      "breakdown": {
+        "ocr_confidence": 1.68,
+        "field_completeness": 6.0,
+        "line_items": 6.0,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 16.18,
+        "non_null_fields": 12,
+        "priced_items": 10,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "phone": {
+          "value": "916-333-1186",
+          "type": "phone",
+          "raw_label": "Tel",
+          "confidence": 0.903
+        },
+        "july_9_2016_at_9_43_pm": {
+          "value": "Order #: 976",
+          "type": "string",
+          "raw_label": "July 9, 2016 at 9:43 PM",
+          "confidence": 0.868
+        },
+        "table": {
+          "value": "F3 (Family), , 6",
+          "type": "string",
+          "raw_label": "Table",
+          "confidence": 0.882
+        },
+        "guests_waiter": {
+          "value": "Adil",
+          "type": "string",
+          "raw_label": "guests Waiter",
+          "confidence": 0.882
+        },
+        "subtotal": {
+          "value": 99.91,
+          "type": "money",
+          "raw_label": "Food Total",
+          "confidence": 0.856
+        },
+        "tax": {
+          "value": 8.49,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.853
+        },
+        "total": {
+          "value": 108.4,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.853
+        },
+        "store_address": {
+          "value": "1900 Canterbury Red, Sacramento, CA, United States, 95815",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.864
+        },
+        "store_name": {
+          "value": "Haveli Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.843
+        },
+        "date": {
+          "value": "July 9, 2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.894
+        },
+        "time": {
+          "value": "9:43 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.894
+        },
+        "server": {
+          "value": "Adil",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.882
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Lassi",
+              "price": 2.99
+            },
+            {
+              "qty": 1,
+              "name": "Soda",
+              "price": 1.99
+            },
+            {
+              "qty": 1,
+              "name": "Tandoori Paraiha",
+              "price": 2.99
+            },
+            {
+              "qty": 2,
+              "name": "Bulter Tandoori Naan",
+              "price": 3.0
+            },
+            {
+              "qty": 2,
+              "name": "Chicken Tikka Masala",
+              "price": 19.98
+            },
+            {
+              "qty": 1,
+              "name": "Chicken Karahi",
+              "price": 18.99
+            },
+            {
+              "qty": 1,
+              "name": "Haveli MixGrill.Plater (tamily Style)",
+              "price": 39.99
+            },
+            {
+              "qty": 1,
+              "name": "ChickenSamosa",
+              "price": 4.99
+            },
+            {
+              "qty": 1,
+              "name": "Soda Refill",
+              "price": 0.99
+            },
+            {
+              "qty": 2,
+              "name": "Paan",
+              "price": 4.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.799,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 0.162,
+      "breakdown": {
+        "ocr_confidence": 1.662,
+        "field_completeness": 8.5,
+        "line_items": 0.0,
+        "math_check": -1.5,
+        "date_validity": -1.0,
+        "failed_rule_penalty": -7.5,
+        "warning_penalty": 0.0,
+        "total": 0.162,
+        "non_null_fields": 17,
+        "priced_items": 0,
+        "math_check_status": "mismatch",
+        "failed_rules": 3,
+        "warnings": 0,
+        "date_valid": false
+      },
+      "fields": {
+        "phone": {
+          "value": "916-333-1186",
+          "type": "phone",
+          "raw_label": "Tel",
+          "confidence": 0.866
+        },
+        "july9_2016at9": {
+          "value": "43PM",
+          "type": "id",
+          "raw_label": "July9.2016at9",
+          "confidence": 0.84
+        },
+        "server": {
+          "value": "Adil",
+          "type": "string",
+          "raw_label": "Waiter",
+          "confidence": 0.844
+        },
+        "tax": {
+          "value": "R0123456789",
+          "type": "id",
+          "raw_label": "Sales Tax",
+          "confidence": 0.918
+        },
+        "lassi": {
+          "value": 2.99,
+          "type": "money",
+          "raw_label": "Lassi",
+          "confidence": 0.814
+        },
+        "soda": {
+          "value": 1.99,
+          "type": "money",
+          "raw_label": "Soda",
+          "confidence": 0.746
+        },
+        "tandoori_paratha": {
+          "value": 2.99,
+          "type": "money",
+          "raw_label": "Tandoori Paratha",
+          "confidence": 0.829
+        },
+        "2xbultertandoori_naan": {
+          "value": 3.0,
+          "type": "money",
+          "raw_label": "2xBulterTandoori Naan",
+          "confidence": 0.834
+        },
+        "soda_refill_0_99_adult": {
+          "value": 0.99,
+          "type": "money",
+          "raw_label": "Soda Refill +$0.99:Adult",
+          "confidence": 0.8
+        },
+        "2xpaan": {
+          "value": 4.0,
+          "type": "money",
+          "raw_label": "2xPaan",
+          "confidence": 0.769
+        },
+        "subtotal": {
+          "value": 99.91,
+          "type": "money",
+          "raw_label": "Food Total",
+          "confidence": 0.847
+        },
+        "total": {
+          "value": 108.4,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.753
+        },
+        "store_address": {
+          "value": "1900 Canterbury Red, Sacramento CA, United States, 95815",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.872
+        },
+        "store_name": {
+          "value": "Haveli Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "date": {
+          "value": "July9.2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.84
+        },
+        "time": {
+          "value": "9:43 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.84
+        },
+        "table": {
+          "value": "F3",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.844
+        },
+        "items": {
+          "value": [
+            {
+              "99_91": 8.49
+            }
+          ],
+          "type": "table",
+          "raw_label": "Sales Tax Sub Total $99.91",
+          "confidence": 0.793,
+          "columns": {
+            "99_91": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 16.18 vs raw 0.162 (margin -16.018 <= 0.5 threshold).",
+    "merged_fields": [
+      "july9_2016at9",
+      "lassi",
+      "soda",
+      "tandoori_paratha",
+      "2xbultertandoori_naan",
+      "soda_refill_0_99_adult",
+      "2xpaan"
+    ]
+  },
+  "extraction_confidence": 0.896,
+  "ocr_confidence": 0.84
+}

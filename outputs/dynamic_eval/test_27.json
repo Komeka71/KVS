@@ -1,0 +1,476 @@
+{
+  "file": "test_27.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 17,
+  "elapsed_ms": 2967.3,
+  "avg_source_confidence": 0.823,
+  "input_quality": {
+    "width": 338,
+    "height": 450,
+    "mean_brightness": 134.06,
+    "contrast": 32.61,
+    "bg_std": 16.52,
+    "blur_var": 676.46,
+    "noise_est": 26.01,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.742
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "chk6652_ju1171505": {
+      "value": "53PM Gst 1",
+      "type": "string",
+      "raw_label": "Chk6652 JU1171505",
+      "confidence": 0.823
+    },
+    "total": {
+      "value": 141.0,
+      "type": "money",
+      "raw_label": "AmountDue",
+      "confidence": 0.807
+    },
+    "store_address": {
+      "value": "Mall Of The Emirates, Tel No-04-3411671",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.868
+    },
+    "store_name": {
+      "value": "Cafe",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.72
+    },
+    "phone": {
+      "value": "04-3411671",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.845
+    },
+    "date": {
+      "value": "Jul1715",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.823
+    },
+    "time": {
+      "value": "05:53 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.823
+    },
+    "server": {
+      "value": "GAZZEL",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.87
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Crab Cake",
+          "price": 56.8
+        },
+        {
+          "qty": 1,
+          "name": "Edamame",
+          "price": 28.0
+        },
+        {
+          "qty": 1,
+          "name": "Stir FryChicken",
+          "price": 52.0
+        },
+        {
+          "qty": 1,
+          "name": "Delivery Charges",
+          "price": 5.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.794,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "chk6652_ju1171505": "string",
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "chk6652_ju1171505": 0.865,
+    "total": 0.884,
+    "store_address": 0.908,
+    "store_name": 0.849,
+    "phone": 0.899,
+    "date": 0.89,
+    "time": 0.89,
+    "server": 0.909
+  },
+  "overall_confidence": 0.887,
+  "confidence_breakdown": {
+    "chk6652_ju1171505": {
+      "source_ocr": 0.823,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.865,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.807,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.884,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.868,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.908,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.72,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.849,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.845,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.899,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.823,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.89,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.823,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.89,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.87,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "chk6652_ju1171505": {
+      "source_text": "Chk6652 JU1171505:53PM Gst 1",
+      "raw_label": "Chk6652 JU1171505",
+      "extraction_method": "inline_kv"
+    },
+    "total": {
+      "source_text": "AmountDue 141.00",
+      "raw_label": "AmountDue",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "Mall Of The Emirates, Tel No-04-3411671",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Cafe",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "04-3411671",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "Jul1715",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "05:53 PM",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "GAZZEL",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "4 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 7.046,
+      "breakdown": {
+        "ocr_confidence": 1.646,
+        "field_completeness": 4.0,
+        "line_items": 2.4,
+        "math_check": 0.0,
+        "date_validity": -1.0,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 7.046,
+        "non_null_fields": 8,
+        "priced_items": 4,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": false
+      },
+      "fields": {
+        "chk6652_ju1171505": {
+          "value": "53PM Gst 1",
+          "type": "string",
+          "raw_label": "Chk6652 JU1171505",
+          "confidence": 0.823
+        },
+        "total": {
+          "value": 141.0,
+          "type": "money",
+          "raw_label": "AmountDue",
+          "confidence": 0.807
+        },
+        "store_address": {
+          "value": "Mall Of The Emirates, Tel No-04-3411671",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.868
+        },
+        "store_name": {
+          "value": "Cafe",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.72
+        },
+        "phone": {
+          "value": "04-3411671",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.845
+        },
+        "date": {
+          "value": "Jul1715",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.823
+        },
+        "time": {
+          "value": "05:53 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.823
+        },
+        "server": {
+          "value": "GAZZEL",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.87
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Crab Cake",
+              "price": 56.8
+            },
+            {
+              "qty": 1,
+              "name": "Edamame",
+              "price": 28.0
+            },
+            {
+              "qty": 1,
+              "name": "Stir FryChicken",
+              "price": 52.0
+            },
+            {
+              "qty": 1,
+              "name": "Delivery Charges",
+              "price": 5.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.794,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 7.064,
+      "breakdown": {
+        "ocr_confidence": 1.664,
+        "field_completeness": 4.0,
+        "line_items": 2.4,
+        "math_check": 0.0,
+        "date_validity": -1.0,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 7.064,
+        "non_null_fields": 8,
+        "priced_items": 4,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": false
+      },
+      "fields": {
+        "chk6652_ju1171505": {
+          "value": "53PM Gst 1",
+          "type": "string",
+          "raw_label": "Chk6652 Ju1171505",
+          "confidence": 0.822
+        },
+        "total": {
+          "value": 141.0,
+          "type": "money",
+          "raw_label": "Amount Due",
+          "confidence": 0.856
+        },
+        "store_address": {
+          "value": "Mall Of The Emirates, Tel No-04-3411671",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.883
+        },
+        "store_name": {
+          "value": "Cafe",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.741
+        },
+        "phone": {
+          "value": "04-3411671",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.835
+        },
+        "date": {
+          "value": "Jul1715",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.822
+        },
+        "time": {
+          "value": "05:53 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.822
+        },
+        "server": {
+          "value": "GAZZEL",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.805
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Crab Cake",
+              "price": 56.0
+            },
+            {
+              "qty": 1,
+              "name": "Edamame",
+              "price": 28.0
+            },
+            {
+              "qty": 1,
+              "name": "Stir FryChicken",
+              "price": 52.0
+            },
+            {
+              "qty": 1,
+              "name": "Delivery Charges",
+              "price": 5.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.814,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 7.046 vs raw 7.064 (margin 0.018 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.887,
+  "ocr_confidence": 0.823
+}

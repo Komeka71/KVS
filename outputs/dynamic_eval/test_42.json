@@ -1,0 +1,731 @@
+{
+  "file": "test_42.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 31,
+  "elapsed_ms": 5022.5,
+  "avg_source_confidence": 0.807,
+  "input_quality": {
+    "width": 444,
+    "height": 1102,
+    "mean_brightness": 227.06,
+    "contrast": 34.67,
+    "bg_std": 7.59,
+    "blur_var": 4054.7,
+    "noise_est": 63.68,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.887
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "srv_80_table_123_1_time22": {
+      "value": "55",
+      "type": "id",
+      "raw_label": "SRV 80 TABLE 123/1 TIME22",
+      "confidence": 0.811
+    },
+    "1breastof_duck": {
+      "value": 17.5,
+      "type": "money",
+      "raw_label": "1BREASTOF DUCK",
+      "confidence": 0.831
+    },
+    "1honore_debertic": {
+      "value": 19.5,
+      "type": "money",
+      "raw_label": "1HONORE DEBERTIC",
+      "confidence": 0.806
+    },
+    "2cappuccino": {
+      "value": 5.9,
+      "type": "money",
+      "raw_label": "2CAPPUCCINO",
+      "confidence": 0.826
+    },
+    "tips": {
+      "value": 12.6,
+      "type": "money",
+      "raw_label": "SERVICE CHARGE",
+      "confidence": 0.835
+    },
+    "netsales_100_75_grand_t0tal": {
+      "value": 113.35,
+      "type": "money",
+      "raw_label": "NETSALES 100.75 GRAND T0TAL",
+      "confidence": 0.835
+    },
+    "membership_no": {
+      "value": ".",
+      "type": "string",
+      "raw_label": "MEMBERSHIP NO",
+      "confidence": 0.85
+    },
+    "store_address": {
+      "value": "20 Portman Square, London W1H 9HF",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.903
+    },
+    "store_name": {
+      "value": "HOME HOUSE",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.868
+    },
+    "time": {
+      "value": "22:55",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.811
+    },
+    "server": {
+      "value": "80",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.811
+    },
+    "table": {
+      "value": "123/1",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.811
+    },
+    "items": {
+      "value": [
+        {
+          "rate": "17.500",
+          "net": 66.37,
+          "tax": 11.63,
+          "price": 78.0
+        },
+        {
+          "unknown_field": "17.500",
+          "net": 2.77,
+          "tax": 0.48,
+          "price": 3.25
+        },
+        {
+          "unknown_field": "17.500",
+          "net": 16.6,
+          "tax": 2.9,
+          "price": 19.5
+        }
+      ],
+      "type": "table",
+      "raw_label": "RATE % NET TAX TOTAL",
+      "confidence": 0.781,
+      "columns": {
+        "rate": "id",
+        "net": "money",
+        "tax": "money",
+        "price": "money",
+        "unknown_field": "id"
+      }
+    },
+    "1hildon": {
+      "value": 3.25,
+      "type": "money",
+      "raw_label": "1HILDON",
+      "confidence": 0.792
+    },
+    "1arti_soup": {
+      "value": 5.95,
+      "type": "money",
+      "raw_label": "1ARTI SOUP",
+      "confidence": 0.816
+    },
+    "t_tiger_prawns": {
+      "value": 12.5,
+      "type": "money",
+      "raw_label": "T TIGER PRAWNS",
+      "confidence": 0.825
+    },
+    "1breast_0f_duck": {
+      "value": 17.5,
+      "type": "money",
+      "raw_label": "1BREAST 0F DUCK",
+      "confidence": 0.79
+    },
+    "1welshambce": {
+      "value": "01875",
+      "type": "id",
+      "raw_label": "1WELSHAMBCe",
+      "confidence": 0.744
+    }
+  },
+  "generated_schema": {
+    "srv_80_table_123_1_time22": "id",
+    "1breastof_duck": "money",
+    "1honore_debertic": "money",
+    "2cappuccino": "money",
+    "tips": "money",
+    "netsales_100_75_grand_t0tal": "money",
+    "membership_no": "string",
+    "store_address": "string",
+    "store_name": "string",
+    "time": "time",
+    "server": "string",
+    "table": "id",
+    "items": {
+      "rate": "id",
+      "net": "money",
+      "tax": "money",
+      "price": "money",
+      "unknown_field": "id"
+    },
+    "1hildon": "money",
+    "1arti_soup": "money",
+    "t_tiger_prawns": "money",
+    "1breast_0f_duck": "money",
+    "1welshambce": "id"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "srv_80_table_123_1_time22": 0.752,
+    "1breastof_duck": 0.785,
+    "1honore_debertic": 0.775,
+    "2cappuccino": 0.783,
+    "tips": 0.917,
+    "netsales_100_75_grand_t0tal": 0.787,
+    "membership_no": 0.898,
+    "store_address": 0.944,
+    "store_name": 0.93,
+    "time": 0.907,
+    "server": 0.782,
+    "table": 0.907,
+    "1hildon": 0.9,
+    "1arti_soup": 0.909,
+    "t_tiger_prawns": 0.913,
+    "1breast_0f_duck": 0.899,
+    "1welshambce": 0.856
+  },
+  "overall_confidence": 0.861,
+  "confidence_breakdown": {
+    "srv_80_table_123_1_time22": {
+      "source_ocr": 0.811,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.887,
+      "final_score": 0.752,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "1breastof_duck": {
+      "source_ocr": 0.831,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.887,
+      "final_score": 0.785,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "1honore_debertic": {
+      "source_ocr": 0.806,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.887,
+      "final_score": 0.775,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "2cappuccino": {
+      "source_ocr": 0.826,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.887,
+      "final_score": 0.783,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "tips": {
+      "source_ocr": 0.835,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.917,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "netsales_100_75_grand_t0tal": {
+      "source_ocr": 0.835,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.887,
+      "final_score": 0.787,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "membership_no": {
+      "source_ocr": 0.85,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.898,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.903,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.944,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.868,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.93,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.811,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.907,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.811,
+      "format_match": 0.5,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.782,
+      "is_uncertain": false,
+      "reason": "weak format match (0.50)"
+    },
+    "table": {
+      "source_ocr": 0.811,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.907,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "1hildon": {
+      "source_ocr": 0.792,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "1arti_soup": {
+      "source_ocr": 0.816,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "t_tiger_prawns": {
+      "source_ocr": 0.825,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.913,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "1breast_0f_duck": {
+      "source_ocr": 0.79,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.899,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "1welshambce": {
+      "source_ocr": 0.744,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.887,
+      "final_score": 0.856,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "srv_80_table_123_1_time22": {
+      "source_text": "SRV 80 TABLE 123/1 TIME22:55",
+      "raw_label": "SRV 80 TABLE 123/1 TIME22",
+      "extraction_method": "inline_kv"
+    },
+    "1breastof_duck": {
+      "source_text": "1BREASTOF DUCK 17.50",
+      "raw_label": "1BREASTOF DUCK",
+      "extraction_method": "spatial_columns"
+    },
+    "1honore_debertic": {
+      "source_text": "1HONORE DEBERTIC 19.50",
+      "raw_label": "1HONORE DEBERTIC",
+      "extraction_method": "spatial_columns"
+    },
+    "2cappuccino": {
+      "source_text": "2CAPPUCCINO 5.90",
+      "raw_label": "2CAPPUCCINO",
+      "extraction_method": "spatial_columns"
+    },
+    "tips": {
+      "source_text": "SERVICE CHARGE 12.60",
+      "raw_label": "SERVICE CHARGE",
+      "extraction_method": "spatial_columns"
+    },
+    "netsales_100_75_grand_t0tal": {
+      "source_text": "NETSALES 100.75 GRAND T0TAL 113.35",
+      "raw_label": "NETSALES 100.75 GRAND T0TAL",
+      "extraction_method": "label_trailing_value"
+    },
+    "membership_no": {
+      "source_text": "MEMBERSHIP NO:.",
+      "raw_label": "MEMBERSHIP NO",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "20 Portman Square, London W1H 9HF",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "HOME HOUSE",
+      "extraction_method": "position_pattern"
+    },
+    "time": {
+      "source_text": "22:55",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "80",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "123/1",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "3 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "1hildon": {
+      "source_text": "1HILDON 3.25",
+      "raw_label": "1HILDON",
+      "extraction_method": "spatial_columns"
+    },
+    "1arti_soup": {
+      "source_text": "1ARTI SOUP 5.95",
+      "raw_label": "1ARTI SOUP",
+      "extraction_method": "spatial_columns"
+    },
+    "t_tiger_prawns": {
+      "source_text": "T TIGER PRAWNS 12.50",
+      "raw_label": "T TIGER PRAWNS",
+      "extraction_method": "spatial_columns"
+    },
+    "1breast_0f_duck": {
+      "source_text": "1BREAST 0F DUCK 17.50",
+      "raw_label": "1BREAST 0F DUCK",
+      "extraction_method": "spatial_columns"
+    },
+    "1welshambce": {
+      "source_text": "1WELSHAMBCe 01875",
+      "raw_label": "1WELSHAMBCe",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 8.114,
+      "breakdown": {
+        "ocr_confidence": 1.614,
+        "field_completeness": 6.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 8.114,
+        "non_null_fields": 12,
+        "priced_items": 3,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "srv_80_table_123_1_time22": {
+          "value": "55",
+          "type": "id",
+          "raw_label": "SRV 80 TABLE 123/1 TIME22",
+          "confidence": 0.811
+        },
+        "1breastof_duck": {
+          "value": 17.5,
+          "type": "money",
+          "raw_label": "1BREASTOF DUCK",
+          "confidence": 0.831
+        },
+        "1honore_debertic": {
+          "value": 19.5,
+          "type": "money",
+          "raw_label": "1HONORE DEBERTIC",
+          "confidence": 0.806
+        },
+        "2cappuccino": {
+          "value": 5.9,
+          "type": "money",
+          "raw_label": "2CAPPUCCINO",
+          "confidence": 0.826
+        },
+        "tips": {
+          "value": 12.6,
+          "type": "money",
+          "raw_label": "SERVICE CHARGE",
+          "confidence": 0.835
+        },
+        "netsales_100_75_grand_t0tal": {
+          "value": 113.35,
+          "type": "money",
+          "raw_label": "NETSALES 100.75 GRAND T0TAL",
+          "confidence": 0.835
+        },
+        "membership_no": {
+          "value": ".",
+          "type": "string",
+          "raw_label": "MEMBERSHIP NO",
+          "confidence": 0.85
+        },
+        "store_address": {
+          "value": "20 Portman Square, London W1H 9HF",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.903
+        },
+        "store_name": {
+          "value": "HOME HOUSE",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.868
+        },
+        "time": {
+          "value": "22:55",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.811
+        },
+        "server": {
+          "value": "80",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.811
+        },
+        "table": {
+          "value": "123/1",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.811
+        },
+        "items": {
+          "value": [
+            {
+              "rate": "17.500",
+              "net": 66.37,
+              "tax": 11.63,
+              "price": 78.0
+            },
+            {
+              "unknown_field": "17.500",
+              "net": 2.77,
+              "tax": 0.48,
+              "price": 3.25
+            },
+            {
+              "unknown_field": "17.500",
+              "net": 16.6,
+              "tax": 2.9,
+              "price": 19.5
+            }
+          ],
+          "type": "table",
+          "raw_label": "RATE % NET TAX TOTAL",
+          "confidence": 0.781,
+          "columns": {
+            "rate": "id",
+            "net": "money",
+            "tax": "money",
+            "price": "money",
+            "unknown_field": "id"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 8.09,
+      "breakdown": {
+        "ocr_confidence": 1.59,
+        "field_completeness": 6.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 8.09,
+        "non_null_fields": 12,
+        "priced_items": 0,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "1hildon": {
+          "value": 3.25,
+          "type": "money",
+          "raw_label": "1HILDON",
+          "confidence": 0.792
+        },
+        "1arti_soup": {
+          "value": 5.95,
+          "type": "money",
+          "raw_label": "1ARTI SOUP",
+          "confidence": 0.816
+        },
+        "t_tiger_prawns": {
+          "value": 12.5,
+          "type": "money",
+          "raw_label": "T TIGER PRAWNS",
+          "confidence": 0.825
+        },
+        "1breast_0f_duck": {
+          "value": 17.5,
+          "type": "money",
+          "raw_label": "1BREAST 0F DUCK",
+          "confidence": 0.79
+        },
+        "1welshambce": {
+          "value": "01875",
+          "type": "id",
+          "raw_label": "1WELSHAMBCe",
+          "confidence": 0.744
+        },
+        "tips": {
+          "value": 12.6,
+          "type": "money",
+          "raw_label": "SERVICE CHARGE",
+          "confidence": 0.784
+        },
+        "membership_no": {
+          "value": ".",
+          "type": "string",
+          "raw_label": "MEMBERSHIP NO",
+          "confidence": 0.805
+        },
+        "store_address": {
+          "value": "20 Portman Square, London W1H 9HF",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.885
+        },
+        "store_name": {
+          "value": "HOME HOUSE",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.879
+        },
+        "time": {
+          "value": "22:55",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.799
+        },
+        "server": {
+          "value": "80",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.799
+        },
+        "table": {
+          "value": "123/1",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.799
+        },
+        "items": {
+          "value": [
+            {
+              "sales": "RATE %",
+              "100_75_grand_t0tal": "NET TAX",
+              "113_35": "TOTAL"
+            },
+            {
+              "sales": "17.500",
+              "100_75_grand_t0tal": 11.63,
+              "113_35": 78.0
+            },
+            {
+              "sales": "17.500",
+              "100_75_grand_t0tal": "48",
+              "113_35": 3.25
+            },
+            {
+              "sales": "17.500",
+              "100_75_grand_t0tal": ".90",
+              "113_35": 19.5
+            }
+          ],
+          "type": "table",
+          "raw_label": "NET SALES 100.75 GRAND T0TAL 113.35",
+          "confidence": 0.751,
+          "columns": {
+            "sales": "string",
+            "100_75_grand_t0tal": "string",
+            "113_35": "string"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 8.114 vs raw 8.09 (margin -0.024 <= 0.5 threshold).",
+    "merged_fields": [
+      "1hildon",
+      "1arti_soup",
+      "t_tiger_prawns",
+      "1breast_0f_duck",
+      "1welshambce"
+    ]
+  },
+  "extraction_confidence": 0.861,
+  "ocr_confidence": 0.807
+}

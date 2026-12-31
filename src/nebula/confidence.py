@@ -172,12 +172,23 @@ def score_fields_detailed(
     breakdown: dict[str, ConfidenceBreakdown] = {}
     uncertain: list[str] = []
 
-    for field, value in fields.items():
-        if isinstance(value, (list, dict)) or field in ("full_text_preview", "full_text", "document_type"):
+    for field, raw_entry in fields.items():
+        if field in ("full_text_preview", "full_text", "document_type"):
+            continue
+        if isinstance(raw_entry, dict) and "value" in raw_entry:
+            value = raw_entry["value"]
+            vtype = raw_entry.get("type")
+        else:
+            value = raw_entry
+            vtype = None
+        if isinstance(value, (list, dict)):
             continue
         if value is None:
             confidence[field] = None
             continue
+
+        sec_entry = (secondary_fields or {}).get(field)
+        sec_val = sec_entry["value"] if isinstance(sec_entry, dict) and "value" in sec_entry else sec_entry
 
         raw_src = ocr_scores.get(field)
         src_score = (
@@ -185,11 +196,15 @@ def score_fields_detailed(
             if embedded_text
             else max(0.0, min(1.0, float(raw_src if raw_src is not None else 0.6)))
         )
-        fmt_score = max(0.0, min(1.0, format_score(field, value)))
+        fmt_key = vtype if vtype in ("money", "date", "time", "phone") else field
+        if fmt_key == "money":
+            fmt_score = 1.0 if isinstance(value, (int, float)) and not isinstance(value, bool) and value >= 0 else 0.2
+        else:
+            fmt_score = max(0.0, min(1.0, format_score(fmt_key, value)))
         agr_score = (
             1.0
             if (embedded_text and not has_second)
-            else max(0.0, min(1.0, agreement_score(field, value, (secondary_fields or {}).get(field), has_second)))
+            else max(0.0, min(1.0, agreement_score(fmt_key, value, sec_val, has_second)))
         )
         score = round(0.40 * src_score + 0.25 * fmt_score + 0.20 * agr_score + 0.15 * q_score, 3)
         score = max(0.0, min(1.0, score))

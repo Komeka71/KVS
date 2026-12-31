@@ -1,0 +1,851 @@
+{
+  "file": "test_43.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "baseline_raw",
+  "num_pages": 1,
+  "num_lines": 29,
+  "elapsed_ms": 5250.0,
+  "avg_source_confidence": 0.828,
+  "input_quality": {
+    "width": 750,
+    "height": 1000,
+    "mean_brightness": 132.85,
+    "contrast": 48.21,
+    "bg_std": 40.94,
+    "blur_var": 698.33,
+    "noise_est": 26.43,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.861
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast",
+    "promoted_raw_on_score"
+  ],
+  "fields": {
+    "order_number": {
+      "value": "761",
+      "type": "id",
+      "raw_label": "Order Number",
+      "confidence": 0.844
+    },
+    "register": {
+      "value": "1 Tran Seq No 9761",
+      "type": "string",
+      "raw_label": "Register",
+      "confidence": 0.812
+    },
+    "server": {
+      "value": "Kyle w.",
+      "type": "string",
+      "raw_label": "Cashier",
+      "confidence": 0.805
+    },
+    "subtotal": {
+      "value": "$1.99 $O.14",
+      "type": "string",
+      "raw_label": "Sub.Total",
+      "confidence": 0.783
+    },
+    "tax": {
+      "value": 2.13,
+      "type": "money",
+      "raw_label": "Tax",
+      "confidence": 0.739
+    },
+    "discount_total": {
+      "value": "($1.59)",
+      "type": "string",
+      "raw_label": "Discount Total",
+      "confidence": 0.806
+    },
+    "change": {
+      "value": 0.0,
+      "type": "money",
+      "raw_label": "Change",
+      "confidence": 0.783
+    },
+    "cash_exact_dollar": {
+      "value": 2.13,
+      "type": "money",
+      "raw_label": "Cash Exact Dollar",
+      "confidence": 0.818
+    },
+    "survey_code": {
+      "value": "76101-39744-1301-0164",
+      "type": "id",
+      "raw_label": "Survey Code",
+      "confidence": 0.887
+    },
+    "franchisee": {
+      "value": "Please",
+      "type": "string",
+      "raw_label": "Franchisee",
+      "confidence": 0.868
+    },
+    "use_plu": {
+      "value": "201",
+      "type": "id",
+      "raw_label": "use PLU",
+      "confidence": 0.868
+    },
+    "store_address": {
+      "value": "Sanford, FL",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.833
+    },
+    "store_name": {
+      "value": "Dunkin Donuts/Baskin Robbins",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.902
+    },
+    "date": {
+      "value": "1/1/2016",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.925
+    },
+    "time": {
+      "value": "1:06:41 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.925
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Ht Cof MD Origelnd",
+          "price": 1.59
+        },
+        {
+          "qty": 1,
+          "name": "D708 Free Muffinw/p Muffin (",
+          "price": 1.59
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.794,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "number": {
+      "value": "761",
+      "type": "id",
+      "raw_label": "Number",
+      "confidence": 0.847
+    },
+    "ht_cof_md_origeind": {
+      "value": "1. 99 1.59",
+      "type": "string",
+      "raw_label": "Ht Cof MD Origeind",
+      "confidence": 0.826
+    },
+    "d708_free_muffin_w_p_muffin": {
+      "value": "(1. 59)",
+      "type": "string",
+      "raw_label": "D708 Free Muffin w/p Muffin",
+      "confidence": 0.822
+    },
+    "plu": {
+      "value": "201",
+      "type": "id",
+      "raw_label": "PLU",
+      "confidence": 0.887
+    }
+  },
+  "generated_schema": {
+    "order_number": "id",
+    "register": "string",
+    "server": "string",
+    "subtotal": "string",
+    "tax": "money",
+    "discount_total": "string",
+    "change": "money",
+    "cash_exact_dollar": "money",
+    "survey_code": "id",
+    "franchisee": "string",
+    "use_plu": "id",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "order_number": 0.762,
+    "register": 0.879,
+    "server": 0.901,
+    "subtotal": 0.532,
+    "tax": 0.808,
+    "discount_total": 0.747,
+    "change": 0.762,
+    "cash_exact_dollar": 0.776,
+    "survey_code": 0.909,
+    "franchisee": 0.861,
+    "use_plu": 0.771,
+    "store_address": 0.912,
+    "store_name": 0.932,
+    "date": 0.949,
+    "time": 0.949,
+    "number": 0.893,
+    "ht_cof_md_origeind": 0.885,
+    "d708_free_muffin_w_p_muffin": 0.883,
+    "plu": 0.909
+  },
+  "overall_confidence": 0.843,
+  "confidence_breakdown": {
+    "order_number": {
+      "source_ocr": 0.844,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.861,
+      "final_score": 0.762,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "register": {
+      "source_ocr": 0.812,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.879,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.805,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.783,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.861,
+      "final_score": 0.532,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "tax": {
+      "source_ocr": 0.739,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.667,
+      "input_quality": 0.861,
+      "final_score": 0.808,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.67)"
+    },
+    "discount_total": {
+      "source_ocr": 0.806,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.861,
+      "final_score": 0.747,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "change": {
+      "source_ocr": 0.783,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.861,
+      "final_score": 0.762,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "cash_exact_dollar": {
+      "source_ocr": 0.818,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.861,
+      "final_score": 0.776,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "survey_code": {
+      "source_ocr": 0.887,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "franchisee": {
+      "source_ocr": 0.868,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.8,
+      "input_quality": 0.861,
+      "final_score": 0.861,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.80)"
+    },
+    "use_plu": {
+      "source_ocr": 0.868,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.861,
+      "final_score": 0.771,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_address": {
+      "source_ocr": 0.833,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.912,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.902,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.96,
+      "input_quality": 0.861,
+      "final_score": 0.932,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.925,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.949,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.925,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.949,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "number": {
+      "source_ocr": 0.847,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.893,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "ht_cof_md_origeind": {
+      "source_ocr": 0.826,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.885,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "d708_free_muffin_w_p_muffin": {
+      "source_ocr": 0.822,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.883,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "plu": {
+      "source_ocr": 0.887,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.861,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "subtotal"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [
+      "subtotal_invalid_type"
+    ],
+    "warnings": [],
+    "messages": [
+      "subtotal is not a number: '$1.99 $O.14'."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "subtotal_invalid_type",
+      "explanation": "subtotal is not a number: '$1.99 $O.14'.",
+      "values": {
+        "subtotal": {
+          "value": "$1.99 $O.14",
+          "type": "string",
+          "raw_label": "Sub.Total",
+          "confidence": 0.783
+        },
+        "tax": {
+          "value": 2.13,
+          "type": "money",
+          "raw_label": "Tax",
+          "confidence": 0.739
+        },
+        "discount": null,
+        "total": null
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Sub.Total: $1.99 $O.14",
+          "raw_label": "Sub.Total",
+          "extraction_method": "inline_kv"
+        },
+        "tax": {
+          "source_text": "Total: Tax: $2.13",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        },
+        "total": null
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "subtotal",
+      "explanation": "subtotal differs between baseline_raw ('$1.99 $O.14') and adaptive_preprocessed ('$1. 99').",
+      "values": {
+        "baseline_raw": "$1.99 $O.14",
+        "adaptive_preprocessed": "$1. 99"
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "Sub.Total: $1.99 $O.14",
+          "raw_label": "Sub.Total",
+          "extraction_method": "inline_kv"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "Sub. Total: $1. 99",
+          "raw_label": "Sub. Total",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "tax",
+      "explanation": "tax differs between baseline_raw (2.13) and adaptive_preprocessed ('$2. 13 $O. 14').",
+      "values": {
+        "baseline_raw": 2.13,
+        "adaptive_preprocessed": "$2. 13 $O. 14"
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "Total: Tax: $2.13",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "Tax: $2. 13 $O. 14",
+          "raw_label": "Tax",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "order_number": {
+      "source_text": "Order Number:761",
+      "raw_label": "Order Number",
+      "extraction_method": "inline_kv"
+    },
+    "register": {
+      "source_text": "Register:1 Tran Seq No 9761",
+      "raw_label": "Register",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "Cashier:Kyle w.",
+      "raw_label": "Cashier",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub.Total: $1.99 $O.14",
+      "raw_label": "Sub.Total",
+      "extraction_method": "inline_kv"
+    },
+    "tax": {
+      "source_text": "Total: Tax: $2.13",
+      "raw_label": "Tax",
+      "extraction_method": "inline_kv"
+    },
+    "discount_total": {
+      "source_text": "Discount Total: ($1.59)",
+      "raw_label": "Discount Total",
+      "extraction_method": "inline_kv"
+    },
+    "change": {
+      "source_text": "Change $0.00",
+      "raw_label": "Change",
+      "extraction_method": "spatial_columns"
+    },
+    "cash_exact_dollar": {
+      "source_text": "Cash Exact Dollar $2.13",
+      "raw_label": "Cash Exact Dollar",
+      "extraction_method": "spatial_columns"
+    },
+    "survey_code": {
+      "source_text": "Survey Code: 76101-39744-1301-0164",
+      "raw_label": "Survey Code",
+      "extraction_method": "inline_kv"
+    },
+    "franchisee": {
+      "source_text": "Franchisee:Please use PLU #201",
+      "raw_label": "Franchisee",
+      "extraction_method": "inline_kv"
+    },
+    "use_plu": {
+      "source_text": "Franchisee:Please use PLU #201",
+      "raw_label": "use PLU",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "Sanford,FL",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Dunkin Donuts/Baskin Robbins",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "1/1/2016",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "1:06:41 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "number": {
+      "source_text": "0Order Number : 761",
+      "raw_label": "Number",
+      "extraction_method": "inline_kv"
+    },
+    "ht_cof_md_origeind": {
+      "source_text": "Ht Cof MD Origeind 1. 99 1.59",
+      "raw_label": "Ht Cof MD Origeind",
+      "extraction_method": "spatial_columns"
+    },
+    "d708_free_muffin_w_p_muffin": {
+      "source_text": "D708 Free Muffin w/p Muffin (1. 59)",
+      "raw_label": "D708 Free Muffin w/p Muffin",
+      "extraction_method": "spatial_columns"
+    },
+    "plu": {
+      "source_text": "Franchisee:Pleaseuse PLU #201",
+      "raw_label": "PLU",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "baseline_raw",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 4.184,
+      "breakdown": {
+        "ocr_confidence": 1.684,
+        "field_completeness": 7.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -5.0,
+        "warning_penalty": 0.0,
+        "total": 4.184,
+        "non_null_fields": 14,
+        "priced_items": 0,
+        "math_check_status": "not_applicable",
+        "failed_rules": 2,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "number": {
+          "value": "761",
+          "type": "id",
+          "raw_label": "Number",
+          "confidence": 0.847
+        },
+        "register": {
+          "value": "1 Tran Seq No 9761",
+          "type": "string",
+          "raw_label": "Register",
+          "confidence": 0.815
+        },
+        "server": {
+          "value": "Kyle w",
+          "type": "string",
+          "raw_label": "Cashier",
+          "confidence": 0.752
+        },
+        "ht_cof_md_origeind": {
+          "value": "1. 99 1.59",
+          "type": "string",
+          "raw_label": "Ht Cof MD Origeind",
+          "confidence": 0.826
+        },
+        "d708_free_muffin_w_p_muffin": {
+          "value": "(1. 59)",
+          "type": "string",
+          "raw_label": "D708 Free Muffin w/p Muffin",
+          "confidence": 0.822
+        },
+        "subtotal": {
+          "value": "$1. 99",
+          "type": "string",
+          "raw_label": "Sub. Total",
+          "confidence": 0.804
+        },
+        "tax": {
+          "value": "$2. 13 $O. 14",
+          "type": "string",
+          "raw_label": "Tax",
+          "confidence": 0.755
+        },
+        "survey_code": {
+          "value": "76101-39744-1301-0164",
+          "type": "id",
+          "raw_label": "Survey Code",
+          "confidence": 0.901
+        },
+        "franchisee": {
+          "value": "Pleaseuse",
+          "type": "string",
+          "raw_label": "Franchisee",
+          "confidence": 0.887
+        },
+        "plu": {
+          "value": "201",
+          "type": "id",
+          "raw_label": "PLU",
+          "confidence": 0.887
+        },
+        "store_address": {
+          "value": "Sanford. FL",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.833
+        },
+        "store_name": {
+          "value": "Duikin Donuts/Baskin Robbins",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.882
+        },
+        "date": {
+          "value": "1/1/2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.938
+        },
+        "time": {
+          "value": "1:06:41 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.938
+        },
+        "items": {
+          "value": [
+            {
+              "discount": "Change",
+              "1_59": "$O. 00"
+            },
+            {
+              "discount": "Cash Exact Dollar",
+              "1_59": "$2. 13"
+            }
+          ],
+          "type": "table",
+          "raw_label": "Discount Total: Total : ($1.59)",
+          "confidence": 0.809,
+          "columns": {
+            "discount": "string",
+            "1_59": "string"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 8.356,
+      "breakdown": {
+        "ocr_confidence": 1.656,
+        "field_completeness": 7.5,
+        "line_items": 1.2,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 8.356,
+        "non_null_fields": 15,
+        "priced_items": 2,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "order_number": {
+          "value": "761",
+          "type": "id",
+          "raw_label": "Order Number",
+          "confidence": 0.844
+        },
+        "register": {
+          "value": "1 Tran Seq No 9761",
+          "type": "string",
+          "raw_label": "Register",
+          "confidence": 0.812
+        },
+        "server": {
+          "value": "Kyle w.",
+          "type": "string",
+          "raw_label": "Cashier",
+          "confidence": 0.805
+        },
+        "subtotal": {
+          "value": "$1.99 $O.14",
+          "type": "string",
+          "raw_label": "Sub.Total",
+          "confidence": 0.783
+        },
+        "tax": {
+          "value": 2.13,
+          "type": "money",
+          "raw_label": "Tax",
+          "confidence": 0.739
+        },
+        "discount_total": {
+          "value": "($1.59)",
+          "type": "string",
+          "raw_label": "Discount Total",
+          "confidence": 0.806
+        },
+        "change": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.783
+        },
+        "cash_exact_dollar": {
+          "value": 2.13,
+          "type": "money",
+          "raw_label": "Cash Exact Dollar",
+          "confidence": 0.818
+        },
+        "survey_code": {
+          "value": "76101-39744-1301-0164",
+          "type": "id",
+          "raw_label": "Survey Code",
+          "confidence": 0.887
+        },
+        "franchisee": {
+          "value": "Please",
+          "type": "string",
+          "raw_label": "Franchisee",
+          "confidence": 0.868
+        },
+        "use_plu": {
+          "value": "201",
+          "type": "id",
+          "raw_label": "use PLU",
+          "confidence": 0.868
+        },
+        "store_address": {
+          "value": "Sanford, FL",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.833
+        },
+        "store_name": {
+          "value": "Dunkin Donuts/Baskin Robbins",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.902
+        },
+        "date": {
+          "value": "1/1/2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.925
+        },
+        "time": {
+          "value": "1:06:41 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.925
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Ht Cof MD Origelnd",
+              "price": 1.59
+            },
+            {
+              "qty": 1,
+              "name": "D708 Free Muffinw/p Muffin (",
+              "price": 1.59
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.794,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Raw pass scored 8.356 vs preprocessed 4.184 (margin 4.172 > 0.5): more usable line items, higher OCR confidence and/or a passing math check.",
+    "merged_fields": [
+      "number",
+      "ht_cof_md_origeind",
+      "d708_free_muffin_w_p_muffin",
+      "plu"
+    ]
+  },
+  "extraction_confidence": 0.843,
+  "ocr_confidence": 0.828
+}

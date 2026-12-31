@@ -96,29 +96,42 @@ def _calculation(parts: list, printed: float, status: str) -> dict[str, Any]:
             "difference": round(float(printed) - expected, 2), "status": status}
 
 
-def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False) -> dict[str, Any]:
-    """Run schema, type, mathematical, and logical checks on an extracted receipt.
+def _unwrap_fields(fields: dict[str, Any]) -> tuple[dict[str, Any], set[str]]:
+    """Unwrap dynamic {value, type, raw_label, confidence} entries into flat values + money keys."""
+    flat: dict[str, Any] = {}
+    money_keys: set[str] = set(MONEY_FIELDS) | {"tips", "gratuity"}
+    for k, v in fields.items():
+        if isinstance(v, dict) and "value" in v:
+            flat[k] = v["value"]
+            if v.get("type") == "money":
+                money_keys.add(k)
+        else:
+            flat[k] = v
+    return flat, money_keys
 
-    Returns:
-        {"status": "PASSED" | "WARNING" | "FAILED", "failed_rules": [...], "warnings": [...], "messages": [...]}
+
+def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False) -> dict[str, Any]:
+    """Run dynamic schema, type, mathematical, and logical checks on an extracted receipt.
+
+    Checks items-to-subtotal and subtotal + tax + tips - discount == total
+    only when those fields actually exist on the receipt.
     """
     failed: list[str] = []
     warnings: list[str] = []
     messages: list[str] = []
     issues: list[dict[str, Any]] = []
 
-    # 1. Schema / required fields
-    for req in ("store_name", "total"):
-        if fields.get(req) is None:
-            warnings.append(f"{req}_missing")
-            messages.append(f"{req} is missing.")
-            _record_issue(issues, rule=f"{req}_missing", field=req, value=None,
-                          expected=f"{req} to be present",
-                          explanation=f"{req} is missing from the extracted receipt.",
-                          severity="medium")
+    raw_fields = fields
+    fields, money_keys = _unwrap_fields(raw_fields)
 
-    # 2. Type & non-negative money checks
-    for f in MONEY_FIELDS:
+    if not fields:
+        failed.append("no_fields_extracted")
+        messages.append("No fields were extracted from the receipt.")
+
+    # 1. Type & non-negative money checks for any money-typed field present
+    for f in money_keys:
+        if f not in fields:
+            continue
         val = fields.get(f)
         if val is None:
             continue
@@ -129,7 +142,7 @@ def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False
                           expected="a numeric amount",
                           explanation=f"{f} is not a number: {val!r}.",
                           severity="high")
-        elif val < 0:
+        elif val < 0 and f not in ("discount", "rounding"):
             failed.append(f"{f}_negative")
             messages.append(f"{f} is negative ({val}).")
             _record_issue(issues, rule=f"{f}_negative", field=f, value=val,
@@ -137,14 +150,15 @@ def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False
                           explanation=f"{f} is negative ({val}).",
                           severity="high")
 
-    # 3. Mathematical consistency: subtotal + tax + gratuity/service_charge - discount == total
+    # 3. Mathematical consistency: subtotal + tax + tips/gratuity + rounding - discount == total
     sub = fields.get("subtotal")
     tax = fields.get("tax")
-    grat = fields.get("gratuity") if isinstance(fields.get("gratuity"), (int, float)) else 0.0
+    tips = fields.get("tips") if fields.get("tips") is not None else fields.get("gratuity")
+    grat = tips if isinstance(tips, (int, float)) else 0.0
     disc = fields.get("discount") or 0.0
     rounding = fields.get("rounding") or 0.0
     total = fields.get("total")
-    math_status = "incomplete"
+    math_status = "not_applicable"
     calculation = None
 
     if isinstance(sub, (int, float)) and isinstance(total, (int, float)):
@@ -153,7 +167,8 @@ def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False
         full = [("Subtotal", sub), ("Tax", t), ("Gratuity", grat), ("Discount", -d), ("Rounding", rounding)]
         no_grat = [p for p in full if p[0] != "Gratuity"]
         parts = full
-        close = lambda p: abs(sum(x for _, x in p) - total) <= 0.05
+        tol = 0.50 if float(total).is_integer() else 0.05
+        close = lambda p: abs(sum(x for _, x in p) - total) <= tol
         if close(full):
             math_status = "ok"
         elif close(no_grat):
@@ -192,21 +207,17 @@ def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False
             failed.append("tax_exceeds_reasonable_rate")
             messages.append(f"Tax {tax:.2f} exceeds 40% of subtotal {sub:.2f}.")
 
-    # 5. Item sum vs subtotal check (only when items all have prices)
+    # 5. Item sum vs subtotal check (only when both items and subtotal exist)
     items = fields.get("items") or []
-    if "items" in fields and not items:
-        if fields.get("store_name") is None and fields.get("total") is None:
-            failed.append("insufficient_receipt_fields")
-            messages.append("Receipt extraction produced no store_name, total, or line items.")
-        else:
-            warnings.append("no_items_extracted")
-            messages.append("No line items were extracted from the receipt.")
-            if fields.get("date") is None and fields.get("store_address") is None:
-                warnings.append("sparse_receipt_extraction")
-                messages.append("Key receipt context (items, date, store_address) is missing.")
-    priced_items = [it for it in items if isinstance(it.get("price"), (int, float))]
+    priced_items = [
+        it for it in items
+        if isinstance(it, dict) and isinstance(it.get("price") if it.get("price") is not None else it.get("amount"), (int, float))
+    ]
     if isinstance(sub, (int, float)) and priced_items and len(priced_items) == len(items):
-        item_sum = round(sum(float(it["price"]) for it in priced_items), 2)
+        item_sum = round(
+            sum(float(it.get("price") if it.get("price") is not None else it.get("amount")) for it in priced_items),
+            2,
+        )
         if abs(item_sum - sub) > 0.50:
             warnings.append("items_sum_differs_from_subtotal")
             messages.append(f"Item sum {item_sum:.2f} differs from subtotal {sub:.2f}.")

@@ -1,0 +1,636 @@
+{
+  "file": "test_40.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "baseline_raw",
+  "num_pages": 1,
+  "num_lines": 17,
+  "elapsed_ms": 2743.6,
+  "avg_source_confidence": 0.787,
+  "input_quality": {
+    "width": 205,
+    "height": 450,
+    "mean_brightness": 200.03,
+    "contrast": 21.14,
+    "bg_std": 6.37,
+    "blur_var": 1870.14,
+    "noise_est": 43.25,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.69
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "promoted_raw_on_score"
+  ],
+  "fields": {
+    "subtotal": {
+      "value": 59.6,
+      "type": "money",
+      "raw_label": "Subtotal",
+      "confidence": 0.709
+    },
+    "total": {
+      "value": 69.6,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.81
+    },
+    "cash_tendered": {
+      "value": 69.6,
+      "type": "money",
+      "raw_label": "Cash",
+      "confidence": 0.778
+    },
+    "change": {
+      "value": 0.0,
+      "type": "money",
+      "raw_label": "Change",
+      "confidence": 0.771
+    },
+    "docket_number": {
+      "value": "32",
+      "type": "id",
+      "raw_label": "Docket Number",
+      "confidence": 0.835
+    },
+    "store_name": {
+      "value": "Royal Hotel",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.868
+    },
+    "date": {
+      "value": "30-DEC-2016",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.869
+    },
+    "time": {
+      "value": "12:58 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.869
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "ensMain",
+          "price": 69.6
+        },
+        {
+          "qty": 1,
+          "name": "ChickAvocado Foc",
+          "price": 16.9
+        },
+        {
+          "qty": 1,
+          "name": "Vengie Burger",
+          "price": 14.9
+        },
+        {
+          "qty": 1,
+          "name": "Chicken Supreme",
+          "price": 625.9
+        },
+        {
+          "qty": 1,
+          "name": "Lunch Special2 Chips+ Salad ChipstSalad",
+          "price": 611.9
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.769,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "main": {
+      "value": 569.6,
+      "type": "money",
+      "raw_label": "Main",
+      "confidence": 0.701
+    },
+    "docket_namber": {
+      "value": "32",
+      "type": "id",
+      "raw_label": "Docket Namber",
+      "confidence": 0.777
+    }
+  },
+  "generated_schema": {
+    "subtotal": "money",
+    "total": "money",
+    "cash_tendered": "money",
+    "change": "money",
+    "docket_number": "id",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "subtotal": 0.751,
+    "total": 0.849,
+    "cash_tendered": 0.836,
+    "change": 0.862,
+    "docket_number": 0.733,
+    "store_name": 0.826,
+    "date": 0.901,
+    "time": 0.901,
+    "main": 0.834,
+    "docket_namber": 0.839
+  },
+  "overall_confidence": 0.833,
+  "confidence_breakdown": {
+    "subtotal": {
+      "source_ocr": 0.709,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.571,
+      "input_quality": 0.69,
+      "final_score": 0.751,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.71); multi-pass disagreement (0.57)"
+    },
+    "total": {
+      "source_ocr": 0.81,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.857,
+      "input_quality": 0.69,
+      "final_score": 0.849,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "cash_tendered": {
+      "source_ocr": 0.778,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.857,
+      "input_quality": 0.69,
+      "final_score": 0.836,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "change": {
+      "source_ocr": 0.771,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.69,
+      "final_score": 0.862,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "docket_number": {
+      "source_ocr": 0.835,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.69,
+      "final_score": 0.733,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_name": {
+      "source_ocr": 0.868,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.625,
+      "input_quality": 0.69,
+      "final_score": 0.826,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.62)"
+    },
+    "date": {
+      "source_ocr": 0.869,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.69,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.869,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.69,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "main": {
+      "source_ocr": 0.701,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.69,
+      "final_score": 0.834,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.70)"
+    },
+    "docket_namber": {
+      "source_ocr": 0.777,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.69,
+      "final_score": 0.839,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 59.6
+        }
+      ],
+      "expected": 59.6,
+      "printed": 69.6,
+      "difference": 10.0,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax"
+    ],
+    "warnings": [
+      "items_sum_differs_from_subtotal"
+    ],
+    "messages": [
+      "Total 69.60 does not match the calculated 59.60 (difference +10.00).",
+      "Item sum 1339.20 differs from subtotal 59.60."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 69.60 does not match the calculated 59.60 (difference +10.00).",
+      "values": {
+        "subtotal": {
+          "value": 59.6,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.709
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 69.6,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.81
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Subtotal $59.60",
+          "raw_label": "Subtotal",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "Total $69.60",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "subtotal",
+      "explanation": "subtotal differs between baseline_raw (59.6) and adaptive_preprocessed (869.6).",
+      "values": {
+        "baseline_raw": 59.6,
+        "adaptive_preprocessed": 869.6
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "Subtotal $59.60",
+          "raw_label": "Subtotal",
+          "extraction_method": "spatial_columns"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "subtotal 869.60",
+          "raw_label": "subtotal",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "total",
+      "explanation": "total differs between baseline_raw (69.6) and adaptive_preprocessed (569.6).",
+      "values": {
+        "baseline_raw": 69.6,
+        "adaptive_preprocessed": 569.6
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "Total $69.60",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "Total 569.60",
+          "raw_label": "Total",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "subtotal": {
+      "source_text": "Subtotal $59.60",
+      "raw_label": "Subtotal",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total $69.60",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "cash_tendered": {
+      "source_text": "Cash $69.60",
+      "raw_label": "Cash",
+      "extraction_method": "spatial_columns"
+    },
+    "change": {
+      "source_text": "Change $0.00",
+      "raw_label": "Change",
+      "extraction_method": "spatial_columns"
+    },
+    "docket_number": {
+      "source_text": "Docket Number: 32",
+      "raw_label": "Docket Number",
+      "extraction_method": "inline_kv"
+    },
+    "store_name": {
+      "source_text": "Royal Hotel",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "30-DEC-2016",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "12:58 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "5 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "main": {
+      "source_text": "Main 569.60",
+      "raw_label": "Main",
+      "extraction_method": "spatial_columns"
+    },
+    "docket_namber": {
+      "source_text": "Docket Namber:32",
+      "raw_label": "Docket Namber",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "baseline_raw",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 1.926,
+      "breakdown": {
+        "ocr_confidence": 1.526,
+        "field_completeness": 4.5,
+        "line_items": 2.4,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -5.0,
+        "warning_penalty": -0.5,
+        "total": 1.926,
+        "non_null_fields": 9,
+        "priced_items": 4,
+        "math_check_status": "mismatch",
+        "failed_rules": 2,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "main": {
+          "value": 569.6,
+          "type": "money",
+          "raw_label": "Main",
+          "confidence": 0.701
+        },
+        "subtotal": {
+          "value": 869.6,
+          "type": "money",
+          "raw_label": "subtotal",
+          "confidence": 0.798
+        },
+        "total": {
+          "value": 569.6,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.781
+        },
+        "cash_tendered": {
+          "value": 569.6,
+          "type": "money",
+          "raw_label": "Cash",
+          "confidence": 0.754
+        },
+        "change": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.743
+        },
+        "docket_namber": {
+          "value": "32",
+          "type": "id",
+          "raw_label": "Docket Namber",
+          "confidence": 0.777
+        },
+        "store_name": {
+          "value": "Welcame To The Royal Hotel",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.827
+        },
+        "date": {
+          "value": "30-DEC-2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "time": {
+          "value": "12:58 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "ChrckAvocado Foc",
+              "price": 16.9
+            },
+            {
+              "qty": 1,
+              "name": "Vepgie Burger",
+              "price": 14.9
+            },
+            {
+              "qty": 1,
+              "name": "Chicken Suprewe ChipsSalad",
+              "price": 25.9
+            },
+            {
+              "qty": 1,
+              "name": "Lunch Special2 Chipst Salad",
+              "price": 11.9
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.725,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 4.574,
+      "breakdown": {
+        "ocr_confidence": 1.574,
+        "field_completeness": 4.0,
+        "line_items": 3.0,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": -0.5,
+        "total": 4.574,
+        "non_null_fields": 8,
+        "priced_items": 5,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "subtotal": {
+          "value": 59.6,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.709
+        },
+        "total": {
+          "value": 69.6,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.81
+        },
+        "cash_tendered": {
+          "value": 69.6,
+          "type": "money",
+          "raw_label": "Cash",
+          "confidence": 0.778
+        },
+        "change": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.771
+        },
+        "docket_number": {
+          "value": "32",
+          "type": "id",
+          "raw_label": "Docket Number",
+          "confidence": 0.835
+        },
+        "store_name": {
+          "value": "Royal Hotel",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.868
+        },
+        "date": {
+          "value": "30-DEC-2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.869
+        },
+        "time": {
+          "value": "12:58 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.869
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "ensMain",
+              "price": 69.6
+            },
+            {
+              "qty": 1,
+              "name": "ChickAvocado Foc",
+              "price": 16.9
+            },
+            {
+              "qty": 1,
+              "name": "Vengie Burger",
+              "price": 14.9
+            },
+            {
+              "qty": 1,
+              "name": "Chicken Supreme",
+              "price": 625.9
+            },
+            {
+              "qty": 1,
+              "name": "Lunch Special2 Chips+ Salad ChipstSalad",
+              "price": 611.9
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.769,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Raw pass scored 4.574 vs preprocessed 1.926 (margin 2.648 > 0.5): more usable line items, higher OCR confidence and/or a passing math check.",
+    "merged_fields": [
+      "main",
+      "docket_namber"
+    ]
+  },
+  "extraction_confidence": 0.833,
+  "ocr_confidence": 0.787
+}

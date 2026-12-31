@@ -1,0 +1,657 @@
+{
+  "file": "test_10.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 18,
+  "elapsed_ms": 3449.8,
+  "avg_source_confidence": 0.812,
+  "input_quality": {
+    "width": 457,
+    "height": 450,
+    "mean_brightness": 160.76,
+    "contrast": 53.68,
+    "bg_std": 32.0,
+    "blur_var": 6601.8,
+    "noise_est": 81.25,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.81
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast",
+    "deskew_+0.8deg"
+  ],
+  "fields": {
+    "middleton_wi": {
+      "value": "53562",
+      "type": "id",
+      "raw_label": "MIDDLETON. WI",
+      "confidence": 0.853
+    },
+    "phone": {
+      "value": "608-827-8898",
+      "type": "phone",
+      "raw_label": "TEL",
+      "confidence": 0.915
+    },
+    "re_printing": {
+      "value": "3",
+      "type": "id",
+      "raw_label": "Re-Printing",
+      "confidence": 0.868
+    },
+    "date": {
+      "value": "07-03-2016",
+      "type": "date",
+      "raw_label": "Date",
+      "confidence": 0.794
+    },
+    "time": {
+      "value": "# 33",
+      "type": "string",
+      "raw_label": "Time",
+      "confidence": 0.794
+    },
+    "server": {
+      "value": "IVAN-2",
+      "type": "id",
+      "raw_label": "Server",
+      "confidence": 0.808
+    },
+    "no_of_guest": {
+      "value": "1",
+      "type": "id",
+      "raw_label": "No. of Guest",
+      "confidence": 0.848
+    },
+    "amount": {
+      "value": 85.9,
+      "type": "money",
+      "raw_label": "Amount",
+      "confidence": 0.809
+    },
+    "store_address": {
+      "value": "I6IO DEMING WAY, MIDDLETON. WI 53562",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.785
+    },
+    "store_name": {
+      "value": "FUJI SUSHI & HIBACHI",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.91
+    },
+    "table": {
+      "value": "T11",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.896
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "SU / SACombo",
+          "price": 29.95
+        },
+        {
+          "qty": 1,
+          "name": "Miso Soup",
+          "price": 2.5
+        },
+        {
+          "qty": 1,
+          "name": "Garden Salad",
+          "price": 3.0
+        },
+        {
+          "qty": 1,
+          "name": "KJ Cabernet--Bottle",
+          "price": 36.0
+        },
+        {
+          "qty": 1,
+          "name": "A6 Gyoza",
+          "price": 5.95
+        },
+        {
+          "qty": 1,
+          "name": "A15 Grilled Salmon",
+          "price": 8.5
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.779,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "dine_in": {
+      "value": "Re-Printing 3",
+      "type": "string",
+      "raw_label": "Dine In",
+      "confidence": 0.844
+    }
+  },
+  "generated_schema": {
+    "middleton_wi": "id",
+    "phone": "phone",
+    "re_printing": "id",
+    "date": "date",
+    "time": "string",
+    "server": "id",
+    "no_of_guest": "id",
+    "amount": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "table": "id",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "dine_in": "string"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "middleton_wi": 0.758,
+    "phone": 0.938,
+    "re_printing": 0.764,
+    "date": 0.864,
+    "time": 0.764,
+    "server": 0.895,
+    "no_of_guest": 0.886,
+    "amount": 0.895,
+    "store_address": 0.865,
+    "store_name": 0.935,
+    "table": 0.93,
+    "dine_in": 0.884
+  },
+  "overall_confidence": 0.865,
+  "confidence_breakdown": {
+    "middleton_wi": {
+      "source_ocr": 0.853,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.81,
+      "final_score": 0.758,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "phone": {
+      "source_ocr": 0.915,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.81,
+      "final_score": 0.938,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "re_printing": {
+      "source_ocr": 0.868,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.81,
+      "final_score": 0.764,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "date": {
+      "source_ocr": 0.794,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.875,
+      "input_quality": 0.81,
+      "final_score": 0.864,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.794,
+      "format_match": 0.5,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.81,
+      "final_score": 0.764,
+      "is_uncertain": false,
+      "reason": "weak format match (0.50)"
+    },
+    "server": {
+      "source_ocr": 0.808,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.81,
+      "final_score": 0.895,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "no_of_guest": {
+      "source_ocr": 0.848,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.81,
+      "final_score": 0.886,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "amount": {
+      "source_ocr": 0.809,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.81,
+      "final_score": 0.895,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.785,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.897,
+      "input_quality": 0.81,
+      "final_score": 0.865,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.91,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.81,
+      "final_score": 0.935,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.896,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.81,
+      "final_score": 0.93,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "dine_in": {
+      "source_ocr": 0.844,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.81,
+      "final_score": 0.884,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "WARNING",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [
+      "time_invalid_format"
+    ],
+    "messages": [
+      "Time '# 33' could not be parsed as a clock time."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "date",
+      "explanation": "date differs between adaptive_preprocessed ('07-03-2016') and baseline_raw ('07-03-201o').",
+      "values": {
+        "adaptive_preprocessed": "07-03-2016",
+        "baseline_raw": "07-03-201o"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "Date: 07-03-2016 Time: 6:04PM # 33",
+          "raw_label": "Date",
+          "extraction_method": "inline_kv"
+        },
+        "baseline_raw": {
+          "source_text": "Date:07-03-201o Time:0:04PM #33",
+          "raw_label": "Date",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "middleton_wi": {
+      "source_text": "MIDDLETON. WI 53562",
+      "raw_label": "MIDDLETON. WI",
+      "extraction_method": "label_trailing_value"
+    },
+    "phone": {
+      "source_text": "TEL:608-827-8898",
+      "raw_label": "TEL",
+      "extraction_method": "inline_kv"
+    },
+    "re_printing": {
+      "source_text": "Re-Printing 3",
+      "raw_label": "Re-Printing",
+      "extraction_method": "label_trailing_value"
+    },
+    "date": {
+      "source_text": "Date: 07-03-2016 Time: 6:04PM # 33",
+      "raw_label": "Date",
+      "extraction_method": "inline_kv"
+    },
+    "time": {
+      "source_text": "Date: 07-03-2016 Time: 6:04PM # 33",
+      "raw_label": "Time",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "Server: IVAN-2",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "no_of_guest": {
+      "source_text": "No. of Guest : 1",
+      "raw_label": "No. of Guest",
+      "extraction_method": "inline_kv"
+    },
+    "amount": {
+      "source_text": "Amount : 85.90",
+      "raw_label": "Amount",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "I6IO DEMING WAY, MIDDLETON. WI 53562",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "FUJI SUSHI & HIBACHI",
+      "extraction_method": "position_pattern"
+    },
+    "table": {
+      "source_text": "T11",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "6 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "dine_in": {
+      "source_text": "Dine In Re-Printing 3",
+      "raw_label": "Dine In",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 10.724,
+      "breakdown": {
+        "ocr_confidence": 1.624,
+        "field_completeness": 5.5,
+        "line_items": 3.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": -0.5,
+        "total": 10.724,
+        "non_null_fields": 11,
+        "priced_items": 6,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "middleton_wi": {
+          "value": "53562",
+          "type": "id",
+          "raw_label": "MIDDLETON. WI",
+          "confidence": 0.853
+        },
+        "phone": {
+          "value": "608-827-8898",
+          "type": "phone",
+          "raw_label": "TEL",
+          "confidence": 0.915
+        },
+        "re_printing": {
+          "value": "3",
+          "type": "id",
+          "raw_label": "Re-Printing",
+          "confidence": 0.868
+        },
+        "date": {
+          "value": "07-03-2016",
+          "type": "date",
+          "raw_label": "Date",
+          "confidence": 0.794
+        },
+        "time": {
+          "value": "# 33",
+          "type": "string",
+          "raw_label": "Time",
+          "confidence": 0.794
+        },
+        "server": {
+          "value": "IVAN-2",
+          "type": "id",
+          "raw_label": "Server",
+          "confidence": 0.808
+        },
+        "no_of_guest": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "No. of Guest",
+          "confidence": 0.848
+        },
+        "amount": {
+          "value": 85.9,
+          "type": "money",
+          "raw_label": "Amount",
+          "confidence": 0.809
+        },
+        "store_address": {
+          "value": "I6IO DEMING WAY, MIDDLETON. WI 53562",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.785
+        },
+        "store_name": {
+          "value": "FUJI SUSHI & HIBACHI",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.91
+        },
+        "table": {
+          "value": "T11",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.896
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "SU / SACombo",
+              "price": 29.95
+            },
+            {
+              "qty": 1,
+              "name": "Miso Soup",
+              "price": 2.5
+            },
+            {
+              "qty": 1,
+              "name": "Garden Salad",
+              "price": 3.0
+            },
+            {
+              "qty": 1,
+              "name": "KJ Cabernet--Bottle",
+              "price": 36.0
+            },
+            {
+              "qty": 1,
+              "name": "A6 Gyoza",
+              "price": 5.95
+            },
+            {
+              "qty": 1,
+              "name": "A15 Grilled Salmon",
+              "price": 8.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.779,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 10.256,
+      "breakdown": {
+        "ocr_confidence": 1.656,
+        "field_completeness": 5.0,
+        "line_items": 3.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": -0.5,
+        "total": 10.256,
+        "non_null_fields": 10,
+        "priced_items": 6,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "phone": {
+          "value": "608-827-8898",
+          "type": "phone",
+          "raw_label": "TEL",
+          "confidence": 0.877
+        },
+        "dine_in": {
+          "value": "Re-Printing 3",
+          "type": "string",
+          "raw_label": "Dine In",
+          "confidence": 0.844
+        },
+        "date": {
+          "value": "07-03-201o",
+          "type": "id",
+          "raw_label": "Date",
+          "confidence": 0.804
+        },
+        "time": {
+          "value": "#33",
+          "type": "string",
+          "raw_label": "Time",
+          "confidence": 0.804
+        },
+        "no_of_guest": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "No.of Guest",
+          "confidence": 0.827
+        },
+        "amount": {
+          "value": 85.9,
+          "type": "money",
+          "raw_label": "Amount",
+          "confidence": 0.8
+        },
+        "store_address": {
+          "value": "1610 DEMINGWAY, MIDDLETON, WI 53562",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "store_name": {
+          "value": "FUJI SUSHI & HIBACHI",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.865
+        },
+        "server": {
+          "value": "IVAN-2",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.788
+        },
+        "table": {
+          "value": "T11",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.841
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "SU/SACombo",
+              "price": 29.95
+            },
+            {
+              "qty": 1,
+              "name": "Miso Soup",
+              "price": 2.5
+            },
+            {
+              "qty": 1,
+              "name": "Garden Salad",
+              "price": 3.0
+            },
+            {
+              "qty": 1,
+              "name": "KJ Cabermet--Bottle",
+              "price": 36.0
+            },
+            {
+              "qty": 1,
+              "name": "1A6Gyoza",
+              "price": 5.95
+            },
+            {
+              "qty": 1,
+              "name": "1A15Grilled Salmon",
+              "price": 8.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.824,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 10.724 vs raw 10.256 (margin -0.468 <= 0.5 threshold).",
+    "merged_fields": [
+      "dine_in"
+    ]
+  },
+  "extraction_confidence": 0.865,
+  "ocr_confidence": 0.812
+}

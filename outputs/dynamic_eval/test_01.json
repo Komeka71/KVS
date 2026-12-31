@@ -1,0 +1,636 @@
+{
+  "file": "test_01.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 18,
+  "elapsed_ms": 6524.4,
+  "avg_source_confidence": 0.805,
+  "input_quality": {
+    "width": 338,
+    "height": 450,
+    "mean_brightness": 131.72,
+    "contrast": 22.97,
+    "bg_std": 13.51,
+    "blur_var": 1099.06,
+    "noise_est": 33.15,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.698
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "deskew_-1.8deg"
+  ],
+  "fields": {
+    "phone": {
+      "value": "99658243",
+      "type": "phone",
+      "raw_label": "TEL",
+      "confidence": 0.835
+    },
+    "gstin": {
+      "value": "10246938W",
+      "type": "id",
+      "raw_label": "VATNO",
+      "confidence": 0.833
+    },
+    "table": {
+      "value": "54",
+      "type": "id",
+      "raw_label": "TABLE",
+      "confidence": 0.829
+    },
+    "subtotal": {
+      "value": 42.4,
+      "type": "money",
+      "raw_label": "Gross Anmount",
+      "confidence": 0.799
+    },
+    "discount": {
+      "value": 0.0,
+      "type": "money",
+      "raw_label": "Discount Ancunt",
+      "confidence": 0.798
+    },
+    "total": {
+      "value": 42.4,
+      "type": "money",
+      "raw_label": "TOTALAMOUNT",
+      "confidence": 0.817
+    },
+    "store_address": {
+      "value": "POTAMOS LIOPETRIOY",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.835
+    },
+    "store_name": {
+      "value": "POTAMOS SEA FOOD RESTAURANT",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.835
+    },
+    "date": {
+      "value": "05/04/2015",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.872
+    },
+    "time": {
+      "value": "13:33:23",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.872
+    },
+    "server": {
+      "value": "Cashier",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.844
+    },
+    "items": {
+      "value": [
+        {
+          "name": "Fresh Fish 250g",
+          "price": 14.5,
+          "price_2": 14.5
+        },
+        {
+          "name": "Fresh Kalamari La",
+          "price": 15.9,
+          "price_2": 15.9
+        },
+        {
+          "name": "Cyprlot Village S",
+          "price": 6.5,
+          "price_2": 6.5
+        },
+        {
+          "name": "Tahini",
+          "price": 2.0,
+          "price_2": 2.0
+        },
+        {
+          "name": "Keo63cl",
+          "price": 3.5,
+          "price_2": 3.5
+        }
+      ],
+      "type": "table",
+      "raw_label": "Iten Qty/grPrice Total",
+      "confidence": 0.785,
+      "columns": {
+        "name": "string",
+        "price": "money",
+        "price_2": "money"
+      }
+    },
+    "tax": {
+      "value": 3.5,
+      "type": "money",
+      "raw_label": "VATAmountInc.",
+      "confidence": 0.89
+    }
+  },
+  "generated_schema": {
+    "phone": "phone",
+    "gstin": "id",
+    "table": "id",
+    "subtotal": "money",
+    "discount": "money",
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "name": "string",
+      "price": "money",
+      "price_2": "money"
+    },
+    "tax": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "phone": 0.889,
+    "gstin": 0.863,
+    "table": 0.886,
+    "subtotal": 0.874,
+    "discount": 0.874,
+    "total": 0.881,
+    "store_address": 0.889,
+    "store_name": 0.889,
+    "date": 0.903,
+    "time": 0.903,
+    "server": 0.864,
+    "tax": 0.911
+  },
+  "overall_confidence": 0.885,
+  "confidence_breakdown": {
+    "phone": {
+      "source_ocr": 0.835,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "gstin": {
+      "source_ocr": 0.833,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.863,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.829,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.886,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.799,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.874,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "discount": {
+      "source_ocr": 0.798,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.874,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.817,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.881,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.835,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.835,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.872,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.903,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.872,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.903,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.844,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.857,
+      "input_quality": 0.698,
+      "final_score": 0.864,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.89,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.698,
+      "final_score": 0.911,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "tax_inclusive",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal (tax included)",
+          "amount": 42.4
+        }
+      ],
+      "expected": 42.4,
+      "printed": 42.4,
+      "difference": 0.0,
+      "status": "tax_inclusive"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "phone": {
+      "source_text": "POTAM05 L10PETR10Y - TEL: 99658243",
+      "raw_label": "TEL",
+      "extraction_method": "inline_kv"
+    },
+    "gstin": {
+      "source_text": "VATNO:10246938W",
+      "raw_label": "VATNO",
+      "extraction_method": "inline_kv"
+    },
+    "table": {
+      "source_text": "TABLE:54",
+      "raw_label": "TABLE",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Gross Anmount: 42.40",
+      "raw_label": "Gross Anmount",
+      "extraction_method": "inline_kv"
+    },
+    "discount": {
+      "source_text": "Discount Ancunt: 0.00",
+      "raw_label": "Discount Ancunt",
+      "extraction_method": "inline_kv"
+    },
+    "total": {
+      "source_text": "TOTALAMOUNT 42.40",
+      "raw_label": "TOTALAMOUNT",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "POTAMOS LIOPETRIOY",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "POTAMOS SEA FOOD RESTAURANT",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "05/04/2015",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "13:33:23",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "Cashier",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "5 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "tax": {
+      "source_text": "VATAmountInc.:3.50",
+      "raw_label": "VATAmountInc.",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 12.61,
+      "breakdown": {
+        "ocr_confidence": 1.61,
+        "field_completeness": 5.5,
+        "line_items": 3.0,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 12.61,
+        "non_null_fields": 11,
+        "priced_items": 5,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "phone": {
+          "value": "99658243",
+          "type": "phone",
+          "raw_label": "TEL",
+          "confidence": 0.835
+        },
+        "gstin": {
+          "value": "10246938W",
+          "type": "id",
+          "raw_label": "VATNO",
+          "confidence": 0.833
+        },
+        "table": {
+          "value": "54",
+          "type": "id",
+          "raw_label": "TABLE",
+          "confidence": 0.829
+        },
+        "subtotal": {
+          "value": 42.4,
+          "type": "money",
+          "raw_label": "Gross Anmount",
+          "confidence": 0.799
+        },
+        "discount": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Discount Ancunt",
+          "confidence": 0.798
+        },
+        "total": {
+          "value": 42.4,
+          "type": "money",
+          "raw_label": "TOTALAMOUNT",
+          "confidence": 0.817
+        },
+        "store_address": {
+          "value": "POTAMOS LIOPETRIOY",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.835
+        },
+        "store_name": {
+          "value": "POTAMOS SEA FOOD RESTAURANT",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.835
+        },
+        "date": {
+          "value": "05/04/2015",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.872
+        },
+        "time": {
+          "value": "13:33:23",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.872
+        },
+        "server": {
+          "value": "Cashier",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.844
+        },
+        "items": {
+          "value": [
+            {
+              "name": "Fresh Fish 250g",
+              "price": 14.5,
+              "price_2": 14.5
+            },
+            {
+              "name": "Fresh Kalamari La",
+              "price": 15.9,
+              "price_2": 15.9
+            },
+            {
+              "name": "Cyprlot Village S",
+              "price": 6.5,
+              "price_2": 6.5
+            },
+            {
+              "name": "Tahini",
+              "price": 2.0,
+              "price_2": 2.0
+            },
+            {
+              "name": "Keo63cl",
+              "price": 3.5,
+              "price_2": 3.5
+            }
+          ],
+          "type": "table",
+          "raw_label": "Iten Qty/grPrice Total",
+          "confidence": 0.785,
+          "columns": {
+            "name": "string",
+            "price": "money",
+            "price_2": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 11.144,
+      "breakdown": {
+        "ocr_confidence": 1.644,
+        "field_completeness": 6.0,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.144,
+        "non_null_fields": 12,
+        "priced_items": 5,
+        "math_check_status": "tax_inclusive",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "phone": {
+          "value": "99658243",
+          "type": "phone",
+          "raw_label": "TEL",
+          "confidence": 0.858
+        },
+        "server": {
+          "value": "Cashler",
+          "type": "string",
+          "raw_label": "Cashier",
+          "confidence": 0.855
+        },
+        "gstin": {
+          "value": "10246938W",
+          "type": "id",
+          "raw_label": "VATNO",
+          "confidence": 0.849
+        },
+        "table": {
+          "value": "54",
+          "type": "id",
+          "raw_label": "TABLE",
+          "confidence": 0.842
+        },
+        "subtotal": {
+          "value": 42.4,
+          "type": "money",
+          "raw_label": "Gross Anount",
+          "confidence": 0.826
+        },
+        "discount": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Discount Anount",
+          "confidence": 0.842
+        },
+        "total": {
+          "value": 42.4,
+          "type": "money",
+          "raw_label": "TOTAL AMOUNT",
+          "confidence": 0.837
+        },
+        "tax": {
+          "value": 3.5,
+          "type": "money",
+          "raw_label": "VATAmountInc.",
+          "confidence": 0.89
+        },
+        "store_address": {
+          "value": "POTAMOSLIOPETRIOY",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.858
+        },
+        "store_name": {
+          "value": "POTAMOS SEA FOOD RESTAURANT",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.817
+        },
+        "date": {
+          "value": "05/04/2015",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.919
+        },
+        "time": {
+          "value": "13:33:23",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.919
+        },
+        "items": {
+          "value": [
+            {
+              "name": "FreshFish250g",
+              "price": 14.5,
+              "price_2": 14.5
+            },
+            {
+              "name": "Fresh Kalamari La",
+              "price": 15.9,
+              "price_2": 15.9
+            },
+            {
+              "name": "Cyprlot Village S",
+              "price": 6.5,
+              "price_2": 6.5
+            },
+            {
+              "name": "Tahini",
+              "price": 2.0,
+              "price_2": 2.0
+            },
+            {
+              "name": "Keo63cl",
+              "price": 3.5,
+              "price_2": 3.5
+            }
+          ],
+          "type": "table",
+          "raw_label": "Iten Qty/grPrice Total",
+          "confidence": 0.798,
+          "columns": {
+            "name": "id",
+            "price": "money",
+            "price_2": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 12.61 vs raw 11.144 (margin -1.466 <= 0.5 threshold).",
+    "merged_fields": [
+      "tax"
+    ]
+  },
+  "extraction_confidence": 0.885,
+  "ocr_confidence": 0.805
+}

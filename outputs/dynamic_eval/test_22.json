@@ -1,0 +1,718 @@
+{
+  "file": "test_22.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 3602.7,
+  "avg_source_confidence": 0.842,
+  "input_quality": {
+    "width": 540,
+    "height": 960,
+    "mean_brightness": 188.39,
+    "contrast": 39.04,
+    "bg_std": 17.04,
+    "blur_var": 774.81,
+    "noise_est": 27.84,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.877
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "sandton_tel": {
+      "value": "011 783 2200",
+      "type": "phone",
+      "raw_label": "SANDTON TEL",
+      "confidence": 0.86
+    },
+    "tax_inv_no": {
+      "value": "1",
+      "type": "id",
+      "raw_label": "Tax Inv No",
+      "confidence": 0.78
+    },
+    "covers": {
+      "value": "1",
+      "type": "id",
+      "raw_label": "Covers",
+      "confidence": 0.734
+    },
+    "server": {
+      "value": "Blade",
+      "type": "string",
+      "raw_label": "STAFF",
+      "confidence": 0.779
+    },
+    "table": {
+      "value": "100",
+      "type": "id",
+      "raw_label": "Table",
+      "confidence": 0.854
+    },
+    "total": {
+      "value": "R201150.00",
+      "type": "id",
+      "raw_label": "Total",
+      "confidence": 0.923
+    },
+    "store_address": {
+      "value": "24 FREDMAN DRIVE",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.869
+    },
+    "store_name": {
+      "value": "TABOO GREY GOOSE BAR",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.696
+    },
+    "phone": {
+      "value": "011 783 2200",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.86
+    },
+    "date": {
+      "value": "29 November 2017",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.858
+    },
+    "time": {
+      "value": "15:23",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.858
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 4,
+          "name": "AceGold",
+          "price": 44800.0
+        },
+        {
+          "qty": 7,
+          "name": "DomPB1anc",
+          "price": 39900.0
+        },
+        {
+          "qty": 5,
+          "name": "Moet Nectar M",
+          "price": 19000.0
+        },
+        {
+          "qty": 2,
+          "name": "Cristal Blan",
+          "price": 22400.0
+        },
+        {
+          "qty": 7,
+          "name": "BTLCir0c",
+          "price": 11550.0
+        },
+        {
+          "qty": 10,
+          "name": "Luc Belaire R",
+          "price": 15000.0
+        },
+        {
+          "qty": 4,
+          "name": "BTL Johnnie B",
+          "price": 36000.0
+        },
+        {
+          "qty": 5,
+          "name": "VeuveRich",
+          "price": 12500.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.863,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "sandtontel": {
+      "value": "011783 2200",
+      "type": "string",
+      "raw_label": "SANDTONTEL",
+      "confidence": 0.893
+    },
+    "taxinvno": {
+      "value": "1",
+      "type": "id",
+      "raw_label": "TaxInvNo",
+      "confidence": 0.85
+    }
+  },
+  "generated_schema": {
+    "sandton_tel": "phone",
+    "tax_inv_no": "id",
+    "covers": "id",
+    "server": "string",
+    "table": "id",
+    "total": "id",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "sandtontel": "string",
+    "taxinvno": "id"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "sandton_tel": 0.796,
+    "tax_inv_no": 0.739,
+    "covers": 0.85,
+    "server": 0.893,
+    "table": 0.923,
+    "total": 0.591,
+    "store_address": 0.929,
+    "store_name": 0.86,
+    "phone": 0.926,
+    "date": 0.925,
+    "time": 0.925,
+    "sandtontel": 0.914,
+    "taxinvno": 0.897
+  },
+  "overall_confidence": 0.859,
+  "confidence_breakdown": {
+    "sandton_tel": {
+      "source_ocr": 0.86,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.877,
+      "final_score": 0.796,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "tax_inv_no": {
+      "source_ocr": 0.78,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.877,
+      "final_score": 0.739,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "covers": {
+      "source_ocr": 0.734,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.85,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.779,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.893,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.854,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.923,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.877,
+      "final_score": 0.591,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "store_address": {
+      "source_ocr": 0.869,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.929,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.696,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.86,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.70)"
+    },
+    "phone": {
+      "source_ocr": 0.86,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.926,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.858,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.925,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.858,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.925,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "sandtontel": {
+      "source_ocr": 0.893,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.914,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "taxinvno": {
+      "source_ocr": 0.85,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.897,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "total"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [
+      "total_invalid_type"
+    ],
+    "warnings": [],
+    "messages": [
+      "total is not a number: 'R201150.00'."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_invalid_type",
+      "explanation": "total is not a number: 'R201150.00'.",
+      "values": {
+        "subtotal": null,
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": "R201150.00",
+          "type": "id",
+          "raw_label": "Total",
+          "confidence": 0.923
+        }
+      },
+      "evidence": {
+        "subtotal": null,
+        "tax": null,
+        "total": {
+          "source_text": "Total:R201150.00",
+          "raw_label": "Total",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "sandton_tel": {
+      "source_text": "SANDTON TEL:011 783 2200",
+      "raw_label": "SANDTON TEL",
+      "extraction_method": "inline_kv"
+    },
+    "tax_inv_no": {
+      "source_text": "Tax Inv No :1",
+      "raw_label": "Tax Inv No",
+      "extraction_method": "inline_kv"
+    },
+    "covers": {
+      "source_text": "Covers :1",
+      "raw_label": "Covers",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "STAFF : Blade",
+      "raw_label": "STAFF",
+      "extraction_method": "inline_kv"
+    },
+    "table": {
+      "source_text": "Table 100",
+      "raw_label": "Table",
+      "extraction_method": "label_trailing_value"
+    },
+    "total": {
+      "source_text": "Total:R201150.00",
+      "raw_label": "Total",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "24 FREDMAN DRIVE",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "TABOO GREY GOOSE BAR",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "011 783 2200",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "29 November 2017",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "15:23",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "8 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "sandtontel": {
+      "source_text": "SANDTONTEL:011783 2200",
+      "raw_label": "SANDTONTEL",
+      "extraction_method": "inline_kv"
+    },
+    "taxinvno": {
+      "source_text": "TaxInvNo:1",
+      "raw_label": "TaxInvNo",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 9.984,
+      "breakdown": {
+        "ocr_confidence": 1.684,
+        "field_completeness": 5.5,
+        "line_items": 4.8,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 9.984,
+        "non_null_fields": 11,
+        "priced_items": 8,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "sandton_tel": {
+          "value": "011 783 2200",
+          "type": "phone",
+          "raw_label": "SANDTON TEL",
+          "confidence": 0.86
+        },
+        "tax_inv_no": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "Tax Inv No",
+          "confidence": 0.78
+        },
+        "covers": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "Covers",
+          "confidence": 0.734
+        },
+        "server": {
+          "value": "Blade",
+          "type": "string",
+          "raw_label": "STAFF",
+          "confidence": 0.779
+        },
+        "table": {
+          "value": "100",
+          "type": "id",
+          "raw_label": "Table",
+          "confidence": 0.854
+        },
+        "total": {
+          "value": "R201150.00",
+          "type": "id",
+          "raw_label": "Total",
+          "confidence": 0.923
+        },
+        "store_address": {
+          "value": "24 FREDMAN DRIVE",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.869
+        },
+        "store_name": {
+          "value": "TABOO GREY GOOSE BAR",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.696
+        },
+        "phone": {
+          "value": "011 783 2200",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.86
+        },
+        "date": {
+          "value": "29 November 2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.858
+        },
+        "time": {
+          "value": "15:23",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.858
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 4,
+              "name": "AceGold",
+              "price": 44800.0
+            },
+            {
+              "qty": 7,
+              "name": "DomPB1anc",
+              "price": 39900.0
+            },
+            {
+              "qty": 5,
+              "name": "Moet Nectar M",
+              "price": 19000.0
+            },
+            {
+              "qty": 2,
+              "name": "Cristal Blan",
+              "price": 22400.0
+            },
+            {
+              "qty": 7,
+              "name": "BTLCir0c",
+              "price": 11550.0
+            },
+            {
+              "qty": 10,
+              "name": "Luc Belaire R",
+              "price": 15000.0
+            },
+            {
+              "qty": 4,
+              "name": "BTL Johnnie B",
+              "price": 36000.0
+            },
+            {
+              "qty": 5,
+              "name": "VeuveRich",
+              "price": 12500.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.863,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 9.988,
+      "breakdown": {
+        "ocr_confidence": 1.688,
+        "field_completeness": 5.5,
+        "line_items": 4.8,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 9.988,
+        "non_null_fields": 11,
+        "priced_items": 8,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "sandtontel": {
+          "value": "011783 2200",
+          "type": "string",
+          "raw_label": "SANDTONTEL",
+          "confidence": 0.893
+        },
+        "taxinvno": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "TaxInvNo",
+          "confidence": 0.85
+        },
+        "covers": {
+          "value": "：1",
+          "type": "string",
+          "raw_label": "Covers",
+          "confidence": 0.691
+        },
+        "server": {
+          "value": "Blade",
+          "type": "string",
+          "raw_label": "STAFF",
+          "confidence": 0.725
+        },
+        "table": {
+          "value": "100",
+          "type": "id",
+          "raw_label": "Table",
+          "confidence": 0.82
+        },
+        "total": {
+          "value": "R201150.00",
+          "type": "id",
+          "raw_label": "Total",
+          "confidence": 0.922
+        },
+        "store_address": {
+          "value": "24 FREDMAN DRIVE",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "store_name": {
+          "value": "TABOO GREY GOOSE BAR",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.753
+        },
+        "phone": {
+          "value": "011783 2200",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.893
+        },
+        "date": {
+          "value": "29 November 2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.886
+        },
+        "time": {
+          "value": "15:23",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.886
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 4,
+              "name": "Ace Gold",
+              "price": 44800.0
+            },
+            {
+              "qty": 7,
+              "name": "DomPBlanc",
+              "price": 39900.0
+            },
+            {
+              "qty": 5,
+              "name": "Moet Nectar M",
+              "price": 19000.0
+            },
+            {
+              "qty": 2,
+              "name": "Cristal Blan",
+              "price": 22400.0
+            },
+            {
+              "qty": 7,
+              "name": "BTL Ciroc",
+              "price": 11550.0
+            },
+            {
+              "qty": 10,
+              "name": "Luc Belaire R",
+              "price": 15000.0
+            },
+            {
+              "qty": 4,
+              "name": "BTL Johnnie B",
+              "price": 36000.0
+            },
+            {
+              "qty": 5,
+              "name": "Veuve Rich",
+              "price": 12500.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.859,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 9.984 vs raw 9.988 (margin 0.004 <= 0.5 threshold).",
+    "merged_fields": [
+      "sandtontel",
+      "taxinvno"
+    ]
+  },
+  "extraction_confidence": 0.859,
+  "ocr_confidence": 0.842
+}

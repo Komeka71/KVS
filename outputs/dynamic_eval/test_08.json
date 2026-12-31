@@ -1,0 +1,739 @@
+{
+  "file": "test_08.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 15,
+  "elapsed_ms": 2892.8,
+  "avg_source_confidence": 0.834,
+  "input_quality": {
+    "width": 348,
+    "height": 348,
+    "mean_brightness": 188.9,
+    "contrast": 44.07,
+    "bg_std": 22.11,
+    "blur_var": 3263.86,
+    "noise_est": 57.13,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.773
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "deskew_+4.1deg"
+  ],
+  "fields": {
+    "server": {
+      "value": "Curt",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.828
+    },
+    "station": {
+      "value": "7",
+      "type": "id",
+      "raw_label": "Station",
+      "confidence": 0.828
+    },
+    "receipt_no": {
+      "value": "：633629 Dine In",
+      "type": "string",
+      "raw_label": "Order",
+      "confidence": 0.821
+    },
+    "table": {
+      "value": "B4",
+      "type": "id",
+      "raw_label": "Table",
+      "confidence": 0.848
+    },
+    "guests": {
+      "value": 1,
+      "type": "number",
+      "raw_label": "Guests",
+      "confidence": 0.848
+    },
+    "subtotal": {
+      "value": 28.0,
+      "type": "money",
+      "raw_label": "SUBTOTAL",
+      "confidence": 0.835
+    },
+    "tax_and_sfsurcharge": {
+      "value": 3.85,
+      "type": "money",
+      "raw_label": "Tax and SFSurcharge",
+      "confidence": 0.827
+    },
+    "store_address": {
+      "value": "198 Guerrero Street, San Francisco, CA 94132",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.836
+    },
+    "store_name": {
+      "value": "Mission Beach Cafe",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.862
+    },
+    "phone": {
+      "value": "(415)861-0198",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.817
+    },
+    "date": {
+      "value": "2/19/2017",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.884
+    },
+    "time": {
+      "value": "12:12:40 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.884
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "HugeMimosa",
+          "price": 12.0
+        },
+        {
+          "qty": 1,
+          "name": "Hash",
+          "price": 16.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.815,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "taxand_sfsurcharge": {
+      "value": 28.0,
+      "type": "money",
+      "raw_label": "Taxand SFSurcharge",
+      "confidence": 0.851
+    },
+    "total": {
+      "value": 3.85,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.77
+    }
+  },
+  "generated_schema": {
+    "server": "string",
+    "station": "id",
+    "receipt_no": "string",
+    "table": "id",
+    "guests": "number",
+    "subtotal": "money",
+    "tax_and_sfsurcharge": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "taxand_sfsurcharge": "money",
+    "total": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "server": 0.897,
+    "station": 0.872,
+    "receipt_no": 0.894,
+    "table": 0.905,
+    "guests": 0.88,
+    "subtotal": 0.767,
+    "tax_and_sfsurcharge": 0.767,
+    "store_address": 0.9,
+    "store_name": 0.911,
+    "phone": 0.893,
+    "date": 0.92,
+    "time": 0.92,
+    "taxand_sfsurcharge": 0.906,
+    "total": 0.874
+  },
+  "overall_confidence": 0.879,
+  "confidence_breakdown": {
+    "server": {
+      "source_ocr": 0.828,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.897,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "station": {
+      "source_ocr": 0.828,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.872,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "receipt_no": {
+      "source_ocr": 0.821,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.894,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.848,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.905,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "guests": {
+      "source_ocr": 0.848,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.88,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.835,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.333,
+      "input_quality": 0.773,
+      "final_score": 0.767,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.33)"
+    },
+    "tax_and_sfsurcharge": {
+      "source_ocr": 0.827,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.773,
+      "final_score": 0.767,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_address": {
+      "source_ocr": 0.836,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.862,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.911,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.817,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.893,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.884,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.92,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.884,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.92,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "taxand_sfsurcharge": {
+      "source_ocr": 0.851,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.77,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.773,
+      "final_score": 0.874,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 28.0
+        }
+      ],
+      "expected": 28.0,
+      "printed": 3.85,
+      "difference": -24.15,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax",
+      "total_less_than_subtotal"
+    ],
+    "warnings": [],
+    "messages": [
+      "Total 3.85 does not match the calculated 28.00 (difference -24.15).",
+      "Total 3.85 is less than subtotal 28.00 with no discount."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 3.85 does not match the calculated 28.00 (difference -24.15).",
+      "values": {
+        "subtotal": {
+          "value": 28.0,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.835
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 3.85,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.77
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SUBTOTAL: 28.00",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "inline_kv"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "TOTAL: 3.85",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "validation_rule",
+      "field": "total_less_than_subtotal",
+      "explanation": "Total 3.85 does not match the calculated 28.00 (difference -24.15).",
+      "values": {
+        "subtotal": {
+          "value": 28.0,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.835
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 3.85,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.77
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SUBTOTAL: 28.00",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "inline_kv"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "TOTAL: 3.85",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "subtotal",
+      "explanation": "subtotal differs between adaptive_preprocessed (28.0) and baseline_raw (16.0).",
+      "values": {
+        "adaptive_preprocessed": 28.0,
+        "baseline_raw": 16.0
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "SUBTOTAL: 28.00",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "inline_kv"
+        },
+        "baseline_raw": {
+          "source_text": "SUB TOTAL: 16.00",
+          "raw_label": "SUB TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "server": {
+      "source_text": "Server:Curt Station:7",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "station": {
+      "source_text": "Server:Curt Station:7",
+      "raw_label": "Station",
+      "extraction_method": "inline_kv"
+    },
+    "receipt_no": {
+      "source_text": "Order#：633629 Dine In",
+      "raw_label": "Order",
+      "extraction_method": "inline_kv"
+    },
+    "table": {
+      "source_text": "Table:B4 Guests:1",
+      "raw_label": "Table",
+      "extraction_method": "inline_kv"
+    },
+    "guests": {
+      "source_text": "Table:B4 Guests:1",
+      "raw_label": "Guests",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SUBTOTAL: 28.00",
+      "raw_label": "SUBTOTAL",
+      "extraction_method": "inline_kv"
+    },
+    "tax_and_sfsurcharge": {
+      "source_text": "Tax and SFSurcharge: 3.85",
+      "raw_label": "Tax and SFSurcharge",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "198 Guerrero Street, SanFrancisco,CA 94132",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Mission Beach Cafe",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(415)861-0198",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "2/19/2017",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "12:12:40 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "taxand_sfsurcharge": {
+      "source_text": "Taxand SFSurcharge: 28.00",
+      "raw_label": "Taxand SFSurcharge",
+      "extraction_method": "inline_kv"
+    },
+    "total": {
+      "source_text": "TOTAL: 3.85",
+      "raw_label": "TOTAL",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 9.368,
+      "breakdown": {
+        "ocr_confidence": 1.668,
+        "field_completeness": 6.0,
+        "line_items": 1.2,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 9.368,
+        "non_null_fields": 12,
+        "priced_items": 2,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "server": {
+          "value": "Curt",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.828
+        },
+        "station": {
+          "value": "7",
+          "type": "id",
+          "raw_label": "Station",
+          "confidence": 0.828
+        },
+        "receipt_no": {
+          "value": "：633629 Dine In",
+          "type": "string",
+          "raw_label": "Order",
+          "confidence": 0.821
+        },
+        "table": {
+          "value": "B4",
+          "type": "id",
+          "raw_label": "Table",
+          "confidence": 0.848
+        },
+        "guests": {
+          "value": 1,
+          "type": "number",
+          "raw_label": "Guests",
+          "confidence": 0.848
+        },
+        "subtotal": {
+          "value": 28.0,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.835
+        },
+        "tax_and_sfsurcharge": {
+          "value": 3.85,
+          "type": "money",
+          "raw_label": "Tax and SFSurcharge",
+          "confidence": 0.827
+        },
+        "store_address": {
+          "value": "198 Guerrero Street, San Francisco, CA 94132",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.836
+        },
+        "store_name": {
+          "value": "Mission Beach Cafe",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.862
+        },
+        "phone": {
+          "value": "(415)861-0198",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.817
+        },
+        "date": {
+          "value": "2/19/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "time": {
+          "value": "12:12:40 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "HugeMimosa",
+              "price": 12.0
+            },
+            {
+              "qty": 1,
+              "name": "Hash",
+              "price": 16.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.815,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 2.256,
+      "breakdown": {
+        "ocr_confidence": 1.656,
+        "field_completeness": 6.5,
+        "line_items": 0.6,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -5.0,
+        "warning_penalty": -0.5,
+        "total": 2.256,
+        "non_null_fields": 13,
+        "priced_items": 1,
+        "math_check_status": "mismatch",
+        "failed_rules": 2,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "server": {
+          "value": "Curt",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.872
+        },
+        "station": {
+          "value": "7",
+          "type": "id",
+          "raw_label": "Station",
+          "confidence": 0.872
+        },
+        "table": {
+          "value": "B 4",
+          "type": "string",
+          "raw_label": "Table",
+          "confidence": 0.829
+        },
+        "receipt_no": {
+          "value": "：633629 Dine In",
+          "type": "string",
+          "raw_label": "Order",
+          "confidence": 0.829
+        },
+        "guests": {
+          "value": 1,
+          "type": "number",
+          "raw_label": "Guests",
+          "confidence": 0.778
+        },
+        "subtotal": {
+          "value": 16.0,
+          "type": "money",
+          "raw_label": "SUB TOTAL",
+          "confidence": 0.807
+        },
+        "taxand_sfsurcharge": {
+          "value": 28.0,
+          "type": "money",
+          "raw_label": "Taxand SFSurcharge",
+          "confidence": 0.851
+        },
+        "total": {
+          "value": 3.85,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.77
+        },
+        "store_address": {
+          "value": "198 Guerrero Street, San Francisco, CA 94132",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.855
+        },
+        "store_name": {
+          "value": "Mission Beach Cafe",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.84
+        },
+        "phone": {
+          "value": "(415)861-0198",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.842
+        },
+        "date": {
+          "value": "2/19/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.883
+        },
+        "time": {
+          "value": "12:12:40 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.883
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Hash",
+              "price": 12.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.822,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 9.368 vs raw 2.256 (margin -7.112 <= 0.5 threshold).",
+    "merged_fields": [
+      "taxand_sfsurcharge",
+      "total"
+    ]
+  },
+  "extraction_confidence": 0.879,
+  "ocr_confidence": 0.834
+}

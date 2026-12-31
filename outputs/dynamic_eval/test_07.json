@@ -1,0 +1,492 @@
+{
+  "file": "test_07.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 15,
+  "elapsed_ms": 3138.4,
+  "avg_source_confidence": 0.825,
+  "input_quality": {
+    "width": 337,
+    "height": 450,
+    "mean_brightness": 101.51,
+    "contrast": 67.37,
+    "bg_std": 46.48,
+    "blur_var": 1684.78,
+    "noise_est": 41.05,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.754
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten"
+  ],
+  "fields": {
+    "p_0_box": {
+      "value": "655",
+      "type": "id",
+      "raw_label": "P.0. Box",
+      "confidence": 0.912
+    },
+    "phone": {
+      "value": "(+971)6. 7681 888",
+      "type": "phone",
+      "raw_label": "Tel",
+      "confidence": 0.873
+    },
+    "trans_no": {
+      "value": "46729",
+      "type": "id",
+      "raw_label": "Trans. No.",
+      "confidence": 0.868
+    },
+    "store_address": {
+      "value": "P.0. Box 655, Unn A1-Quwain, nited Arab Emirates",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.912
+    },
+    "store_name": {
+      "value": "Dreamland Aqua Park",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.855
+    },
+    "date": {
+      "value": "24/04/2014",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.9
+    },
+    "time": {
+      "value": "16:15",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.9
+    },
+    "items": {
+      "value": [
+        {
+          "plu": "110210503",
+          "name": "Fonte Orange",
+          "price": 10.0
+        },
+        {
+          "plu": "110215309",
+          "name": "Chicken Nuggets &Fries",
+          "price": 30.0
+        },
+        {
+          "qty": 1,
+          "plu": "10215404",
+          "name": "Srtlled Fish Fillet",
+          "price": "45. 00"
+        },
+        {
+          "name": "TOTAL",
+          "price": 85.0
+        },
+        {
+          "name": "MAST",
+          "price": 85.0
+        },
+        {
+          "name": "CHANGE",
+          "price": 0.0
+        },
+        {
+          "name": "TIME:16:15 DATE:24/04/2014 101:046729107"
+        }
+      ],
+      "type": "table",
+      "raw_label": "QTY PLU DESCRIPTION AMOUNT",
+      "confidence": 0.81,
+      "columns": {
+        "plu": "id",
+        "name": "string",
+        "price": "money",
+        "qty": "number"
+      }
+    }
+  },
+  "generated_schema": {
+    "p_0_box": "id",
+    "phone": "phone",
+    "trans_no": "id",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "plu": "id",
+      "name": "string",
+      "price": "money",
+      "qty": "number"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "p_0_box": 0.773,
+    "phone": 0.894,
+    "trans_no": 0.885,
+    "store_address": 0.911,
+    "store_name": 0.905,
+    "date": 0.923,
+    "time": 0.923
+  },
+  "overall_confidence": 0.888,
+  "confidence_breakdown": {
+    "p_0_box": {
+      "source_ocr": 0.912,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.754,
+      "final_score": 0.773,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "phone": {
+      "source_ocr": 0.873,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.909,
+      "input_quality": 0.754,
+      "final_score": 0.894,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "trans_no": {
+      "source_ocr": 0.868,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.885,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.912,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.917,
+      "input_quality": 0.754,
+      "final_score": 0.911,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.855,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.905,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.9,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.9,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.754,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "phone",
+      "explanation": "phone differs between adaptive_preprocessed ('(+971)6. 7681 888') and baseline_raw ('(+971)67681886').",
+      "values": {
+        "adaptive_preprocessed": "(+971)6. 7681 888",
+        "baseline_raw": "(+971)67681886"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "Tel:(+971)6. 7681 888",
+          "raw_label": "Tel",
+          "extraction_method": "inline_kv"
+        },
+        "baseline_raw": {
+          "source_text": "Tel:(+971)67681886",
+          "raw_label": "Tel",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "p_0_box": {
+      "source_text": "P.0. Box 655",
+      "raw_label": "P.0. Box",
+      "extraction_method": "label_trailing_value"
+    },
+    "phone": {
+      "source_text": "Tel:(+971)6. 7681 888",
+      "raw_label": "Tel",
+      "extraction_method": "inline_kv"
+    },
+    "trans_no": {
+      "source_text": "Trans. No. :46729",
+      "raw_label": "Trans. No.",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "P.0. Box 655, Unn A1-Quwain, nited Arab Emirates",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Dreamland Aqua Park",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "24/04/2014",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "16:15",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "7 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 8.65,
+      "breakdown": {
+        "ocr_confidence": 1.65,
+        "field_completeness": 3.5,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 8.65,
+        "non_null_fields": 7,
+        "priced_items": 5,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "p_0_box": {
+          "value": "655",
+          "type": "id",
+          "raw_label": "P.0. Box",
+          "confidence": 0.912
+        },
+        "phone": {
+          "value": "(+971)6. 7681 888",
+          "type": "phone",
+          "raw_label": "Tel",
+          "confidence": 0.873
+        },
+        "trans_no": {
+          "value": "46729",
+          "type": "id",
+          "raw_label": "Trans. No.",
+          "confidence": 0.868
+        },
+        "store_address": {
+          "value": "P.0. Box 655, Unn A1-Quwain, nited Arab Emirates",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.912
+        },
+        "store_name": {
+          "value": "Dreamland Aqua Park",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.855
+        },
+        "date": {
+          "value": "24/04/2014",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.9
+        },
+        "time": {
+          "value": "16:15",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.9
+        },
+        "items": {
+          "value": [
+            {
+              "plu": "110210503",
+              "name": "Fonte Orange",
+              "price": 10.0
+            },
+            {
+              "plu": "110215309",
+              "name": "Chicken Nuggets &Fries",
+              "price": 30.0
+            },
+            {
+              "qty": 1,
+              "plu": "10215404",
+              "name": "Srtlled Fish Fillet",
+              "price": "45. 00"
+            },
+            {
+              "name": "TOTAL",
+              "price": 85.0
+            },
+            {
+              "name": "MAST",
+              "price": 85.0
+            },
+            {
+              "name": "CHANGE",
+              "price": 0.0
+            },
+            {
+              "name": "TIME:16:15 DATE:24/04/2014 101:046729107"
+            }
+          ],
+          "type": "table",
+          "raw_label": "QTY PLU DESCRIPTION AMOUNT",
+          "confidence": 0.81,
+          "columns": {
+            "plu": "id",
+            "name": "string",
+            "price": "money",
+            "qty": "number"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 8.746,
+      "breakdown": {
+        "ocr_confidence": 1.646,
+        "field_completeness": 3.0,
+        "line_items": 3.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 8.746,
+        "non_null_fields": 6,
+        "priced_items": 6,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "phone": {
+          "value": "(+971)67681886",
+          "type": "phone",
+          "raw_label": "Tel",
+          "confidence": 0.828
+        },
+        "trans_no": {
+          "value": "46729",
+          "type": "id",
+          "raw_label": "Trans.No.",
+          "confidence": 0.882
+        },
+        "store_address": {
+          "value": "P.0.Box 655, Umm Al-Quwain, nited Arab Emirates",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.828
+        },
+        "store_name": {
+          "value": "Dreamland Aqua Park",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.87
+        },
+        "date": {
+          "value": "24/04/2014",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.91
+        },
+        "time": {
+          "value": "16:15",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.91
+        },
+        "items": {
+          "value": [
+            {
+              "qtyplu": "110210503",
+              "name": "Fante Orange",
+              "price": 10.0
+            },
+            {
+              "qtyplu": "110215309",
+              "name": "Chicken Nuggets&Fries",
+              "price": 30.0
+            },
+            {
+              "qtyplu": "110215404",
+              "name": "SrilledFishFilet",
+              "price": 45.0
+            },
+            {
+              "name": "TOTAL",
+              "price": 85.0
+            },
+            {
+              "name": "MAST",
+              "price": 85.0
+            },
+            {
+              "name": "CHANGE",
+              "price": 0.0
+            }
+          ],
+          "type": "table",
+          "raw_label": "QTYPLU DESCRIPTION AMOUNT",
+          "confidence": 0.8,
+          "columns": {
+            "qtyplu": "id",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 8.65 vs raw 8.746 (margin 0.096 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.888,
+  "ocr_confidence": 0.825
+}

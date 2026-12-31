@@ -176,6 +176,7 @@ def _group_boxes_to_lines(boxes: list[dict[str, Any]], row_gap: float) -> list[T
                 text=" ".join(b["text"] for b in ordered),
                 confidence=round(float(np.mean([b["score"] for b in ordered])), 3),
                 boxes=[b["box"] for b in ordered],
+                box_texts=[b["text"] for b in ordered],
             )
         )
     return out
@@ -304,6 +305,7 @@ def _unwrap_multicolumn_boxes(
                     text=joined,
                     confidence=round(float(np.mean([b["score"] for b in ordered])), 3),
                     boxes=[b["box"] for b in ordered],
+                    box_texts=[b["text"] for b in ordered],
                 )
             )
 

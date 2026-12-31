@@ -1,0 +1,698 @@
+{
+  "file": "test_18.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 18,
+  "elapsed_ms": 3392.9,
+  "avg_source_confidence": 0.786,
+  "input_quality": {
+    "width": 338,
+    "height": 450,
+    "mean_brightness": 175.44,
+    "contrast": 52.03,
+    "bg_std": 29.4,
+    "blur_var": 7063.61,
+    "noise_est": 84.05,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.812
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "kinton_ranen": {
+      "value": "5",
+      "type": "id",
+      "raw_label": "Kinton Ranen",
+      "confidence": 0.862
+    },
+    "phone": {
+      "value": "(416) 977-0999",
+      "type": "phone",
+      "raw_label": "Tel",
+      "confidence": 0.898
+    },
+    "date_time": {
+      "value": "03/09/17",
+      "type": "date",
+      "raw_label": "DATE/TIME",
+      "confidence": 0.824
+    },
+    "station": {
+      "value": "05-1",
+      "type": "id",
+      "raw_label": "STATION",
+      "confidence": 0.824
+    },
+    "server": {
+      "value": "Christina",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.824
+    },
+    "hakodate": {
+      "value": "1",
+      "type": "id",
+      "raw_label": "Hakodate",
+      "confidence": 0.853
+    },
+    "subtotal": {
+      "value": 40.48,
+      "type": "money",
+      "raw_label": "SubTotal",
+      "confidence": 0.821
+    },
+    "tax": {
+      "value": 5.26,
+      "type": "money",
+      "raw_label": "HST",
+      "confidence": 0.787
+    },
+    "total": {
+      "value": 45.74,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.815
+    },
+    "store_address": {
+      "value": "396 Church St, Toronto, ON, H5B 2A2",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.877
+    },
+    "store_name": {
+      "value": "Kinton Ranen 5",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.862
+    },
+    "date": {
+      "value": "03/09/17",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.824
+    },
+    "time": {
+      "value": "21:19:31",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.824
+    },
+    "items": {
+      "value": [
+        {
+          "qty": "1x",
+          "name": "Chicken Original",
+          "price": 1199.0,
+          "sum": 11.99
+        },
+        {
+          "name": "1x Extra Pork",
+          "price": 15.59,
+          "sum": 15.59
+        },
+        {
+          "qty": "1x Hot Sake",
+          "price": 5.9,
+          "sum": 5.9
+        },
+        {
+          "name": "1x PINK CALPICO SAKE",
+          "price": 7.0,
+          "sum": 7.0
+        }
+      ],
+      "type": "table",
+      "raw_label": "Qty Product Price Sum",
+      "confidence": 0.732,
+      "columns": {
+        "qty": "id",
+        "name": "string",
+        "price": "money",
+        "sum": "money"
+      }
+    },
+    "receipt_no": {
+      "value": "：005-1-0132-02",
+      "type": "string",
+      "raw_label": "RECEIPT",
+      "confidence": 0.894
+    }
+  },
+  "generated_schema": {
+    "kinton_ranen": "id",
+    "phone": "phone",
+    "date_time": "date",
+    "station": "id",
+    "server": "string",
+    "hakodate": "id",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "id",
+      "name": "string",
+      "price": "money",
+      "sum": "money"
+    },
+    "receipt_no": "string"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "kinton_ranen": 0.892,
+    "phone": 0.931,
+    "date_time": 0.901,
+    "station": 0.746,
+    "server": 0.901,
+    "hakodate": 0.888,
+    "subtotal": 0.9,
+    "tax": 0.887,
+    "total": 0.898,
+    "store_address": 0.907,
+    "store_name": 0.917,
+    "date": 0.901,
+    "time": 0.901,
+    "receipt_no": 0.929
+  },
+  "overall_confidence": 0.893,
+  "confidence_breakdown": {
+    "kinton_ranen": {
+      "source_ocr": 0.862,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.892,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.898,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.931,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date_time": {
+      "source_ocr": 0.824,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "station": {
+      "source_ocr": 0.824,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.812,
+      "final_score": 0.746,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "server": {
+      "source_ocr": 0.824,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "hakodate": {
+      "source_ocr": 0.853,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.888,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.821,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.787,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.887,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.815,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.898,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.877,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.923,
+      "input_quality": 0.812,
+      "final_score": 0.907,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.862,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.917,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.824,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.824,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "receipt_no": {
+      "source_ocr": 0.894,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.812,
+      "final_score": 0.929,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "WARNING",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 40.48
+        },
+        {
+          "label": "Tax",
+          "amount": 5.26
+        }
+      ],
+      "expected": 45.74,
+      "printed": 45.74,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [
+      "items_sum_differs_from_subtotal"
+    ],
+    "messages": [
+      "Item sum 1227.49 differs from subtotal 40.48."
+    ]
+  },
+  "conflicts": [],
+  "evidence": {
+    "kinton_ranen": {
+      "source_text": "Kinton Ranen 5",
+      "raw_label": "Kinton Ranen",
+      "extraction_method": "label_trailing_value"
+    },
+    "phone": {
+      "source_text": "Tel :(416) 977-0999",
+      "raw_label": "Tel",
+      "extraction_method": "inline_kv"
+    },
+    "date_time": {
+      "source_text": "DATE/TIME : 03/09/17 21:19:31",
+      "raw_label": "DATE/TIME",
+      "extraction_method": "inline_kv"
+    },
+    "station": {
+      "source_text": "STATION :05-1 Server: Christina",
+      "raw_label": "STATION",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "STATION :05-1 Server: Christina",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "hakodate": {
+      "source_text": "Hakodate 1",
+      "raw_label": "Hakodate",
+      "extraction_method": "label_trailing_value"
+    },
+    "subtotal": {
+      "source_text": "SubTotal $40.48",
+      "raw_label": "SubTotal",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "HST $5.26",
+      "raw_label": "HST",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "TOTAL $45.74",
+      "raw_label": "TOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "396 Church St, Toronto,ON, H5B 2A2",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Kinton Ranen 5",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "03/09/17",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "21:19:31",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "4 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "receipt_no": {
+      "source_text": "RECEIPT#：005-1-0132-02",
+      "raw_label": "RECEIPT",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 11.872,
+      "breakdown": {
+        "ocr_confidence": 1.572,
+        "field_completeness": 6.5,
+        "line_items": 1.8,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": -0.5,
+        "total": 11.872,
+        "non_null_fields": 13,
+        "priced_items": 4,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "kinton_ranen": {
+          "value": "5",
+          "type": "id",
+          "raw_label": "Kinton Ranen",
+          "confidence": 0.862
+        },
+        "phone": {
+          "value": "(416) 977-0999",
+          "type": "phone",
+          "raw_label": "Tel",
+          "confidence": 0.898
+        },
+        "date_time": {
+          "value": "03/09/17",
+          "type": "date",
+          "raw_label": "DATE/TIME",
+          "confidence": 0.824
+        },
+        "station": {
+          "value": "05-1",
+          "type": "id",
+          "raw_label": "STATION",
+          "confidence": 0.824
+        },
+        "server": {
+          "value": "Christina",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.824
+        },
+        "hakodate": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "Hakodate",
+          "confidence": 0.853
+        },
+        "subtotal": {
+          "value": 40.48,
+          "type": "money",
+          "raw_label": "SubTotal",
+          "confidence": 0.821
+        },
+        "tax": {
+          "value": 5.26,
+          "type": "money",
+          "raw_label": "HST",
+          "confidence": 0.787
+        },
+        "total": {
+          "value": 45.74,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.815
+        },
+        "store_address": {
+          "value": "396 Church St, Toronto, ON, H5B 2A2",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.877
+        },
+        "store_name": {
+          "value": "Kinton Ranen 5",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.862
+        },
+        "date": {
+          "value": "03/09/17",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.824
+        },
+        "time": {
+          "value": "21:19:31",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.824
+        },
+        "items": {
+          "value": [
+            {
+              "qty": "1x",
+              "name": "Chicken Original",
+              "price": 1199.0,
+              "sum": 11.99
+            },
+            {
+              "name": "1x Extra Pork",
+              "price": 15.59,
+              "sum": 15.59
+            },
+            {
+              "qty": "1x Hot Sake",
+              "price": 5.9,
+              "sum": 5.9
+            },
+            {
+              "name": "1x PINK CALPICO SAKE",
+              "price": 7.0,
+              "sum": 7.0
+            }
+          ],
+          "type": "table",
+          "raw_label": "Qty Product Price Sum",
+          "confidence": 0.732,
+          "columns": {
+            "qty": "id",
+            "name": "string",
+            "price": "money",
+            "sum": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 12.428,
+      "breakdown": {
+        "ocr_confidence": 1.628,
+        "field_completeness": 6.5,
+        "line_items": 1.8,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 12.428,
+        "non_null_fields": 13,
+        "priced_items": 4,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "kinton_ranen": {
+          "value": "5",
+          "type": "id",
+          "raw_label": "Kinton Ranen",
+          "confidence": 0.827
+        },
+        "phone": {
+          "value": "(416)977-0999",
+          "type": "phone",
+          "raw_label": "Tel",
+          "confidence": 0.873
+        },
+        "date_time": {
+          "value": "03/09/17",
+          "type": "date",
+          "raw_label": "DATE/TIME",
+          "confidence": 0.864
+        },
+        "server": {
+          "value": "Christina",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.84
+        },
+        "receipt_no": {
+          "value": "：005-1-0132-02",
+          "type": "string",
+          "raw_label": "RECEIPT",
+          "confidence": 0.894
+        },
+        "hakodate": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "Hakodate",
+          "confidence": 0.861
+        },
+        "subtotal": {
+          "value": 40.48,
+          "type": "money",
+          "raw_label": "SubTotal",
+          "confidence": 0.854
+        },
+        "tax": {
+          "value": 5.26,
+          "type": "money",
+          "raw_label": "HST",
+          "confidence": 0.777
+        },
+        "total": {
+          "value": 45.74,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.831
+        },
+        "store_address": {
+          "value": "396 Church St, Toronto, 0N, M5B2A2",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.849
+        },
+        "store_name": {
+          "value": "Kinton Ranen 5",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.827
+        },
+        "date": {
+          "value": "03/09/17",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.864
+        },
+        "time": {
+          "value": "21:19:31",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.864
+        },
+        "items": {
+          "value": [
+            {
+              "name": "Chicken Original",
+              "price": 11.99,
+              "sum": 11.99
+            },
+            {
+              "name": "Extra Pork",
+              "price": 15.59,
+              "sum": 15.59
+            },
+            {
+              "qty": "1x Hot Sake",
+              "price": 5.9,
+              "sum": 5.9
+            },
+            {
+              "name": "PINK CALPICO SAKE",
+              "price": 7.0,
+              "sum": 7.0
+            }
+          ],
+          "type": "table",
+          "raw_label": "Qty Product Price Sum",
+          "confidence": 0.791,
+          "columns": {
+            "name": "string",
+            "price": "money",
+            "sum": "money",
+            "qty": "string"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 11.872 vs raw 12.428 (margin 0.556 <= 0.5 threshold).",
+    "merged_fields": [
+      "receipt_no"
+    ]
+  },
+  "extraction_confidence": 0.893,
+  "ocr_confidence": 0.786
+}

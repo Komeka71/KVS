@@ -1,0 +1,943 @@
+{
+  "file": "test_19.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "baseline_raw",
+  "num_pages": 1,
+  "num_lines": 20,
+  "elapsed_ms": 5029.3,
+  "avg_source_confidence": 0.808,
+  "input_quality": {
+    "width": 765,
+    "height": 1024,
+    "mean_brightness": 133.92,
+    "contrast": 35.9,
+    "bg_std": 18.2,
+    "blur_var": 404.86,
+    "noise_est": 20.12,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.877
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "promoted_raw_on_score"
+  ],
+  "fields": {
+    "road": {
+      "value": "B1-41",
+      "type": "id",
+      "raw_label": "Road",
+      "confidence": 0.867
+    },
+    "gst_reg_no": {
+      "value": "20-0301619-D",
+      "type": "id",
+      "raw_label": "GST Reg No",
+      "confidence": 0.874
+    },
+    "rcb": {
+      "value": "52988046J",
+      "type": "id",
+      "raw_label": "RCB",
+      "confidence": 0.873
+    },
+    "t001_shift": {
+      "value": "201103021",
+      "type": "id",
+      "raw_label": "T001 Shift",
+      "confidence": 0.884
+    },
+    "table_c8c9id": {
+      "value": "102",
+      "type": "id",
+      "raw_label": "Table C8C9ID",
+      "confidence": 0.839
+    },
+    "rec": {
+      "value": "AA65323",
+      "type": "id",
+      "raw_label": "Rec",
+      "confidence": 0.839
+    },
+    "subtotal": {
+      "value": 100.3,
+      "type": "money",
+      "raw_label": "SUBTOTAL",
+      "confidence": 0.795
+    },
+    "tips": {
+      "value": 10.03,
+      "type": "money",
+      "raw_label": "10% SVC CHG",
+      "confidence": 0.82
+    },
+    "tax": {
+      "value": 7.72,
+      "type": "money",
+      "raw_label": "7% GST",
+      "confidence": 0.753
+    },
+    "total": {
+      "value": 118.05,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.72
+    },
+    "master_rs": {
+      "value": 118.05,
+      "type": "money",
+      "raw_label": "MASTER RS",
+      "confidence": 0.69
+    },
+    "store_address": {
+      "value": "290 0rchard Road #B1-41, Paragon s'pore 238859",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.867
+    },
+    "store_name": {
+      "value": "SHIMBASHI SOBA",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.878
+    },
+    "phone": {
+      "value": "67359883",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.881
+    },
+    "date": {
+      "value": "02/03/2011",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.884
+    },
+    "time": {
+      "value": "20:07",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.884
+    },
+    "table": {
+      "value": "C8",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.839
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 3,
+          "name": "Ocha",
+          "price": 3.6
+        },
+        {
+          "qty": 1,
+          "name": "Mugi-Cha",
+          "price": 1.5
+        },
+        {
+          "qty": 1,
+          "name": "Shoukadou B set (Udon)",
+          "price": 26.8
+        },
+        {
+          "qty": 1,
+          "name": "Shoukadou B set",
+          "price": 26.8
+        },
+        {
+          "qty": 1,
+          "name": "TemDon soba set",
+          "price": 21.8
+        },
+        {
+          "qty": 1,
+          "name": "Value set",
+          "price": 19.8
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.814,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "gstregno": {
+      "value": "20-0301619-D",
+      "type": "id",
+      "raw_label": "GSTRegNo",
+      "confidence": 0.939
+    },
+    "shift": {
+      "value": "201103021",
+      "type": "id",
+      "raw_label": "Shift",
+      "confidence": 0.899
+    },
+    "10_svcchg": {
+      "value": 10.03,
+      "type": "money",
+      "raw_label": "10%SVCCHG",
+      "confidence": 0.824
+    },
+    "7_gst": {
+      "value": 7.72,
+      "type": "money",
+      "raw_label": "7%GST",
+      "confidence": 0.743
+    },
+    "masters": {
+      "value": 118.05,
+      "type": "money",
+      "raw_label": "MASTERS",
+      "confidence": 0.805
+    }
+  },
+  "generated_schema": {
+    "road": "id",
+    "gst_reg_no": "id",
+    "rcb": "id",
+    "t001_shift": "id",
+    "table_c8c9id": "id",
+    "rec": "id",
+    "subtotal": "money",
+    "tips": "money",
+    "tax": "money",
+    "total": "money",
+    "master_rs": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "table": "id",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "road": 0.903,
+    "gst_reg_no": 0.776,
+    "rcb": 0.906,
+    "t001_shift": 0.78,
+    "table_c8c9id": 0.892,
+    "rec": 0.892,
+    "subtotal": 0.9,
+    "tips": 0.78,
+    "tax": 0.753,
+    "total": 0.87,
+    "master_rs": 0.728,
+    "store_address": 0.928,
+    "store_name": 0.933,
+    "phone": 0.934,
+    "date": 0.935,
+    "time": 0.935,
+    "table": 0.917,
+    "gstregno": 0.932,
+    "shift": 0.916,
+    "10_svcchg": 0.911,
+    "7_gst": 0.879,
+    "masters": 0.904
+  },
+  "overall_confidence": 0.877,
+  "confidence_breakdown": {
+    "road": {
+      "source_ocr": 0.867,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.903,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "gst_reg_no": {
+      "source_ocr": 0.874,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.877,
+      "final_score": 0.776,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "rcb": {
+      "source_ocr": 0.873,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "t001_shift": {
+      "source_ocr": 0.884,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.877,
+      "final_score": 0.78,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "table_c8c9id": {
+      "source_ocr": 0.839,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.892,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "rec": {
+      "source_ocr": 0.839,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.892,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.795,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.9,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tips": {
+      "source_ocr": 0.82,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.877,
+      "final_score": 0.78,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "tax": {
+      "source_ocr": 0.753,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.877,
+      "final_score": 0.753,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.72,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.87,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "master_rs": {
+      "source_ocr": 0.69,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.877,
+      "final_score": 0.728,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.69); multi-pass disagreement (0.35)"
+    },
+    "store_address": {
+      "source_ocr": 0.867,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.928,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.878,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.933,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.881,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.934,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.884,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.935,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.884,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.935,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.839,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.917,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "gstregno": {
+      "source_ocr": 0.939,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.932,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "shift": {
+      "source_ocr": 0.899,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.916,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "10_svcchg": {
+      "source_ocr": 0.824,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.911,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "7_gst": {
+      "source_ocr": 0.743,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.879,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "masters": {
+      "source_ocr": 0.805,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.877,
+      "final_score": 0.904,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 100.3
+        },
+        {
+          "label": "Tax",
+          "amount": 7.72
+        },
+        {
+          "label": "Gratuity",
+          "amount": 10.03
+        }
+      ],
+      "expected": 118.05,
+      "printed": 118.05,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "road": {
+      "source_text": "290 0rchard Road #B1-41",
+      "raw_label": "Road",
+      "extraction_method": "inline_kv"
+    },
+    "gst_reg_no": {
+      "source_text": "GST Reg No:20-0301619-D",
+      "raw_label": "GST Reg No",
+      "extraction_method": "inline_kv"
+    },
+    "rcb": {
+      "source_text": "RCB:52988046J",
+      "raw_label": "RCB",
+      "extraction_method": "inline_kv"
+    },
+    "t001_shift": {
+      "source_text": "02/03/2011 20:07 T001 Shift:201103021",
+      "raw_label": "T001 Shift",
+      "extraction_method": "inline_kv"
+    },
+    "table_c8c9id": {
+      "source_text": "Table C8C9ID:102 Rec:AA65323",
+      "raw_label": "Table C8C9ID",
+      "extraction_method": "inline_kv"
+    },
+    "rec": {
+      "source_text": "Table C8C9ID:102 Rec:AA65323",
+      "raw_label": "Rec",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SUBTOTAL 100.30",
+      "raw_label": "SUBTOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "tips": {
+      "source_text": "10% SVC CHG 10.03",
+      "raw_label": "10% SVC CHG",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "7% GST 7.72",
+      "raw_label": "7% GST",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "TOTAL 118.05",
+      "raw_label": "TOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "master_rs": {
+      "source_text": "MASTER RS 118.05",
+      "raw_label": "MASTER RS",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "290 0rchard Road #B1-41, Paragon s'pore 238859",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "SHIMBASHI SOBA",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "67359883",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "02/03/2011",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "20:07",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "C8",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "6 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "gstregno": {
+      "source_text": "GSTRegNo:20-0301619-D",
+      "raw_label": "GSTRegNo",
+      "extraction_method": "inline_kv"
+    },
+    "shift": {
+      "source_text": "02/03/201120:07T001 Shift:201103021",
+      "raw_label": "Shift",
+      "extraction_method": "inline_kv"
+    },
+    "10_svcchg": {
+      "source_text": "10%SVCCHG 10.03",
+      "raw_label": "10%SVCCHG",
+      "extraction_method": "spatial_columns"
+    },
+    "7_gst": {
+      "source_text": "7%GST 7.72",
+      "raw_label": "7%GST",
+      "extraction_method": "spatial_columns"
+    },
+    "masters": {
+      "source_text": "MASTERS 118.05",
+      "raw_label": "MASTERS",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "baseline_raw",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 13.734,
+      "breakdown": {
+        "ocr_confidence": 1.634,
+        "field_completeness": 8.5,
+        "line_items": 3.6,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": -0.5,
+        "total": 13.734,
+        "non_null_fields": 17,
+        "priced_items": 6,
+        "math_check_status": "service_charge_present",
+        "failed_rules": 0,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "road": {
+          "value": "B1-41",
+          "type": "id",
+          "raw_label": "Road",
+          "confidence": 0.875
+        },
+        "gstregno": {
+          "value": "20-0301619-D",
+          "type": "id",
+          "raw_label": "GSTRegNo",
+          "confidence": 0.939
+        },
+        "rcb": {
+          "value": "52988046J",
+          "type": "id",
+          "raw_label": "RCB",
+          "confidence": 0.859
+        },
+        "shift": {
+          "value": "201103021",
+          "type": "id",
+          "raw_label": "Shift",
+          "confidence": 0.899
+        },
+        "table_c8c9id": {
+          "value": "102",
+          "type": "id",
+          "raw_label": "Table C8C9ID",
+          "confidence": 0.78
+        },
+        "rec": {
+          "value": "AA65323",
+          "type": "id",
+          "raw_label": "Rec",
+          "confidence": 0.78
+        },
+        "subtotal": {
+          "value": 100.3,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.821
+        },
+        "10_svcchg": {
+          "value": 10.03,
+          "type": "money",
+          "raw_label": "10%SVCCHG",
+          "confidence": 0.824
+        },
+        "7_gst": {
+          "value": 7.72,
+          "type": "money",
+          "raw_label": "7%GST",
+          "confidence": 0.743
+        },
+        "total": {
+          "value": 118.05,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.745
+        },
+        "masters": {
+          "value": 118.05,
+          "type": "money",
+          "raw_label": "MASTERS",
+          "confidence": 0.805
+        },
+        "store_address": {
+          "value": "290 0rchard Road #B1-41, Paragon s'pore 238859",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.875
+        },
+        "store_name": {
+          "value": "SHIMBASHI SOBA",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.839
+        },
+        "phone": {
+          "value": "67359883",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.892
+        },
+        "date": {
+          "value": "02/03/2011",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.899
+        },
+        "time": {
+          "value": "20:07",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.899
+        },
+        "table": {
+          "value": "C8",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.78
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 3,
+              "name": "Ocha",
+              "price": 3.6
+            },
+            {
+              "qty": 1,
+              "name": "Mugi-Cha",
+              "price": 1.5
+            },
+            {
+              "qty": 1,
+              "name": "Shoukadou B set (Udon)",
+              "price": 26.8
+            },
+            {
+              "qty": 1,
+              "name": "Shoukadou B set",
+              "price": 26.8
+            },
+            {
+              "qty": 1,
+              "name": "TemDon soba set",
+              "price": 21.8
+            },
+            {
+              "qty": 1,
+              "name": "Value set",
+              "price": 19.8
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.809,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 16.216,
+      "breakdown": {
+        "ocr_confidence": 1.616,
+        "field_completeness": 8.5,
+        "line_items": 3.6,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 16.216,
+        "non_null_fields": 17,
+        "priced_items": 6,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "road": {
+          "value": "B1-41",
+          "type": "id",
+          "raw_label": "Road",
+          "confidence": 0.867
+        },
+        "gst_reg_no": {
+          "value": "20-0301619-D",
+          "type": "id",
+          "raw_label": "GST Reg No",
+          "confidence": 0.874
+        },
+        "rcb": {
+          "value": "52988046J",
+          "type": "id",
+          "raw_label": "RCB",
+          "confidence": 0.873
+        },
+        "t001_shift": {
+          "value": "201103021",
+          "type": "id",
+          "raw_label": "T001 Shift",
+          "confidence": 0.884
+        },
+        "table_c8c9id": {
+          "value": "102",
+          "type": "id",
+          "raw_label": "Table C8C9ID",
+          "confidence": 0.839
+        },
+        "rec": {
+          "value": "AA65323",
+          "type": "id",
+          "raw_label": "Rec",
+          "confidence": 0.839
+        },
+        "subtotal": {
+          "value": 100.3,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.795
+        },
+        "tips": {
+          "value": 10.03,
+          "type": "money",
+          "raw_label": "10% SVC CHG",
+          "confidence": 0.82
+        },
+        "tax": {
+          "value": 7.72,
+          "type": "money",
+          "raw_label": "7% GST",
+          "confidence": 0.753
+        },
+        "total": {
+          "value": 118.05,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.72
+        },
+        "master_rs": {
+          "value": 118.05,
+          "type": "money",
+          "raw_label": "MASTER RS",
+          "confidence": 0.69
+        },
+        "store_address": {
+          "value": "290 0rchard Road #B1-41, Paragon s'pore 238859",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.867
+        },
+        "store_name": {
+          "value": "SHIMBASHI SOBA",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.878
+        },
+        "phone": {
+          "value": "67359883",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.881
+        },
+        "date": {
+          "value": "02/03/2011",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "time": {
+          "value": "20:07",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "table": {
+          "value": "C8",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.839
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 3,
+              "name": "Ocha",
+              "price": 3.6
+            },
+            {
+              "qty": 1,
+              "name": "Mugi-Cha",
+              "price": 1.5
+            },
+            {
+              "qty": 1,
+              "name": "Shoukadou B set (Udon)",
+              "price": 26.8
+            },
+            {
+              "qty": 1,
+              "name": "Shoukadou B set",
+              "price": 26.8
+            },
+            {
+              "qty": 1,
+              "name": "TemDon soba set",
+              "price": 21.8
+            },
+            {
+              "qty": 1,
+              "name": "Value set",
+              "price": 19.8
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.814,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Raw pass scored 16.216 vs preprocessed 13.734 (margin 2.482 > 0.5): more usable line items, higher OCR confidence and/or a passing math check.",
+    "merged_fields": [
+      "gstregno",
+      "shift",
+      "10_svcchg",
+      "7_gst",
+      "masters"
+    ]
+  },
+  "extraction_confidence": 0.877,
+  "ocr_confidence": 0.808
+}

@@ -1,0 +1,643 @@
+{
+  "file": "test_34.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 20,
+  "elapsed_ms": 5131.1,
+  "avg_source_confidence": 0.762,
+  "input_quality": {
+    "width": 1600,
+    "height": 1067,
+    "mean_brightness": 86.81,
+    "contrast": 74.45,
+    "bg_std": 68.57,
+    "blur_var": 215.74,
+    "noise_est": 14.69,
+    "is_low_res": false,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": false,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.784
+  },
+  "preprocessing_applied": [
+    "shadow_flatten",
+    "deskew_-2.2deg"
+  ],
+  "fields": {
+    "pro": {
+      "value": "3456 r(<617)254-0153",
+      "type": "string",
+      "raw_label": "pro",
+      "confidence": 0.79
+    },
+    "subtotal": {
+      "value": 9.0,
+      "type": "money",
+      "raw_label": "Sub Total",
+      "confidence": 0.762
+    },
+    "tax": {
+      "value": 0.0,
+      "type": "money",
+      "raw_label": "FOOU) TAX",
+      "confidence": 0.734
+    },
+    "total": {
+      "value": 9.0,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.827
+    },
+    "debit_card": {
+      "value": 9.0,
+      "type": "money",
+      "raw_label": "Debit Card",
+      "confidence": 0.775
+    },
+    "store_address": {
+      "value": "yEverott St, 11 aton MA 021341953",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.767
+    },
+    "store_name": {
+      "value": "Dolla R TRee SToRes, Inc.",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.765
+    },
+    "phone": {
+      "value": "(617)254-0153",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.79
+    },
+    "items": {
+      "value": [
+        {
+          "name": "SALTED PEANUTS",
+          "price": 1.0,
+          "price_2": "1.00N"
+        },
+        {
+          "name": "GROUND COFFEE",
+          "price": 1.0,
+          "price_2": "1.00N"
+        },
+        {
+          "name": "SUNFLOWR SEEDS",
+          "price": 1.0,
+          "price_2": "1.00N"
+        },
+        {
+          "name": "PREIZELS",
+          "price": 1.0,
+          "price_2": "1.00N"
+        },
+        {
+          "name": "SWEET POIATO CHIPS",
+          "price": "1:00",
+          "price_2": "1.00N"
+        },
+        {
+          "name": "GREEN TEA 8OCT",
+          "price": 1.0,
+          "price_2": "1.00N"
+        },
+        {
+          "name": "CHUNK CHICKEN",
+          "price": 1.0,
+          "price_2": "1.00N"
+        },
+        {
+          "name": "CANNED TURKEY",
+          "price": 1.0,
+          "price_2": "1.00N"
+        },
+        {
+          "name": "CHUNKLIGHT TUNA",
+          "price": 1.0,
+          "price_2": "1.00N"
+        }
+      ],
+      "type": "table",
+      "raw_label": "DESCRIPTION QTY PRICE TOTAL",
+      "confidence": 0.766,
+      "columns": {
+        "name": "string",
+        "price": "money",
+        "price_2": "id"
+      }
+    },
+    "spron3456": {
+      "value": "617)254-0153",
+      "type": "string",
+      "raw_label": "Spron3456",
+      "confidence": 0.771
+    },
+    "thenk_you": {
+      "value": "Shoppina atDollar $100 Tree",
+      "type": "string",
+      "raw_label": "Thenk You",
+      "confidence": 0.75
+    }
+  },
+  "generated_schema": {
+    "pro": "string",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "debit_card": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "items": {
+      "name": "string",
+      "price": "money",
+      "price_2": "id"
+    },
+    "spron3456": "string",
+    "thenk_you": "string"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "pro": 0.729,
+    "subtotal": 0.872,
+    "tax": 0.861,
+    "total": 0.898,
+    "debit_card": 0.878,
+    "store_address": 0.728,
+    "store_name": 0.557,
+    "phone": 0.884,
+    "spron3456": 0.851,
+    "thenk_you": 0.843
+  },
+  "overall_confidence": 0.81,
+  "confidence_breakdown": {
+    "pro": {
+      "source_ocr": 0.79,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.784,
+      "final_score": 0.729,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "subtotal": {
+      "source_ocr": 0.762,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.784,
+      "final_score": 0.872,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.734,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.784,
+      "final_score": 0.861,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.827,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.784,
+      "final_score": 0.898,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "debit_card": {
+      "source_ocr": 0.775,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.784,
+      "final_score": 0.878,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.767,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.267,
+      "input_quality": 0.784,
+      "final_score": 0.728,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.27)"
+    },
+    "store_name": {
+      "source_ocr": 0.765,
+      "format_match": 0.45,
+      "multi_pass_agreement": 0.105,
+      "input_quality": 0.784,
+      "final_score": 0.557,
+      "is_uncertain": true,
+      "reason": "weak format match (0.45); multi-pass disagreement (0.10)"
+    },
+    "phone": {
+      "source_ocr": 0.79,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.784,
+      "final_score": 0.884,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "spron3456": {
+      "source_ocr": 0.771,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.784,
+      "final_score": 0.851,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "thenk_you": {
+      "source_ocr": 0.75,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.784,
+      "final_score": 0.843,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "store_name"
+  ],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 9.0
+        }
+      ],
+      "expected": 9.0,
+      "printed": 9.0,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "store_address",
+      "explanation": "store_address differs between adaptive_preprocessed ('yEverott St, 11 aton MA 021341953') and baseline_raw ('DOLlAR TREE STORES, IN.').",
+      "values": {
+        "adaptive_preprocessed": "yEverott St, 11 aton MA 021341953",
+        "baseline_raw": "DOLlAR TREE STORES, IN."
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "yEverott St, 11aton MA 021341953",
+          "extraction_method": "position_pattern"
+        },
+        "baseline_raw": {
+          "source_text": "DOLlAR TREE STORES, IN.",
+          "extraction_method": "position_pattern"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "store_name",
+      "explanation": "store_name differs between adaptive_preprocessed ('Dolla R TRee SToRes, Inc.') and baseline_raw ('Spron3456 617)254-0153').",
+      "values": {
+        "adaptive_preprocessed": "Dolla R TRee SToRes, Inc.",
+        "baseline_raw": "Spron3456 617)254-0153"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "Dolla R TRee SToRes, Inc.",
+          "extraction_method": "position_pattern"
+        },
+        "baseline_raw": {
+          "source_text": "Spron3456 617)254-0153",
+          "extraction_method": "position_pattern"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "pro": {
+      "source_text": "pro# 3456 r(<617)254-0153",
+      "raw_label": "pro",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub Total $9.00",
+      "raw_label": "Sub Total",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "FOOU) TAX $0.00",
+      "raw_label": "FOOU) TAX",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total $9.00",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "debit_card": {
+      "source_text": "Debit Card $9.00",
+      "raw_label": "Debit Card",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "yEverott St, 11aton MA 021341953",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Dolla R TRee SToRes, Inc.",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(617)254-0153",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "9 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "spron3456": {
+      "source_text": "Spron3456 617)254-0153",
+      "raw_label": "Spron3456",
+      "extraction_method": "spatial_columns"
+    },
+    "thenk_you": {
+      "source_text": "Thenk You Shoppina atDollar $100 Tree",
+      "raw_label": "Thenk You",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 12.824,
+      "breakdown": {
+        "ocr_confidence": 1.524,
+        "field_completeness": 4.0,
+        "line_items": 4.8,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 12.824,
+        "non_null_fields": 8,
+        "priced_items": 8,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "pro": {
+          "value": "3456 r(<617)254-0153",
+          "type": "string",
+          "raw_label": "pro",
+          "confidence": 0.79
+        },
+        "subtotal": {
+          "value": 9.0,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.762
+        },
+        "tax": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "FOOU) TAX",
+          "confidence": 0.734
+        },
+        "total": {
+          "value": 9.0,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.827
+        },
+        "debit_card": {
+          "value": 9.0,
+          "type": "money",
+          "raw_label": "Debit Card",
+          "confidence": 0.775
+        },
+        "store_address": {
+          "value": "yEverott St, 11 aton MA 021341953",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.767
+        },
+        "store_name": {
+          "value": "Dolla R TRee SToRes, Inc.",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.765
+        },
+        "phone": {
+          "value": "(617)254-0153",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.79
+        },
+        "items": {
+          "value": [
+            {
+              "name": "SALTED PEANUTS",
+              "price": 1.0,
+              "price_2": "1.00N"
+            },
+            {
+              "name": "GROUND COFFEE",
+              "price": 1.0,
+              "price_2": "1.00N"
+            },
+            {
+              "name": "SUNFLOWR SEEDS",
+              "price": 1.0,
+              "price_2": "1.00N"
+            },
+            {
+              "name": "PREIZELS",
+              "price": 1.0,
+              "price_2": "1.00N"
+            },
+            {
+              "name": "SWEET POIATO CHIPS",
+              "price": "1:00",
+              "price_2": "1.00N"
+            },
+            {
+              "name": "GREEN TEA 8OCT",
+              "price": 1.0,
+              "price_2": "1.00N"
+            },
+            {
+              "name": "CHUNK CHICKEN",
+              "price": 1.0,
+              "price_2": "1.00N"
+            },
+            {
+              "name": "CANNED TURKEY",
+              "price": 1.0,
+              "price_2": "1.00N"
+            },
+            {
+              "name": "CHUNKLIGHT TUNA",
+              "price": 1.0,
+              "price_2": "1.00N"
+            }
+          ],
+          "type": "table",
+          "raw_label": "DESCRIPTION QTY PRICE TOTAL",
+          "confidence": 0.766,
+          "columns": {
+            "name": "string",
+            "price": "money",
+            "price_2": "id"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 11.57,
+      "breakdown": {
+        "ocr_confidence": 1.57,
+        "field_completeness": 4.5,
+        "line_items": 3.0,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.57,
+        "non_null_fields": 9,
+        "priced_items": 5,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "spron3456": {
+          "value": "617)254-0153",
+          "type": "string",
+          "raw_label": "Spron3456",
+          "confidence": 0.771
+        },
+        "subtotal": {
+          "value": 9.0,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.819
+        },
+        "tax": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "FOOD TAX",
+          "confidence": 0.763
+        },
+        "total": {
+          "value": 9.0,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.782
+        },
+        "debit_card": {
+          "value": 9.0,
+          "type": "money",
+          "raw_label": "Debit Card",
+          "confidence": 0.812
+        },
+        "thenk_you": {
+          "value": "Shoppina atDollar $100 Tree",
+          "type": "string",
+          "raw_label": "Thenk You",
+          "confidence": 0.75
+        },
+        "store_address": {
+          "value": "DOLlAR TREE STORES, IN.",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.769
+        },
+        "store_name": {
+          "value": "Spron3456 617)254-0153",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.771
+        },
+        "phone": {
+          "value": "(617)254-0153",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.771
+        },
+        "items": {
+          "value": [
+            {
+              "name": "SALTED PEANUTS",
+              "price": 1.0,
+              "price_2": "1.00N 1.00N"
+            },
+            {
+              "name": "SUNFLOWR SEEDS GROUND COFFEE",
+              "price": 1.0,
+              "price_2": "1.00N"
+            },
+            {
+              "name": "PRETZELS",
+              "price": 1.0,
+              "price_2": "1.00N 1.00N"
+            },
+            {
+              "name": "SWEET POTATO CHIPS GREEN TEA 80CT",
+              "price": "1.00 1:00",
+              "price_2": "1.00N"
+            },
+            {
+              "name": "CHUNK CHICKEN",
+              "price": 1.0,
+              "price_2": "1.00N 1.00N"
+            },
+            {
+              "name": "CANNED TURKEY",
+              "price": 1.0,
+              "price_2": "1.00N"
+            }
+          ],
+          "type": "table",
+          "raw_label": "DESCRIPTION QTY PRICE TOTAL",
+          "confidence": 0.779,
+          "columns": {
+            "name": "string",
+            "price": "money",
+            "price_2": "string"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 12.824 vs raw 11.57 (margin -1.254 <= 0.5 threshold).",
+    "merged_fields": [
+      "spron3456",
+      "thenk_you"
+    ]
+  },
+  "extraction_confidence": 0.81,
+  "ocr_confidence": 0.762
+}

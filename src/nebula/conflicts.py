@@ -104,11 +104,15 @@ def detect_conflicts(
                     "gross_amount": primary_evidence.get("gross_amount"),
                 }
             else:
+                def _u(k: str) -> Any:
+                    v = primary_fields.get(k)
+                    return v["value"] if isinstance(v, dict) and "value" in v else v
+
                 values = {
-                    "subtotal": primary_fields.get("subtotal"),
-                    "tax": primary_fields.get("tax"),
-                    "discount": primary_fields.get("discount"),
-                    "total": primary_fields.get("total"),
+                    "subtotal": _u("subtotal"),
+                    "tax": _u("tax"),
+                    "discount": _u("discount"),
+                    "total": _u("total"),
                 }
                 ev = {
                     "subtotal": primary_evidence.get("subtotal"),
@@ -136,10 +140,14 @@ def detect_conflicts(
 
     # 2. Cross-attempt conflicts (e.g. raw vs adaptive preprocessed OCR)
     if secondary_fields is not None:
-        for field, val_a in primary_fields.items():
-            if isinstance(val_a, (list, dict)) or field in ("full_text_preview", "full_text", "document_type"):
+        for field, raw_a in primary_fields.items():
+            if field in ("full_text_preview", "full_text", "document_type"):
                 continue
-            val_b = secondary_fields.get(field)
+            val_a = raw_a["value"] if isinstance(raw_a, dict) and "value" in raw_a else raw_a
+            if isinstance(val_a, (list, dict)):
+                continue
+            raw_b = secondary_fields.get(field)
+            val_b = raw_b["value"] if isinstance(raw_b, dict) and "value" in raw_b else raw_b
             if _values_conflict(field, val_a, val_b):
                 conflicts.append(
                     {

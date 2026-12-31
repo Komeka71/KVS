@@ -424,10 +424,11 @@
       const heroSum = document.getElementById("hero-summary");
       heroSum.className = "";
       heroSum.style.padding = "var(--space-md)";
+      const unwrap = (x) => (x && typeof x === "object" && !Array.isArray(x) && "value" in x ? x.value : x);
       const previewText =
-        data.fields?.store_name ||
-        data.fields?.college_name ||
-        data.fields?.document_title ||
+        unwrap(data.fields?.store_name) ||
+        unwrap(data.fields?.college_name) ||
+        unwrap(data.fields?.document_title) ||
         data.file ||
         "Document processed";
       heroSum.innerHTML = `
@@ -445,8 +446,9 @@
       const nullMap = data.null_reasons || {};
       const rows = [];
 
-      for (const [k, v] of Object.entries(fields)) {
+      for (const [k, rawV] of Object.entries(fields)) {
         if (k === "items" || k === "fee_items" || k === "full_text" || k === "full_text_preview" || k === "page_sources") continue;
+        const v = unwrap(rawV);
         const conf = confMap[k];
         const brk = breakdownMap[k];
         const isUncertain = uncertain.includes(k);
@@ -475,13 +477,13 @@
 
       // Items table (supports both retail receipt `items` and PDF `fee_items`)
       const itemsWrap = document.getElementById("items-wrap");
-      const items = fields.items || [];
-      const feeItems = fields.fee_items || [];
+      const items = unwrap(fields.items) || [];
+      const feeItems = unwrap(fields.fee_items) || [];
       if (items.length) {
         itemsWrap.classList.remove("hidden");
         document.getElementById("items-tbody").innerHTML = items.map((it) => `
           <tr>
-            <td class="td-measured td-num">${escapeHtml(it.quantity ?? 1)}</td>
+            <td class="td-measured td-num">${escapeHtml(it.qty ?? it.quantity ?? 1)}</td>
             <td class="td-measured">${escapeHtml(it.name || "")}</td>
             <td class="td-measured td-num">${it.price !== null && it.price !== undefined ? Number(it.price).toFixed(2) : "--"}</td>
           </tr>`).join("");

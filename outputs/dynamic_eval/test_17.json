@@ -1,0 +1,490 @@
+{
+  "file": "test_17.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 18,
+  "elapsed_ms": 7834.4,
+  "avg_source_confidence": 0.782,
+  "input_quality": {
+    "width": 450,
+    "height": 450,
+    "mean_brightness": 170.02,
+    "contrast": 45.19,
+    "bg_std": 30.31,
+    "blur_var": 2747.03,
+    "noise_est": 52.41,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.777
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast",
+    "rot_90_ccw"
+  ],
+  "fields": {
+    "wno": {
+      "value": "Bill",
+      "type": "string",
+      "raw_label": "WNo",
+      "confidence": 0.838
+    },
+    "gstin": {
+      "value": "-30ABNPS1185Q1Z2",
+      "type": "string",
+      "raw_label": "GST NO",
+      "confidence": 0.899
+    },
+    "store_address": {
+      "value": "Near Head Post Office, Panaji Goa",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.92
+    },
+    "store_name": {
+      "value": "Vihar Vegetarian Restaurant",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.757
+    },
+    "date": {
+      "value": "06/01/2018",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.838
+    },
+    "time": {
+      "value": "04:53 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.676
+    },
+    "table": {
+      "value": "5",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.777
+    },
+    "items": {
+      "value": [
+        {
+          "name": "Banana Dosa",
+          "rate": 65.0,
+          "price": 65.0
+        },
+        {
+          "name": "Buns",
+          "rate": 15.0,
+          "price": 15.0
+        },
+        {
+          "name": "Chapati Thali",
+          "rate": 110.0,
+          "price": 110.0
+        },
+        {
+          "name": "Mineral Water 1 Ltr",
+          "rate": 25.0,
+          "price": 25.0
+        },
+        {
+          "name": "Sheera",
+          "rate": 30.0,
+          "price": 30.0
+        },
+        {
+          "name": "Food Total",
+          "price": 245.0
+        },
+        {
+          "name": "Bill Amount",
+          "price": 245.0
+        },
+        {
+          "name": "Round OFF",
+          "price": 0.0
+        }
+      ],
+      "type": "table",
+      "raw_label": "Particulars Rate Qty Amount",
+      "confidence": 0.772,
+      "columns": {
+        "name": "string",
+        "rate": "money",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "wno": "string",
+    "gstin": "string",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "table": "id",
+    "items": {
+      "name": "string",
+      "rate": "money",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "wno": 0.747,
+    "gstin": 0.901,
+    "store_address": 0.935,
+    "store_name": 0.869,
+    "date": 0.902,
+    "time": 0.837,
+    "table": 0.877
+  },
+  "overall_confidence": 0.867,
+  "confidence_breakdown": {
+    "wno": {
+      "source_ocr": 0.838,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.777,
+      "final_score": 0.747,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "gstin": {
+      "source_ocr": 0.899,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.777,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.92,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.777,
+      "final_score": 0.935,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.757,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.777,
+      "final_score": 0.869,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.838,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.777,
+      "final_score": 0.902,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.676,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.777,
+      "final_score": 0.837,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.68)"
+    },
+    "table": {
+      "source_ocr": 0.777,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.777,
+      "final_score": 0.877,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "wno": {
+      "source_text": "06/01/2018 RNo. TNo: WNo: Bill No :",
+      "raw_label": "WNo",
+      "extraction_method": "inline_kv"
+    },
+    "gstin": {
+      "source_text": "GST NO:-30ABNPS1185Q1Z2",
+      "raw_label": "GST NO",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "Near Head Post Office, Panaji Goa",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Vihar Vegetarian Restaurant",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "06/01/2018",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "04:53 PM",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "5",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "8 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 10.364,
+      "breakdown": {
+        "ocr_confidence": 1.564,
+        "field_completeness": 3.5,
+        "line_items": 4.8,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 10.364,
+        "non_null_fields": 7,
+        "priced_items": 8,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "wno": {
+          "value": "Bill",
+          "type": "string",
+          "raw_label": "WNo",
+          "confidence": 0.838
+        },
+        "gstin": {
+          "value": "-30ABNPS1185Q1Z2",
+          "type": "string",
+          "raw_label": "GST NO",
+          "confidence": 0.899
+        },
+        "store_address": {
+          "value": "Near Head Post Office, Panaji Goa",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.92
+        },
+        "store_name": {
+          "value": "Vihar Vegetarian Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.757
+        },
+        "date": {
+          "value": "06/01/2018",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.838
+        },
+        "time": {
+          "value": "04:53 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.676
+        },
+        "table": {
+          "value": "5",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.777
+        },
+        "items": {
+          "value": [
+            {
+              "name": "Banana Dosa",
+              "rate": 65.0,
+              "price": 65.0
+            },
+            {
+              "name": "Buns",
+              "rate": 15.0,
+              "price": 15.0
+            },
+            {
+              "name": "Chapati Thali",
+              "rate": 110.0,
+              "price": 110.0
+            },
+            {
+              "name": "Mineral Water 1 Ltr",
+              "rate": 25.0,
+              "price": 25.0
+            },
+            {
+              "name": "Sheera",
+              "rate": 30.0,
+              "price": 30.0
+            },
+            {
+              "name": "Food Total",
+              "price": 245.0
+            },
+            {
+              "name": "Bill Amount",
+              "price": 245.0
+            },
+            {
+              "name": "Round OFF",
+              "price": 0.0
+            }
+          ],
+          "type": "table",
+          "raw_label": "Particulars Rate Qty Amount",
+          "confidence": 0.772,
+          "columns": {
+            "name": "string",
+            "rate": "money",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 9.852,
+      "breakdown": {
+        "ocr_confidence": 1.552,
+        "field_completeness": 3.0,
+        "line_items": 4.8,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 9.852,
+        "non_null_fields": 6,
+        "priced_items": 8,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "gstin": {
+          "value": "-30ABNPS1185Q1Z2",
+          "type": "string",
+          "raw_label": "GSTNO",
+          "confidence": 0.889
+        },
+        "store_address": {
+          "value": "Near Head Post Office, Panaji Goa",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.838
+        },
+        "store_name": {
+          "value": "Vihar Vegetarian Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.717
+        },
+        "date": {
+          "value": "06/01/2018",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.821
+        },
+        "time": {
+          "value": "04:53 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.698
+        },
+        "table": {
+          "value": "5",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.754
+        },
+        "items": {
+          "value": [
+            {
+              "name": "Banana Dosa",
+              "rate": 65.0,
+              "price": 65.0
+            },
+            {
+              "name": "Buns",
+              "rate": 15.0,
+              "price": 15.0
+            },
+            {
+              "name": "Chapati Thali",
+              "rate": 110.0,
+              "price": 110.0
+            },
+            {
+              "name": "MineralWater1Ltr",
+              "rate": 25.0,
+              "price": 25.0
+            },
+            {
+              "name": "Sheera",
+              "rate": 30.0,
+              "price": 30.0
+            },
+            {
+              "name": "Food Total",
+              "price": 245.0
+            },
+            {
+              "name": "BillAmount",
+              "price": 245.0
+            },
+            {
+              "name": "Round OFF",
+              "price": 0.0
+            }
+          ],
+          "type": "table",
+          "raw_label": "Particulars Rate Qty Amount",
+          "confidence": 0.778,
+          "columns": {
+            "name": "string",
+            "rate": "money",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 10.364 vs raw 9.852 (margin -0.512 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.867,
+  "ocr_confidence": 0.782
+}

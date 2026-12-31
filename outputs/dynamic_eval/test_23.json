@@ -1,0 +1,605 @@
+{
+  "file": "test_23.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 23,
+  "elapsed_ms": 8360.9,
+  "avg_source_confidence": 0.784,
+  "input_quality": {
+    "width": 1280,
+    "height": 759,
+    "mean_brightness": 240.19,
+    "contrast": 29.53,
+    "bg_std": 9.11,
+    "blur_var": 253.08,
+    "noise_est": 15.91,
+    "is_low_res": false,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": false,
+    "is_blurry": false,
+    "is_overexposed": true,
+    "overall_quality": 0.884
+  },
+  "preprocessing_applied": [
+    "none",
+    "rot_90_ccw"
+  ],
+  "fields": {
+    "store": {
+      "value": "58",
+      "type": "id",
+      "raw_label": "Store",
+      "confidence": 0.87
+    },
+    "subtotal": {
+      "value": 12.33,
+      "type": "money",
+      "raw_label": "SUBTOTAL",
+      "confidence": 0.784
+    },
+    "total": {
+      "value": 12.61,
+      "type": "money",
+      "raw_label": "AMOUNT DUE",
+      "confidence": 0.798
+    },
+    "debit_card": {
+      "value": 12.61,
+      "type": "money",
+      "raw_label": "Debit Card",
+      "confidence": 0.781
+    },
+    "store_address": {
+      "value": "2431 W. MONTROSE, CHICAGO, IL",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.857
+    },
+    "store_name": {
+      "value": "ALDI",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.778
+    },
+    "date": {
+      "value": "04/18/15",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.925
+    },
+    "time": {
+      "value": "05:47 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.925
+    },
+    "server": {
+      "value": "today was Marquita",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.911
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Old Fashioned Oats",
+          "price": 2.29
+        },
+        {
+          "qty": 1,
+          "name": "Raspberries",
+          "price": 1.39
+        },
+        {
+          "qty": 1,
+          "name": "Blueberries",
+          "price": 1.89
+        },
+        {
+          "qty": 1,
+          "name": "Strawberries",
+          "price": 1.19
+        },
+        {
+          "qty": 1,
+          "name": "Avocados",
+          "price": 0.69
+        },
+        {
+          "qty": 1,
+          "name": "Chia Seeds",
+          "price": 2.99
+        },
+        {
+          "qty": 1,
+          "name": "Dates",
+          "price": 1.89
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.758,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "store": "id",
+    "subtotal": "money",
+    "total": "money",
+    "debit_card": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "store": 0.906,
+    "subtotal": 0.896,
+    "total": 0.902,
+    "debit_card": 0.895,
+    "store_address": 0.925,
+    "store_name": 0.894,
+    "date": 0.953,
+    "time": 0.953,
+    "server": 0.947
+  },
+  "overall_confidence": 0.919,
+  "confidence_breakdown": {
+    "store": {
+      "source_ocr": 0.87,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.784,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.896,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.798,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.902,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "debit_card": {
+      "source_ocr": 0.781,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.895,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.857,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.925,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.778,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.894,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.925,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.953,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.925,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.953,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.911,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.884,
+      "final_score": 0.947,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 12.33
+        }
+      ],
+      "expected": 12.33,
+      "printed": 12.61,
+      "difference": 0.28,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax"
+    ],
+    "warnings": [],
+    "messages": [
+      "Total 12.61 does not match the calculated 12.33 (difference +0.28)."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 12.61 does not match the calculated 12.33 (difference +0.28).",
+      "values": {
+        "subtotal": {
+          "value": 12.33,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.784
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 12.61,
+          "type": "money",
+          "raw_label": "AMOUNT DUE",
+          "confidence": 0.798
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SUBTOTAL 12.33",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "AMOUNT DUE 12.61",
+          "raw_label": "AMOUNT DUE",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "store": {
+      "source_text": "Store #58",
+      "raw_label": "Store",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SUBTOTAL 12.33",
+      "raw_label": "SUBTOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "AMOUNT DUE 12.61",
+      "raw_label": "AMOUNT DUE",
+      "extraction_method": "spatial_columns"
+    },
+    "debit_card": {
+      "source_text": "Debit Card 12.61",
+      "raw_label": "Debit Card",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "2431W.MONTROSE,CHICAGO,IL",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "ALDI",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "04/18/15",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "05:47 PM",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "today was Marquita",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "7 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 6.768,
+      "breakdown": {
+        "ocr_confidence": 1.568,
+        "field_completeness": 4.5,
+        "line_items": 4.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 6.768,
+        "non_null_fields": 9,
+        "priced_items": 7,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "store": {
+          "value": "58",
+          "type": "id",
+          "raw_label": "Store",
+          "confidence": 0.87
+        },
+        "subtotal": {
+          "value": 12.33,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.784
+        },
+        "total": {
+          "value": 12.61,
+          "type": "money",
+          "raw_label": "AMOUNT DUE",
+          "confidence": 0.798
+        },
+        "debit_card": {
+          "value": 12.61,
+          "type": "money",
+          "raw_label": "Debit Card",
+          "confidence": 0.781
+        },
+        "store_address": {
+          "value": "2431 W. MONTROSE, CHICAGO, IL",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.857
+        },
+        "store_name": {
+          "value": "ALDI",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.778
+        },
+        "date": {
+          "value": "04/18/15",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.925
+        },
+        "time": {
+          "value": "05:47 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.925
+        },
+        "server": {
+          "value": "today was Marquita",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.911
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Old Fashioned Oats",
+              "price": 2.29
+            },
+            {
+              "qty": 1,
+              "name": "Raspberries",
+              "price": 1.39
+            },
+            {
+              "qty": 1,
+              "name": "Blueberries",
+              "price": 1.89
+            },
+            {
+              "qty": 1,
+              "name": "Strawberries",
+              "price": 1.19
+            },
+            {
+              "qty": 1,
+              "name": "Avocados",
+              "price": 0.69
+            },
+            {
+              "qty": 1,
+              "name": "Chia Seeds",
+              "price": 2.99
+            },
+            {
+              "qty": 1,
+              "name": "Dates",
+              "price": 1.89
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.758,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 6.768,
+      "breakdown": {
+        "ocr_confidence": 1.568,
+        "field_completeness": 4.5,
+        "line_items": 4.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 6.768,
+        "non_null_fields": 9,
+        "priced_items": 7,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "store": {
+          "value": "58",
+          "type": "id",
+          "raw_label": "Store",
+          "confidence": 0.87
+        },
+        "subtotal": {
+          "value": 12.33,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.784
+        },
+        "total": {
+          "value": 12.61,
+          "type": "money",
+          "raw_label": "AMOUNT DUE",
+          "confidence": 0.798
+        },
+        "debit_card": {
+          "value": 12.61,
+          "type": "money",
+          "raw_label": "Debit Card",
+          "confidence": 0.781
+        },
+        "store_address": {
+          "value": "2431 W. MONTROSE, CHICAGO, IL",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.857
+        },
+        "store_name": {
+          "value": "ALDI",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.778
+        },
+        "date": {
+          "value": "04/18/15",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.925
+        },
+        "time": {
+          "value": "05:47 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.925
+        },
+        "server": {
+          "value": "today was Marquita",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.911
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Old Fashioned Oats",
+              "price": 2.29
+            },
+            {
+              "qty": 1,
+              "name": "Raspberries",
+              "price": 1.39
+            },
+            {
+              "qty": 1,
+              "name": "Blueberries",
+              "price": 1.89
+            },
+            {
+              "qty": 1,
+              "name": "Strawberries",
+              "price": 1.19
+            },
+            {
+              "qty": 1,
+              "name": "Avocados",
+              "price": 0.69
+            },
+            {
+              "qty": 1,
+              "name": "Chia Seeds",
+              "price": 2.99
+            },
+            {
+              "qty": 1,
+              "name": "Dates",
+              "price": 1.89
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.758,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 6.768 vs raw 6.768 (margin 0.000 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.919,
+  "ocr_confidence": 0.784
+}

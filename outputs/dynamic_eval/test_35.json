@@ -1,0 +1,519 @@
+{
+  "file": "test_35.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 23,
+  "elapsed_ms": 6318.3,
+  "avg_source_confidence": 0.845,
+  "input_quality": {
+    "width": 650,
+    "height": 1000,
+    "mean_brightness": 170.52,
+    "contrast": 55.74,
+    "bg_std": 33.06,
+    "blur_var": 2239.82,
+    "noise_est": 47.33,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.925
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten"
+  ],
+  "fields": {
+    "trans": {
+      "value": "1/A-721125",
+      "type": "id",
+      "raw_label": "Trans",
+      "confidence": 0.917
+    },
+    "abn": {
+      "value": "47831255770",
+      "type": "id",
+      "raw_label": "ABN",
+      "confidence": 0.905
+    },
+    "subtotal": {
+      "value": 7.64,
+      "type": "money",
+      "raw_label": "Sub Total",
+      "confidence": 0.836
+    },
+    "gst_10": {
+      "value": 0.41,
+      "type": "money",
+      "raw_label": "GST (10%)",
+      "confidence": 0.837
+    },
+    "total": {
+      "value": 8.05,
+      "type": "money",
+      "raw_label": "Total (Eat In)",
+      "confidence": 0.801
+    },
+    "cash_tendered": {
+      "value": 20.0,
+      "type": "money",
+      "raw_label": "Cash",
+      "confidence": 0.797
+    },
+    "change": {
+      "value": 11.95,
+      "type": "money",
+      "raw_label": "Change",
+      "confidence": 0.792
+    },
+    "host_0rder_id": {
+      "value": "SPM20170904095648",
+      "type": "id",
+      "raw_label": "Host 0rder ID",
+      "confidence": 0.916
+    },
+    "store_name": {
+      "value": "subway",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.92
+    },
+    "items": {
+      "value": [
+        {
+          "name": "6\" \" Egg & Cheese Bkfst Sub",
+          "price": 4.55
+        },
+        {
+          "name": "Bottled Juice",
+          "price": "$3.50*"
+        }
+      ],
+      "type": "table",
+      "raw_label": "Qty Size Item Price",
+      "confidence": 0.791,
+      "columns": {
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "trans": "id",
+    "abn": "id",
+    "subtotal": "money",
+    "gst_10": "money",
+    "total": "money",
+    "cash_tendered": "money",
+    "change": "money",
+    "host_0rder_id": "id",
+    "store_name": "string",
+    "items": {
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "trans": 0.906,
+    "abn": 0.796,
+    "subtotal": 0.923,
+    "gst_10": 0.924,
+    "total": 0.909,
+    "cash_tendered": 0.908,
+    "change": 0.906,
+    "host_0rder_id": 0.93,
+    "store_name": 0.957
+  },
+  "overall_confidence": 0.907,
+  "confidence_breakdown": {
+    "trans": {
+      "source_ocr": 0.917,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.875,
+      "input_quality": 0.925,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "abn": {
+      "source_ocr": 0.905,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.925,
+      "final_score": 0.796,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "subtotal": {
+      "source_ocr": 0.836,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.925,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "gst_10": {
+      "source_ocr": 0.837,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.925,
+      "final_score": 0.924,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.801,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.925,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "cash_tendered": {
+      "source_ocr": 0.797,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.925,
+      "final_score": 0.908,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "change": {
+      "source_ocr": 0.792,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.925,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "host_0rder_id": {
+      "source_ocr": 0.916,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.925,
+      "final_score": 0.93,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.92,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.925,
+      "final_score": 0.957,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 7.64
+        }
+      ],
+      "expected": 7.64,
+      "printed": 8.05,
+      "difference": 0.41,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax"
+    ],
+    "warnings": [],
+    "messages": [
+      "Total 8.05 does not match the calculated 7.64 (difference +0.41)."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 8.05 does not match the calculated 7.64 (difference +0.41).",
+      "values": {
+        "subtotal": {
+          "value": 7.64,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.836
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 8.05,
+          "type": "money",
+          "raw_label": "Total (Eat In)",
+          "confidence": 0.801
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Sub Total $7.64",
+          "raw_label": "Sub Total",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "Total (Eat In) $8.05",
+          "raw_label": "Total (Eat In)",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "trans": {
+      "source_text": "Term ID-Trans# 1/A-721125",
+      "raw_label": "Trans",
+      "extraction_method": "inline_kv"
+    },
+    "abn": {
+      "source_text": "ABN:47831255770",
+      "raw_label": "ABN",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub Total $7.64",
+      "raw_label": "Sub Total",
+      "extraction_method": "spatial_columns"
+    },
+    "gst_10": {
+      "source_text": "GST (10%) $0.41",
+      "raw_label": "GST (10%)",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total (Eat In) $8.05",
+      "raw_label": "Total (Eat In)",
+      "extraction_method": "spatial_columns"
+    },
+    "cash_tendered": {
+      "source_text": "Cash $20.00",
+      "raw_label": "Cash",
+      "extraction_method": "spatial_columns"
+    },
+    "change": {
+      "source_text": "Change $11.95",
+      "raw_label": "Change",
+      "extraction_method": "spatial_columns"
+    },
+    "host_0rder_id": {
+      "source_text": "Host 0rder ID: SPM20170904095648",
+      "raw_label": "Host 0rder ID",
+      "extraction_method": "inline_kv"
+    },
+    "store_name": {
+      "source_text": "subway",
+      "extraction_method": "position_pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 3.29,
+      "breakdown": {
+        "ocr_confidence": 1.69,
+        "field_completeness": 4.5,
+        "line_items": 0.6,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 3.29,
+        "non_null_fields": 9,
+        "priced_items": 1,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "trans": {
+          "value": "1/A-721125",
+          "type": "id",
+          "raw_label": "Trans",
+          "confidence": 0.917
+        },
+        "abn": {
+          "value": "47831255770",
+          "type": "id",
+          "raw_label": "ABN",
+          "confidence": 0.905
+        },
+        "subtotal": {
+          "value": 7.64,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.836
+        },
+        "gst_10": {
+          "value": 0.41,
+          "type": "money",
+          "raw_label": "GST (10%)",
+          "confidence": 0.837
+        },
+        "total": {
+          "value": 8.05,
+          "type": "money",
+          "raw_label": "Total (Eat In)",
+          "confidence": 0.801
+        },
+        "cash_tendered": {
+          "value": 20.0,
+          "type": "money",
+          "raw_label": "Cash",
+          "confidence": 0.797
+        },
+        "change": {
+          "value": 11.95,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.792
+        },
+        "host_0rder_id": {
+          "value": "SPM20170904095648",
+          "type": "id",
+          "raw_label": "Host 0rder ID",
+          "confidence": 0.916
+        },
+        "store_name": {
+          "value": "subway",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.92
+        },
+        "items": {
+          "value": [
+            {
+              "name": "6\" \" Egg & Cheese Bkfst Sub",
+              "price": 4.55
+            },
+            {
+              "name": "Bottled Juice",
+              "price": "$3.50*"
+            }
+          ],
+          "type": "table",
+          "raw_label": "Qty Size Item Price",
+          "confidence": 0.791,
+          "columns": {
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 2.792,
+      "breakdown": {
+        "ocr_confidence": 1.692,
+        "field_completeness": 4.0,
+        "line_items": 0.6,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 2.792,
+        "non_null_fields": 8,
+        "priced_items": 1,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "trans": {
+          "value": "1/A-221125",
+          "type": "id",
+          "raw_label": "Trans",
+          "confidence": 0.882
+        },
+        "subtotal": {
+          "value": 7.64,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.816
+        },
+        "gst_10": {
+          "value": 0.41,
+          "type": "money",
+          "raw_label": "GST（10%)",
+          "confidence": 0.786
+        },
+        "total": {
+          "value": 8.05,
+          "type": "money",
+          "raw_label": "Total (Eat In)",
+          "confidence": 0.839
+        },
+        "cash_tendered": {
+          "value": 20.0,
+          "type": "money",
+          "raw_label": "Cash",
+          "confidence": 0.82
+        },
+        "change": {
+          "value": 11.95,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.767
+        },
+        "host_0rder_id": {
+          "value": "SPM20170904095648",
+          "type": "id",
+          "raw_label": "Host 0rder ID",
+          "confidence": 0.896
+        },
+        "store_name": {
+          "value": "subway",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.927
+        },
+        "items": {
+          "value": [
+            {
+              "name": "6\" Egg & Cheese Bkfst Sub",
+              "price": 4.55
+            },
+            {
+              "name": "Bott led Juice",
+              "price": "$3.50*"
+            }
+          ],
+          "type": "table",
+          "raw_label": "Qty Size Item Price",
+          "confidence": 0.828,
+          "columns": {
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 3.29 vs raw 2.792 (margin -0.498 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.907,
+  "ocr_confidence": 0.845
+}

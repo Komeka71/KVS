@@ -20,6 +20,7 @@ class TextLine:
     text: str
     confidence: float
     boxes: list[list[list[float]]] = field(default_factory=list)
+    box_texts: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -48,6 +49,7 @@ class ExtractionPass:
     num_pages: int = 1
     num_lines: int = 0
     document_type: str = "generic"
+    generated_schema: dict[str, Any] = field(default_factory=dict)
 
 
 # ---------------------------------------------------------------------------
@@ -183,6 +185,7 @@ class OutputRecord(BaseModel):
     input_quality: dict[str, Any] = Field(default_factory=dict)
     preprocessing_applied: list[str] = Field(default_factory=list)
     fields: dict[str, Any] = Field(default_factory=dict)
+    generated_schema: dict[str, Any] = Field(default_factory=dict)
     null_reasons: dict[str, str] = Field(default_factory=dict)
     confidence: dict[str, Optional[float]] = Field(default_factory=dict)
     overall_confidence: Optional[float] = Field(default=None, ge=0.0, le=1.0)

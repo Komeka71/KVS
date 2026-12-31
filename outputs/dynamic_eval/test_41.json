@@ -1,0 +1,475 @@
+{
+  "file": "test_41.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 12,
+  "elapsed_ms": 3699.8,
+  "avg_source_confidence": 0.752,
+  "input_quality": {
+    "width": 320,
+    "height": 239,
+    "mean_brightness": 135.28,
+    "contrast": 33.57,
+    "bg_std": 8.38,
+    "blur_var": 1542.71,
+    "noise_est": 39.28,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.719
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "relaxed_det"
+  ],
+  "fields": {
+    "subtotal": {
+      "value": 2.0,
+      "type": "money",
+      "raw_label": "SUBTOTAL",
+      "confidence": 0.709
+    },
+    "tax": {
+      "value": 0.13,
+      "type": "money",
+      "raw_label": "TOTAL TAXI",
+      "confidence": 0.738
+    },
+    "cash_tendered": {
+      "value": 2.18,
+      "type": "money",
+      "raw_label": "CASH",
+      "confidence": 0.745
+    },
+    "store_address": {
+      "value": "sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.737
+    },
+    "store_name": {
+      "value": "FAMILY SDDLLAR",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.781
+    },
+    "phone": {
+      "value": "918-682-1551",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.781
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "COCA COLA125LTR",
+          "price": 1.0
+        },
+        {
+          "qty": 1,
+          "name": "RIPENEROY CRINK CITRUS 1GFL Q2",
+          "price": 1.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.793,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "change": {
+      "value": 2.0,
+      "type": "money",
+      "raw_label": "CHANGE",
+      "confidence": 0.474
+    }
+  },
+  "generated_schema": {
+    "subtotal": "money",
+    "tax": "money",
+    "cash_tendered": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "change": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "subtotal": 0.801,
+    "tax": 0.71,
+    "cash_tendered": 0.736,
+    "store_address": 0.763,
+    "store_name": 0.87,
+    "phone": 0.87,
+    "change": 0.747
+  },
+  "overall_confidence": 0.785,
+  "confidence_breakdown": {
+    "subtotal": {
+      "source_ocr": 0.709,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.8,
+      "input_quality": 0.719,
+      "final_score": 0.801,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.71); multi-pass disagreement (0.80)"
+    },
+    "tax": {
+      "source_ocr": 0.738,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.286,
+      "input_quality": 0.719,
+      "final_score": 0.71,
+      "is_uncertain": true,
+      "reason": "multi-pass disagreement (0.29)"
+    },
+    "cash_tendered": {
+      "source_ocr": 0.745,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.4,
+      "input_quality": 0.719,
+      "final_score": 0.736,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.40)"
+    },
+    "store_address": {
+      "source_ocr": 0.737,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.554,
+      "input_quality": 0.719,
+      "final_score": 0.763,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.55)"
+    },
+    "store_name": {
+      "source_ocr": 0.781,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.719,
+      "final_score": 0.87,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.781,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.719,
+      "final_score": 0.87,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "change": {
+      "source_ocr": 0.474,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.719,
+      "final_score": 0.747,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.47)"
+    }
+  },
+  "uncertain_fields": [
+    "tax"
+  ],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "subtotal",
+      "explanation": "subtotal differs between adaptive_preprocessed (2.0) and baseline_raw ('52-0').",
+      "values": {
+        "adaptive_preprocessed": 2.0,
+        "baseline_raw": "52-0"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "SUBTOTAL $2.0",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "spatial_columns"
+        },
+        "baseline_raw": {
+          "source_text": "SUBTOTAL 52-0",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "tax",
+      "explanation": "tax differs between adaptive_preprocessed (0.13) and baseline_raw (30.78).",
+      "values": {
+        "adaptive_preprocessed": 0.13,
+        "baseline_raw": 30.78
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "TOTAL TAXI $0.13",
+          "raw_label": "TOTAL TAXI",
+          "extraction_method": "spatial_columns"
+        },
+        "baseline_raw": {
+          "source_text": "TAXI TOTAL 30.78",
+          "raw_label": "TAXI TOTAL",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "cash_tendered",
+      "explanation": "cash_tendered differs between adaptive_preprocessed (2.18) and baseline_raw (2.0).",
+      "values": {
+        "adaptive_preprocessed": 2.18,
+        "baseline_raw": 2.0
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "CASH $2.18",
+          "raw_label": "CASH",
+          "extraction_method": "spatial_columns"
+        },
+        "baseline_raw": {
+          "source_text": "CASH 2",
+          "raw_label": "CASH",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "store_address",
+      "explanation": "store_address differs between adaptive_preprocessed ('sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551') and baseline_raw ('Muskogee.ok.918-682-1551').",
+      "values": {
+        "adaptive_preprocessed": "sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551",
+        "baseline_raw": "Muskogee.ok.918-682-1551"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551",
+          "extraction_method": "position_pattern"
+        },
+        "baseline_raw": {
+          "source_text": "Muskogee.ok.918-682-1551",
+          "extraction_method": "position_pattern"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "subtotal": {
+      "source_text": "SUBTOTAL $2.0",
+      "raw_label": "SUBTOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "TOTAL TAXI $0.13",
+      "raw_label": "TOTAL TAXI",
+      "extraction_method": "spatial_columns"
+    },
+    "cash_tendered": {
+      "source_text": "CASH $2.18",
+      "raw_label": "CASH",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "sTkEC087711329 SYorkStreet, Huskoge8.ok.918-682-1551",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "FAMILY SDDLLAR",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "918-682-1551",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "change": {
+      "source_text": "CHANGE 2",
+      "raw_label": "CHANGE",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 6.204,
+      "breakdown": {
+        "ocr_confidence": 1.504,
+        "field_completeness": 3.0,
+        "line_items": 1.2,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 6.204,
+        "non_null_fields": 6,
+        "priced_items": 2,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "subtotal": {
+          "value": 2.0,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.709
+        },
+        "tax": {
+          "value": 0.13,
+          "type": "money",
+          "raw_label": "TOTAL TAXI",
+          "confidence": 0.738
+        },
+        "cash_tendered": {
+          "value": 2.18,
+          "type": "money",
+          "raw_label": "CASH",
+          "confidence": 0.745
+        },
+        "store_address": {
+          "value": "sTkEC087711329 S York Street, Huskoge8.ok.918-682-1551",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.737
+        },
+        "store_name": {
+          "value": "FAMILY SDDLLAR",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.781
+        },
+        "phone": {
+          "value": "918-682-1551",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.781
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "COCA COLA125LTR",
+              "price": 1.0
+            },
+            {
+              "qty": 1,
+              "name": "RIPENEROY CRINK CITRUS 1GFL Q2",
+              "price": 1.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.793,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 2.75,
+      "breakdown": {
+        "ocr_confidence": 1.25,
+        "field_completeness": 3.5,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 2.75,
+        "non_null_fields": 7,
+        "priced_items": 0,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "subtotal": {
+          "value": "52-0",
+          "type": "id",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.637
+        },
+        "tax": {
+          "value": 30.78,
+          "type": "money",
+          "raw_label": "TAXI TOTAL",
+          "confidence": 0.567
+        },
+        "cash_tendered": {
+          "value": 2.0,
+          "type": "money",
+          "raw_label": "CASH",
+          "confidence": 0.463
+        },
+        "change": {
+          "value": 2.0,
+          "type": "money",
+          "raw_label": "CHANGE",
+          "confidence": 0.474
+        },
+        "store_address": {
+          "value": "Muskogee.ok.918-682-1551",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.849
+        },
+        "store_name": {
+          "value": "FAMILYSDDLLAR",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.833
+        },
+        "phone": {
+          "value": "918-682-1551",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.849
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 6.204 vs raw 2.75 (margin -3.454 <= 0.5 threshold).",
+    "merged_fields": [
+      "change"
+    ]
+  },
+  "extraction_confidence": 0.785,
+  "ocr_confidence": 0.752
+}

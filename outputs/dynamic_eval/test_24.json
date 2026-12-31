@@ -1,0 +1,593 @@
+{
+  "file": "test_24.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 12,
+  "elapsed_ms": 2956.3,
+  "avg_source_confidence": 0.819,
+  "input_quality": {
+    "width": 387,
+    "height": 450,
+    "mean_brightness": 140.94,
+    "contrast": 17.92,
+    "bg_std": 3.91,
+    "blur_var": 984.23,
+    "noise_est": 31.37,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.675
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "server": {
+      "value": "Travis M. 06/01/2015",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.865
+    },
+    "table144_5": {
+      "value": "8:15PM",
+      "type": "time",
+      "raw_label": "Table144/5",
+      "confidence": 0.844
+    },
+    "guests": {
+      "value": "1 40042",
+      "type": "string",
+      "raw_label": "Guests",
+      "confidence": 0.806
+    },
+    "subtotal": {
+      "value": 16.5,
+      "type": "money",
+      "raw_label": "Subtotal",
+      "confidence": 0.796
+    },
+    "tax": {
+      "value": 1.3,
+      "type": "money",
+      "raw_label": "Tax",
+      "confidence": 0.672
+    },
+    "total": {
+      "value": 17.8,
+      "type": "money",
+      "raw_label": "Tota7",
+      "confidence": 0.775
+    },
+    "store_address": {
+      "value": "600S700E#189",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.867
+    },
+    "store_name": {
+      "value": "The old Spaghetti Factory",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.897
+    },
+    "phone": {
+      "value": "801-521-0424",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.919
+    },
+    "date": {
+      "value": "06/01/2015",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.865
+    },
+    "time": {
+      "value": "8:15 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.844
+    },
+    "table": {
+      "value": "144/5",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.844
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "#3 Neat Lover's Treat",
+          "price": 13.25
+        },
+        {
+          "qty": 1,
+          "name": "Strawberry Lemonade",
+          "price": 3.25
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.832,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "server": "string",
+    "table144_5": "time",
+    "guests": "string",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "table": "id",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "server": 0.897,
+    "table144_5": 0.889,
+    "guests": 0.849,
+    "subtotal": 0.87,
+    "tax": 0.69,
+    "total": 0.861,
+    "store_address": 0.898,
+    "store_name": 0.91,
+    "phone": 0.919,
+    "date": 0.897,
+    "time": 0.889,
+    "table": 0.889
+  },
+  "overall_confidence": 0.872,
+  "confidence_breakdown": {
+    "server": {
+      "source_ocr": 0.865,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.897,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table144_5": {
+      "source_ocr": 0.844,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "guests": {
+      "source_ocr": 0.806,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.849,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.796,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.87,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.672,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.675,
+      "final_score": 0.69,
+      "is_uncertain": true,
+      "reason": "low OCR score (0.67); multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.775,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.861,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.867,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.898,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.897,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.91,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.919,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.919,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.865,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.897,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.844,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.844,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.675,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "tax"
+  ],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 16.5
+        },
+        {
+          "label": "Tax",
+          "amount": 1.3
+        }
+      ],
+      "expected": 17.8,
+      "printed": 17.8,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "server": {
+      "source_text": "Server: Travis M. 06/01/2015",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "table144_5": {
+      "source_text": "Table144/5 8:15PM",
+      "raw_label": "Table144/5",
+      "extraction_method": "spatial_columns"
+    },
+    "guests": {
+      "source_text": "Guests:1 40042",
+      "raw_label": "Guests",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Subtotal 16.50",
+      "raw_label": "Subtotal",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "Tax 1.30",
+      "raw_label": "Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Tota7 17.80",
+      "raw_label": "Tota7",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "600S700E#189",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "The old Spaghetti Factory",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "801-521-0424",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "06/01/2015",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "8:15 PM",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "144/5",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 11.338,
+      "breakdown": {
+        "ocr_confidence": 1.638,
+        "field_completeness": 6.0,
+        "line_items": 1.2,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.338,
+        "non_null_fields": 12,
+        "priced_items": 2,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "server": {
+          "value": "Travis M. 06/01/2015",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.865
+        },
+        "table144_5": {
+          "value": "8:15PM",
+          "type": "time",
+          "raw_label": "Table144/5",
+          "confidence": 0.844
+        },
+        "guests": {
+          "value": "1 40042",
+          "type": "string",
+          "raw_label": "Guests",
+          "confidence": 0.806
+        },
+        "subtotal": {
+          "value": 16.5,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.796
+        },
+        "tax": {
+          "value": 1.3,
+          "type": "money",
+          "raw_label": "Tax",
+          "confidence": 0.672
+        },
+        "total": {
+          "value": 17.8,
+          "type": "money",
+          "raw_label": "Tota7",
+          "confidence": 0.775
+        },
+        "store_address": {
+          "value": "600S700E#189",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.867
+        },
+        "store_name": {
+          "value": "The old Spaghetti Factory",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.897
+        },
+        "phone": {
+          "value": "801-521-0424",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.919
+        },
+        "date": {
+          "value": "06/01/2015",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.865
+        },
+        "time": {
+          "value": "8:15 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.844
+        },
+        "table": {
+          "value": "144/5",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.844
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "#3 Neat Lover's Treat",
+              "price": 13.25
+            },
+            {
+              "qty": 1,
+              "name": "Strawberry Lemonade",
+              "price": 3.25
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.832,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 4.858,
+      "breakdown": {
+        "ocr_confidence": 1.658,
+        "field_completeness": 5.5,
+        "line_items": 1.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 4.858,
+        "non_null_fields": 11,
+        "priced_items": 2,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "server": {
+          "value": "Travis M. 06/01/2015",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.868
+        },
+        "table144_5": {
+          "value": "8:15PM",
+          "type": "time",
+          "raw_label": "Table144/5",
+          "confidence": 0.789
+        },
+        "guests": {
+          "value": "1 40042",
+          "type": "string",
+          "raw_label": "Guests",
+          "confidence": 0.852
+        },
+        "subtotal": {
+          "value": 16.5,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.844
+        },
+        "total": {
+          "value": 17.8,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.774
+        },
+        "store_address": {
+          "value": "600S700E#189",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.854
+        },
+        "store_name": {
+          "value": "The Old Spaghetti Factory",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.913
+        },
+        "phone": {
+          "value": "801-521-0424",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.911
+        },
+        "date": {
+          "value": "06/01/2015",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.868
+        },
+        "time": {
+          "value": "8:15 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.789
+        },
+        "table": {
+          "value": "144/5",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.789
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "#3 Meat Lover's Treat",
+              "price": 13.25
+            },
+            {
+              "qty": 1,
+              "name": "Strawberry Lemonade",
+              "price": 3.25
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.819,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 11.338 vs raw 4.858 (margin -6.480 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.872,
+  "ocr_confidence": 0.819
+}

@@ -1,0 +1,396 @@
+{
+  "file": "test_36.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 16,
+  "elapsed_ms": 3509.1,
+  "avg_source_confidence": 0.825,
+  "input_quality": {
+    "width": 450,
+    "height": 450,
+    "mean_brightness": 150.86,
+    "contrast": 67.31,
+    "bg_std": 43.82,
+    "blur_var": 3142.85,
+    "noise_est": 56.06,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.765
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "deskew_+4.4deg"
+  ],
+  "fields": {
+    "store_name": {
+      "value": "TGI FRIDAYS UK",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.913
+    },
+    "phone": {
+      "value": "03446920285",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.905
+    },
+    "date": {
+      "value": "31Jan18",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.876
+    },
+    "time": {
+      "value": "18:45",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.876
+    },
+    "server": {
+      "value": "THOMASD",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.833
+    },
+    "table": {
+      "value": "33/1",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.803
+    },
+    "items": {
+      "value": [
+        {
+          "chk_8377": "2 Endless Choice @ 12.99",
+          "gst": 25.98
+        },
+        {
+          "tb1_33_1": "9 RF Endiess Choic",
+          "gst": 0.0
+        },
+        {
+          "tb1_33_1": "1 12oz Ribeye",
+          "gst": 18.99
+        },
+        {
+          "tb1_33_1": "1 NY Strip",
+          "gst": 16.99
+        }
+      ],
+      "type": "table",
+      "raw_label": "Tb1 33/1 Chk 8377 Gst",
+      "confidence": 0.8,
+      "columns": {
+        "chk_8377": "string",
+        "gst": "money",
+        "tb1_33_1": "string"
+      }
+    }
+  },
+  "generated_schema": {
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "table": "id",
+    "items": {
+      "chk_8377": "string",
+      "gst": "money",
+      "tb1_33_1": "string"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "store_name": 0.93,
+    "phone": 0.927,
+    "date": 0.915,
+    "time": 0.915,
+    "server": 0.768,
+    "table": 0.756
+  },
+  "overall_confidence": 0.869,
+  "confidence_breakdown": {
+    "store_name": {
+      "source_ocr": 0.913,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.765,
+      "final_score": 0.93,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.905,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.765,
+      "final_score": 0.927,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.876,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.765,
+      "final_score": 0.915,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.876,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.765,
+      "final_score": 0.915,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.833,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.765,
+      "final_score": 0.768,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "table": {
+      "source_ocr": 0.803,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.765,
+      "final_score": 0.756,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "store_name": {
+      "source_text": "TGI FRIDAYS UK",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "03446920285",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "31Jan18",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "18:45",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "THOMASD",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "33/1",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "4 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 5.15,
+      "breakdown": {
+        "ocr_confidence": 1.65,
+        "field_completeness": 3.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 5.15,
+        "non_null_fields": 6,
+        "priced_items": 0,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "store_name": {
+          "value": "TGI FRIDAYS UK",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.913
+        },
+        "phone": {
+          "value": "03446920285",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.905
+        },
+        "date": {
+          "value": "31Jan18",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "time": {
+          "value": "18:45",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.876
+        },
+        "server": {
+          "value": "THOMASD",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.833
+        },
+        "table": {
+          "value": "33/1",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.803
+        },
+        "items": {
+          "value": [
+            {
+              "chk_8377": "2 Endless Choice @ 12.99",
+              "gst": 25.98
+            },
+            {
+              "tb1_33_1": "9 RF Endiess Choic",
+              "gst": 0.0
+            },
+            {
+              "tb1_33_1": "1 12oz Ribeye",
+              "gst": 18.99
+            },
+            {
+              "tb1_33_1": "1 NY Strip",
+              "gst": 16.99
+            }
+          ],
+          "type": "table",
+          "raw_label": "Tb1 33/1 Chk 8377 Gst",
+          "confidence": 0.8,
+          "columns": {
+            "chk_8377": "string",
+            "gst": "money",
+            "tb1_33_1": "string"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 4.112,
+      "breakdown": {
+        "ocr_confidence": 1.612,
+        "field_completeness": 2.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 4.112,
+        "non_null_fields": 4,
+        "priced_items": 0,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "store_name": {
+          "value": "TGI FRIDAYS UK",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "phone": {
+          "value": "03446920285",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.888
+        },
+        "date": {
+          "value": "31Jan 18",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.878
+        },
+        "time": {
+          "value": "18:45",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.878
+        },
+        "items": {
+          "value": [
+            {
+              "chk8377": "9RF Endless Choic 2EndlessChoice @ 12.99",
+              "gst": 25.98
+            },
+            {
+              "th133_1": "112ozRibeye",
+              "gst": 0.0
+            },
+            {
+              "th133_1": "1 WY Strip",
+              "gst": 18.99
+            },
+            {
+              "th133_1": "Sal LF Balsm",
+              "gst": 16.99
+            },
+            {
+              "th133_1": "2ULTMojita Luk79.60",
+              "gst": 25.8
+            },
+            {
+              "th133_1": "20:57Balance",
+              "gst": 19.2
+            },
+            {
+              "chk8377": 106.96
+            }
+          ],
+          "type": "table",
+          "raw_label": "Th133/1 Chk8377 Gst",
+          "confidence": 0.8,
+          "columns": {
+            "chk8377": "string",
+            "gst": "money",
+            "th133_1": "id"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 5.15 vs raw 4.112 (margin -1.038 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.869,
+  "ocr_confidence": 0.825
+}

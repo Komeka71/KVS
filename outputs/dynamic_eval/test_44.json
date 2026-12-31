@@ -1,0 +1,614 @@
+{
+  "file": "test_44.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 10218.7,
+  "avg_source_confidence": 0.787,
+  "input_quality": {
+    "width": 2390,
+    "height": 4250,
+    "mean_brightness": 156.44,
+    "contrast": 25.58,
+    "bg_std": 18.13,
+    "blur_var": 173.37,
+    "noise_est": 13.17,
+    "is_low_res": false,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": false,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.79
+  },
+  "preprocessing_applied": [
+    "clahe_contrast"
+  ],
+  "fields": {
+    "phone": {
+      "value": "718 478",
+      "type": "string",
+      "raw_label": "TEL",
+      "confidence": 0.827
+    },
+    "c23_store": {
+      "value": "23149",
+      "type": "id",
+      "raw_label": "C23 Store",
+      "confidence": 0.827
+    },
+    "ks": {
+      "value": "3 lct.1c15（Sat)",
+      "type": "string",
+      "raw_label": "KS",
+      "confidence": 0.783
+    },
+    "kvs_order": {
+      "value": "03",
+      "type": "id",
+      "raw_label": "KvS Order",
+      "confidence": 0.764
+    },
+    "subtotal": {
+      "value": 2.78,
+      "type": "money",
+      "raw_label": "Subtotal",
+      "confidence": 0.794
+    },
+    "tax": {
+      "value": 0.25,
+      "type": "money",
+      "raw_label": "Tax",
+      "confidence": 0.724
+    },
+    "total": {
+      "value": 3.03,
+      "type": "money",
+      "raw_label": "Take-Cut Total",
+      "confidence": 0.737
+    },
+    "cash_tendered": {
+      "value": 3.03,
+      "type": "money",
+      "raw_label": "Cash Tendered",
+      "confidence": 0.798
+    },
+    "change": {
+      "value": 0.0,
+      "type": "money",
+      "raw_label": "Change",
+      "confidence": 0.763
+    },
+    "store_name": {
+      "value": "mcdvoicts",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.86
+    },
+    "time": {
+      "value": "11:01",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.783
+    },
+    "items": {
+      "value": [
+        {
+          "name": "22Apple Pies",
+          "price": 2.78
+        }
+      ],
+      "type": "table",
+      "raw_label": "QITY ITEM TOTAL",
+      "confidence": 0.809,
+      "columns": {
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "store": {
+      "value": "23149",
+      "type": "id",
+      "raw_label": "Store",
+      "confidence": 0.858
+    }
+  },
+  "generated_schema": {
+    "phone": "string",
+    "c23_store": "id",
+    "ks": "string",
+    "kvs_order": "id",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "cash_tendered": "money",
+    "change": "money",
+    "store_name": "string",
+    "time": "time",
+    "items": {
+      "name": "string",
+      "price": "money"
+    },
+    "store": "id"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "phone": 0.699,
+    "c23_store": 0.744,
+    "ks": 0.839,
+    "kvs_order": 0.849,
+    "subtotal": 0.886,
+    "tax": 0.858,
+    "total": 0.863,
+    "cash_tendered": 0.888,
+    "change": 0.874,
+    "store_name": 0.877,
+    "time": 0.882,
+    "store": 0.887
+  },
+  "overall_confidence": 0.846,
+  "confidence_breakdown": {
+    "phone": {
+      "source_ocr": 0.827,
+      "format_match": 0.4,
+      "multi_pass_agreement": 0.75,
+      "input_quality": 0.79,
+      "final_score": 0.699,
+      "is_uncertain": true,
+      "reason": "weak format match (0.40); multi-pass disagreement (0.75)"
+    },
+    "c23_store": {
+      "source_ocr": 0.827,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.79,
+      "final_score": 0.744,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "ks": {
+      "source_ocr": 0.783,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.909,
+      "input_quality": 0.79,
+      "final_score": 0.839,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "kvs_order": {
+      "source_ocr": 0.764,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.79,
+      "final_score": 0.849,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.794,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.79,
+      "final_score": 0.886,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.724,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.79,
+      "final_score": 0.858,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.737,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.79,
+      "final_score": 0.863,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "cash_tendered": {
+      "source_ocr": 0.798,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.79,
+      "final_score": 0.888,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "change": {
+      "source_ocr": 0.763,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.79,
+      "final_score": 0.874,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.86,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.824,
+      "input_quality": 0.79,
+      "final_score": 0.877,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.82)"
+    },
+    "time": {
+      "source_ocr": 0.783,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.79,
+      "final_score": 0.882,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store": {
+      "source_ocr": 0.858,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.79,
+      "final_score": 0.887,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "phone"
+  ],
+  "validation": {
+    "status": "WARNING",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 2.78
+        },
+        {
+          "label": "Tax",
+          "amount": 0.25
+        }
+      ],
+      "expected": 3.03,
+      "printed": 3.03,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [
+      "phone_unusual_length"
+    ],
+    "messages": [
+      "Phone '718 478' has unusual digit count (6)."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "phone",
+      "explanation": "phone differs between adaptive_preprocessed ('718 478') and baseline_raw ('718 478Cr23').",
+      "values": {
+        "adaptive_preprocessed": "718 478",
+        "baseline_raw": "718 478Cr23"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "TEL#718 478 C23 Store# 23149",
+          "raw_label": "TEL",
+          "extraction_method": "inline_kv"
+        },
+        "baseline_raw": {
+          "source_text": "TEL#718 478Cr23 Store# 23149",
+          "raw_label": "TEL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "store_name",
+      "explanation": "store_name differs between adaptive_preprocessed ('mcdvoicts') and baseline_raw ('mcdvoice').",
+      "values": {
+        "adaptive_preprocessed": "mcdvoicts",
+        "baseline_raw": "mcdvoice"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "mcdvoicts",
+          "extraction_method": "position_pattern"
+        },
+        "baseline_raw": {
+          "source_text": "mcdvoice",
+          "extraction_method": "position_pattern"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "phone": {
+      "source_text": "TEL#718 478 C23 Store# 23149",
+      "raw_label": "TEL",
+      "extraction_method": "inline_kv"
+    },
+    "c23_store": {
+      "source_text": "TEL#718 478 C23 Store# 23149",
+      "raw_label": "C23 Store",
+      "extraction_method": "inline_kv"
+    },
+    "ks": {
+      "source_text": "KS#3 lct.1c15（Sat)11:01",
+      "raw_label": "KS",
+      "extraction_method": "inline_kv"
+    },
+    "kvs_order": {
+      "source_text": "KvS Order 03",
+      "raw_label": "KvS Order",
+      "extraction_method": "label_trailing_value"
+    },
+    "subtotal": {
+      "source_text": "Subtotal 2.78",
+      "raw_label": "Subtotal",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "Tax 0.25",
+      "raw_label": "Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Take-Cut Total 3.03",
+      "raw_label": "Take-Cut Total",
+      "extraction_method": "spatial_columns"
+    },
+    "cash_tendered": {
+      "source_text": "Cash Tendered 3.03",
+      "raw_label": "Cash Tendered",
+      "extraction_method": "spatial_columns"
+    },
+    "change": {
+      "source_text": "Change 0.00",
+      "raw_label": "Change",
+      "extraction_method": "spatial_columns"
+    },
+    "store_name": {
+      "source_text": "mcdvoicts",
+      "extraction_method": "position_pattern"
+    },
+    "time": {
+      "source_text": "11:01",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "1 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "store": {
+      "source_text": "TEL#718 478Cr23 Store# 23149",
+      "raw_label": "Store",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 9.674,
+      "breakdown": {
+        "ocr_confidence": 1.574,
+        "field_completeness": 5.5,
+        "line_items": 0.6,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": -0.5,
+        "total": 9.674,
+        "non_null_fields": 11,
+        "priced_items": 1,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "phone": {
+          "value": "718 478",
+          "type": "string",
+          "raw_label": "TEL",
+          "confidence": 0.827
+        },
+        "c23_store": {
+          "value": "23149",
+          "type": "id",
+          "raw_label": "C23 Store",
+          "confidence": 0.827
+        },
+        "ks": {
+          "value": "3 lct.1c15（Sat)",
+          "type": "string",
+          "raw_label": "KS",
+          "confidence": 0.783
+        },
+        "kvs_order": {
+          "value": "03",
+          "type": "id",
+          "raw_label": "KvS Order",
+          "confidence": 0.764
+        },
+        "subtotal": {
+          "value": 2.78,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.794
+        },
+        "tax": {
+          "value": 0.25,
+          "type": "money",
+          "raw_label": "Tax",
+          "confidence": 0.724
+        },
+        "total": {
+          "value": 3.03,
+          "type": "money",
+          "raw_label": "Take-Cut Total",
+          "confidence": 0.737
+        },
+        "cash_tendered": {
+          "value": 3.03,
+          "type": "money",
+          "raw_label": "Cash Tendered",
+          "confidence": 0.798
+        },
+        "change": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.763
+        },
+        "store_name": {
+          "value": "mcdvoicts",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.86
+        },
+        "time": {
+          "value": "11:01",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.783
+        },
+        "items": {
+          "value": [
+            {
+              "name": "22Apple Pies",
+              "price": 2.78
+            }
+          ],
+          "type": "table",
+          "raw_label": "QITY ITEM TOTAL",
+          "confidence": 0.809,
+          "columns": {
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 10.17,
+      "breakdown": {
+        "ocr_confidence": 1.57,
+        "field_completeness": 5.5,
+        "line_items": 0.6,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 10.17,
+        "non_null_fields": 11,
+        "priced_items": 1,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "phone": {
+          "value": "718 478Cr23",
+          "type": "phone",
+          "raw_label": "TEL",
+          "confidence": 0.858
+        },
+        "store": {
+          "value": "23149",
+          "type": "id",
+          "raw_label": "Store",
+          "confidence": 0.858
+        },
+        "ks": {
+          "value": "3 ict.1c.15(Sat)",
+          "type": "string",
+          "raw_label": "KS",
+          "confidence": 0.77
+        },
+        "kvs_order": {
+          "value": "03",
+          "type": "id",
+          "raw_label": "Kvs Order",
+          "confidence": 0.762
+        },
+        "subtotal": {
+          "value": 2.78,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.802
+        },
+        "tax": {
+          "value": 0.25,
+          "type": "money",
+          "raw_label": "Tax",
+          "confidence": 0.706
+        },
+        "total": {
+          "value": 3.03,
+          "type": "money",
+          "raw_label": "Take-Cut Total",
+          "confidence": 0.787
+        },
+        "cash_tendered": {
+          "value": 3.03,
+          "type": "money",
+          "raw_label": "Cash Tendered",
+          "confidence": 0.763
+        },
+        "change": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Change",
+          "confidence": 0.763
+        },
+        "store_name": {
+          "value": "mcdvoice",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.869
+        },
+        "time": {
+          "value": "11:01",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.77
+        },
+        "items": {
+          "value": [
+            {
+              "name": "22Apple Pies",
+              "price": 2.78
+            }
+          ],
+          "type": "table",
+          "raw_label": "QITY ITEM TOTAL",
+          "confidence": 0.791,
+          "columns": {
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 9.674 vs raw 10.17 (margin 0.496 <= 0.5 threshold).",
+    "merged_fields": [
+      "store"
+    ]
+  },
+  "extraction_confidence": 0.846,
+  "ocr_confidence": 0.787
+}

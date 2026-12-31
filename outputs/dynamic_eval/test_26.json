@@ -1,0 +1,934 @@
+{
+  "file": "test_26.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 18,
+  "elapsed_ms": 2905.8,
+  "avg_source_confidence": 0.77,
+  "input_quality": {
+    "width": 337,
+    "height": 450,
+    "mean_brightness": 138.21,
+    "contrast": 46.74,
+    "bg_std": 35.98,
+    "blur_var": 452.06,
+    "noise_est": 21.26,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.76
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "le00_pizza": {
+      "value": "206",
+      "type": "id",
+      "raw_label": "LE00 PIZZA",
+      "confidence": 0.818
+    },
+    "server": {
+      "value": "Micayla",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.849
+    },
+    "stat_on": {
+      "value": "24",
+      "type": "id",
+      "raw_label": "Stat on",
+      "confidence": 0.849
+    },
+    "order_229771": {
+      "value": "Dine In",
+      "type": "string",
+      "raw_label": "Order #: 229771",
+      "confidence": 0.824
+    },
+    "table": {
+      "value": "A4",
+      "type": "id",
+      "raw_label": "Table",
+      "confidence": 0.784
+    },
+    "guests": {
+      "value": 1,
+      "type": "number",
+      "raw_label": "Guests",
+      "confidence": 0.784
+    },
+    "subtotal": {
+      "value": 15.98,
+      "type": "money",
+      "raw_label": "SUB TOTAL",
+      "confidence": 0.771
+    },
+    "tax_1": {
+      "value": "8.",
+      "type": "id",
+      "raw_label": "Tax 1",
+      "confidence": 0.691
+    },
+    "tax_21": {
+      "value": 0.0,
+      "type": "money",
+      "raw_label": "Tax 21",
+      "confidence": 0.691
+    },
+    "total": {
+      "value": 26.94,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.765
+    },
+    "ticket_8": {
+      "value": "6",
+      "type": "id",
+      "raw_label": "Ticket 8",
+      "confidence": 0.741
+    },
+    "store_address": {
+      "value": "577 Johnsviile Road, E1dersburg, MD 21784",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.888
+    },
+    "store_name": {
+      "value": "LE00 PIZZA",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.818
+    },
+    "phone": {
+      "value": "(410)552-4000",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.849
+    },
+    "date": {
+      "value": "9/20/2014",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.817
+    },
+    "time": {
+      "value": "11:52:42",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.817
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "SOUP.SALAD BREADSTICXS",
+          "price": 7.99
+        },
+        {
+          "qty": 1,
+          "name": "SOUP,SALAD BREADSTICKS Italian Wedding",
+          "price": 7.99
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.778,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "le00pizza": {
+      "value": "206",
+      "type": "id",
+      "raw_label": "LE00PIZZA",
+      "confidence": 0.863
+    },
+    "station": {
+      "value": "24",
+      "type": "id",
+      "raw_label": "Station",
+      "confidence": 0.824
+    },
+    "receipt_no": {
+      "value": "：229771 Dine in",
+      "type": "string",
+      "raw_label": "Order",
+      "confidence": 0.766
+    },
+    "tax": {
+      "value": 8.86,
+      "type": "money",
+      "raw_label": "Tax1",
+      "confidence": 0.647
+    }
+  },
+  "generated_schema": {
+    "le00_pizza": "id",
+    "server": "string",
+    "stat_on": "id",
+    "order_229771": "string",
+    "table": "id",
+    "guests": "number",
+    "subtotal": "money",
+    "tax_1": "id",
+    "tax_21": "money",
+    "total": "money",
+    "ticket_8": "id",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "le00pizza": "id",
+    "station": "id",
+    "receipt_no": "string",
+    "tax": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "le00_pizza": 0.736,
+    "server": 0.904,
+    "stat_on": 0.749,
+    "order_229771": 0.739,
+    "table": 0.878,
+    "guests": 0.853,
+    "subtotal": 0.872,
+    "tax_1": 0.685,
+    "tax_21": 0.71,
+    "total": 0.82,
+    "ticket_8": 0.705,
+    "store_address": 0.907,
+    "store_name": 0.891,
+    "phone": 0.904,
+    "date": 0.891,
+    "time": 0.862,
+    "le00pizza": 0.884,
+    "station": 0.869,
+    "receipt_no": 0.87,
+    "tax": 0.823
+  },
+  "overall_confidence": 0.828,
+  "confidence_breakdown": {
+    "le00_pizza": {
+      "source_ocr": 0.818,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.76,
+      "final_score": 0.736,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "server": {
+      "source_ocr": 0.849,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.904,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "stat_on": {
+      "source_ocr": 0.849,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.76,
+      "final_score": 0.749,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "order_229771": {
+      "source_ocr": 0.824,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.76,
+      "final_score": 0.739,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "table": {
+      "source_ocr": 0.784,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.878,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "guests": {
+      "source_ocr": 0.784,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.853,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.771,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.872,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax_1": {
+      "source_ocr": 0.691,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.76,
+      "final_score": 0.685,
+      "is_uncertain": true,
+      "reason": "low OCR score (0.69); multi-pass disagreement (0.35)"
+    },
+    "tax_21": {
+      "source_ocr": 0.691,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.76,
+      "final_score": 0.71,
+      "is_uncertain": true,
+      "reason": "low OCR score (0.69); multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.765,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.75,
+      "input_quality": 0.76,
+      "final_score": 0.82,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.75)"
+    },
+    "ticket_8": {
+      "source_ocr": 0.741,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.76,
+      "final_score": 0.705,
+      "is_uncertain": true,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_address": {
+      "source_ocr": 0.888,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.941,
+      "input_quality": 0.76,
+      "final_score": 0.907,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.818,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.891,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.849,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.904,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.817,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.891,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.817,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.857,
+      "input_quality": 0.76,
+      "final_score": 0.862,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "le00pizza": {
+      "source_ocr": 0.863,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.884,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "station": {
+      "source_ocr": 0.824,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.869,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "receipt_no": {
+      "source_ocr": 0.766,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.87,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.647,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.76,
+      "final_score": 0.823,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.65)"
+    }
+  },
+  "uncertain_fields": [
+    "tax_1",
+    "tax_21",
+    "ticket_8"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 15.98
+        },
+        {
+          "label": "Tax",
+          "amount": 8.86
+        }
+      ],
+      "expected": 24.84,
+      "printed": 26.94,
+      "difference": 2.1,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax",
+      "tax_exceeds_reasonable_rate"
+    ],
+    "warnings": [],
+    "messages": [
+      "Total 26.94 does not match the calculated 24.84 (difference +2.10).",
+      "Tax 8.86 exceeds 40% of subtotal 15.98."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 26.94 does not match the calculated 24.84 (difference +2.10).",
+      "values": {
+        "subtotal": {
+          "value": 15.98,
+          "type": "money",
+          "raw_label": "SUB TOTAL",
+          "confidence": 0.771
+        },
+        "tax": {
+          "value": 8.86,
+          "type": "money",
+          "raw_label": "Tax1",
+          "confidence": 0.647
+        },
+        "discount": null,
+        "total": {
+          "value": 26.94,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.765
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SUB TOTAL: 15.98",
+          "raw_label": "SUB TOTAL",
+          "extraction_method": "inline_kv"
+        },
+        "tax": {
+          "source_text": "Tax1: 8.86",
+          "raw_label": "Tax1",
+          "extraction_method": "inline_kv"
+        },
+        "total": {
+          "source_text": "TOTAL: $26.94",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "validation_rule",
+      "field": "tax_exceeds_reasonable_rate",
+      "explanation": "Tax 8.86 exceeds 40% of subtotal 15.98.",
+      "values": {
+        "subtotal": {
+          "value": 15.98,
+          "type": "money",
+          "raw_label": "SUB TOTAL",
+          "confidence": 0.771
+        },
+        "tax": {
+          "value": 8.86,
+          "type": "money",
+          "raw_label": "Tax1",
+          "confidence": 0.647
+        },
+        "discount": null,
+        "total": {
+          "value": 26.94,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.765
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SUB TOTAL: 15.98",
+          "raw_label": "SUB TOTAL",
+          "extraction_method": "inline_kv"
+        },
+        "tax": {
+          "source_text": "Tax1: 8.86",
+          "raw_label": "Tax1",
+          "extraction_method": "inline_kv"
+        },
+        "total": {
+          "source_text": "TOTAL: $26.94",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "total",
+      "explanation": "total differs between adaptive_preprocessed (26.94) and baseline_raw (16.94).",
+      "values": {
+        "adaptive_preprocessed": 26.94,
+        "baseline_raw": 16.94
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "TOTAL: $26.94",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        },
+        "baseline_raw": {
+          "source_text": "TOTAL: $16.94",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "le00_pizza": {
+      "source_text": "LE00 PIZZA #206",
+      "raw_label": "LE00 PIZZA",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "Server: Micayla Stat on: 24",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "stat_on": {
+      "source_text": "Server: Micayla Stat on: 24",
+      "raw_label": "Stat on",
+      "extraction_method": "inline_kv"
+    },
+    "order_229771": {
+      "source_text": "Order #: 229771 Dine In",
+      "raw_label": "Order #: 229771",
+      "extraction_method": "spatial_columns"
+    },
+    "table": {
+      "source_text": "Table: A4 Guests:1",
+      "raw_label": "Table",
+      "extraction_method": "inline_kv"
+    },
+    "guests": {
+      "source_text": "Table: A4 Guests:1",
+      "raw_label": "Guests",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SUB TOTAL: 15.98",
+      "raw_label": "SUB TOTAL",
+      "extraction_method": "inline_kv"
+    },
+    "tax_1": {
+      "source_text": "Tax 1: 8.",
+      "raw_label": "Tax 1",
+      "extraction_method": "inline_kv"
+    },
+    "tax_21": {
+      "source_text": "Tax 21 0.00",
+      "raw_label": "Tax 21",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "TOTAL: $26.94",
+      "raw_label": "TOTAL",
+      "extraction_method": "inline_kv"
+    },
+    "ticket_8": {
+      "source_text": "Ticket 8: 6",
+      "raw_label": "Ticket 8",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "577Johnsviile Road, E1dersburg, MD 21784",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "LE00 PIZZA",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(410)552-4000",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "9/20/2014",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "11:52:42",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "le00pizza": {
+      "source_text": "LE00PIZZA#206",
+      "raw_label": "LE00PIZZA",
+      "extraction_method": "inline_kv"
+    },
+    "station": {
+      "source_text": "Server:Micayla Station:24",
+      "raw_label": "Station",
+      "extraction_method": "inline_kv"
+    },
+    "receipt_no": {
+      "source_text": "Order#：229771 Dine in",
+      "raw_label": "Order",
+      "extraction_method": "inline_kv"
+    },
+    "tax": {
+      "source_text": "Tax1: 8.86",
+      "raw_label": "Tax1",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 6.74,
+      "breakdown": {
+        "ocr_confidence": 1.54,
+        "field_completeness": 8.0,
+        "line_items": 1.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": -0.5,
+        "total": 6.74,
+        "non_null_fields": 16,
+        "priced_items": 2,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 1,
+        "date_valid": true
+      },
+      "fields": {
+        "le00_pizza": {
+          "value": "206",
+          "type": "id",
+          "raw_label": "LE00 PIZZA",
+          "confidence": 0.818
+        },
+        "server": {
+          "value": "Micayla",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.849
+        },
+        "stat_on": {
+          "value": "24",
+          "type": "id",
+          "raw_label": "Stat on",
+          "confidence": 0.849
+        },
+        "order_229771": {
+          "value": "Dine In",
+          "type": "string",
+          "raw_label": "Order #: 229771",
+          "confidence": 0.824
+        },
+        "table": {
+          "value": "A4",
+          "type": "id",
+          "raw_label": "Table",
+          "confidence": 0.784
+        },
+        "guests": {
+          "value": 1,
+          "type": "number",
+          "raw_label": "Guests",
+          "confidence": 0.784
+        },
+        "subtotal": {
+          "value": 15.38,
+          "type": "money",
+          "raw_label": "SUB TOTAL",
+          "confidence": 0.662
+        },
+        "tax_1": {
+          "value": "8.",
+          "type": "id",
+          "raw_label": "Tax 1",
+          "confidence": 0.691
+        },
+        "tax_21": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Tax 21",
+          "confidence": 0.691
+        },
+        "total": {
+          "value": 26.94,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.765
+        },
+        "ticket_8": {
+          "value": "6",
+          "type": "id",
+          "raw_label": "Ticket 8",
+          "confidence": 0.741
+        },
+        "store_address": {
+          "value": "577 Johnsviile Road, E1dersburg, MD 21784",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.888
+        },
+        "store_name": {
+          "value": "LE00 PIZZA",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.818
+        },
+        "phone": {
+          "value": "(410)552-4000",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.849
+        },
+        "date": {
+          "value": "9/20/2014",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.817
+        },
+        "time": {
+          "value": "11:52:42",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.817
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "SOUP.SALAD BREADSTICXS",
+              "price": 7.99
+            },
+            {
+              "qty": 1,
+              "name": "SOUP,SALAD BREADSTICKS Italian Wedding",
+              "price": 7.99
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.778,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 3.762,
+      "breakdown": {
+        "ocr_confidence": 1.562,
+        "field_completeness": 7.0,
+        "line_items": 1.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -5.0,
+        "warning_penalty": 0.0,
+        "total": 3.762,
+        "non_null_fields": 14,
+        "priced_items": 2,
+        "math_check_status": "mismatch",
+        "failed_rules": 2,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "le00pizza": {
+          "value": "206",
+          "type": "id",
+          "raw_label": "LE00PIZZA",
+          "confidence": 0.863
+        },
+        "server": {
+          "value": "Micayla",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.824
+        },
+        "station": {
+          "value": "24",
+          "type": "id",
+          "raw_label": "Station",
+          "confidence": 0.824
+        },
+        "receipt_no": {
+          "value": "：229771 Dine in",
+          "type": "string",
+          "raw_label": "Order",
+          "confidence": 0.766
+        },
+        "table": {
+          "value": "A4",
+          "type": "id",
+          "raw_label": "Table",
+          "confidence": 0.845
+        },
+        "guests": {
+          "value": 1,
+          "type": "number",
+          "raw_label": "Guests",
+          "confidence": 0.845
+        },
+        "subtotal": {
+          "value": 15.98,
+          "type": "money",
+          "raw_label": "SUB TOTAL",
+          "confidence": 0.771
+        },
+        "tax": {
+          "value": 8.86,
+          "type": "money",
+          "raw_label": "Tax1",
+          "confidence": 0.647
+        },
+        "total": {
+          "value": 16.94,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.774
+        },
+        "store_address": {
+          "value": "577 Johnsvi1le Road, Eldersburg, MD 21784",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.832
+        },
+        "store_name": {
+          "value": "LE00PIZZA",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.863
+        },
+        "phone": {
+          "value": "(410)552-4000",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.834
+        },
+        "date": {
+          "value": "9/20/2014",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.838
+        },
+        "time": {
+          "value": "11:52:42 AM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.838
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "SOUPSALAD BREADSTICKS",
+              "price": 7.99
+            },
+            {
+              "qty": 1,
+              "name": "T SOUPSALAD BREADSTICKS Italian Wedding",
+              "price": 7.99
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.758,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 6.74 vs raw 3.762 (margin -2.978 <= 0.5 threshold).",
+    "merged_fields": [
+      "le00pizza",
+      "station",
+      "receipt_no",
+      "tax"
+    ]
+  },
+  "extraction_confidence": 0.828,
+  "ocr_confidence": 0.77
+}

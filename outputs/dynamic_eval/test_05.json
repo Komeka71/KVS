@@ -1,0 +1,675 @@
+{
+  "file": "test_05.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 29,
+  "elapsed_ms": 4936.9,
+  "avg_source_confidence": 0.787,
+  "input_quality": {
+    "width": 337,
+    "height": 450,
+    "mean_brightness": 122.43,
+    "contrast": 73.66,
+    "bg_std": 48.5,
+    "blur_var": 2666.65,
+    "noise_est": 51.64,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.746
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten"
+  ],
+  "fields": {
+    "maribel_y_svrck": {
+      "value": "13 10/24/14",
+      "type": "string",
+      "raw_label": "MARIBEL Y SvrCk",
+      "confidence": 0.784
+    },
+    "subtotal": {
+      "value": 24.0,
+      "type": "money",
+      "raw_label": "Sub Yotal",
+      "confidence": 0.757
+    },
+    "tox": {
+      "value": 2.13,
+      "type": "money",
+      "raw_label": "Tox",
+      "confidence": 0.674
+    },
+    "total": {
+      "value": 26.13,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.784
+    },
+    "15x_grat": {
+      "value": 3.6,
+      "type": "money",
+      "raw_label": "15X GRAT",
+      "confidence": 0.773
+    },
+    "18x_grat": {
+      "value": 4.32,
+      "type": "money",
+      "raw_label": "18X GRAT",
+      "confidence": 0.818
+    },
+    "20x_grat": {
+      "value": 4.8,
+      "type": "money",
+      "raw_label": "20X GRAT",
+      "confidence": 0.791
+    },
+    "store_address": {
+      "value": "160 5ATH STREET",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.79
+    },
+    "store_name": {
+      "value": "OLDCASTLE PUB",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.807
+    },
+    "date": {
+      "value": "10/24/14",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.784
+    },
+    "server": {
+      "value": "MARIBEL Y.",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.784
+    },
+    "table": {
+      "value": "5",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.765
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Dopistic Oraft",
+          "price": 12.0
+        },
+        {
+          "qty": 1,
+          "name": "PEPPERONI PIZLA.9\"",
+          "price": 12.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.788,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "aribelmsvrck": {
+      "value": "1310/24/14",
+      "type": "id",
+      "raw_label": "ARIBELMSVrCK",
+      "confidence": 0.838
+    },
+    "2doersticoraft_pepperontpizla_9": {
+      "value": "12.00 12.00",
+      "type": "string",
+      "raw_label": "2DoersticOraft PEPPERONTPIZLA.9",
+      "confidence": 0.78
+    }
+  },
+  "generated_schema": {
+    "maribel_y_svrck": "string",
+    "subtotal": "money",
+    "tox": "money",
+    "total": "money",
+    "15x_grat": "money",
+    "18x_grat": "money",
+    "20x_grat": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "server": "string",
+    "table": "id",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "aribelmsvrck": "id",
+    "2doersticoraft_pepperontpizla_9": "string"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "maribel_y_svrck": 0.721,
+    "subtotal": 0.865,
+    "tox": 0.702,
+    "total": 0.746,
+    "15x_grat": 0.741,
+    "18x_grat": 0.759,
+    "20x_grat": 0.748,
+    "store_address": 0.759,
+    "store_name": 0.703,
+    "date": 0.746,
+    "server": 0.746,
+    "table": 0.738,
+    "aribelmsvrck": 0.872,
+    "2doersticoraft_pepperontpizla_9": 0.849
+  },
+  "overall_confidence": 0.764,
+  "confidence_breakdown": {
+    "maribel_y_svrck": {
+      "source_ocr": 0.784,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.721,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "subtotal": {
+      "source_ocr": 0.757,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.746,
+      "final_score": 0.865,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tox": {
+      "source_ocr": 0.674,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.702,
+      "is_uncertain": true,
+      "reason": "low OCR score (0.67); multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.784,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.746,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "15x_grat": {
+      "source_ocr": 0.773,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.741,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "18x_grat": {
+      "source_ocr": 0.818,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.759,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "20x_grat": {
+      "source_ocr": 0.791,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.748,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "store_address": {
+      "source_ocr": 0.79,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.407,
+      "input_quality": 0.746,
+      "final_score": 0.759,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.41)"
+    },
+    "store_name": {
+      "source_ocr": 0.807,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.091,
+      "input_quality": 0.746,
+      "final_score": 0.703,
+      "is_uncertain": true,
+      "reason": "multi-pass disagreement (0.09)"
+    },
+    "date": {
+      "source_ocr": 0.784,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.746,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "server": {
+      "source_ocr": 0.784,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.746,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "table": {
+      "source_ocr": 0.765,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.746,
+      "final_score": 0.738,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "aribelmsvrck": {
+      "source_ocr": 0.838,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.746,
+      "final_score": 0.872,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "2doersticoraft_pepperontpizla_9": {
+      "source_ocr": 0.78,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.746,
+      "final_score": 0.849,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "tox",
+    "store_name"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 24.0
+        }
+      ],
+      "expected": 24.0,
+      "printed": 26.13,
+      "difference": 2.13,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax"
+    ],
+    "warnings": [],
+    "messages": [
+      "Total 26.13 does not match the calculated 24.00 (difference +2.13)."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 26.13 does not match the calculated 24.00 (difference +2.13).",
+      "values": {
+        "subtotal": {
+          "value": 24.0,
+          "type": "money",
+          "raw_label": "Sub Yotal",
+          "confidence": 0.757
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 26.13,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.784
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Sub Yotal: 24.00",
+          "raw_label": "Sub Yotal",
+          "extraction_method": "inline_kv"
+        },
+        "tax": null,
+        "total": {
+          "source_text": ":0/24 TOTAL : 26.13",
+          "raw_label": "TOTAL",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "store_address",
+      "explanation": "store_address differs between adaptive_preprocessed ('160 5ATH STREET') and baseline_raw ('16O W54TH STREET OLDCASTLEPUB, O125TALE.5Party1').",
+      "values": {
+        "adaptive_preprocessed": "160 5ATH STREET",
+        "baseline_raw": "16O W54TH STREET OLDCASTLEPUB, O125TALE.5Party1"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "160 5ATH STREET",
+          "extraction_method": "position_pattern"
+        },
+        "baseline_raw": {
+          "source_text": "16O W54THSTREET OLDCASTLEPUB, O125TALE.5Party1",
+          "extraction_method": "position_pattern"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "store_name",
+      "explanation": "store_name differs between adaptive_preprocessed ('OLDCASTLE PUB') and baseline_raw ('DININGROOM').",
+      "values": {
+        "adaptive_preprocessed": "OLDCASTLE PUB",
+        "baseline_raw": "DININGROOM"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "OLDCASTLE PUB",
+          "extraction_method": "position_pattern"
+        },
+        "baseline_raw": {
+          "source_text": "DININGROOM",
+          "extraction_method": "position_pattern"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "maribel_y_svrck": {
+      "source_text": "MARIBEL Y SvrCk: 13 10/24/14",
+      "raw_label": "MARIBEL Y SvrCk",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub Yotal: 24.00",
+      "raw_label": "Sub Yotal",
+      "extraction_method": "inline_kv"
+    },
+    "tox": {
+      "source_text": "Tox: 2.13",
+      "raw_label": "Tox",
+      "extraction_method": "inline_kv"
+    },
+    "total": {
+      "source_text": ":0/24 TOTAL : 26.13",
+      "raw_label": "TOTAL",
+      "extraction_method": "inline_kv"
+    },
+    "15x_grat": {
+      "source_text": "15X GRAT 3.60",
+      "raw_label": "15X GRAT",
+      "extraction_method": "spatial_columns"
+    },
+    "18x_grat": {
+      "source_text": "18X GRAT 4.32",
+      "raw_label": "18X GRAT",
+      "extraction_method": "spatial_columns"
+    },
+    "20x_grat": {
+      "source_text": "20X GRAT 4.80",
+      "raw_label": "20X GRAT",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "160 5ATH STREET",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "OLDCASTLE PUB",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "10/24/14",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "MARIBEL Y.",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "5",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "aribelmsvrck": {
+      "source_text": "ARIBELMSVrCK:1310/24/14",
+      "raw_label": "ARIBELMSVrCK",
+      "extraction_method": "inline_kv"
+    },
+    "2doersticoraft_pepperontpizla_9": {
+      "source_text": "2DoersticOraft PEPPERONTPIZLA.9 12.00 12.00",
+      "raw_label": "2DoersticOraft PEPPERONTPIZLA.9",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 5.274,
+      "breakdown": {
+        "ocr_confidence": 1.574,
+        "field_completeness": 6.0,
+        "line_items": 1.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 5.274,
+        "non_null_fields": 12,
+        "priced_items": 2,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "maribel_y_svrck": {
+          "value": "13 10/24/14",
+          "type": "string",
+          "raw_label": "MARIBEL Y SvrCk",
+          "confidence": 0.784
+        },
+        "subtotal": {
+          "value": 24.0,
+          "type": "money",
+          "raw_label": "Sub Yotal",
+          "confidence": 0.757
+        },
+        "tox": {
+          "value": 2.13,
+          "type": "money",
+          "raw_label": "Tox",
+          "confidence": 0.674
+        },
+        "total": {
+          "value": 26.13,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.784
+        },
+        "15x_grat": {
+          "value": 3.6,
+          "type": "money",
+          "raw_label": "15X GRAT",
+          "confidence": 0.773
+        },
+        "18x_grat": {
+          "value": 4.32,
+          "type": "money",
+          "raw_label": "18X GRAT",
+          "confidence": 0.818
+        },
+        "20x_grat": {
+          "value": 4.8,
+          "type": "money",
+          "raw_label": "20X GRAT",
+          "confidence": 0.791
+        },
+        "store_address": {
+          "value": "160 5ATH STREET",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.79
+        },
+        "store_name": {
+          "value": "OLDCASTLE PUB",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.807
+        },
+        "date": {
+          "value": "10/24/14",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.784
+        },
+        "server": {
+          "value": "MARIBEL Y.",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.784
+        },
+        "table": {
+          "value": "5",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.765
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Dopistic Oraft",
+              "price": 12.0
+            },
+            {
+              "qty": 1,
+              "name": "PEPPERONI PIZLA.9\"",
+              "price": 12.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.788,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 4.604,
+      "breakdown": {
+        "ocr_confidence": 1.604,
+        "field_completeness": 2.5,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 4.604,
+        "non_null_fields": 5,
+        "priced_items": 0,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "aribelmsvrck": {
+          "value": "1310/24/14",
+          "type": "id",
+          "raw_label": "ARIBELMSVrCK",
+          "confidence": 0.838
+        },
+        "2doersticoraft_pepperontpizla_9": {
+          "value": "12.00 12.00",
+          "type": "string",
+          "raw_label": "2DoersticOraft PEPPERONTPIZLA.9",
+          "confidence": 0.78
+        },
+        "subtotal": {
+          "value": 24.0,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.774
+        },
+        "store_address": {
+          "value": "16O W54TH STREET OLDCASTLEPUB, O125TALE.5Party1",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.842
+        },
+        "store_name": {
+          "value": "DININGROOM",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.78
+        },
+        "items": {
+          "value": [
+            {
+              "sub": "10/24 TOTAL:",
+              "2_13": 26.13
+            },
+            {
+              "sub": 4.32
+            }
+          ],
+          "type": "table",
+          "raw_label": "SubTotal Tax 2.13 26.13",
+          "confidence": 0.79,
+          "columns": {
+            "sub": "id",
+            "2_13": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 5.274 vs raw 4.604 (margin -0.670 <= 0.5 threshold).",
+    "merged_fields": [
+      "aribelmsvrck",
+      "2doersticoraft_pepperontpizla_9"
+    ]
+  },
+  "extraction_confidence": 0.764,
+  "ocr_confidence": 0.787
+}

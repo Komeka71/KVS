@@ -1,0 +1,752 @@
+{
+  "file": "test_21.jpg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 4584.3,
+  "avg_source_confidence": 0.824,
+  "input_quality": {
+    "width": 328,
+    "height": 609,
+    "mean_brightness": 240.72,
+    "contrast": 46.7,
+    "bg_std": 7.69,
+    "blur_var": 6755.89,
+    "noise_est": 82.19,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.839
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "date": {
+      "value": "03/18/2026",
+      "type": "date",
+      "raw_label": "DATE",
+      "confidence": 0.874
+    },
+    "vehicle": {
+      "value": "2021Honda Accord",
+      "type": "string",
+      "raw_label": "VEHICLE",
+      "confidence": 0.892
+    },
+    "license": {
+      "value": "ABC-1234",
+      "type": "id",
+      "raw_label": "LICENSE",
+      "confidence": 0.906
+    },
+    "subtotal": {
+      "value": 82.93,
+      "type": "money",
+      "raw_label": "SUBTOTAL",
+      "confidence": 0.812
+    },
+    "tax_7": {
+      "value": 5.81,
+      "type": "money",
+      "raw_label": "TAX (7%)",
+      "confidence": 0.735
+    },
+    "total": {
+      "value": 88.74,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.826
+    },
+    "payment": {
+      "value": "VISA",
+      "type": "string",
+      "raw_label": "PAYMENT",
+      "confidence": 0.803
+    },
+    "card": {
+      "value": "****7890",
+      "type": "string",
+      "raw_label": "CARD",
+      "confidence": 0.819
+    },
+    "amount": {
+      "value": 88.74,
+      "type": "money",
+      "raw_label": "AMOUNT",
+      "confidence": 0.793
+    },
+    "next_service": {
+      "value": "55,340 miles",
+      "type": "string",
+      "raw_label": "NEXT SERVICE",
+      "confidence": 0.887
+    },
+    "store_address": {
+      "value": "567 Service Road, Autotown, USA 33333, (555)0IL-FAST",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.847
+    },
+    "store_name": {
+      "value": "QUICK LUBE EXPRESS",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.884
+    },
+    "phone": {
+      "value": "(555)0IL-FAST",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.802
+    },
+    "time": {
+      "value": "10:52:41 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.874
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "MILEAGEIN",
+          "price": 52340.0
+        },
+        {
+          "qty": 5,
+          "name": "SYNTHETIC 0IL 5W-30",
+          "price": 49.95
+        },
+        {
+          "qty": 1,
+          "name": "OIL FILTER",
+          "price": 12.99
+        },
+        {
+          "qty": 1,
+          "name": "LABOR",
+          "price": 19.99
+        },
+        {
+          "qty": 1,
+          "name": "FLUID TOP-OFF",
+          "price": 0.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.808,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "date": "date",
+    "vehicle": "string",
+    "license": "id",
+    "subtotal": "money",
+    "tax_7": "money",
+    "total": "money",
+    "payment": "string",
+    "card": "string",
+    "amount": "money",
+    "next_service": "string",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "date": 0.925,
+    "vehicle": 0.908,
+    "license": 0.913,
+    "subtotal": 0.901,
+    "tax_7": 0.87,
+    "total": 0.906,
+    "payment": 0.872,
+    "card": 0.878,
+    "amount": 0.893,
+    "next_service": 0.906,
+    "store_address": 0.915,
+    "store_name": 0.929,
+    "phone": 0.747,
+    "time": 0.925
+  },
+  "overall_confidence": 0.892,
+  "confidence_breakdown": {
+    "date": {
+      "source_ocr": 0.874,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.925,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "vehicle": {
+      "source_ocr": 0.892,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.908,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "license": {
+      "source_ocr": 0.906,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.913,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.812,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.901,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax_7": {
+      "source_ocr": 0.735,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.87,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.826,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "payment": {
+      "source_ocr": 0.803,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.872,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "card": {
+      "source_ocr": 0.819,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.878,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "amount": {
+      "source_ocr": 0.793,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.893,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "next_service": {
+      "source_ocr": 0.887,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.847,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.915,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.884,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.929,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.802,
+      "format_match": 0.4,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.747,
+      "is_uncertain": false,
+      "reason": "weak format match (0.40)"
+    },
+    "time": {
+      "source_ocr": 0.874,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.839,
+      "final_score": 0.925,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 82.93
+        }
+      ],
+      "expected": 82.93,
+      "printed": 88.74,
+      "difference": 5.81,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax"
+    ],
+    "warnings": [
+      "items_sum_differs_from_subtotal",
+      "phone_unusual_length"
+    ],
+    "messages": [
+      "Total 88.74 does not match the calculated 82.93 (difference +5.81).",
+      "Item sum 52422.93 differs from subtotal 82.93.",
+      "Phone '(555)0IL-FAST' has unusual digit count (4)."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 88.74 does not match the calculated 82.93 (difference +5.81).",
+      "values": {
+        "subtotal": {
+          "value": 82.93,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.812
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 88.74,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.826
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SUBTOTAL $82.93",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "TOTAL $88.74",
+          "raw_label": "TOTAL",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "date": {
+      "source_text": "DATE:03/18/2026 TIME:10:52:41PM",
+      "raw_label": "DATE",
+      "extraction_method": "inline_kv"
+    },
+    "vehicle": {
+      "source_text": "VEHICLE:2021Honda Accord",
+      "raw_label": "VEHICLE",
+      "extraction_method": "inline_kv"
+    },
+    "license": {
+      "source_text": "LICENSE: ABC-1234",
+      "raw_label": "LICENSE",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SUBTOTAL $82.93",
+      "raw_label": "SUBTOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "tax_7": {
+      "source_text": "TAX (7%) $5.81",
+      "raw_label": "TAX (7%)",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "TOTAL $88.74",
+      "raw_label": "TOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "payment": {
+      "source_text": "PAYMENT VISA",
+      "raw_label": "PAYMENT",
+      "extraction_method": "spatial_columns"
+    },
+    "card": {
+      "source_text": "CARD # ****7890",
+      "raw_label": "CARD",
+      "extraction_method": "inline_kv"
+    },
+    "amount": {
+      "source_text": "AMOUNT $88.74",
+      "raw_label": "AMOUNT",
+      "extraction_method": "spatial_columns"
+    },
+    "next_service": {
+      "source_text": "NEXT SERVICE: 55,340 miles",
+      "raw_label": "NEXT SERVICE",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "567 Service Road, Autotown, USA 33333, (555)0IL-FAST",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "QUICK LUBE EXPRESS",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(555)0IL-FAST",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "10:52:41 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "5 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 7.148,
+      "breakdown": {
+        "ocr_confidence": 1.648,
+        "field_completeness": 7.0,
+        "line_items": 3.0,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": -1.0,
+        "total": 7.148,
+        "non_null_fields": 14,
+        "priced_items": 5,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 2,
+        "date_valid": true
+      },
+      "fields": {
+        "date": {
+          "value": "03/18/2026",
+          "type": "date",
+          "raw_label": "DATE",
+          "confidence": 0.874
+        },
+        "vehicle": {
+          "value": "2021Honda Accord",
+          "type": "string",
+          "raw_label": "VEHICLE",
+          "confidence": 0.892
+        },
+        "license": {
+          "value": "ABC-1234",
+          "type": "id",
+          "raw_label": "LICENSE",
+          "confidence": 0.906
+        },
+        "subtotal": {
+          "value": 82.93,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.812
+        },
+        "tax_7": {
+          "value": 5.81,
+          "type": "money",
+          "raw_label": "TAX (7%)",
+          "confidence": 0.735
+        },
+        "total": {
+          "value": 88.74,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.826
+        },
+        "payment": {
+          "value": "VISA",
+          "type": "string",
+          "raw_label": "PAYMENT",
+          "confidence": 0.803
+        },
+        "card": {
+          "value": "****7890",
+          "type": "string",
+          "raw_label": "CARD",
+          "confidence": 0.819
+        },
+        "amount": {
+          "value": 88.74,
+          "type": "money",
+          "raw_label": "AMOUNT",
+          "confidence": 0.793
+        },
+        "next_service": {
+          "value": "55,340 miles",
+          "type": "string",
+          "raw_label": "NEXT SERVICE",
+          "confidence": 0.887
+        },
+        "store_address": {
+          "value": "567 Service Road, Autotown, USA 33333, (555)0IL-FAST",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.847
+        },
+        "store_name": {
+          "value": "QUICK LUBE EXPRESS",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.884
+        },
+        "phone": {
+          "value": "(555)0IL-FAST",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.802
+        },
+        "time": {
+          "value": "10:52:41 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.874
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "MILEAGEIN",
+              "price": 52340.0
+            },
+            {
+              "qty": 5,
+              "name": "SYNTHETIC 0IL 5W-30",
+              "price": 49.95
+            },
+            {
+              "qty": 1,
+              "name": "OIL FILTER",
+              "price": 12.99
+            },
+            {
+              "qty": 1,
+              "name": "LABOR",
+              "price": 19.99
+            },
+            {
+              "qty": 1,
+              "name": "FLUID TOP-OFF",
+              "price": 0.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.808,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 7.158,
+      "breakdown": {
+        "ocr_confidence": 1.658,
+        "field_completeness": 7.0,
+        "line_items": 3.0,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": -1.0,
+        "total": 7.158,
+        "non_null_fields": 14,
+        "priced_items": 5,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 2,
+        "date_valid": true
+      },
+      "fields": {
+        "date": {
+          "value": "03/18/2026",
+          "type": "date",
+          "raw_label": "DATE",
+          "confidence": 0.883
+        },
+        "vehicle": {
+          "value": "2021 Honda Accord",
+          "type": "string",
+          "raw_label": "VEHICLE",
+          "confidence": 0.913
+        },
+        "license": {
+          "value": "ABC-1234",
+          "type": "id",
+          "raw_label": "LICENSE",
+          "confidence": 0.852
+        },
+        "subtotal": {
+          "value": 82.93,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.818
+        },
+        "tax_7": {
+          "value": 5.81,
+          "type": "money",
+          "raw_label": "TAX (7%)",
+          "confidence": 0.794
+        },
+        "total": {
+          "value": 88.74,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.819
+        },
+        "payment": {
+          "value": "VISA",
+          "type": "string",
+          "raw_label": "PAYMENT",
+          "confidence": 0.81
+        },
+        "card": {
+          "value": "****7890",
+          "type": "string",
+          "raw_label": "CARD",
+          "confidence": 0.763
+        },
+        "amount": {
+          "value": 88.74,
+          "type": "money",
+          "raw_label": "AMOUNT",
+          "confidence": 0.755
+        },
+        "next_service": {
+          "value": "55,340 miles",
+          "type": "string",
+          "raw_label": "NEXT SERVICE",
+          "confidence": 0.865
+        },
+        "store_address": {
+          "value": "567 Service Road, Autotown, USA 33333, (555)0IL-FAST",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.845
+        },
+        "store_name": {
+          "value": "QUICK LUBE EXPRESS",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.883
+        },
+        "phone": {
+          "value": "(555)0IL-FAST",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.804
+        },
+        "time": {
+          "value": "10:52:41 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.883
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "MILEAGE IN",
+              "price": 52340.0
+            },
+            {
+              "qty": 5,
+              "name": "SYNTHETIC 0IL5W-30",
+              "price": 49.95
+            },
+            {
+              "qty": 1,
+              "name": "OIL FILTER",
+              "price": 12.99
+            },
+            {
+              "qty": 1,
+              "name": "LABOR",
+              "price": 19.99
+            },
+            {
+              "qty": 1,
+              "name": "FLUID TOP-OFF",
+              "price": 0.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.832,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 7.148 vs raw 7.158 (margin 0.010 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.892,
+  "ocr_confidence": 0.824
+}

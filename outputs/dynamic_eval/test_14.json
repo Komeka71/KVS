@@ -1,0 +1,596 @@
+{
+  "file": "test_14.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 15,
+  "elapsed_ms": 2866.8,
+  "avg_source_confidence": 0.817,
+  "input_quality": {
+    "width": 550,
+    "height": 413,
+    "mean_brightness": 101.79,
+    "contrast": 45.57,
+    "bg_std": 36.19,
+    "blur_var": 1595.22,
+    "noise_est": 39.94,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.775
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "date": {
+      "value": "Mar 05, 2017",
+      "type": "date",
+      "raw_label": "Date",
+      "confidence": 0.892
+    },
+    "server": {
+      "value": "Adela",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.852
+    },
+    "bi11": {
+      "value": "0140",
+      "type": "id",
+      "raw_label": "Bi11",
+      "confidence": 0.74
+    },
+    "table": {
+      "value": "22",
+      "type": "id",
+      "raw_label": "Table",
+      "confidence": 0.74
+    },
+    "subtotal": {
+      "value": 19.92,
+      "type": "money",
+      "raw_label": "Subtotal",
+      "confidence": 0.816
+    },
+    "tax": {
+      "value": 1.0,
+      "type": "money",
+      "raw_label": "Gst",
+      "confidence": 0.737
+    },
+    "total": {
+      "value": 20.92,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.736
+    },
+    "store_address": {
+      "value": "Richmond, BC",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.892
+    },
+    "store_name": {
+      "value": "Koho Restaurant",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.901
+    },
+    "phone": {
+      "value": "(604)231-9383",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.88
+    },
+    "time": {
+      "value": "08:40 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.892
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Deluxe Hamburger",
+          "price": 13.95
+        },
+        {
+          "qty": 1,
+          "name": "Add Cheddar Cheese",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "Add Mushrooms",
+          "price": 1.99
+        },
+        {
+          "qty": 1,
+          "name": "Add Bacon",
+          "price": 1.99
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.836,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "date": "date",
+    "server": "string",
+    "bi11": "id",
+    "table": "id",
+    "subtotal": "money",
+    "tax": "money",
+    "total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "date": 0.923,
+    "server": 0.907,
+    "bi11": 0.744,
+    "table": 0.862,
+    "subtotal": 0.893,
+    "tax": 0.861,
+    "total": 0.861,
+    "store_address": 0.923,
+    "store_name": 0.927,
+    "phone": 0.918,
+    "time": 0.923
+  },
+  "overall_confidence": 0.886,
+  "confidence_breakdown": {
+    "date": {
+      "source_ocr": 0.892,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.852,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.907,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "bi11": {
+      "source_ocr": 0.74,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.533,
+      "input_quality": 0.775,
+      "final_score": 0.744,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.53)"
+    },
+    "table": {
+      "source_ocr": 0.74,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.862,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.816,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.893,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.737,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.861,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.736,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.861,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.892,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.901,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.927,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.88,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.918,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.892,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.775,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 19.92
+        },
+        {
+          "label": "Tax",
+          "amount": 1.0
+        }
+      ],
+      "expected": 20.92,
+      "printed": 20.92,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "date": {
+      "source_text": "Date: Mar 05, 2017 Time: 08:40PM",
+      "raw_label": "Date",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "Server: Adela",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "bi11": {
+      "source_text": "Bi11: 0140 Table : 22",
+      "raw_label": "Bi11",
+      "extraction_method": "inline_kv"
+    },
+    "table": {
+      "source_text": "Bi11: 0140 Table : 22",
+      "raw_label": "Table",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Subtotal 19.92",
+      "raw_label": "Subtotal",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "Gst 1.00",
+      "raw_label": "Gst",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total 20.92",
+      "raw_label": "Total",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "Richmond,BC",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Koho Restaurant",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(604)231-9383",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "08:40 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "4 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 12.034,
+      "breakdown": {
+        "ocr_confidence": 1.634,
+        "field_completeness": 5.5,
+        "line_items": 2.4,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 12.034,
+        "non_null_fields": 11,
+        "priced_items": 4,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "date": {
+          "value": "Mar 05, 2017",
+          "type": "date",
+          "raw_label": "Date",
+          "confidence": 0.892
+        },
+        "server": {
+          "value": "Adela",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.852
+        },
+        "bi11": {
+          "value": "0140",
+          "type": "id",
+          "raw_label": "Bi11",
+          "confidence": 0.74
+        },
+        "table": {
+          "value": "22",
+          "type": "id",
+          "raw_label": "Table",
+          "confidence": 0.74
+        },
+        "subtotal": {
+          "value": 19.92,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.816
+        },
+        "tax": {
+          "value": 1.0,
+          "type": "money",
+          "raw_label": "Gst",
+          "confidence": 0.737
+        },
+        "total": {
+          "value": 20.92,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.736
+        },
+        "store_address": {
+          "value": "Richmond, BC",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.892
+        },
+        "store_name": {
+          "value": "Koho Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.901
+        },
+        "phone": {
+          "value": "(604)231-9383",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.88
+        },
+        "time": {
+          "value": "08:40 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.892
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Deluxe Hamburger",
+              "price": 13.95
+            },
+            {
+              "qty": 1,
+              "name": "Add Cheddar Cheese",
+              "price": 1.99
+            },
+            {
+              "qty": 1,
+              "name": "Add Mushrooms",
+              "price": 1.99
+            },
+            {
+              "qty": 1,
+              "name": "Add Bacon",
+              "price": 1.99
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.836,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 12.0,
+      "breakdown": {
+        "ocr_confidence": 1.6,
+        "field_completeness": 5.5,
+        "line_items": 2.4,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 12.0,
+        "non_null_fields": 11,
+        "priced_items": 4,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "date": {
+          "value": "Mar 05,2017",
+          "type": "date",
+          "raw_label": "Date",
+          "confidence": 0.813
+        },
+        "server": {
+          "value": "Adela",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.887
+        },
+        "bi11": {
+          "value": "0140 Table22",
+          "type": "string",
+          "raw_label": "Bi11",
+          "confidence": 0.792
+        },
+        "subtotal": {
+          "value": 19.92,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.816
+        },
+        "tax": {
+          "value": 1.0,
+          "type": "money",
+          "raw_label": "Gst",
+          "confidence": 0.744
+        },
+        "total": {
+          "value": 20.92,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.749
+        },
+        "store_address": {
+          "value": "Richmond, BC",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.786
+        },
+        "store_name": {
+          "value": "Koho Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.871
+        },
+        "phone": {
+          "value": "(604)231-9383",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.901
+        },
+        "time": {
+          "value": "08:40 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.813
+        },
+        "table": {
+          "value": "22",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.792
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Deluxe Hamburger",
+              "price": 13.95
+            },
+            {
+              "qty": 1,
+              "name": "Add Cheddar Cheese",
+              "price": 1.99
+            },
+            {
+              "qty": 1,
+              "name": "Add Mushrooms",
+              "price": 1.99
+            },
+            {
+              "qty": 1,
+              "name": "Add Bacon",
+              "price": 1.99
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.798,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 12.034 vs raw 12.0 (margin -0.034 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.886,
+  "ocr_confidence": 0.817
+}

@@ -1,0 +1,1793 @@
+{
+  "total_images": 45,
+  "crashes": [],
+  "empty_outputs": [],
+  "dynamic": {
+    "key_precision_%": 59.1,
+    "key_recall_%": 90.6,
+    "key_f1_%": 71.5,
+    "keys_tp_fp_fn": "375/259/39",
+    "field_stats": {
+      "date": {
+        "truth": 39,
+        "matched_key": 37,
+        "exact": 31,
+        "fuzzy": 37
+      },
+      "discount": {
+        "truth": 3,
+        "matched_key": 1,
+        "exact": 1,
+        "fuzzy": 1
+      },
+      "phone": {
+        "truth": 31,
+        "matched_key": 31,
+        "exact": 19,
+        "fuzzy": 31
+      },
+      "server": {
+        "truth": 31,
+        "matched_key": 29,
+        "exact": 18,
+        "fuzzy": 29
+      },
+      "store_address": {
+        "truth": 43,
+        "matched_key": 40,
+        "exact": 13,
+        "fuzzy": 37
+      },
+      "store_name": {
+        "truth": 45,
+        "matched_key": 45,
+        "exact": 28,
+        "fuzzy": 41
+      },
+      "subtotal": {
+        "truth": 39,
+        "matched_key": 33,
+        "exact": 27,
+        "fuzzy": 32
+      },
+      "table": {
+        "truth": 22,
+        "matched_key": 21,
+        "exact": 15,
+        "fuzzy": 20
+      },
+      "tax": {
+        "truth": 34,
+        "matched_key": 21,
+        "exact": 15,
+        "fuzzy": 17
+      },
+      "time": {
+        "truth": 39,
+        "matched_key": 39,
+        "exact": 29,
+        "fuzzy": 37
+      },
+      "total": {
+        "truth": 43,
+        "matched_key": 33,
+        "exact": 27,
+        "fuzzy": 30
+      }
+    },
+    "item_stats": {
+      "found": 170,
+      "missed": 55,
+      "wrongly_added": 43,
+      "qty_ok": 167,
+      "name_ok": 170,
+      "price_ok": 157,
+      "true_total": 225,
+      "pred_total": 213
+    },
+    "items_sum_matches_subtotal": "21/26",
+    "subtotal_plus_tax_tips_matches_total": "12/24",
+    "extra_field_samples": {
+      "cash_tendered": [
+        [
+          "test_03.jpeg",
+          500.0
+        ],
+        [
+          "test_16.jpeg",
+          200.0
+        ],
+        [
+          "test_29.jpeg",
+          20.13
+        ],
+        [
+          "test_35.jpeg",
+          20.0
+        ],
+        [
+          "test_40.jpeg",
+          69.6
+        ]
+      ],
+      "change": [
+        [
+          "test_03.jpeg",
+          117.0
+        ],
+        [
+          "test_06.jpeg",
+          4.15
+        ],
+        [
+          "test_13.jpeg",
+          0.0
+        ],
+        [
+          "test_16.jpeg",
+          35.11
+        ],
+        [
+          "test_29.jpeg",
+          3.0
+        ]
+      ],
+      "tips": [
+        [
+          "test_04.jpeg",
+          9.36
+        ],
+        [
+          "test_09.jpeg",
+          2.16
+        ],
+        [
+          "test_19.jpeg",
+          10.03
+        ],
+        [
+          "test_37.jpeg",
+          "NOT INCLUDED"
+        ],
+        [
+          "test_42.jpeg",
+          12.6
+        ]
+      ],
+      "receipt_no": [
+        [
+          "test_08.jpeg",
+          "：633629 Dine In"
+        ],
+        [
+          "test_16.jpeg",
+          "177437"
+        ],
+        [
+          "test_18.jpeg",
+          "：005-1-0132-02"
+        ],
+        [
+          "test_25.jpeg",
+          "196812 -TO GO-"
+        ],
+        [
+          "test_26.jpeg",
+          "：229771 Dine in"
+        ]
+      ],
+      "store": [
+        [
+          "test_16.jpeg",
+          "1291"
+        ],
+        [
+          "test_23.jpeg",
+          "58"
+        ],
+        [
+          "test_39.jpeg",
+          "MN-1186"
+        ],
+        [
+          "test_44.jpeg",
+          "23149"
+        ]
+      ],
+      "guests": [
+        [
+          "test_08.jpeg",
+          1
+        ],
+        [
+          "test_24.jpeg",
+          "1 40042"
+        ],
+        [
+          "test_26.jpeg",
+          1
+        ]
+      ],
+      "station": [
+        [
+          "test_08.jpeg",
+          "7"
+        ],
+        [
+          "test_18.jpeg",
+          "05-1"
+        ],
+        [
+          "test_26.jpeg",
+          "24"
+        ]
+      ],
+      "visa": [
+        [
+          "test_15.jpeg",
+          18.44
+        ],
+        [
+          "test_25.jpeg",
+          27.44
+        ],
+        [
+          "test_31.jpeg",
+          20.5
+        ]
+      ],
+      "abn": [
+        [
+          "test_20.jpeg",
+          "56006426599"
+        ],
+        [
+          "test_28.jpeg",
+          "84006270757"
+        ],
+        [
+          "test_35.jpeg",
+          "47831255770"
+        ]
+      ],
+      "gstin": [
+        [
+          "test_01.jpeg",
+          "10246938W"
+        ],
+        [
+          "test_17.jpeg",
+          "-30ABNPS1185Q1Z2"
+        ]
+      ],
+      "card": [
+        [
+          "test_09.jpeg",
+          "xxxxxxxxxxxxo 14.16"
+        ],
+        [
+          "test_21.jpg",
+          "****7890"
+        ]
+      ],
+      "order_id": [
+        [
+          "test_09.jpeg",
+          "#4a59c18f"
+        ],
+        [
+          "test_39.jpeg",
+          "AAWYF4YACAL"
+        ]
+      ],
+      "order_number": [
+        [
+          "test_09.jpeg",
+          "1"
+        ],
+        [
+          "test_43.jpeg",
+          "761"
+        ]
+      ],
+      "amount": [
+        [
+          "test_10.jpeg",
+          85.9
+        ],
+        [
+          "test_21.jpg",
+          88.74
+        ]
+      ],
+      "check": [
+        [
+          "test_12.jpeg",
+          "8829"
+        ],
+        [
+          "test_15.jpeg",
+          "8465"
+        ]
+      ],
+      "trans": [
+        [
+          "test_13.jpeg",
+          "1/A-98386"
+        ],
+        [
+          "test_35.jpeg",
+          "1/A-721125"
+        ]
+      ],
+      "7_gst": [
+        [
+          "test_19.jpeg",
+          7.72
+        ],
+        [
+          "test_38.jpeg",
+          14.28
+        ]
+      ],
+      "debit_card": [
+        [
+          "test_23.jpeg",
+          12.61
+        ],
+        [
+          "test_34.jpeg",
+          9.0
+        ]
+      ],
+      "singapore": [
+        [
+          "test_31.jpeg",
+          "198617"
+        ],
+        [
+          "test_38.jpeg",
+          "579078"
+        ]
+      ],
+      "2xbultertandoori_naan": [
+        [
+          "test_02.jpeg",
+          3.0
+        ]
+      ],
+      "2xpaan": [
+        [
+          "test_02.jpeg",
+          4.0
+        ]
+      ],
+      "guests_waiter": [
+        [
+          "test_02.jpeg",
+          "Adil"
+        ]
+      ],
+      "july9_2016at9": [
+        [
+          "test_02.jpeg",
+          "43PM"
+        ]
+      ],
+      "july_9_2016_at_9_43_pm": [
+        [
+          "test_02.jpeg",
+          "Order #: 976"
+        ]
+      ],
+      "lassi": [
+        [
+          "test_02.jpeg",
+          2.99
+        ]
+      ],
+      "soda": [
+        [
+          "test_02.jpeg",
+          1.99
+        ]
+      ],
+      "soda_refill_0_99_adult": [
+        [
+          "test_02.jpeg",
+          0.99
+        ]
+      ],
+      "tandoori_paratha": [
+        [
+          "test_02.jpeg",
+          2.99
+        ]
+      ],
+      "change_due_payuent": [
+        [
+          "test_03.jpeg",
+          "383.00 117.00"
+        ]
+      ],
+      "payient": [
+        [
+          "test_03.jpeg",
+          383.0
+        ]
+      ],
+      "sezbas": [
+        [
+          "test_03.jpeg",
+          180.0
+        ]
+      ],
+      "tb1": [
+        [
+          "test_03.jpeg",
+          "31/1 Chk8683"
+        ]
+      ],
+      "check_total": [
+        [
+          "test_04.jpeg",
+          65.66
+        ]
+      ],
+      "guest_check": [
+        [
+          "test_04.jpeg",
+          "Party of 2"
+        ]
+      ],
+      "table_12": [
+        [
+          "test_04.jpeg",
+          "Ticket4005"
+        ]
+      ],
+      "15x_grat": [
+        [
+          "test_05.jpeg",
+          3.6
+        ]
+      ],
+      "18x_grat": [
+        [
+          "test_05.jpeg",
+          4.32
+        ]
+      ],
+      "20x_grat": [
+        [
+          "test_05.jpeg",
+          4.8
+        ]
+      ],
+      "2doersticoraft_pepperontpizla_9": [
+        [
+          "test_05.jpeg",
+          "12.00 12.00"
+        ]
+      ],
+      "aribelmsvrck": [
+        [
+          "test_05.jpeg",
+          "1310/24/14"
+        ]
+      ],
+      "maribel_y_svrck": [
+        [
+          "test_05.jpeg",
+          "13 10/24/14"
+        ]
+      ],
+      "tox": [
+        [
+          "test_05.jpeg",
+          2.13
+        ]
+      ],
+      "vat_reg": [
+        [
+          "test_06.jpeg",
+          "IE9190601Q"
+        ]
+      ],
+      "vatreg": [
+        [
+          "test_06.jpeg",
+          "IE9190601Q"
+        ]
+      ],
+      "p_0_box": [
+        [
+          "test_07.jpeg",
+          "655"
+        ]
+      ],
+      "trans_no": [
+        [
+          "test_07.jpeg",
+          "46729"
+        ]
+      ],
+      "tax_and_sfsurcharge": [
+        [
+          "test_08.jpeg",
+          3.85
+        ]
+      ],
+      "taxand_sfsurcharge": [
+        [
+          "test_08.jpeg",
+          28.0
+        ]
+      ],
+      "id": [
+        [
+          "test_09.jpeg",
+          "#4a59c18f"
+        ]
+      ],
+      "palo_alto_california": [
+        [
+          "test_09.jpeg",
+          "94301"
+        ]
+      ],
+      "suite": [
+        [
+          "test_09.jpeg",
+          "528"
+        ]
+      ],
+      "dine_in": [
+        [
+          "test_10.jpeg",
+          "Re-Printing 3"
+        ]
+      ],
+      "middleton_wi": [
+        [
+          "test_10.jpeg",
+          "53562"
+        ]
+      ],
+      "no_of_guest": [
+        [
+          "test_10.jpeg",
+          "1"
+        ]
+      ],
+      "re_printing": [
+        [
+          "test_10.jpeg",
+          "3"
+        ]
+      ],
+      "10_vat": [
+        [
+          "test_11.jpeg",
+          "ECS13.20"
+        ]
+      ],
+      "2_iet": [
+        [
+          "test_11.jpeg",
+          "ECS2.64"
+        ]
+      ],
+      "at_order": [
+        [
+          "test_11.jpeg",
+          "：15301"
+        ]
+      ],
+      "gratuity_10": [
+        [
+          "test_11.jpeg",
+          "ECS13.20"
+        ]
+      ],
+      "partyname": [
+        [
+          "test_11.jpeg",
+          "26"
+        ]
+      ],
+      "printednovember8_2015at8": [
+        [
+          "test_11.jpeg",
+          "33PM"
+        ]
+      ],
+      "don_table": [
+        [
+          "test_12.jpeg",
+          "346"
+        ]
+      ],
+      "f1cket": [
+        [
+          "test_12.jpeg",
+          "17469"
+        ]
+      ],
+      "guest": [
+        [
+          "test_12.jpeg",
+          "1"
+        ]
+      ],
+      "guest1sub_total": [
+        [
+          "test_12.jpeg",
+          49.72
+        ]
+      ],
+      "guest_1_sub_total": [
+        [
+          "test_12.jpeg",
+          49.72
+        ]
+      ],
+      "liquorsalestax": [
+        [
+          "test_12.jpeg",
+          1.96
+        ]
+      ],
+      "liyuor_sales_tax": [
+        [
+          "test_12.jpeg",
+          1.96
+        ]
+      ],
+      "t1cket": [
+        [
+          "test_12.jpeg",
+          "17469"
+        ]
+      ],
+      "credit_card": [
+        [
+          "test_13.jpeg",
+          9.18
+        ]
+      ],
+      "sales_tax_8": [
+        [
+          "test_13.jpeg",
+          0.68
+        ]
+      ],
+      "salestax_8": [
+        [
+          "test_13.jpeg",
+          0.68
+        ]
+      ],
+      "subway": [
+        [
+          "test_13.jpeg",
+          "24037-0 Phone 303-841-7917"
+        ]
+      ],
+      "bi11": [
+        [
+          "test_14.jpeg",
+          "0140"
+        ]
+      ],
+      "coeur": [
+        [
+          "test_15.jpeg",
+          "d'A1ene.Idaho83814"
+        ]
+      ],
+      "sub_w_tax": [
+        [
+          "test_15.jpeg",
+          18.44
+        ]
+      ],
+      "wno": [
+        [
+          "test_17.jpeg",
+          "Bill"
+        ]
+      ],
+      "date_time": [
+        [
+          "test_18.jpeg",
+          "03/09/17"
+        ]
+      ],
+      "hakodate": [
+        [
+          "test_18.jpeg",
+          "1"
+        ]
+      ],
+      "kinton_ranen": [
+        [
+          "test_18.jpeg",
+          "5"
+        ]
+      ],
+      "10_svcchg": [
+        [
+          "test_19.jpeg",
+          10.03
+        ]
+      ],
+      "gst_reg_no": [
+        [
+          "test_19.jpeg",
+          "20-0301619-D"
+        ]
+      ],
+      "gstregno": [
+        [
+          "test_19.jpeg",
+          "20-0301619-D"
+        ]
+      ],
+      "master_rs": [
+        [
+          "test_19.jpeg",
+          118.05
+        ]
+      ],
+      "masters": [
+        [
+          "test_19.jpeg",
+          118.05
+        ]
+      ],
+      "rcb": [
+        [
+          "test_19.jpeg",
+          "52988046J"
+        ]
+      ],
+      "rec": [
+        [
+          "test_19.jpeg",
+          "AA65323"
+        ]
+      ],
+      "road": [
+        [
+          "test_19.jpeg",
+          "B1-41"
+        ]
+      ],
+      "shift": [
+        [
+          "test_19.jpeg",
+          "201103021"
+        ]
+      ],
+      "t001_shift": [
+        [
+          "test_19.jpeg",
+          "201103021"
+        ]
+      ],
+      "table_c8c9id": [
+        [
+          "test_19.jpeg",
+          "102"
+        ]
+      ],
+      "account_type": [
+        [
+          "test_20.jpeg",
+          "CREDIT"
+        ]
+      ],
+      "approval_code": [
+        [
+          "test_20.jpeg",
+          "R78900"
+        ]
+      ],
+      "approved": [
+        [
+          "test_20.jpeg",
+          "00"
+        ]
+      ],
+      "arqc": [
+        [
+          "test_20.jpeg",
+          "E3E96B437D9F8A32"
+        ]
+      ],
+      "batch": [
+        [
+          "test_20.jpeg",
+          "000262"
+        ]
+      ],
+      "bavarian_apple": [
+        [
+          "test_20.jpeg",
+          "18. 90"
+        ]
+      ],
+      "chicken_tenders_and_herb_fr": [
+        [
+          "test_20.jpeg",
+          24.9
+        ]
+      ],
+      "inv": [
+        [
+          "test_20.jpeg",
+          "29992"
+        ]
+      ],
+      "melbourne": [
+        [
+          "test_20.jpeg",
+          "AU"
+        ]
+      ],
+      "mid": [
+        [
+          "test_20.jpeg",
+          "32248247"
+        ]
+      ],
+      "rrn": [
+        [
+          "test_20.jpeg",
+          "000262029992"
+        ]
+      ],
+      "stan": [
+        [
+          "test_20.jpeg",
+          "030683"
+        ]
+      ],
+      "tid": [
+        [
+          "test_20.jpeg",
+          "BNOEC1"
+        ]
+      ],
+      "version": [
+        [
+          "test_20.jpeg",
+          "0.3.14B"
+        ]
+      ],
+      "web": [
+        [
+          "test_20.jpeg",
+          "PancakeParlour.com"
+        ]
+      ],
+      "license": [
+        [
+          "test_21.jpg",
+          "ABC-1234"
+        ]
+      ],
+      "next_service": [
+        [
+          "test_21.jpg",
+          "55,340 miles"
+        ]
+      ],
+      "payment": [
+        [
+          "test_21.jpg",
+          "VISA"
+        ]
+      ],
+      "tax_7": [
+        [
+          "test_21.jpg",
+          5.81
+        ]
+      ],
+      "vehicle": [
+        [
+          "test_21.jpg",
+          "2021Honda Accord"
+        ]
+      ],
+      "covers": [
+        [
+          "test_22.jpeg",
+          "1"
+        ]
+      ],
+      "sandton_tel": [
+        [
+          "test_22.jpeg",
+          "011 783 2200"
+        ]
+      ],
+      "sandtontel": [
+        [
+          "test_22.jpeg",
+          "011783 2200"
+        ]
+      ],
+      "tax_inv_no": [
+        [
+          "test_22.jpeg",
+          "1"
+        ]
+      ],
+      "taxinvno": [
+        [
+          "test_22.jpeg",
+          "1"
+        ]
+      ],
+      "table144_5": [
+        [
+          "test_24.jpeg",
+          "8:15PM"
+        ]
+      ],
+      "1pepsi2002_griu_teriyaki_ckn": [
+        [
+          "test_25.jpeg",
+          1.5
+        ]
+      ],
+      "1pepsi20oz": [
+        [
+          "test_25.jpeg",
+          "2.00 2.00"
+        ]
+      ],
+      "acct": [
+        [
+          "test_25.jpeg",
+          "XXXXXXXX0103"
+        ]
+      ],
+      "authcode": [
+        [
+          "test_25.jpeg",
+          "02776A"
+        ]
+      ],
+      "chow_mein_1_2": [
+        [
+          "test_25.jpeg",
+          9.1
+        ]
+      ],
+      "panda_express": [
+        [
+          "test_25.jpeg",
+          "2614"
+        ]
+      ],
+      "le00_pizza": [
+        [
+          "test_26.jpeg",
+          "206"
+        ]
+      ],
+      "le00pizza": [
+        [
+          "test_26.jpeg",
+          "206"
+        ]
+      ],
+      "order_229771": [
+        [
+          "test_26.jpeg",
+          "Dine In"
+        ]
+      ],
+      "stat_on": [
+        [
+          "test_26.jpeg",
+          "24"
+        ]
+      ],
+      "tax_1": [
+        [
+          "test_26.jpeg",
+          "8."
+        ]
+      ],
+      "tax_21": [
+        [
+          "test_26.jpeg",
+          0.0
+        ]
+      ],
+      "ticket_8": [
+        [
+          "test_26.jpeg",
+          "6"
+        ]
+      ],
+      "chk6652_ju1171505": [
+        [
+          "test_27.jpeg",
+          "53PM Gst 1"
+        ]
+      ],
+      "eft": [
+        [
+          "test_28.jpeg",
+          12.17
+        ]
+      ],
+      "invoice_332157": [
+        [
+          "test_28.jpeg",
+          "0RIGINAL"
+        ]
+      ],
+      "qld_45abn": [
+        [
+          "test_28.jpeg",
+          "84006270757"
+        ]
+      ],
+      "qld_45c": [
+        [
+          "test_28.jpeg",
+          "."
+        ]
+      ],
+      "received": [
+        [
+          "test_28.jpeg",
+          12.17
+        ]
+      ],
+      "br0oklyn_ny": [
+        [
+          "test_29.jpeg",
+          "11225"
+        ]
+      ],
+      "cashier_991_tyannatrx": [
+        [
+          "test_29.jpeg",
+          "040260"
+        ]
+      ],
+      "item_count": [
+        [
+          "test_29.jpeg",
+          "2"
+        ]
+      ],
+      "tax_8_875": [
+        [
+          "test_29.jpeg",
+          1.15
+        ]
+      ],
+      "discover": [
+        [
+          "test_30.jpeg",
+          47.95
+        ]
+      ],
+      "louisv111e_c0": [
+        [
+          "test_30.jpeg",
+          "80027"
+        ]
+      ],
+      "sale": [
+        [
+          "test_30.jpeg",
+          "52882706688"
+        ]
+      ],
+      "shift_1_enpl_1_sale": [
+        [
+          "test_30.jpeg",
+          "52882706688"
+        ]
+      ],
+      "washcashier1": [
+        [
+          "test_30.jpeg",
+          "01/15/15. 10:49 AM"
+        ]
+      ],
+      "table_svr": [
+        [
+          "test_31.jpeg",
+          "Cashler 001"
+        ]
+      ],
+      "tm": [
+        [
+          "test_31.jpeg",
+          "T001Shift201412241"
+        ]
+      ],
+      "visa_total": [
+        [
+          "test_31.jpeg",
+          20.5
+        ]
+      ],
+      "grandjotat": [
+        [
+          "test_32.jpeg",
+          24.0
+        ]
+      ],
+      "nashv11le_tn": [
+        [
+          "test_32.jpeg",
+          "37201"
+        ]
+      ],
+      "sequence": [
+        [
+          "test_32.jpeg",
+          "：0000210"
+        ]
+      ],
+      "to": [
+        [
+          "test_32.jpeg",
+          "：0101840"
+        ]
+      ],
+      "2clambb_1pizzabasil": [
+        [
+          "test_33.jpeg",
+          "31.90 15.85"
+        ]
+      ],
+      "sfenpmnds_totaldue": [
+        [
+          "test_33.jpeg",
+          "95.18 3.37"
+        ]
+      ],
+      "soda_coke_restaurant_soca_cok": [
+        [
+          "test_33.jpeg",
+          3.45
+        ]
+      ],
+      "tax_subtota": [
+        [
+          "test_33.jpeg",
+          "84.15 7.66"
+        ]
+      ],
+      "tcrabmac_schee_1so0a_coke": [
+        [
+          "test_33.jpeg",
+          "25.95 3:45 3.45"
+        ]
+      ],
+      "pro": [
+        [
+          "test_34.jpeg",
+          "3456 r(<617)254-0153"
+        ]
+      ],
+      "spron3456": [
+        [
+          "test_34.jpeg",
+          "617)254-0153"
+        ]
+      ],
+      "thenk_you": [
+        [
+          "test_34.jpeg",
+          "Shoppina atDollar $100 Tree"
+        ]
+      ],
+      "gst_10": [
+        [
+          "test_35.jpeg",
+          0.41
+        ]
+      ],
+      "host_0rder_id": [
+        [
+          "test_35.jpeg",
+          "SPM20170904095648"
+        ]
+      ],
+      "are_provided_for_your": [
+        [
+          "test_37.jpeg",
+          "18% - $10. 31"
+        ]
+      ],
+      "areprovided_foryour": [
+        [
+          "test_37.jpeg",
+          "18%-$10.31"
+        ]
+      ],
+      "convenence": [
+        [
+          "test_37.jpeg",
+          "20%-$11.46"
+        ]
+      ],
+      "convenience": [
+        [
+          "test_37.jpeg",
+          "20% - $11. 46"
+        ]
+      ],
+      "print": [
+        [
+          "test_37.jpeg",
+          "1"
+        ]
+      ],
+      "suggested_tips_amounts": [
+        [
+          "test_37.jpeg",
+          "15% ~ $ 8. 59"
+        ]
+      ],
+      "suggestedtipsamounts": [
+        [
+          "test_37.jpeg",
+          "15%$8.59"
+        ]
+      ],
+      "email": [
+        [
+          "test_38.jpeg",
+          "info@follia.asia"
+        ]
+      ],
+      "op": [
+        [
+          "test_38.jpeg",
+          "Xiao Wei Fabio"
+        ]
+      ],
+      "pax": [
+        [
+          "test_38.jpeg",
+          3
+        ]
+      ],
+      "pos": [
+        [
+          "test_38.jpeg",
+          "POS0O1"
+        ]
+      ],
+      "pos_title": [
+        [
+          "test_38.jpeg",
+          "Cashier"
+        ]
+      ],
+      "rcpt": [
+        [
+          "test_38.jpeg",
+          "：A16000000737 01/04/2016"
+        ]
+      ],
+      "rcpt_a16000000737": [
+        [
+          "test_38.jpeg",
+          "01/04/2016 19:25"
+        ]
+      ],
+      "svr_chrg": [
+        [
+          "test_38.jpeg",
+          18.55
+        ]
+      ],
+      "balance_remaining": [
+        [
+          "test_39.jpeg",
+          18.05
+        ]
+      ],
+      "employee": [
+        [
+          "test_39.jpeg",
+          "Desia D"
+        ]
+      ],
+      "gift_card": [
+        [
+          "test_39.jpeg",
+          11.95
+        ]
+      ],
+      "minneapolis_mn": [
+        [
+          "test_39.jpeg",
+          "55414"
+        ]
+      ],
+      "order_total": [
+        [
+          "test_39.jpeg",
+          11.95
+        ]
+      ],
+      "docket_namber": [
+        [
+          "test_40.jpeg",
+          "32"
+        ]
+      ],
+      "docket_number": [
+        [
+          "test_40.jpeg",
+          "32"
+        ]
+      ],
+      "main": [
+        [
+          "test_40.jpeg",
+          569.6
+        ]
+      ],
+      "1arti_soup": [
+        [
+          "test_42.jpeg",
+          5.95
+        ]
+      ],
+      "1breast_0f_duck": [
+        [
+          "test_42.jpeg",
+          17.5
+        ]
+      ],
+      "1breastof_duck": [
+        [
+          "test_42.jpeg",
+          17.5
+        ]
+      ],
+      "1hildon": [
+        [
+          "test_42.jpeg",
+          3.25
+        ]
+      ],
+      "1honore_debertic": [
+        [
+          "test_42.jpeg",
+          19.5
+        ]
+      ],
+      "1welshambce": [
+        [
+          "test_42.jpeg",
+          "01875"
+        ]
+      ],
+      "2cappuccino": [
+        [
+          "test_42.jpeg",
+          5.9
+        ]
+      ],
+      "membership_no": [
+        [
+          "test_42.jpeg",
+          "."
+        ]
+      ],
+      "netsales_100_75_grand_t0tal": [
+        [
+          "test_42.jpeg",
+          113.35
+        ]
+      ],
+      "srv_80_table_123_1_time22": [
+        [
+          "test_42.jpeg",
+          "55"
+        ]
+      ],
+      "t_tiger_prawns": [
+        [
+          "test_42.jpeg",
+          12.5
+        ]
+      ],
+      "cash_exact_dollar": [
+        [
+          "test_43.jpeg",
+          2.13
+        ]
+      ],
+      "d708_free_muffin_w_p_muffin": [
+        [
+          "test_43.jpeg",
+          "(1. 59)"
+        ]
+      ],
+      "discount_total": [
+        [
+          "test_43.jpeg",
+          "($1.59)"
+        ]
+      ],
+      "franchisee": [
+        [
+          "test_43.jpeg",
+          "Please"
+        ]
+      ],
+      "ht_cof_md_origeind": [
+        [
+          "test_43.jpeg",
+          "1. 99 1.59"
+        ]
+      ],
+      "number": [
+        [
+          "test_43.jpeg",
+          "761"
+        ]
+      ],
+      "plu": [
+        [
+          "test_43.jpeg",
+          "201"
+        ]
+      ],
+      "register": [
+        [
+          "test_43.jpeg",
+          "1 Tran Seq No 9761"
+        ]
+      ],
+      "survey_code": [
+        [
+          "test_43.jpeg",
+          "76101-39744-1301-0164"
+        ]
+      ],
+      "use_plu": [
+        [
+          "test_43.jpeg",
+          "201"
+        ]
+      ],
+      "c23_store": [
+        [
+          "test_44.jpeg",
+          "23149"
+        ]
+      ],
+      "ks": [
+        [
+          "test_44.jpeg",
+          "3 lct.1c15（Sat)"
+        ]
+      ],
+      "kvs_order": [
+        [
+          "test_44.jpeg",
+          "03"
+        ]
+      ],
+      "1pcs_46_00": [
+        [
+          "test_45.jpeg",
+          46.0
+        ]
+      ],
+      "1pcs_50_00": [
+        [
+          "test_45.jpeg",
+          50.0
+        ]
+      ],
+      "accr": [
+        [
+          "test_45.jpeg",
+          "116-000054207--000197-53681"
+        ]
+      ],
+      "disc_itemfree": [
+        [
+          "test_45.jpeg",
+          46.0
+        ]
+      ],
+      "uat_reg_tin": [
+        [
+          "test_45.jpeg",
+          "000-U54-207-106"
+        ]
+      ],
+      "uatreg_tin": [
+        [
+          "test_45.jpeg",
+          "000-054-207-106"
+        ]
+      ]
+    },
+    "worst_5": [
+      {
+        "file": "test_42.jpeg",
+        "tp": 6,
+        "fp": 12,
+        "fn": 3,
+        "scalar_correct": 5,
+        "scalar_total": 8,
+        "items_found": 0,
+        "items_true": 12,
+        "items_wrong": 3,
+        "score": 0.25
+      },
+      {
+        "file": "test_33.jpeg",
+        "tp": 6,
+        "fp": 5,
+        "fn": 4,
+        "scalar_correct": 2,
+        "scalar_total": 9,
+        "items_found": 4,
+        "items_true": 6,
+        "items_wrong": 2,
+        "score": 0.4
+      },
+      {
+        "file": "test_03.jpeg",
+        "tp": 5,
+        "fp": 6,
+        "fn": 4,
+        "scalar_correct": 3,
+        "scalar_total": 8,
+        "items_found": 3,
+        "items_true": 6,
+        "items_wrong": 3,
+        "score": 0.42857142857142855
+      },
+      {
+        "file": "test_36.jpeg",
+        "tp": 7,
+        "fp": 0,
+        "fn": 1,
+        "scalar_correct": 6,
+        "scalar_total": 7,
+        "items_found": 0,
+        "items_true": 7,
+        "items_wrong": 4,
+        "score": 0.42857142857142855
+      },
+      {
+        "file": "test_06.jpeg",
+        "tp": 8,
+        "fp": 3,
+        "fn": 1,
+        "scalar_correct": 7,
+        "scalar_total": 8,
+        "items_found": 0,
+        "items_true": 6,
+        "items_wrong": 10,
+        "score": 0.5
+      }
+    ]
+  },
+  "old_fixed": {
+    "key_precision_%": 88.5,
+    "key_recall_%": 96.9,
+    "key_f1_%": 92.5,
+    "keys_tp_fp_fn": "401/52/13",
+    "field_stats": {
+      "date": {
+        "truth": 39,
+        "matched_key": 36,
+        "exact": 31,
+        "fuzzy": 36
+      },
+      "discount": {
+        "truth": 3,
+        "matched_key": 3,
+        "exact": 3,
+        "fuzzy": 3
+      },
+      "phone": {
+        "truth": 31,
+        "matched_key": 30,
+        "exact": 21,
+        "fuzzy": 30
+      },
+      "server": {
+        "truth": 31,
+        "matched_key": 29,
+        "exact": 17,
+        "fuzzy": 29
+      },
+      "store_address": {
+        "truth": 43,
+        "matched_key": 40,
+        "exact": 12,
+        "fuzzy": 37
+      },
+      "store_name": {
+        "truth": 45,
+        "matched_key": 45,
+        "exact": 27,
+        "fuzzy": 41
+      },
+      "subtotal": {
+        "truth": 39,
+        "matched_key": 39,
+        "exact": 38,
+        "fuzzy": 38
+      },
+      "table": {
+        "truth": 22,
+        "matched_key": 20,
+        "exact": 16,
+        "fuzzy": 20
+      },
+      "tax": {
+        "truth": 34,
+        "matched_key": 33,
+        "exact": 31,
+        "fuzzy": 32
+      },
+      "time": {
+        "truth": 39,
+        "matched_key": 38,
+        "exact": 29,
+        "fuzzy": 38
+      },
+      "total": {
+        "truth": 43,
+        "matched_key": 43,
+        "exact": 42,
+        "fuzzy": 42
+      }
+    },
+    "item_stats": {
+      "found": 196,
+      "missed": 29,
+      "wrongly_added": 16,
+      "qty_ok": 177,
+      "name_ok": 196,
+      "price_ok": 190,
+      "true_total": 225,
+      "pred_total": 212
+    },
+    "items_sum_matches_subtotal": "31/36",
+    "subtotal_plus_tax_tips_matches_total": "32/38",
+    "extra_field_samples": {
+      "full_text": [
+        [
+          "test_01.jpeg",
+          "POTAMOS\nSEA FOOD RESTAURANT\nPOTAM05 L10PETR10Y - TEL: 99658243\nCashierCoshler\nVATNO:10246938W\nDate 05/04/2015 13:33:23Ttcket:0\nTable Statenent\nTABLE:54\nIten Qty/grPrice Total\nFresh Fish 250g 14.50 14.50\nFresh Kalamari La 15.90 15.90\nCyprlot Village S 6.50 6.50\nTahini 2.00 2.00\nKeo63cl 3.50 3.50\nGross Anmount: 42.40\nDiscount Ancunt: 0.00\nTOTALAMOUNT 42.40\nVATAmountInc.3.50"
+        ],
+        [
+          "test_02.jpeg",
+          "Haveli Restaurant\n1900 Canterbury Red\nSacramento,CA\nUnited States, 95815\nTel:916-333-1186\nPrinted July 9, 2016 at 9:43 PM\nJuly 9, 2016 at 9:43 PM Order #: 976\nTable: F3 (Family), , 6 guests Waiter: Adil\nSales Tax #: R0123456789\nLassi $2.99\n+ $2.99: Mang0\nSoda $1.99\nTandoori Paraiha $2.99\n2× Bulter Tandoori Naan $3.00\n2 x Chicken Tikka Masala $19.98\nChicken Karahi $18.99\nHaveli MixGrill.Plater (tamily Style) + $18.99: HALF $39.99 -\nChickenSamosa $4-99-\nSoda Refill $0.99\n2 × Paan + $0.99: Adult $4.00\nFood Total $99.91\nSub Total $99.91\nSales Tax $8.49\nTotal $108.40\nThank You\nPlease Come Again!\nTip Guide:\n10%=$9.99 15%=$14.99 20%=$19.98\nPrinted from iPad using TouchBistro Pro"
+        ],
+        [
+          "test_03.jpeg",
+          "NOOJLEHOUSE\nTE OVBAIMA.L\n0BA1 - U.4\n105333 R11800\n3711 Chk 8683 Z .139\n0c:23 05:01Px\nwan<\nLrg Waseo 68.00\n2 Sm Ton Soup 70.00\n2 Sezbas: 180.00\nThit?\nVeg Sp-ing Rolls 32.00\nSan Peile 18.00\nCoke Diet Can 15.00\nCash 500.00\nSut Total 383.00\npayient 383.00\nChange Due 117.00\n-1250:7 Check C10sed-.\n----0c1231605:34PN--\nTHANK YOU OR DINING\nTHANK YOU FOR SAINIO"
+        ],
+        [
+          "test_04.jpeg",
+          "Asia Bay\n1007 Kane Concourse\n305 861-2222\nGuest Check Party of 2\nTable / 12 Ticket4005\nServer : SUNNY\n07:56 PM Date 12/09/12\nSeat Number 1>>\nSpiey Tuna Rock 14.00\nRainbow roll 11.00\nSpider Rol1 11.00\nPad Thai..\nbeef 16.00\nSub Total 52.00\nSales Tax 4.30\nGratuity 9.36\nCheck Total : 65.66"
+        ],
+        [
+          "test_05.jpeg",
+          "OLDCASTLE PUB\n160 5ATH STREET\n()125 TABLE 5party 1\nMARIBEL Y SvrCk: 13 10/24/14\nUINING ROOM\nDopistic Oraft 12.00\nPEPPERONI PIZLA.9\" 12.00\nSub Yotal: 24.00\nTox: 2.13\nSub Total: 28.13\n:0/24 TOTAL : 26.13\nSggested Gratuity\n15X GRAT 3.60\n18X GRAT 4.32\n20X GRAT 4.80\nSiN.OLDCASTLEPUB.COM\nTHANK YOU\nCOME AGAIN\nLAN YOUR NEXT PARTY WIIHAS!\nGIFT CERTIFICAIES AYAILABLE\nCERVING BREAKFASY, LUNCH,OINNER\nJOIN US FOR BRUNCH\nSATURDAYS & SUNDAYS 8AM-4PM\nASKYOUR SERVER FOR DETAILS\n////1/1\nLIVe!\nINTERNATIONAL SOCCER&\nRUBGY MATCHES\nEORSCHEDES"
+        ]
+      ],
+      "gratuity": [
+        [
+          "test_04.jpeg",
+          9.36
+        ],
+        [
+          "test_09.jpeg",
+          2.16
+        ],
+        [
+          "test_11.jpeg",
+          13.2
+        ],
+        [
+          "test_19.jpeg",
+          10.03
+        ],
+        [
+          "test_38.jpeg",
+          18.55
+        ]
+      ],
+      "rounding": [
+        [
+          "test_17.jpeg",
+          0.0
+        ]
+      ]
+    },
+    "worst_5": [
+      {
+        "file": "test_33.jpeg",
+        "tp": 6,
+        "fp": 1,
+        "fn": 4,
+        "scalar_correct": 3,
+        "scalar_total": 9,
+        "items_found": 4,
+        "items_true": 6,
+        "items_wrong": 2,
+        "score": 0.4666666666666667
+      },
+      {
+        "file": "test_03.jpeg",
+        "tp": 5,
+        "fp": 1,
+        "fn": 4,
+        "scalar_correct": 4,
+        "scalar_total": 8,
+        "items_found": 3,
+        "items_true": 6,
+        "items_wrong": 3,
+        "score": 0.5
+      },
+      {
+        "file": "test_44.jpeg",
+        "tp": 6,
+        "fp": 1,
+        "fn": 3,
+        "scalar_correct": 4,
+        "scalar_total": 8,
+        "items_found": 1,
+        "items_true": 1,
+        "items_wrong": 0,
+        "score": 0.5555555555555556
+      },
+      {
+        "file": "test_26.jpeg",
+        "tp": 11,
+        "fp": 1,
+        "fn": 0,
+        "scalar_correct": 6,
+        "scalar_total": 10,
+        "items_found": 2,
+        "items_true": 2,
+        "items_wrong": 0,
+        "score": 0.6666666666666666
+      },
+      {
+        "file": "test_16.jpeg",
+        "tp": 10,
+        "fp": 1,
+        "fn": 0,
+        "scalar_correct": 9,
+        "scalar_total": 9,
+        "items_found": 2,
+        "items_true": 7,
+        "items_wrong": 0,
+        "score": 0.6875
+      }
+    ]
+  }
+}

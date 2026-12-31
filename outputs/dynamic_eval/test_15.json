@@ -1,0 +1,607 @@
+{
+  "file": "test_15.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 15,
+  "elapsed_ms": 3458.0,
+  "avg_source_confidence": 0.81,
+  "input_quality": {
+    "width": 928,
+    "height": 1326,
+    "mean_brightness": 241.36,
+    "contrast": 40.09,
+    "bg_std": 13.06,
+    "blur_var": 811.85,
+    "noise_est": 28.49,
+    "is_low_res": false,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.932
+  },
+  "preprocessing_applied": [
+    "bilateral_denoise",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "coeur": {
+      "value": "d'A1ene.Idaho83814",
+      "type": "string",
+      "raw_label": "Coeur",
+      "confidence": 0.742
+    },
+    "check": {
+      "value": "8465",
+      "type": "id",
+      "raw_label": "check",
+      "confidence": 0.741
+    },
+    "server": {
+      "value": "Katie B",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.896
+    },
+    "subtotal": {
+      "value": 17.4,
+      "type": "money",
+      "raw_label": "Subtotal",
+      "confidence": 0.798
+    },
+    "tax": {
+      "value": 1.04,
+      "type": "money",
+      "raw_label": "FOOD TAX",
+      "confidence": 0.819
+    },
+    "sub_w_tax": {
+      "value": 18.44,
+      "type": "money",
+      "raw_label": "Sub W/Tax",
+      "confidence": 0.839
+    },
+    "total": {
+      "value": 18.44,
+      "type": "money",
+      "raw_label": "Total",
+      "confidence": 0.819
+    },
+    "visa": {
+      "value": 18.44,
+      "type": "money",
+      "raw_label": "Visa",
+      "confidence": 0.823
+    },
+    "store_address": {
+      "value": "226 Ironwood Aye, Coeur d'A1ene. Idaho 83814",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.709
+    },
+    "store_name": {
+      "value": "New York Bagel",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.837
+    },
+    "date": {
+      "value": "09/02/12",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.875
+    },
+    "time": {
+      "value": "09:54 am",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.875
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 2,
+          "name": "BAGEL",
+          "price": 2.5
+        },
+        {
+          "qty": 1,
+          "name": "W/ LOX & CC",
+          "price": 13.4
+        },
+        {
+          "qty": 1,
+          "name": "12 0z. Coffee",
+          "price": 1.5
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.826,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "coeur": "string",
+    "check": "id",
+    "server": "string",
+    "subtotal": "money",
+    "tax": "money",
+    "sub_w_tax": "money",
+    "total": "money",
+    "visa": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "coeur": 0.732,
+    "check": 0.861,
+    "server": 0.948,
+    "subtotal": 0.909,
+    "tax": 0.917,
+    "sub_w_tax": 0.925,
+    "total": 0.917,
+    "visa": 0.919,
+    "store_address": 0.873,
+    "store_name": 0.908,
+    "date": 0.94,
+    "time": 0.94
+  },
+  "overall_confidence": 0.899,
+  "confidence_breakdown": {
+    "coeur": {
+      "source_ocr": 0.742,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.932,
+      "final_score": 0.732,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "check": {
+      "source_ocr": 0.741,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.861,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.896,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.948,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.798,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.819,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.917,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "sub_w_tax": {
+      "source_ocr": 0.839,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.925,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "total": {
+      "source_ocr": 0.819,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.917,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "visa": {
+      "source_ocr": 0.823,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.919,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.709,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.873,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.71)"
+    },
+    "store_name": {
+      "source_ocr": 0.837,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.917,
+      "input_quality": 0.932,
+      "final_score": 0.908,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.875,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.94,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.875,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.932,
+      "final_score": 0.94,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "ok",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 17.4
+        },
+        {
+          "label": "Tax",
+          "amount": 1.04
+        }
+      ],
+      "expected": 18.44,
+      "printed": 18.44,
+      "difference": 0.0,
+      "status": "ok"
+    },
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "coeur": {
+      "source_text": "Coeur d'A1ene.Idaho83814",
+      "raw_label": "Coeur",
+      "extraction_method": "spatial_columns"
+    },
+    "check": {
+      "source_text": "check : 8465",
+      "raw_label": "check",
+      "extraction_method": "inline_kv"
+    },
+    "server": {
+      "source_text": "Server:Katie B",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Subtotal: $17.40",
+      "raw_label": "Subtotal",
+      "extraction_method": "inline_kv"
+    },
+    "tax": {
+      "source_text": "FOOD TAX: $1.04",
+      "raw_label": "FOOD TAX",
+      "extraction_method": "inline_kv"
+    },
+    "sub_w_tax": {
+      "source_text": "Sub W/Tax $18.44",
+      "raw_label": "Sub W/Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total: $18.44",
+      "raw_label": "Total",
+      "extraction_method": "inline_kv"
+    },
+    "visa": {
+      "source_text": "Visa $18.44",
+      "raw_label": "Visa",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "226 Ironwood Aye, Coeur d'A1ene.Idaho83814",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "New York Bagel",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "09/02/12",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "09:54 am",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "3 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 11.92,
+      "breakdown": {
+        "ocr_confidence": 1.62,
+        "field_completeness": 6.0,
+        "line_items": 1.8,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.92,
+        "non_null_fields": 12,
+        "priced_items": 3,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "coeur": {
+          "value": "d'A1ene.Idaho83814",
+          "type": "string",
+          "raw_label": "Coeur",
+          "confidence": 0.742
+        },
+        "check": {
+          "value": "8465",
+          "type": "id",
+          "raw_label": "check",
+          "confidence": 0.741
+        },
+        "server": {
+          "value": "Katie B",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.896
+        },
+        "subtotal": {
+          "value": 17.4,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.798
+        },
+        "tax": {
+          "value": 1.04,
+          "type": "money",
+          "raw_label": "FOOD TAX",
+          "confidence": 0.819
+        },
+        "sub_w_tax": {
+          "value": 18.44,
+          "type": "money",
+          "raw_label": "Sub W/Tax",
+          "confidence": 0.839
+        },
+        "total": {
+          "value": 18.44,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.819
+        },
+        "visa": {
+          "value": 18.44,
+          "type": "money",
+          "raw_label": "Visa",
+          "confidence": 0.823
+        },
+        "store_address": {
+          "value": "226 Ironwood Aye, Coeur d'A1ene. Idaho 83814",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.709
+        },
+        "store_name": {
+          "value": "New York Bagel",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.837
+        },
+        "date": {
+          "value": "09/02/12",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.875
+        },
+        "time": {
+          "value": "09:54 am",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.875
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 2,
+              "name": "BAGEL",
+              "price": 2.5
+            },
+            {
+              "qty": 1,
+              "name": "W/ LOX & CC",
+              "price": 13.4
+            },
+            {
+              "qty": 1,
+              "name": "12 0z. Coffee",
+              "price": 1.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.826,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 11.45,
+      "breakdown": {
+        "ocr_confidence": 1.65,
+        "field_completeness": 5.5,
+        "line_items": 1.8,
+        "math_check": 2.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.45,
+        "non_null_fields": 11,
+        "priced_items": 3,
+        "math_check_status": "ok",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "check": {
+          "value": "8465",
+          "type": "id",
+          "raw_label": "check",
+          "confidence": 0.845
+        },
+        "server": {
+          "value": "Katie B",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.902
+        },
+        "subtotal": {
+          "value": 17.4,
+          "type": "money",
+          "raw_label": "Subtotal",
+          "confidence": 0.817
+        },
+        "tax": {
+          "value": 1.04,
+          "type": "money",
+          "raw_label": "FOOD TAX",
+          "confidence": 0.799
+        },
+        "sub_w_tax": {
+          "value": 18.44,
+          "type": "money",
+          "raw_label": "Sub w/Tax",
+          "confidence": 0.843
+        },
+        "total": {
+          "value": 18.44,
+          "type": "money",
+          "raw_label": "Total",
+          "confidence": 0.826
+        },
+        "visa": {
+          "value": 18.44,
+          "type": "money",
+          "raw_label": "Visa",
+          "confidence": 0.783
+        },
+        "store_address": {
+          "value": "226 Ironwood Aye, Coeurd'A1ene, Idaho 83814",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.755
+        },
+        "store_name": {
+          "value": "New York Bage1",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.824
+        },
+        "date": {
+          "value": "09/02/12",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.875
+        },
+        "time": {
+          "value": "09:54 am",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.875
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 2,
+              "name": "BAGEL",
+              "price": 2.5
+            },
+            {
+              "qty": 1,
+              "name": "W/LOX&CC",
+              "price": 13.4
+            },
+            {
+              "qty": 1,
+              "name": "1120z.Coffee",
+              "price": 1.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.816,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 11.92 vs raw 11.45 (margin -0.470 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.899,
+  "ocr_confidence": 0.81
+}

@@ -1,0 +1,446 @@
+{
+  "file": "test_45.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 18,
+  "elapsed_ms": 7833.2,
+  "avg_source_confidence": 0.849,
+  "input_quality": {
+    "width": 1080,
+    "height": 1080,
+    "mean_brightness": 135.41,
+    "contrast": 45.21,
+    "bg_std": 35.78,
+    "blur_var": 85.82,
+    "noise_est": 9.26,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": false,
+    "is_blurry": true,
+    "is_overexposed": false,
+    "overall_quality": 0.721
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "shadow_flatten",
+    "clahe_contrast",
+    "deskew_-1.2deg"
+  ],
+  "fields": {
+    "uat_reg_tin": {
+      "value": "000-U54-207-106",
+      "type": "id",
+      "raw_label": "UAT REG TIN",
+      "confidence": 0.868
+    },
+    "accr": {
+      "value": "116-000054207--000197-53681",
+      "type": "id",
+      "raw_label": "ACCR.",
+      "confidence": 0.892
+    },
+    "disc_itemfree": {
+      "value": 46.0,
+      "type": "money",
+      "raw_label": "DISC (ITEMFREE)",
+      "confidence": 0.817
+    },
+    "store_address": {
+      "value": "SM MALL OF ASIA BRANCH, SM MALL. UFASIA UNIT 103 SM CBP, BAY BLUD. PASAY CITY",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.875
+    },
+    "store_name": {
+      "value": "GOLDILOCKS BAKESHOP, INC",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.895
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "SPL BREAD-APPLE RAISIN",
+          "price": 50.0
+        },
+        {
+          "qty": 1,
+          "name": "CAKE ROLL SLICE-D0UBLE DUTCH",
+          "price": 46.0
+        },
+        {
+          "qty": 1,
+          "name": "CAKE ROLL SLICE-D0UBLE DUICH",
+          "price": 46.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.877,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "uatreg_tin": {
+      "value": "000-054-207-106",
+      "type": "id",
+      "raw_label": "UATREG TIN",
+      "confidence": 0.88
+    },
+    "1pcs_50_00": {
+      "value": 50.0,
+      "type": "money",
+      "raw_label": "1pcs@50.00",
+      "confidence": 0.782
+    },
+    "1pcs_46_00": {
+      "value": 46.0,
+      "type": "money",
+      "raw_label": "1PCs@46.00",
+      "confidence": 0.779
+    }
+  },
+  "generated_schema": {
+    "uat_reg_tin": "id",
+    "accr": "id",
+    "disc_itemfree": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "uatreg_tin": "id",
+    "1pcs_50_00": "money",
+    "1pcs_46_00": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "uat_reg_tin": 0.75,
+    "accr": 0.873,
+    "disc_itemfree": 0.885,
+    "store_address": 0.908,
+    "store_name": 0.779,
+    "uatreg_tin": 0.885,
+    "1pcs_50_00": 0.871,
+    "1pcs_46_00": 0.87
+  },
+  "overall_confidence": 0.853,
+  "confidence_breakdown": {
+    "uat_reg_tin": {
+      "source_ocr": 0.868,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.721,
+      "final_score": 0.75,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "accr": {
+      "source_ocr": 0.892,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.913,
+      "input_quality": 0.721,
+      "final_score": 0.873,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "disc_itemfree": {
+      "source_ocr": 0.817,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.721,
+      "final_score": 0.885,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.875,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.721,
+      "final_score": 0.908,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.895,
+      "format_match": 0.45,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.721,
+      "final_score": 0.779,
+      "is_uncertain": false,
+      "reason": "weak format match (0.45)"
+    },
+    "uatreg_tin": {
+      "source_ocr": 0.88,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.721,
+      "final_score": 0.885,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "1pcs_50_00": {
+      "source_ocr": 0.782,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.721,
+      "final_score": 0.871,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "1pcs_46_00": {
+      "source_ocr": 0.779,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.721,
+      "final_score": 0.87,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "uat_reg_tin": {
+      "source_text": "UAT REG TIN: 000-U54-207-106",
+      "raw_label": "UAT REG TIN",
+      "extraction_method": "inline_kv"
+    },
+    "accr": {
+      "source_text": "ACCR.# 116-000054207--000197-53681",
+      "raw_label": "ACCR.",
+      "extraction_method": "inline_kv"
+    },
+    "disc_itemfree": {
+      "source_text": "DISC (ITEMFREE) 46.00",
+      "raw_label": "DISC (ITEMFREE)",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "SM MALL OF ASIA BRANCH, SMMALL.UFASIA UNIT103 SM CBP, BAY BLUD. PASAY CITY",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "GOLDILOCKS BAKESHOP,INC",
+      "extraction_method": "position_pattern"
+    },
+    "items": {
+      "source_text": "3 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "uatreg_tin": {
+      "source_text": "UATREG TIN:000-054-207-106",
+      "raw_label": "UATREG TIN",
+      "extraction_method": "inline_kv"
+    },
+    "1pcs_50_00": {
+      "source_text": "1pcs@50.00 50.00",
+      "raw_label": "1pcs@50.00",
+      "extraction_method": "spatial_columns"
+    },
+    "1pcs_46_00": {
+      "source_text": "1PCs@46.00 46.00",
+      "raw_label": "1PCs@46.00",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 6.498,
+      "breakdown": {
+        "ocr_confidence": 1.698,
+        "field_completeness": 2.5,
+        "line_items": 1.8,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 6.498,
+        "non_null_fields": 5,
+        "priced_items": 3,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "uat_reg_tin": {
+          "value": "000-U54-207-106",
+          "type": "id",
+          "raw_label": "UAT REG TIN",
+          "confidence": 0.868
+        },
+        "accr": {
+          "value": "116-000054207--000197-53681",
+          "type": "id",
+          "raw_label": "ACCR.",
+          "confidence": 0.892
+        },
+        "disc_itemfree": {
+          "value": 46.0,
+          "type": "money",
+          "raw_label": "DISC (ITEMFREE)",
+          "confidence": 0.817
+        },
+        "store_address": {
+          "value": "SM MALL OF ASIA BRANCH, SM MALL. UFASIA UNIT 103 SM CBP, BAY BLUD. PASAY CITY",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.875
+        },
+        "store_name": {
+          "value": "GOLDILOCKS BAKESHOP, INC",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.895
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "SPL BREAD-APPLE RAISIN",
+              "price": 50.0
+            },
+            {
+              "qty": 1,
+              "name": "CAKE ROLL SLICE-D0UBLE DUTCH",
+              "price": 46.0
+            },
+            {
+              "qty": 1,
+              "name": "CAKE ROLL SLICE-D0UBLE DUICH",
+              "price": 46.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.877,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 7.466,
+      "breakdown": {
+        "ocr_confidence": 1.666,
+        "field_completeness": 3.5,
+        "line_items": 1.8,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 7.466,
+        "non_null_fields": 7,
+        "priced_items": 3,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "uatreg_tin": {
+          "value": "000-054-207-106",
+          "type": "id",
+          "raw_label": "UATREG TIN",
+          "confidence": 0.88
+        },
+        "accr": {
+          "value": "116-00C054207-000167-53681",
+          "type": "id",
+          "raw_label": "ACCR.",
+          "confidence": 0.912
+        },
+        "1pcs_50_00": {
+          "value": 50.0,
+          "type": "money",
+          "raw_label": "1pcs@50.00",
+          "confidence": 0.782
+        },
+        "1pcs_46_00": {
+          "value": 46.0,
+          "type": "money",
+          "raw_label": "1PCs@46.00",
+          "confidence": 0.779
+        },
+        "disc_itemfree": {
+          "value": 46.0,
+          "type": "money",
+          "raw_label": "DISC （ITEMFREE)",
+          "confidence": 0.832
+        },
+        "store_address": {
+          "value": "SM MALL OF ASIA BRANCH, SM MALLUF ASIA UNIT 103 SMCBP, BAY BLUD. PASAY CITY",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.85
+        },
+        "store_name": {
+          "value": "GOLDILOCKS BAKESHOP, INC",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.898
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "SPL BREAD-APPLE RAISIN",
+              "price": 50.0
+            },
+            {
+              "qty": 1,
+              "name": "3560305CAKE ROLL SLICE-D0UBLE DUTCH",
+              "price": 46.0
+            },
+            {
+              "qty": 1,
+              "name": "3560305CAKE ROLL SLICE-D0UBLE DUTCH",
+              "price": 46.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.854,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 6.498 vs raw 7.466 (margin 0.968 <= 0.5 threshold).",
+    "merged_fields": [
+      "uatreg_tin",
+      "1pcs_50_00",
+      "1pcs_46_00"
+    ]
+  },
+  "extraction_confidence": 0.853,
+  "ocr_confidence": 0.849
+}

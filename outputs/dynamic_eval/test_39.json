@@ -1,0 +1,706 @@
+{
+  "file": "test_39.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 21,
+  "elapsed_ms": 10501.6,
+  "avg_source_confidence": 0.824,
+  "input_quality": {
+    "width": 3024,
+    "height": 4032,
+    "mean_brightness": 117.55,
+    "contrast": 70.41,
+    "bg_std": 65.93,
+    "blur_var": 63.35,
+    "noise_est": 7.96,
+    "is_low_res": false,
+    "is_uneven_lighting": true,
+    "is_low_contrast": false,
+    "is_noisy": false,
+    "is_blurry": true,
+    "is_overexposed": false,
+    "overall_quality": 0.643
+  },
+  "preprocessing_applied": [
+    "shadow_flatten"
+  ],
+  "fields": {
+    "store": {
+      "value": "MN-1186",
+      "type": "id",
+      "raw_label": "STORE",
+      "confidence": 0.868
+    },
+    "minneapolis_mn": {
+      "value": "55414",
+      "type": "id",
+      "raw_label": "Minneapolis MN",
+      "confidence": 0.826
+    },
+    "order_id": {
+      "value": "AAWYF4YACAL",
+      "type": "id",
+      "raw_label": "Order Id",
+      "confidence": 0.852
+    },
+    "employee": {
+      "value": "Desia D",
+      "type": "string",
+      "raw_label": "Employee",
+      "confidence": 0.935
+    },
+    "subtotal": {
+      "value": 11.08,
+      "type": "money",
+      "raw_label": "Sub Total",
+      "confidence": 0.873
+    },
+    "tax": {
+      "value": 0.87,
+      "type": "money",
+      "raw_label": "Sales Tax",
+      "confidence": 0.815
+    },
+    "order_total": {
+      "value": 11.95,
+      "type": "money",
+      "raw_label": "Order Total",
+      "confidence": 0.845
+    },
+    "gift_card": {
+      "value": 11.95,
+      "type": "money",
+      "raw_label": "Gift Card",
+      "confidence": 0.857
+    },
+    "balance_remaining": {
+      "value": 18.05,
+      "type": "money",
+      "raw_label": "Balance Remaining",
+      "confidence": 0.917
+    },
+    "store_address": {
+      "value": "1413 Fourth st SE, Minneapolis MN 55414",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.885
+    },
+    "store_name": {
+      "value": "FIVE GUYS",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.741
+    },
+    "phone": {
+      "value": "(612) 355-5600",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.816
+    },
+    "date": {
+      "value": "3/7/2017",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.798
+    },
+    "time": {
+      "value": "11:34:32 AM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.798
+    },
+    "server": {
+      "value": "Desia D.",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.935
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Bacon Cheeseburger",
+          "price": 8.69
+        },
+        {
+          "qty": 1,
+          "name": "Bacon",
+          "price": 0.0
+        },
+        {
+          "qty": 1,
+          "name": "Mustard",
+          "price": 0.0
+        },
+        {
+          "qty": 1,
+          "name": "Regular Soda",
+          "price": 2.39
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.833,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "store": "id",
+    "minneapolis_mn": "id",
+    "order_id": "id",
+    "employee": "string",
+    "subtotal": "money",
+    "tax": "money",
+    "order_total": "money",
+    "gift_card": "money",
+    "balance_remaining": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "store": 0.869,
+    "minneapolis_mn": 0.722,
+    "order_id": 0.862,
+    "employee": 0.895,
+    "subtotal": 0.896,
+    "tax": 0.872,
+    "order_total": 0.884,
+    "gift_card": 0.889,
+    "balance_remaining": 0.913,
+    "store_address": 0.897,
+    "store_name": 0.843,
+    "phone": 0.873,
+    "date": 0.866,
+    "time": 0.866,
+    "server": 0.92
+  },
+  "overall_confidence": 0.871,
+  "confidence_breakdown": {
+    "store": {
+      "source_ocr": 0.868,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.869,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "minneapolis_mn": {
+      "source_ocr": 0.826,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.643,
+      "final_score": 0.722,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35); poor input quality (0.64)"
+    },
+    "order_id": {
+      "source_ocr": 0.852,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.862,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "employee": {
+      "source_ocr": 0.935,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.895,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "subtotal": {
+      "source_ocr": 0.873,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.896,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "tax": {
+      "source_ocr": 0.815,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.872,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "order_total": {
+      "source_ocr": 0.845,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.884,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "gift_card": {
+      "source_ocr": 0.857,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "balance_remaining": {
+      "source_ocr": 0.917,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.913,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "store_address": {
+      "source_ocr": 0.885,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.985,
+      "input_quality": 0.643,
+      "final_score": 0.897,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "store_name": {
+      "source_ocr": 0.741,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.843,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "phone": {
+      "source_ocr": 0.816,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.873,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "date": {
+      "source_ocr": 0.798,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.866,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "time": {
+      "source_ocr": 0.798,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.866,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    },
+    "server": {
+      "source_ocr": 0.935,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.643,
+      "final_score": 0.92,
+      "is_uncertain": false,
+      "reason": "poor input quality (0.64)"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [],
+  "evidence": {
+    "store": {
+      "source_text": "STORE # MN-1186",
+      "raw_label": "STORE",
+      "extraction_method": "inline_kv"
+    },
+    "minneapolis_mn": {
+      "source_text": "Minneapolis MN 55414",
+      "raw_label": "Minneapolis MN",
+      "extraction_method": "label_trailing_value"
+    },
+    "order_id": {
+      "source_text": "Order Id: AAWYF4YACAL",
+      "raw_label": "Order Id",
+      "extraction_method": "inline_kv"
+    },
+    "employee": {
+      "source_text": "Employee: Desia D",
+      "raw_label": "Employee",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub Total $11.08",
+      "raw_label": "Sub Total",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "Sales Tax $0.87",
+      "raw_label": "Sales Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "order_total": {
+      "source_text": "Order Total $11.95",
+      "raw_label": "Order Total",
+      "extraction_method": "spatial_columns"
+    },
+    "gift_card": {
+      "source_text": "Gift Card $11.95",
+      "raw_label": "Gift Card",
+      "extraction_method": "spatial_columns"
+    },
+    "balance_remaining": {
+      "source_text": "Balance Remaining: $18.05",
+      "raw_label": "Balance Remaining",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "1413 Fourth st SE, Minneapolis MN 55414",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "FIVE GUYS",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "(612) 355-5600",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "3/7/2017",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "11:34:32 AM",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "Desia D.",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "4 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 12.048,
+      "breakdown": {
+        "ocr_confidence": 1.648,
+        "field_completeness": 7.5,
+        "line_items": 2.4,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 12.048,
+        "non_null_fields": 15,
+        "priced_items": 4,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "store": {
+          "value": "MN-1186",
+          "type": "id",
+          "raw_label": "STORE",
+          "confidence": 0.868
+        },
+        "minneapolis_mn": {
+          "value": "55414",
+          "type": "id",
+          "raw_label": "Minneapolis MN",
+          "confidence": 0.826
+        },
+        "order_id": {
+          "value": "AAWYF4YACAL",
+          "type": "id",
+          "raw_label": "Order Id",
+          "confidence": 0.852
+        },
+        "employee": {
+          "value": "Desia D",
+          "type": "string",
+          "raw_label": "Employee",
+          "confidence": 0.935
+        },
+        "subtotal": {
+          "value": 11.08,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.873
+        },
+        "tax": {
+          "value": 0.87,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.815
+        },
+        "order_total": {
+          "value": 11.95,
+          "type": "money",
+          "raw_label": "Order Total",
+          "confidence": 0.845
+        },
+        "gift_card": {
+          "value": 11.95,
+          "type": "money",
+          "raw_label": "Gift Card",
+          "confidence": 0.857
+        },
+        "balance_remaining": {
+          "value": 18.05,
+          "type": "money",
+          "raw_label": "Balance Remaining",
+          "confidence": 0.917
+        },
+        "store_address": {
+          "value": "1413 Fourth st SE, Minneapolis MN 55414",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.885
+        },
+        "store_name": {
+          "value": "FIVE GUYS",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.741
+        },
+        "phone": {
+          "value": "(612) 355-5600",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.816
+        },
+        "date": {
+          "value": "3/7/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.798
+        },
+        "time": {
+          "value": "11:34:32 AM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.798
+        },
+        "server": {
+          "value": "Desia D.",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.935
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Bacon Cheeseburger",
+              "price": 8.69
+            },
+            {
+              "qty": 1,
+              "name": "Bacon",
+              "price": 0.0
+            },
+            {
+              "qty": 1,
+              "name": "Mustard",
+              "price": 0.0
+            },
+            {
+              "qty": 1,
+              "name": "Regular Soda",
+              "price": 2.39
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.833,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 11.528,
+      "breakdown": {
+        "ocr_confidence": 1.628,
+        "field_completeness": 7.0,
+        "line_items": 2.4,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.528,
+        "non_null_fields": 14,
+        "priced_items": 4,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "store": {
+          "value": "MN-1186",
+          "type": "id",
+          "raw_label": "STORE",
+          "confidence": 0.902
+        },
+        "order_id": {
+          "value": "AAWYF4YACAL",
+          "type": "id",
+          "raw_label": "Order Id",
+          "confidence": 0.889
+        },
+        "employee": {
+          "value": "Desia D",
+          "type": "string",
+          "raw_label": "Employee",
+          "confidence": 0.913
+        },
+        "subtotal": {
+          "value": 11.08,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.834
+        },
+        "tax": {
+          "value": 0.87,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.832
+        },
+        "order_total": {
+          "value": 11.95,
+          "type": "money",
+          "raw_label": "Order Total",
+          "confidence": 0.829
+        },
+        "gift_card": {
+          "value": 11.95,
+          "type": "money",
+          "raw_label": "Gift Card",
+          "confidence": 0.826
+        },
+        "balance_remaining": {
+          "value": 18.05,
+          "type": "money",
+          "raw_label": "Balance Remaining",
+          "confidence": 0.914
+        },
+        "store_address": {
+          "value": "1413 Fourth St SE, Minneapol is M MN 55414",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.813
+        },
+        "store_name": {
+          "value": "FIVE GUYS",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.759
+        },
+        "phone": {
+          "value": "(612)355-5600",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.757
+        },
+        "date": {
+          "value": "3/7/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.841
+        },
+        "time": {
+          "value": "11:34:32 AM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.841
+        },
+        "server": {
+          "value": "Desia D.",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.913
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Bacon Cheeseburger",
+              "price": 8.69
+            },
+            {
+              "qty": 1,
+              "name": "Bacon",
+              "price": 0.0
+            },
+            {
+              "qty": 1,
+              "name": "Mustard",
+              "price": 0.0
+            },
+            {
+              "qty": 1,
+              "name": "Regular Soda",
+              "price": 2.39
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.802,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 12.048 vs raw 11.528 (margin -0.520 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.871,
+  "ocr_confidence": 0.824
+}

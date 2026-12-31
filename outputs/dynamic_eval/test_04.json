@@ -1,0 +1,663 @@
+{
+  "file": "test_04.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 17,
+  "elapsed_ms": 3111.6,
+  "avg_source_confidence": 0.832,
+  "input_quality": {
+    "width": 343,
+    "height": 450,
+    "mean_brightness": 229.59,
+    "contrast": 32.65,
+    "bg_std": 6.72,
+    "blur_var": 6285.03,
+    "noise_est": 79.28,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.742
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "guest_check": {
+      "value": "Party of 2",
+      "type": "string",
+      "raw_label": "Guest Check",
+      "confidence": 0.851
+    },
+    "table_12": {
+      "value": "Ticket4005",
+      "type": "id",
+      "raw_label": "Table / 12",
+      "confidence": 0.817
+    },
+    "server": {
+      "value": "SUNNY",
+      "type": "string",
+      "raw_label": "Server",
+      "confidence": 0.869
+    },
+    "subtotal": {
+      "value": 52.0,
+      "type": "money",
+      "raw_label": "Sub Total",
+      "confidence": 0.83
+    },
+    "tax": {
+      "value": 4.3,
+      "type": "money",
+      "raw_label": "Sales Tax",
+      "confidence": 0.836
+    },
+    "tips": {
+      "value": 9.36,
+      "type": "money",
+      "raw_label": "Gratuity",
+      "confidence": 0.809
+    },
+    "check_total": {
+      "value": 65.66,
+      "type": "money",
+      "raw_label": "Check Total",
+      "confidence": 0.883
+    },
+    "store_address": {
+      "value": "1007 Kane Concourse",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.873
+    },
+    "store_name": {
+      "value": "Asia Bay",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.862
+    },
+    "phone": {
+      "value": "305 861-2222",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.904
+    },
+    "date": {
+      "value": "12/09/12",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.841
+    },
+    "time": {
+      "value": "07:56 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.841
+    },
+    "table": {
+      "value": "12",
+      "type": "id",
+      "raw_label": null,
+      "confidence": 0.817
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Spiey Tuna Rock",
+          "price": 14.0
+        },
+        {
+          "qty": 1,
+          "name": "Rainbow roll",
+          "price": 11.0
+        },
+        {
+          "qty": 1,
+          "name": "Spider Rol1 Pad Thai",
+          "price": 11.0
+        },
+        {
+          "qty": 1,
+          "name": "beef",
+          "price": 16.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.806,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    }
+  },
+  "generated_schema": {
+    "guest_check": "string",
+    "table_12": "id",
+    "server": "string",
+    "subtotal": "money",
+    "tax": "money",
+    "tips": "money",
+    "check_total": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "table": "id",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "guest_check": 0.877,
+    "table_12": 0.733,
+    "server": 0.909,
+    "subtotal": 0.893,
+    "tax": 0.896,
+    "tips": 0.885,
+    "check_total": 0.914,
+    "store_address": 0.91,
+    "store_name": 0.906,
+    "phone": 0.923,
+    "date": 0.898,
+    "time": 0.898,
+    "table": 0.688
+  },
+  "overall_confidence": 0.872,
+  "confidence_breakdown": {
+    "guest_check": {
+      "source_ocr": 0.851,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.877,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table_12": {
+      "source_ocr": 0.817,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.742,
+      "final_score": 0.733,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "server": {
+      "source_ocr": 0.869,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.909,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.83,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.893,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.836,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.896,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tips": {
+      "source_ocr": 0.809,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.885,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "check_total": {
+      "source_ocr": 0.883,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.914,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.873,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.91,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.862,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.904,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.923,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.841,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.898,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.841,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.742,
+      "final_score": 0.898,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.817,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.0,
+      "input_quality": 0.742,
+      "final_score": 0.688,
+      "is_uncertain": true,
+      "reason": "multi-pass disagreement (0.00)"
+    }
+  },
+  "uncertain_fields": [
+    "table"
+  ],
+  "validation": {
+    "status": "PASSED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [],
+    "warnings": [],
+    "messages": []
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "table",
+      "explanation": "table differs between adaptive_preprocessed ('12') and baseline_raw ('Ticket 4005').",
+      "values": {
+        "adaptive_preprocessed": "12",
+        "baseline_raw": "Ticket 4005"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "12",
+          "extraction_method": "pattern"
+        },
+        "baseline_raw": {
+          "source_text": "Table12 Ticket 4005",
+          "raw_label": "Table12",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "guest_check": {
+      "source_text": "Guest Check Party of 2",
+      "raw_label": "Guest Check",
+      "extraction_method": "spatial_columns"
+    },
+    "table_12": {
+      "source_text": "Table / 12 Ticket4005",
+      "raw_label": "Table / 12",
+      "extraction_method": "spatial_columns"
+    },
+    "server": {
+      "source_text": "Server : SUNNY",
+      "raw_label": "Server",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub Total 52.00",
+      "raw_label": "Sub Total",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "Sales Tax 4.30",
+      "raw_label": "Sales Tax",
+      "extraction_method": "spatial_columns"
+    },
+    "tips": {
+      "source_text": "Gratuity 9.36",
+      "raw_label": "Gratuity",
+      "extraction_method": "spatial_columns"
+    },
+    "check_total": {
+      "source_text": "Check Total : 65.66",
+      "raw_label": "Check Total",
+      "extraction_method": "inline_kv"
+    },
+    "store_address": {
+      "source_text": "1007 Kane Concourse",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Asia Bay",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "305 861-2222",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "12/09/12",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "07:56 PM",
+      "extraction_method": "pattern"
+    },
+    "table": {
+      "source_text": "12",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "4 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 11.064,
+      "breakdown": {
+        "ocr_confidence": 1.664,
+        "field_completeness": 6.5,
+        "line_items": 2.4,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 11.064,
+        "non_null_fields": 13,
+        "priced_items": 4,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "guest_check": {
+          "value": "Party of 2",
+          "type": "string",
+          "raw_label": "Guest Check",
+          "confidence": 0.851
+        },
+        "table_12": {
+          "value": "Ticket4005",
+          "type": "id",
+          "raw_label": "Table / 12",
+          "confidence": 0.817
+        },
+        "server": {
+          "value": "SUNNY",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.869
+        },
+        "subtotal": {
+          "value": 52.0,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.83
+        },
+        "tax": {
+          "value": 4.3,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.836
+        },
+        "tips": {
+          "value": 9.36,
+          "type": "money",
+          "raw_label": "Gratuity",
+          "confidence": 0.809
+        },
+        "check_total": {
+          "value": 65.66,
+          "type": "money",
+          "raw_label": "Check Total",
+          "confidence": 0.883
+        },
+        "store_address": {
+          "value": "1007 Kane Concourse",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.873
+        },
+        "store_name": {
+          "value": "Asia Bay",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.862
+        },
+        "phone": {
+          "value": "305 861-2222",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.904
+        },
+        "date": {
+          "value": "12/09/12",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.841
+        },
+        "time": {
+          "value": "07:56 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.841
+        },
+        "table": {
+          "value": "12",
+          "type": "id",
+          "raw_label": null,
+          "confidence": 0.817
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Spiey Tuna Rock",
+              "price": 14.0
+            },
+            {
+              "qty": 1,
+              "name": "Rainbow roll",
+              "price": 11.0
+            },
+            {
+              "qty": 1,
+              "name": "Spider Rol1 Pad Thai",
+              "price": 11.0
+            },
+            {
+              "qty": 1,
+              "name": "beef",
+              "price": 16.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.806,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 10.548,
+      "breakdown": {
+        "ocr_confidence": 1.648,
+        "field_completeness": 6.0,
+        "line_items": 2.4,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": 0.0,
+        "total": 10.548,
+        "non_null_fields": 12,
+        "priced_items": 4,
+        "math_check_status": "not_applicable",
+        "failed_rules": 0,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "guest_check": {
+          "value": "Party of 2",
+          "type": "string",
+          "raw_label": "Guest Check",
+          "confidence": 0.781
+        },
+        "table": {
+          "value": "Ticket 4005",
+          "type": "string",
+          "raw_label": "Table12",
+          "confidence": 0.822
+        },
+        "server": {
+          "value": "SUNNY",
+          "type": "string",
+          "raw_label": "Server",
+          "confidence": 0.89
+        },
+        "subtotal": {
+          "value": 52.0,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.798
+        },
+        "tax": {
+          "value": 4.3,
+          "type": "money",
+          "raw_label": "Sales Tax",
+          "confidence": 0.805
+        },
+        "tips": {
+          "value": 9.36,
+          "type": "money",
+          "raw_label": "Gratuity",
+          "confidence": 0.778
+        },
+        "check_total": {
+          "value": 65.66,
+          "type": "money",
+          "raw_label": "Check Total",
+          "confidence": 0.863
+        },
+        "store_address": {
+          "value": "1007 Kane Concourse",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.864
+        },
+        "store_name": {
+          "value": "Asia Bay",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.869
+        },
+        "phone": {
+          "value": "305861-2222",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.911
+        },
+        "date": {
+          "value": "12/09/12",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.851
+        },
+        "time": {
+          "value": "07:56 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.851
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Sniey Tuma Rock",
+              "price": 14.0
+            },
+            {
+              "qty": 1,
+              "name": "Rainbow rol1",
+              "price": 11.0
+            },
+            {
+              "qty": 1,
+              "name": "Spider Roll Pad Thai",
+              "price": 11.0
+            },
+            {
+              "qty": 1,
+              "name": "beef",
+              "price": 16.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.81,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 11.064 vs raw 10.548 (margin -0.516 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.872,
+  "ocr_confidence": 0.832
+}

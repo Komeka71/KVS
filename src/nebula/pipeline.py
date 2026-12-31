@@ -35,18 +35,26 @@ def _pass_score_breakdown(pass_obj: Any, validation: dict[str, Any]) -> dict[str
     from .formats import parse_receipt_date
 
     fields = pass_obj.fields or {}
+    def _u(val: Any) -> Any:
+        return val["value"] if isinstance(val, dict) and "value" in val else val
+
     non_null = sum(
         1 for k, v in fields.items()
-        if k not in ("items", "full_text") and v is not None
+        if k not in ("items", "full_text") and _u(v) is not None
     )
-    items = fields.get("items") or []
-    priced = [it for it in items if isinstance(it.get("price"), (int, float))]
-    named = [it for it in items if (it.get("name") or "").strip()]
+    items = _u(fields.get("items")) or []
+    if not isinstance(items, list):
+        items = []
+    priced = [
+        it for it in items
+        if isinstance(it, dict) and isinstance(it.get("price") if it.get("price") is not None else it.get("amount"), (int, float))
+    ]
+    named = [it for it in items if isinstance(it, dict) and str(it.get("name") or "").strip()]
     # Only give credit for items that are actually usable (named + priced).
     usable_items = min(len([it for it in items if it in priced and it in named]), 12)
     ocr_conf = float(pass_obj.avg_source_confidence or 0.0)
     math_check = validation.get("math_check")
-    date_value = fields.get("date")
+    date_value = _u(fields.get("date"))
     date_ok = date_value is None or parse_receipt_date(str(date_value)) is not None
     fail_count = len(validation.get("failed_rules") or [])
     warn_count = len(validation.get("warnings") or [])
@@ -137,7 +145,7 @@ def process_file(
         and extractor.validate(primary.fields).get("math_check") == "ok"
     )
     if multi_pass and use_preprocessing and (extractor.input_type == "receipt_image" or is_ocr_pdf) and not skip_pdf_pass2:
-        if primary.preprocessing_applied == ["none"]:
+        if primary.preprocessing_applied == ["none"] and visual_out is None:
             secondary = primary
         elif extractor.input_type == "receipt_image":
             # Reuse orientation detected in Pass 1 so rotated images aren't probed 3-4x again.
@@ -230,11 +238,13 @@ def process_file(
             for mk, mv in secondary.fields.items():
                 if mk in ("items", "full_text") or mv is None:
                     continue
-                if primary.fields.get(mk) is None and mk in primary.fields:
+                if primary.fields.get(mk) is None:
                     primary.fields[mk] = mv
                     primary.null_reasons.pop(mk, None)
                     primary.evidence[mk] = secondary.evidence.get(mk)
                     primary.ocr_scores[mk] = secondary.ocr_scores.get(mk)
+                    if mk in (secondary.generated_schema or {}):
+                        primary.generated_schema[mk] = secondary.generated_schema[mk]
                     merged_fields.append(mk)
             if merged_fields:
                 validation = extractor.validate(primary.fields, has_service_charge=has_sc)
@@ -243,32 +253,44 @@ def process_file(
         pass_comparison["merged_fields"] = list(merged_fields)
         if validation["status"] == "FAILED" or primary.fields.get("total") is None or "items_sum_differs_from_subtotal" in validation.get("warnings", []):
             # Reconcile corrupted $->5/8 total/subtotal using item_sum when raw pass agrees cleanly.
-            p_items = primary.fields.get("items") or []
-            priced = [float(it["price"]) for it in p_items if isinstance(it.get("price"), (int, float))]
+            raw_p_items = primary.fields.get("items")
+            p_items = raw_p_items["value"] if isinstance(raw_p_items, dict) and "value" in raw_p_items else (raw_p_items or [])
+            priced = [
+                float(it["price"] if it.get("price") is not None else it.get("amount"))
+                for it in p_items
+                if isinstance(it, dict) and isinstance(it.get("price") if it.get("price") is not None else it.get("amount"), (int, float))
+            ]
             if priced and len(priced) == len(p_items):
                 isum = round(sum(priced), 2)
-                sec_tot = secondary.fields.get("total")
-                sec_sub = secondary.fields.get("subtotal")
+                def _num_val(fdict: dict[str, Any], key: str) -> float | None:
+                    e = fdict.get(key)
+                    v = e["value"] if isinstance(e, dict) and "value" in e else e
+                    return float(v) if isinstance(v, (int, float)) else None
+                sec_tot = _num_val(secondary.fields, "total")
+                sec_sub = _num_val(secondary.fields, "subtotal")
+                prim_tot = _num_val(primary.fields, "total")
+                prim_sub = _num_val(primary.fields, "subtotal")
                 reconciled = False
-                if isinstance(sec_tot, (int, float)) and abs(float(sec_tot) - isum) <= 0.50 and primary.fields.get("total") != sec_tot:
-                    primary.fields["total"] = sec_tot
+                if sec_tot is not None and abs(sec_tot - isum) <= 0.50 and prim_tot != sec_tot:
+                    primary.fields["total"] = secondary.fields["total"]
                     primary.evidence["total"] = secondary.evidence.get("total")
                     primary.ocr_scores["total"] = secondary.ocr_scores.get("total")
                     reconciled = True
-                if isinstance(sec_sub, (int, float)) and abs(float(sec_sub) - isum) <= 0.50 and primary.fields.get("subtotal") != sec_sub:
-                    primary.fields["subtotal"] = sec_sub
+                if sec_sub is not None and abs(sec_sub - isum) <= 0.50 and prim_sub != sec_sub:
+                    primary.fields["subtotal"] = secondary.fields["subtotal"]
                     primary.evidence["subtotal"] = secondary.evidence.get("subtotal")
                     primary.ocr_scores["subtotal"] = secondary.ocr_scores.get("subtotal")
                     reconciled = True
-                elif isinstance(primary.fields.get("subtotal"), (int, float)) and abs(float(primary.fields["subtotal"]) - isum) > 1.0 and reconciled:
-                    primary.fields["subtotal"] = isum
                 if reconciled:
                     validation = extractor.validate(primary.fields, has_service_charge=has_sc)
-    # Run config-driven checks once on the final selected pass.
-    schema_result = validate_dynamic_fields(
-        primary.fields,
-        profile="fee_receipt" if primary.document_type == "fee_receipt" else "default",
-    )
+    # Run config-driven checks only for fixed-profile fee receipts.
+    if primary.document_type == "fee_receipt":
+        schema_result = validate_dynamic_fields(
+            primary.fields,
+            profile="fee_receipt",
+        )
+    else:
+        schema_result = {"status": "PASSED", "failed_rules": [], "warnings": [], "messages": []}
     validation["failed_rules"] = list(dict.fromkeys(
         validation.get("failed_rules", []) + schema_result["failed_rules"]
     ))
@@ -318,6 +340,7 @@ def process_file(
         input_quality=primary.quality,
         preprocessing_applied=primary.preprocessing_applied,
         fields=primary.fields,
+        generated_schema=primary.generated_schema,
         null_reasons=primary.null_reasons,
         confidence=confidence,
         overall_confidence=overall_conf,

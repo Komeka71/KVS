@@ -1,0 +1,697 @@
+{
+  "file": "test_09.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 15,
+  "elapsed_ms": 20853.3,
+  "avg_source_confidence": 0.815,
+  "input_quality": {
+    "width": 3024,
+    "height": 4032,
+    "mean_brightness": 158.19,
+    "contrast": 32.37,
+    "bg_std": 26.05,
+    "blur_var": 118.62,
+    "noise_est": 10.89,
+    "is_low_res": false,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": false,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.761
+  },
+  "preprocessing_applied": [
+    "shadow_flatten",
+    "clahe_contrast",
+    "rot_90_ccw"
+  ],
+  "fields": {
+    "suite": {
+      "value": "528",
+      "type": "id",
+      "raw_label": "Suite",
+      "confidence": 0.765
+    },
+    "palo_alto_california": {
+      "value": "94301",
+      "type": "id",
+      "raw_label": "Palo Alto California",
+      "confidence": 0.927
+    },
+    "id": {
+      "value": "#4a59c18f",
+      "type": "string",
+      "raw_label": "ID",
+      "confidence": 0.876
+    },
+    "order_number": {
+      "value": "1",
+      "type": "id",
+      "raw_label": "Order Number",
+      "confidence": 0.842
+    },
+    "subtotal": {
+      "value": "USD$ 12.00",
+      "type": "string",
+      "raw_label": "Sub Total",
+      "confidence": 0.8
+    },
+    "total": {
+      "value": 12.0,
+      "type": "money",
+      "raw_label": "Grand Total",
+      "confidence": 0.854
+    },
+    "card": {
+      "value": "xxxxxxxxxxxxo 14.16",
+      "type": "string",
+      "raw_label": "Card",
+      "confidence": 0.769
+    },
+    "tips": {
+      "value": 2.16,
+      "type": "money",
+      "raw_label": "Tip",
+      "confidence": 0.72
+    },
+    "store_address": {
+      "value": "6332 Business Drive, Suite 528, Palo Alto California 94301",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.89
+    },
+    "store_name": {
+      "value": "Main Street Restaurant",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.91
+    },
+    "phone": {
+      "value": "575-1628095",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.782
+    },
+    "date": {
+      "value": "04/07/2017",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.879
+    },
+    "time": {
+      "value": "3:57 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.879
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Chocolate Chip Cooki",
+          "price": 5.0
+        },
+        {
+          "qty": 1,
+          "name": "Apple Pie",
+          "price": 3.0
+        },
+        {
+          "qty": 1,
+          "name": "Lava Cake",
+          "price": 4.0
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.792,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "order_id": {
+      "value": "#4a59c18f",
+      "type": "string",
+      "raw_label": "Order ID",
+      "confidence": 0.855
+    }
+  },
+  "generated_schema": {
+    "suite": "id",
+    "palo_alto_california": "id",
+    "id": "string",
+    "order_number": "id",
+    "subtotal": "string",
+    "total": "money",
+    "card": "string",
+    "tips": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    },
+    "order_id": "string"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "suite": 0.845,
+    "palo_alto_california": 0.91,
+    "id": 0.76,
+    "order_number": 0.876,
+    "subtotal": 0.524,
+    "total": 0.906,
+    "card": 0.847,
+    "tips": 0.852,
+    "store_address": 0.92,
+    "store_name": 0.928,
+    "phone": 0.877,
+    "date": 0.916,
+    "time": 0.916,
+    "order_id": 0.881
+  },
+  "overall_confidence": 0.854,
+  "confidence_breakdown": {
+    "suite": {
+      "source_ocr": 0.765,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.845,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "palo_alto_california": {
+      "source_ocr": 0.927,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.91,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "id": {
+      "source_ocr": 0.876,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.761,
+      "final_score": 0.76,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "order_number": {
+      "source_ocr": 0.842,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.876,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.8,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.761,
+      "final_score": 0.524,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "total": {
+      "source_ocr": 0.854,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "card": {
+      "source_ocr": 0.769,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.847,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tips": {
+      "source_ocr": 0.72,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.852,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.89,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.92,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.91,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.928,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.782,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.877,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.879,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.916,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.879,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.916,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "order_id": {
+      "source_ocr": 0.855,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.761,
+      "final_score": 0.881,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "subtotal"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [
+      "subtotal_invalid_type"
+    ],
+    "warnings": [],
+    "messages": [
+      "subtotal is not a number: 'USD$ 12.00'."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "subtotal_invalid_type",
+      "explanation": "subtotal is not a number: 'USD$ 12.00'.",
+      "values": {
+        "subtotal": {
+          "value": "USD$ 12.00",
+          "type": "string",
+          "raw_label": "Sub Total",
+          "confidence": 0.8
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 12.0,
+          "type": "money",
+          "raw_label": "Grand Total",
+          "confidence": 0.854
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Sub Total USD$ 12.00",
+          "raw_label": "Sub Total",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "Grand Total : $12.00",
+          "raw_label": "Grand Total",
+          "extraction_method": "inline_kv"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "suite": {
+      "source_text": "Suite 528",
+      "raw_label": "Suite",
+      "extraction_method": "label_trailing_value"
+    },
+    "palo_alto_california": {
+      "source_text": "Palo Alto California 94301",
+      "raw_label": "Palo Alto California",
+      "extraction_method": "label_trailing_value"
+    },
+    "id": {
+      "source_text": "0rder ID: #4a59c18f",
+      "raw_label": "ID",
+      "extraction_method": "inline_kv"
+    },
+    "order_number": {
+      "source_text": "Order Number: 1",
+      "raw_label": "Order Number",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub Total USD$ 12.00",
+      "raw_label": "Sub Total",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Grand Total : $12.00",
+      "raw_label": "Grand Total",
+      "extraction_method": "inline_kv"
+    },
+    "card": {
+      "source_text": "Card: xxxxxxxxxxxxo 14.16",
+      "raw_label": "Card",
+      "extraction_method": "inline_kv"
+    },
+    "tips": {
+      "source_text": "Tip 2.16",
+      "raw_label": "Tip",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "6332 Business Drive, Suite 528, Palo Alto California 94301",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Main Street Restaurant",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "575-1628095",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "04/07/2017",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "3:57 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "3 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "order_id": {
+      "source_text": "Order ID: #4a59c18f",
+      "raw_label": "Order ID",
+      "extraction_method": "inline_kv"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 7.93,
+      "breakdown": {
+        "ocr_confidence": 1.63,
+        "field_completeness": 6.5,
+        "line_items": 1.8,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 7.93,
+        "non_null_fields": 13,
+        "priced_items": 3,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "suite": {
+          "value": "528",
+          "type": "id",
+          "raw_label": "Suite",
+          "confidence": 0.765
+        },
+        "palo_alto_california": {
+          "value": "94301",
+          "type": "id",
+          "raw_label": "Palo Alto California",
+          "confidence": 0.927
+        },
+        "id": {
+          "value": "#4a59c18f",
+          "type": "string",
+          "raw_label": "ID",
+          "confidence": 0.876
+        },
+        "order_number": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "Order Number",
+          "confidence": 0.842
+        },
+        "subtotal": {
+          "value": "USD$ 12.00",
+          "type": "string",
+          "raw_label": "Sub Total",
+          "confidence": 0.8
+        },
+        "total": {
+          "value": 12.0,
+          "type": "money",
+          "raw_label": "Grand Total",
+          "confidence": 0.854
+        },
+        "card": {
+          "value": "xxxxxxxxxxxxo 14.16",
+          "type": "string",
+          "raw_label": "Card",
+          "confidence": 0.769
+        },
+        "tips": {
+          "value": 2.16,
+          "type": "money",
+          "raw_label": "Tip",
+          "confidence": 0.72
+        },
+        "store_address": {
+          "value": "6332 Business Drive, Suite 528, Palo Alto California 94301",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.89
+        },
+        "store_name": {
+          "value": "Main Street Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.91
+        },
+        "phone": {
+          "value": "575-1628095",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.782
+        },
+        "date": {
+          "value": "04/07/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.879
+        },
+        "time": {
+          "value": "3:57 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.879
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Chocolate Chip Cooki",
+              "price": 5.0
+            },
+            {
+              "qty": 1,
+              "name": "Apple Pie",
+              "price": 3.0
+            },
+            {
+              "qty": 1,
+              "name": "Lava Cake",
+              "price": 4.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.792,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 7.924,
+      "breakdown": {
+        "ocr_confidence": 1.624,
+        "field_completeness": 6.5,
+        "line_items": 1.8,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 7.924,
+        "non_null_fields": 13,
+        "priced_items": 3,
+        "math_check_status": "not_applicable",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "suite": {
+          "value": "528",
+          "type": "id",
+          "raw_label": "Suite",
+          "confidence": 0.856
+        },
+        "palo_alto_california": {
+          "value": "94301",
+          "type": "id",
+          "raw_label": "Palo Alto California",
+          "confidence": 0.861
+        },
+        "order_id": {
+          "value": "#4a59c18f",
+          "type": "string",
+          "raw_label": "Order ID",
+          "confidence": 0.855
+        },
+        "order_number": {
+          "value": "1",
+          "type": "id",
+          "raw_label": "Order Number",
+          "confidence": 0.832
+        },
+        "subtotal": {
+          "value": "USD$ 12.00",
+          "type": "string",
+          "raw_label": "Sub Total",
+          "confidence": 0.818
+        },
+        "total": {
+          "value": 12.0,
+          "type": "money",
+          "raw_label": "Grand Total",
+          "confidence": 0.843
+        },
+        "card": {
+          "value": "xxxxxxxxxxxxo 14.16",
+          "type": "string",
+          "raw_label": "card",
+          "confidence": 0.807
+        },
+        "tips": {
+          "value": 2.16,
+          "type": "money",
+          "raw_label": "Tip",
+          "confidence": 0.725
+        },
+        "store_address": {
+          "value": "6332 Business Drive, Suite 528, Palo Alto California 94301",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.891
+        },
+        "store_name": {
+          "value": "Main Street Restaurant",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.883
+        },
+        "phone": {
+          "value": "575-1628095",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.738
+        },
+        "date": {
+          "value": "04/07/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.856
+        },
+        "time": {
+          "value": "3:57 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.856
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Chocolate Chip Cooki",
+              "price": 5.0
+            },
+            {
+              "qty": 1,
+              "name": "Apple Pie",
+              "price": 3.0
+            },
+            {
+              "qty": 1,
+              "name": "Lava Cake",
+              "price": 4.0
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.783,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 7.93 vs raw 7.924 (margin -0.006 <= 0.5 threshold).",
+    "merged_fields": [
+      "order_id"
+    ]
+  },
+  "extraction_confidence": 0.854,
+  "ocr_confidence": 0.815
+}

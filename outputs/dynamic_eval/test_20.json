@@ -1,0 +1,1007 @@
+{
+  "file": "test_20.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 36,
+  "elapsed_ms": 4650.1,
+  "avg_source_confidence": 0.814,
+  "input_quality": {
+    "width": 900,
+    "height": 1200,
+    "mean_brightness": 221.04,
+    "contrast": 27.69,
+    "bg_std": 17.52,
+    "blur_var": 1363.53,
+    "noise_est": 36.93,
+    "is_low_res": false,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.876
+  },
+  "preprocessing_applied": [
+    "bilateral_denoise",
+    "clahe_contrast"
+  ],
+  "fields": {
+    "web": {
+      "value": "PancakeParlour.com",
+      "type": "string",
+      "raw_label": "Web",
+      "confidence": 0.911
+    },
+    "abn": {
+      "value": "56006426599",
+      "type": "id",
+      "raw_label": "ABN",
+      "confidence": 0.873
+    },
+    "bavarian_apple": {
+      "value": "18. 90",
+      "type": "string",
+      "raw_label": "Bavarian Apple",
+      "confidence": 0.822
+    },
+    "chicken_tenders_and_herb_fr": {
+      "value": 24.9,
+      "type": "money",
+      "raw_label": "* Chicken Tenders and Herb Fr",
+      "confidence": 0.823
+    },
+    "melbourne": {
+      "value": "AU",
+      "type": "string",
+      "raw_label": "MELBOURNE",
+      "confidence": 0.759
+    },
+    "tid": {
+      "value": "BNOEC1",
+      "type": "id",
+      "raw_label": "TID",
+      "confidence": 0.883
+    },
+    "mid": {
+      "value": "32248247",
+      "type": "id",
+      "raw_label": "MID",
+      "confidence": 0.883
+    },
+    "version": {
+      "value": "0.3.14B",
+      "type": "id",
+      "raw_label": "Version",
+      "confidence": 0.908
+    },
+    "batch": {
+      "value": "000262",
+      "type": "id",
+      "raw_label": "BATCH",
+      "confidence": 0.807
+    },
+    "inv": {
+      "value": "29992",
+      "type": "id",
+      "raw_label": "INV",
+      "confidence": 0.72
+    },
+    "stan": {
+      "value": "030683",
+      "type": "id",
+      "raw_label": "STAN",
+      "confidence": 0.836
+    },
+    "account_type": {
+      "value": "CREDIT",
+      "type": "string",
+      "raw_label": "ACCOUNT TYPE",
+      "confidence": 0.838
+    },
+    "rrn": {
+      "value": "000262029992",
+      "type": "id",
+      "raw_label": "RRN",
+      "confidence": 0.831
+    },
+    "approved": {
+      "value": "00",
+      "type": "id",
+      "raw_label": "APPROVED",
+      "confidence": 0.737
+    },
+    "approval_code": {
+      "value": "R78900",
+      "type": "id",
+      "raw_label": "APPROVAL CODE",
+      "confidence": 0.886
+    },
+    "arqc": {
+      "value": "E3E96B437D9F8A32",
+      "type": "id",
+      "raw_label": "ARQC",
+      "confidence": 0.869
+    },
+    "subtotal": {
+      "value": "43. 80",
+      "type": "string",
+      "raw_label": "SUBTOTAL",
+      "confidence": 0.853
+    },
+    "total": {
+      "value": "$43. 80 43.80",
+      "type": "string",
+      "raw_label": "TOTAL",
+      "confidence": 0.813
+    },
+    "store_address": {
+      "value": "Bourke St",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.814
+    },
+    "store_name": {
+      "value": "The Pancake Parlour",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.851
+    },
+    "date": {
+      "value": "MAY 08, 17",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.758
+    },
+    "time": {
+      "value": "01:46 PM",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.727
+    },
+    "items": {
+      "value": [
+        {
+          "price": 5472.0,
+          "includes": "98",
+          "gst": "RM 08May1701:46PM"
+        }
+      ],
+      "type": "table",
+      "raw_label": "TOTAL INCLUDES GST",
+      "confidence": 0.727,
+      "columns": {
+        "price": "money",
+        "includes": "id",
+        "gst": "string"
+      }
+    }
+  },
+  "generated_schema": {
+    "web": "string",
+    "abn": "id",
+    "bavarian_apple": "string",
+    "chicken_tenders_and_herb_fr": "money",
+    "melbourne": "string",
+    "tid": "id",
+    "mid": "id",
+    "version": "id",
+    "batch": "id",
+    "inv": "id",
+    "stan": "id",
+    "account_type": "string",
+    "rrn": "id",
+    "approved": "id",
+    "approval_code": "id",
+    "arqc": "id",
+    "subtotal": "string",
+    "total": "string",
+    "store_address": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "items": {
+      "price": "money",
+      "includes": "id",
+      "gst": "string"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "web": 0.921,
+    "abn": 0.906,
+    "bavarian_apple": 0.857,
+    "chicken_tenders_and_herb_fr": 0.911,
+    "melbourne": 0.86,
+    "tid": 0.91,
+    "mid": 0.91,
+    "version": 0.92,
+    "batch": 0.879,
+    "inv": 0.844,
+    "stan": 0.891,
+    "account_type": 0.892,
+    "rrn": 0.889,
+    "approved": 0.851,
+    "approval_code": 0.911,
+    "arqc": 0.904,
+    "subtotal": 0.563,
+    "total": 0.547,
+    "store_address": 0.907,
+    "store_name": 0.922,
+    "date": 0.827,
+    "time": 0.872
+  },
+  "overall_confidence": 0.859,
+  "confidence_breakdown": {
+    "web": {
+      "source_ocr": 0.911,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.921,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "abn": {
+      "source_ocr": 0.873,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.906,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "bavarian_apple": {
+      "source_ocr": 0.822,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.857,
+      "input_quality": 0.876,
+      "final_score": 0.857,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "chicken_tenders_and_herb_fr": {
+      "source_ocr": 0.823,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.911,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "melbourne": {
+      "source_ocr": 0.759,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.86,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tid": {
+      "source_ocr": 0.883,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.91,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "mid": {
+      "source_ocr": 0.883,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.91,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "version": {
+      "source_ocr": 0.908,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.92,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "batch": {
+      "source_ocr": 0.807,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.879,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "inv": {
+      "source_ocr": 0.72,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.844,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "stan": {
+      "source_ocr": 0.836,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.891,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "account_type": {
+      "source_ocr": 0.838,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.892,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "rrn": {
+      "source_ocr": 0.831,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.889,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "approved": {
+      "source_ocr": 0.737,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.851,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "approval_code": {
+      "source_ocr": 0.886,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.911,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "arqc": {
+      "source_ocr": 0.869,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.904,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.853,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.876,
+      "final_score": 0.563,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "total": {
+      "source_ocr": 0.813,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.876,
+      "final_score": 0.547,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "store_address": {
+      "source_ocr": 0.814,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.907,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.851,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.922,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.758,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.714,
+      "input_quality": 0.876,
+      "final_score": 0.827,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.71)"
+    },
+    "time": {
+      "source_ocr": 0.727,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.876,
+      "final_score": 0.872,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [
+    "subtotal",
+    "total"
+  ],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "not_applicable",
+    "calculation": null,
+    "failed_rules": [
+      "subtotal_invalid_type",
+      "total_invalid_type"
+    ],
+    "warnings": [],
+    "messages": [
+      "subtotal is not a number: '43. 80'.",
+      "total is not a number: '$43. 80 43.80'."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "subtotal_invalid_type",
+      "explanation": "subtotal is not a number: '43. 80'.",
+      "values": {
+        "subtotal": {
+          "value": "43. 80",
+          "type": "string",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.853
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": "$43. 80 43.80",
+          "type": "string",
+          "raw_label": "TOTAL",
+          "confidence": 0.813
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SUBTOTAL 43. 80",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "TOTAL $43. 80 43.80",
+          "raw_label": "TOTAL",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "validation_rule",
+      "field": "total_invalid_type",
+      "explanation": "subtotal is not a number: '43. 80'.",
+      "values": {
+        "subtotal": {
+          "value": "43. 80",
+          "type": "string",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.853
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": "$43. 80 43.80",
+          "type": "string",
+          "raw_label": "TOTAL",
+          "confidence": 0.813
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "SUBTOTAL 43. 80",
+          "raw_label": "SUBTOTAL",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "TOTAL $43. 80 43.80",
+          "raw_label": "TOTAL",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "total",
+      "explanation": "total differs between adaptive_preprocessed ('$43. 80 43.80') and baseline_raw ('$43.80 43. 80').",
+      "values": {
+        "adaptive_preprocessed": "$43. 80 43.80",
+        "baseline_raw": "$43.80 43. 80"
+      },
+      "evidence": {
+        "adaptive_preprocessed": {
+          "source_text": "TOTAL $43. 80 43.80",
+          "raw_label": "TOTAL",
+          "extraction_method": "spatial_columns"
+        },
+        "baseline_raw": {
+          "source_text": "TOTAL $43.80 43. 80",
+          "raw_label": "TOTAL",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "web": {
+      "source_text": "Web:PancakeParlour.com",
+      "raw_label": "Web",
+      "extraction_method": "inline_kv"
+    },
+    "abn": {
+      "source_text": "ABN:56006426599",
+      "raw_label": "ABN",
+      "extraction_method": "inline_kv"
+    },
+    "bavarian_apple": {
+      "source_text": "Bavarian Apple 18. 90",
+      "raw_label": "Bavarian Apple",
+      "extraction_method": "spatial_columns"
+    },
+    "chicken_tenders_and_herb_fr": {
+      "source_text": "* Chicken Tenders and Herb Fr 24.90",
+      "raw_label": "* Chicken Tenders and Herb Fr",
+      "extraction_method": "spatial_columns"
+    },
+    "melbourne": {
+      "source_text": "MELBOURNE AU",
+      "raw_label": "MELBOURNE",
+      "extraction_method": "spatial_columns"
+    },
+    "tid": {
+      "source_text": "TID:BNOEC1 MID:32248247",
+      "raw_label": "TID",
+      "extraction_method": "inline_kv"
+    },
+    "mid": {
+      "source_text": "TID:BNOEC1 MID:32248247",
+      "raw_label": "MID",
+      "extraction_method": "inline_kv"
+    },
+    "version": {
+      "source_text": "Version:0.3.14B",
+      "raw_label": "Version",
+      "extraction_method": "inline_kv"
+    },
+    "batch": {
+      "source_text": "BATCH: 000262",
+      "raw_label": "BATCH",
+      "extraction_method": "inline_kv"
+    },
+    "inv": {
+      "source_text": "INV: 29992",
+      "raw_label": "INV",
+      "extraction_method": "inline_kv"
+    },
+    "stan": {
+      "source_text": "STAN: 030683",
+      "raw_label": "STAN",
+      "extraction_method": "inline_kv"
+    },
+    "account_type": {
+      "source_text": "ACCOUNT TYPE CREDIT",
+      "raw_label": "ACCOUNT TYPE",
+      "extraction_method": "spatial_columns"
+    },
+    "rrn": {
+      "source_text": "RRN: 000262029992",
+      "raw_label": "RRN",
+      "extraction_method": "inline_kv"
+    },
+    "approved": {
+      "source_text": "APPROVED 00",
+      "raw_label": "APPROVED",
+      "extraction_method": "spatial_columns"
+    },
+    "approval_code": {
+      "source_text": "APPROVAL CODE R78900",
+      "raw_label": "APPROVAL CODE",
+      "extraction_method": "spatial_columns"
+    },
+    "arqc": {
+      "source_text": "ARQC: E3E96B437D9F8A32",
+      "raw_label": "ARQC",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SUBTOTAL 43. 80",
+      "raw_label": "SUBTOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "TOTAL $43. 80 43.80",
+      "raw_label": "TOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "Bourke St",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "The Pancake Parlour",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "MAY 08, 17",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "01:46 PM",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "1 rows",
+      "extraction_method": "dynamic_table"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 8.128,
+      "breakdown": {
+        "ocr_confidence": 1.628,
+        "field_completeness": 11.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -5.0,
+        "warning_penalty": 0.0,
+        "total": 8.128,
+        "non_null_fields": 22,
+        "priced_items": 1,
+        "math_check_status": "not_applicable",
+        "failed_rules": 2,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "web": {
+          "value": "PancakeParlour.com",
+          "type": "string",
+          "raw_label": "Web",
+          "confidence": 0.911
+        },
+        "abn": {
+          "value": "56006426599",
+          "type": "id",
+          "raw_label": "ABN",
+          "confidence": 0.873
+        },
+        "bavarian_apple": {
+          "value": "18. 90",
+          "type": "string",
+          "raw_label": "Bavarian Apple",
+          "confidence": 0.822
+        },
+        "chicken_tenders_and_herb_fr": {
+          "value": 24.9,
+          "type": "money",
+          "raw_label": "* Chicken Tenders and Herb Fr",
+          "confidence": 0.823
+        },
+        "melbourne": {
+          "value": "AU",
+          "type": "string",
+          "raw_label": "MELBOURNE",
+          "confidence": 0.759
+        },
+        "tid": {
+          "value": "BNOEC1",
+          "type": "id",
+          "raw_label": "TID",
+          "confidence": 0.883
+        },
+        "mid": {
+          "value": "32248247",
+          "type": "id",
+          "raw_label": "MID",
+          "confidence": 0.883
+        },
+        "version": {
+          "value": "0.3.14B",
+          "type": "id",
+          "raw_label": "Version",
+          "confidence": 0.908
+        },
+        "batch": {
+          "value": "000262",
+          "type": "id",
+          "raw_label": "BATCH",
+          "confidence": 0.807
+        },
+        "inv": {
+          "value": "29992",
+          "type": "id",
+          "raw_label": "INV",
+          "confidence": 0.72
+        },
+        "stan": {
+          "value": "030683",
+          "type": "id",
+          "raw_label": "STAN",
+          "confidence": 0.836
+        },
+        "account_type": {
+          "value": "CREDIT",
+          "type": "string",
+          "raw_label": "ACCOUNT TYPE",
+          "confidence": 0.838
+        },
+        "rrn": {
+          "value": "000262029992",
+          "type": "id",
+          "raw_label": "RRN",
+          "confidence": 0.831
+        },
+        "approved": {
+          "value": "00",
+          "type": "id",
+          "raw_label": "APPROVED",
+          "confidence": 0.737
+        },
+        "approval_code": {
+          "value": "R78900",
+          "type": "id",
+          "raw_label": "APPROVAL CODE",
+          "confidence": 0.886
+        },
+        "arqc": {
+          "value": "E3E96B437D9F8A32",
+          "type": "id",
+          "raw_label": "ARQC",
+          "confidence": 0.869
+        },
+        "subtotal": {
+          "value": "43. 80",
+          "type": "string",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.853
+        },
+        "total": {
+          "value": "$43. 80 43.80",
+          "type": "string",
+          "raw_label": "TOTAL",
+          "confidence": 0.813
+        },
+        "store_address": {
+          "value": "Bourke St",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.814
+        },
+        "store_name": {
+          "value": "The Pancake Parlour",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.851
+        },
+        "date": {
+          "value": "MAY 08, 17",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.758
+        },
+        "time": {
+          "value": "01:46 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.727
+        },
+        "items": {
+          "value": [
+            {
+              "price": 5472.0,
+              "includes": "98",
+              "gst": "RM 08May1701:46PM"
+            }
+          ],
+          "type": "table",
+          "raw_label": "TOTAL INCLUDES GST",
+          "confidence": 0.727,
+          "columns": {
+            "price": "money",
+            "includes": "id",
+            "gst": "string"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 8.13,
+      "breakdown": {
+        "ocr_confidence": 1.63,
+        "field_completeness": 11.0,
+        "line_items": 0.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -5.0,
+        "warning_penalty": 0.0,
+        "total": 8.13,
+        "non_null_fields": 22,
+        "priced_items": 1,
+        "math_check_status": "not_applicable",
+        "failed_rules": 2,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "web": {
+          "value": "PancakeParlour.com",
+          "type": "string",
+          "raw_label": "Web",
+          "confidence": 0.912
+        },
+        "abn": {
+          "value": "56006426599",
+          "type": "id",
+          "raw_label": "ABN",
+          "confidence": 0.894
+        },
+        "bavarian_apple": {
+          "value": 18.9,
+          "type": "money",
+          "raw_label": "*Bavarian Apple",
+          "confidence": 0.771
+        },
+        "chicken_tenders_and_herb_fr": {
+          "value": 24.9,
+          "type": "money",
+          "raw_label": "*Chicken Tenders and Herb Fr",
+          "confidence": 0.813
+        },
+        "melbourne": {
+          "value": "AU",
+          "type": "string",
+          "raw_label": "MELBOURNE",
+          "confidence": 0.776
+        },
+        "tid": {
+          "value": "BNOEC1",
+          "type": "id",
+          "raw_label": "TID",
+          "confidence": 0.877
+        },
+        "mid": {
+          "value": "32248247",
+          "type": "id",
+          "raw_label": "MID",
+          "confidence": 0.877
+        },
+        "version": {
+          "value": "0.3.14B",
+          "type": "id",
+          "raw_label": "Version",
+          "confidence": 0.909
+        },
+        "batch": {
+          "value": "000262",
+          "type": "id",
+          "raw_label": "BATCH",
+          "confidence": 0.852
+        },
+        "inv": {
+          "value": "29992",
+          "type": "id",
+          "raw_label": "INV",
+          "confidence": 0.77
+        },
+        "stan": {
+          "value": "030683",
+          "type": "id",
+          "raw_label": "STAN",
+          "confidence": 0.84
+        },
+        "account_type": {
+          "value": "CREDIT",
+          "type": "string",
+          "raw_label": "ACCOUNT TYPE",
+          "confidence": 0.872
+        },
+        "rrn": {
+          "value": "000262029992",
+          "type": "id",
+          "raw_label": "RRN",
+          "confidence": 0.822
+        },
+        "approved": {
+          "value": "00",
+          "type": "id",
+          "raw_label": "APPROVED",
+          "confidence": 0.737
+        },
+        "approval_code": {
+          "value": "R78900",
+          "type": "id",
+          "raw_label": "APPROVAL CODE",
+          "confidence": 0.88
+        },
+        "arqc": {
+          "value": "E3E96B437D9F8A32",
+          "type": "id",
+          "raw_label": "ARQC",
+          "confidence": 0.854
+        },
+        "subtotal": {
+          "value": "43. 80",
+          "type": "string",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.833
+        },
+        "total": {
+          "value": "$43.80 43. 80",
+          "type": "string",
+          "raw_label": "TOTAL",
+          "confidence": 0.781
+        },
+        "store_address": {
+          "value": "Bourke St",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.82
+        },
+        "store_name": {
+          "value": "The Pancake Parlour",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.907
+        },
+        "date": {
+          "value": "08May17",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.733
+        },
+        "time": {
+          "value": "01:46 PM",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.733
+        },
+        "items": {
+          "value": [
+            {
+              "price": 5472.0,
+              "includes": "86",
+              "gst": "RM 08May1701:46PM"
+            }
+          ],
+          "type": "table",
+          "raw_label": "TOTAL INCLUDES GST",
+          "confidence": 0.733,
+          "columns": {
+            "price": "money",
+            "includes": "id",
+            "gst": "string"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 8.128 vs raw 8.13 (margin 0.002 <= 0.5 threshold).",
+    "merged_fields": []
+  },
+  "extraction_confidence": 0.859,
+  "ocr_confidence": 0.814
+}

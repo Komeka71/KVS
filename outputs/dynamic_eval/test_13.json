@@ -1,0 +1,669 @@
+{
+  "file": "test_13.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "adaptive_preprocessed",
+  "num_pages": 1,
+  "num_lines": 13,
+  "elapsed_ms": 3466.0,
+  "avg_source_confidence": 0.79,
+  "input_quality": {
+    "width": 348,
+    "height": 348,
+    "mean_brightness": 183.03,
+    "contrast": 40.4,
+    "bg_std": 13.2,
+    "blur_var": 3165.5,
+    "noise_est": 56.26,
+    "is_low_res": true,
+    "is_uneven_lighting": false,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.756
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "clahe_contrast",
+    "deskew_-0.6deg"
+  ],
+  "fields": {
+    "subway": {
+      "value": "24037-0 Phone 303-841-7917",
+      "type": "string",
+      "raw_label": "Subway",
+      "confidence": 0.914
+    },
+    "trans": {
+      "value": "1/A-98386",
+      "type": "id",
+      "raw_label": "Trans",
+      "confidence": 0.854
+    },
+    "subtotal": {
+      "value": 8.5,
+      "type": "money",
+      "raw_label": "Sub Total",
+      "confidence": 0.773
+    },
+    "salestax_8": {
+      "value": 0.68,
+      "type": "money",
+      "raw_label": "salestax(8%)",
+      "confidence": 0.79
+    },
+    "total": {
+      "value": 9.18,
+      "type": "money",
+      "raw_label": "Total (Eat In)",
+      "confidence": 0.733
+    },
+    "credit_card": {
+      "value": 9.18,
+      "type": "money",
+      "raw_label": "Credit Card",
+      "confidence": 0.78
+    },
+    "change": {
+      "value": 0.0,
+      "type": "money",
+      "raw_label": "Chanae",
+      "confidence": 0.757
+    },
+    "store_address": {
+      "value": "13097 S. Parker Rd. Unit B, Parker, C0, 80134",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.887
+    },
+    "store_name": {
+      "value": "Subway",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.914
+    },
+    "phone": {
+      "value": "303-841-7917",
+      "type": "phone",
+      "raw_label": null,
+      "confidence": 0.914
+    },
+    "date": {
+      "value": "2/4/2017",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.886
+    },
+    "time": {
+      "value": "1:34:58 pm",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.886
+    },
+    "server": {
+      "value": "meagan",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.886
+    },
+    "items": {
+      "value": [
+        {
+          "name": "6\"Spicy Italian Sub",
+          "price": 4.25
+        },
+        {
+          "name": "6\"Meatball Sub",
+          "price": 4.25
+        }
+      ],
+      "type": "table",
+      "raw_label": "Qty Size Iten Price",
+      "confidence": 0.747,
+      "columns": {
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "sales_tax_8": {
+      "value": 0.68,
+      "type": "money",
+      "raw_label": "sales tax (8%)",
+      "confidence": 0.797
+    }
+  },
+  "generated_schema": {
+    "subway": "string",
+    "trans": "id",
+    "subtotal": "money",
+    "salestax_8": "money",
+    "total": "money",
+    "credit_card": "money",
+    "change": "money",
+    "store_address": "string",
+    "store_name": "string",
+    "phone": "phone",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "name": "string",
+      "price": "money"
+    },
+    "sales_tax_8": "money"
+  },
+  "null_reasons": {},
+  "confidence": {
+    "subway": 0.774,
+    "trans": 0.88,
+    "subtotal": 0.873,
+    "salestax_8": 0.749,
+    "total": 0.857,
+    "credit_card": 0.875,
+    "change": 0.866,
+    "store_address": 0.918,
+    "store_name": 0.929,
+    "phone": 0.799,
+    "date": 0.918,
+    "time": 0.918,
+    "server": 0.918,
+    "sales_tax_8": 0.882
+  },
+  "overall_confidence": 0.868,
+  "confidence_breakdown": {
+    "subway": {
+      "source_ocr": 0.914,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.756,
+      "final_score": 0.774,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "trans": {
+      "source_ocr": 0.854,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.88,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "subtotal": {
+      "source_ocr": 0.773,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.873,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "salestax_8": {
+      "source_ocr": 0.79,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.756,
+      "final_score": 0.749,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.733,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.857,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "credit_card": {
+      "source_ocr": 0.78,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.875,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "change": {
+      "source_ocr": 0.757,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.866,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_address": {
+      "source_ocr": 0.887,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.918,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.914,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.929,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.914,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.756,
+      "final_score": 0.799,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "date": {
+      "source_ocr": 0.886,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.918,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.886,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.918,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.886,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.918,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "sales_tax_8": {
+      "source_ocr": 0.797,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.756,
+      "final_score": 0.882,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    }
+  },
+  "uncertain_fields": [],
+  "validation": {
+    "status": "FAILED",
+    "math_check": "mismatch",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 8.5
+        }
+      ],
+      "expected": 8.5,
+      "printed": 9.18,
+      "difference": 0.68,
+      "status": "mismatch"
+    },
+    "failed_rules": [
+      "total_matches_subtotal_plus_tax"
+    ],
+    "warnings": [],
+    "messages": [
+      "Total 9.18 does not match the calculated 8.50 (difference +0.68)."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "validation_rule",
+      "field": "total_matches_subtotal_plus_tax",
+      "explanation": "Total 9.18 does not match the calculated 8.50 (difference +0.68).",
+      "values": {
+        "subtotal": {
+          "value": 8.5,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.773
+        },
+        "tax": null,
+        "discount": null,
+        "total": {
+          "value": 9.18,
+          "type": "money",
+          "raw_label": "Total (Eat In)",
+          "confidence": 0.733
+        }
+      },
+      "evidence": {
+        "subtotal": {
+          "source_text": "Sub Total 8.50",
+          "raw_label": "Sub Total",
+          "extraction_method": "spatial_columns"
+        },
+        "tax": null,
+        "total": {
+          "source_text": "Total (Eat In) 9.18",
+          "raw_label": "Total (Eat In)",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "subway": {
+      "source_text": "Subway#24037-0 Phone 303-841-7917",
+      "raw_label": "Subway",
+      "extraction_method": "inline_kv"
+    },
+    "trans": {
+      "source_text": "Term I0-Trans# 1/A-98386",
+      "raw_label": "Trans",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "Sub Total 8.50",
+      "raw_label": "Sub Total",
+      "extraction_method": "spatial_columns"
+    },
+    "salestax_8": {
+      "source_text": "salestax(8%) 0.68",
+      "raw_label": "salestax(8%)",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "Total (Eat In) 9.18",
+      "raw_label": "Total (Eat In)",
+      "extraction_method": "spatial_columns"
+    },
+    "credit_card": {
+      "source_text": "Credit Card 9.18",
+      "raw_label": "Credit Card",
+      "extraction_method": "spatial_columns"
+    },
+    "change": {
+      "source_text": "Chanae 0.00",
+      "raw_label": "Chanae",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "13097 S.Parker Rd.Unit B, Parker,C0,80134",
+      "extraction_method": "position_pattern"
+    },
+    "store_name": {
+      "source_text": "Subway",
+      "extraction_method": "position_pattern"
+    },
+    "phone": {
+      "source_text": "303-841-7917",
+      "extraction_method": "pattern"
+    },
+    "date": {
+      "source_text": "2/4/2017",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "1:34:58 pm",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "meagan",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "2 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "sales_tax_8": {
+      "source_text": "sales tax (8%) 0.68",
+      "raw_label": "sales tax (8%)",
+      "extraction_method": "spatial_columns"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "adaptive_preprocessed",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 5.78,
+      "breakdown": {
+        "ocr_confidence": 1.58,
+        "field_completeness": 6.5,
+        "line_items": 1.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 5.78,
+        "non_null_fields": 13,
+        "priced_items": 2,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "subway": {
+          "value": "24037-0 Phone 303-841-7917",
+          "type": "string",
+          "raw_label": "Subway",
+          "confidence": 0.914
+        },
+        "trans": {
+          "value": "1/A-98386",
+          "type": "id",
+          "raw_label": "Trans",
+          "confidence": 0.854
+        },
+        "subtotal": {
+          "value": 8.5,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.773
+        },
+        "salestax_8": {
+          "value": 0.68,
+          "type": "money",
+          "raw_label": "salestax(8%)",
+          "confidence": 0.79
+        },
+        "total": {
+          "value": 9.18,
+          "type": "money",
+          "raw_label": "Total (Eat In)",
+          "confidence": 0.733
+        },
+        "credit_card": {
+          "value": 9.18,
+          "type": "money",
+          "raw_label": "Credit Card",
+          "confidence": 0.78
+        },
+        "change": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Chanae",
+          "confidence": 0.757
+        },
+        "store_address": {
+          "value": "13097 S. Parker Rd. Unit B, Parker, C0, 80134",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.887
+        },
+        "store_name": {
+          "value": "Subway",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.914
+        },
+        "phone": {
+          "value": "303-841-7917",
+          "type": "phone",
+          "raw_label": null,
+          "confidence": 0.914
+        },
+        "date": {
+          "value": "2/4/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.886
+        },
+        "time": {
+          "value": "1:34:58 pm",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.886
+        },
+        "server": {
+          "value": "meagan",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.886
+        },
+        "items": {
+          "value": [
+            {
+              "name": "6\"Spicy Italian Sub",
+              "price": 4.25
+            },
+            {
+              "name": "6\"Meatball Sub",
+              "price": 4.25
+            }
+          ],
+          "type": "table",
+          "raw_label": "Qty Size Iten Price",
+          "confidence": 0.747,
+          "columns": {
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 4.786,
+      "breakdown": {
+        "ocr_confidence": 1.586,
+        "field_completeness": 5.5,
+        "line_items": 1.2,
+        "math_check": -1.5,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -2.5,
+        "warning_penalty": 0.0,
+        "total": 4.786,
+        "non_null_fields": 11,
+        "priced_items": 2,
+        "math_check_status": "mismatch",
+        "failed_rules": 1,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "trans": {
+          "value": "1/A-98386",
+          "type": "id",
+          "raw_label": "Trans",
+          "confidence": 0.899
+        },
+        "subtotal": {
+          "value": 8.5,
+          "type": "money",
+          "raw_label": "Sub Total",
+          "confidence": 0.785
+        },
+        "sales_tax_8": {
+          "value": 0.68,
+          "type": "money",
+          "raw_label": "sales tax (8%)",
+          "confidence": 0.797
+        },
+        "total": {
+          "value": 9.18,
+          "type": "money",
+          "raw_label": "Total (Eat In)",
+          "confidence": 0.773
+        },
+        "credit_card": {
+          "value": 9.18,
+          "type": "money",
+          "raw_label": "Credit Card",
+          "confidence": 0.825
+        },
+        "change": {
+          "value": 0.0,
+          "type": "money",
+          "raw_label": "Chanae",
+          "confidence": 0.703
+        },
+        "store_address": {
+          "value": "13097 S. Parker Rd. Unit B, Parker, c0, 80134",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.893
+        },
+        "store_name": {
+          "value": "SUBWAY",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.631
+        },
+        "date": {
+          "value": "2/4/2017",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.893
+        },
+        "time": {
+          "value": "1:34:58 pm",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.893
+        },
+        "server": {
+          "value": "meagan",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.893
+        },
+        "items": {
+          "value": [
+            {
+              "name": "6\"Spicy Italian Sub",
+              "price": 4.25
+            },
+            {
+              "name": "6\"MeatballSub",
+              "price": 4.25
+            }
+          ],
+          "type": "table",
+          "raw_label": "Qty Size Item Price",
+          "confidence": 0.78,
+          "columns": {
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Preprocessed pass kept: score 5.78 vs raw 4.786 (margin -0.994 <= 0.5 threshold).",
+    "merged_fields": [
+      "sales_tax_8"
+    ]
+  },
+  "extraction_confidence": 0.868,
+  "ocr_confidence": 0.79
+}

@@ -1,0 +1,939 @@
+{
+  "file": "test_38.jpeg",
+  "input_type": "receipt_image",
+  "document_type": "generic",
+  "mode": "baseline_raw",
+  "num_pages": 1,
+  "num_lines": 22,
+  "elapsed_ms": 4664.8,
+  "avg_source_confidence": 0.814,
+  "input_quality": {
+    "width": 741,
+    "height": 1000,
+    "mean_brightness": 125.31,
+    "contrast": 52.8,
+    "bg_std": 43.89,
+    "blur_var": 559.58,
+    "noise_est": 23.66,
+    "is_low_res": true,
+    "is_uneven_lighting": true,
+    "is_low_contrast": true,
+    "is_noisy": true,
+    "is_blurry": false,
+    "is_overexposed": false,
+    "overall_quality": 0.87
+  },
+  "preprocessing_applied": [
+    "upscale_1200",
+    "bilateral_denoise",
+    "shadow_flatten",
+    "clahe_contrast",
+    "promoted_raw_on_score"
+  ],
+  "fields": {
+    "singapore": {
+      "value": "579078",
+      "type": "id",
+      "raw_label": "Singapore",
+      "confidence": 0.852
+    },
+    "phone": {
+      "value": "+65 63533995",
+      "type": "phone",
+      "raw_label": "Phone",
+      "confidence": 0.885
+    },
+    "table": {
+      "value": "14",
+      "type": "id",
+      "raw_label": "TABLE",
+      "confidence": 0.706
+    },
+    "pax": {
+      "value": 3,
+      "type": "number",
+      "raw_label": "Pax",
+      "confidence": 0.811
+    },
+    "op": {
+      "value": "Xiao Wei Fabio",
+      "type": "string",
+      "raw_label": "OP",
+      "confidence": 0.811
+    },
+    "pos_title": {
+      "value": "Cashier",
+      "type": "string",
+      "raw_label": "POS Title",
+      "confidence": 0.81
+    },
+    "pos": {
+      "value": "POS0O1",
+      "type": "id",
+      "raw_label": "POS",
+      "confidence": 0.81
+    },
+    "rcpt": {
+      "value": "：A16000000737 01/04/2016",
+      "type": "string",
+      "raw_label": "Rcpt",
+      "confidence": 0.865
+    },
+    "subtotal": {
+      "value": 185.5,
+      "type": "money",
+      "raw_label": "SUBTOTAL",
+      "confidence": 0.833
+    },
+    "svr_chrg": {
+      "value": 18.55,
+      "type": "money",
+      "raw_label": "10% Svr Chrg",
+      "confidence": 0.832
+    },
+    "7_gst": {
+      "value": 14.28,
+      "type": "money",
+      "raw_label": "7%GST",
+      "confidence": 0.817
+    },
+    "total": {
+      "value": 218.33,
+      "type": "money",
+      "raw_label": "TOTAL",
+      "confidence": 0.836
+    },
+    "email": {
+      "value": "info@follia.asia",
+      "type": "string",
+      "raw_label": "Email",
+      "confidence": 0.897
+    },
+    "store_name": {
+      "value": "follia",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.877
+    },
+    "date": {
+      "value": "01/04/2016",
+      "type": "date",
+      "raw_label": null,
+      "confidence": 0.865
+    },
+    "time": {
+      "value": "19:25",
+      "type": "time",
+      "raw_label": null,
+      "confidence": 0.865
+    },
+    "server": {
+      "value": "Xiao Wei Fabio",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.811
+    },
+    "items": {
+      "value": [
+        {
+          "qty": 1,
+          "name": "Cannona",
+          "price": 76.0
+        },
+        {
+          "qty": 1,
+          "name": "P.Pizzaall aglio Panna cotta $12:50",
+          "price": 12.5
+        },
+        {
+          "qty": 1,
+          "name": "Risotto Mushroom Pollo Diavola $25:00",
+          "price": 21.5
+        },
+        {
+          "qty": 1,
+          "name": "S.0.Meat Balls",
+          "price": 9.0
+        },
+        {
+          "qty": 1,
+          "name": "Vongole Soup j Tiramisu",
+          "price": 14.5
+        }
+      ],
+      "type": "table",
+      "raw_label": null,
+      "confidence": 0.805,
+      "columns": {
+        "qty": "number",
+        "name": "string",
+        "price": "money"
+      }
+    },
+    "rcpt_a16000000737": {
+      "value": "01/04/2016 19:25",
+      "type": "string",
+      "raw_label": "Rcpt#:A16000000737",
+      "confidence": 0.867
+    },
+    "tax": {
+      "value": "$14. 28",
+      "type": "string",
+      "raw_label": "7% GST",
+      "confidence": 0.837
+    },
+    "store_address": {
+      "value": "GS/ 3 Clover Way, Singapore 579078",
+      "type": "string",
+      "raw_label": null,
+      "confidence": 0.694
+    }
+  },
+  "generated_schema": {
+    "singapore": "id",
+    "phone": "phone",
+    "table": "id",
+    "pax": "number",
+    "op": "string",
+    "pos_title": "string",
+    "pos": "id",
+    "rcpt": "string",
+    "subtotal": "money",
+    "svr_chrg": "money",
+    "7_gst": "money",
+    "total": "money",
+    "email": "string",
+    "store_name": "string",
+    "date": "date",
+    "time": "time",
+    "server": "string",
+    "items": {
+      "qty": "number",
+      "name": "string",
+      "price": "money"
+    }
+  },
+  "null_reasons": {},
+  "confidence": {
+    "singapore": 0.896,
+    "phone": 0.935,
+    "table": 0.863,
+    "pax": 0.88,
+    "op": 0.88,
+    "pos_title": 0.88,
+    "pos": 0.846,
+    "rcpt": 0.772,
+    "subtotal": 0.914,
+    "svr_chrg": 0.913,
+    "7_gst": 0.777,
+    "total": 0.915,
+    "email": 0.939,
+    "store_name": 0.931,
+    "date": 0.927,
+    "time": 0.927,
+    "server": 0.905,
+    "rcpt_a16000000737": 0.902,
+    "tax": 0.555,
+    "store_address": 0.858
+  },
+  "overall_confidence": 0.871,
+  "confidence_breakdown": {
+    "singapore": {
+      "source_ocr": 0.852,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.896,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "phone": {
+      "source_ocr": 0.885,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.935,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "table": {
+      "source_ocr": 0.706,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.863,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.71)"
+    },
+    "pax": {
+      "source_ocr": 0.811,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.88,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "op": {
+      "source_ocr": 0.811,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.88,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "pos_title": {
+      "source_ocr": 0.81,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.88,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "pos": {
+      "source_ocr": 0.81,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.833,
+      "input_quality": 0.87,
+      "final_score": 0.846,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.83)"
+    },
+    "rcpt": {
+      "source_ocr": 0.865,
+      "format_match": 0.9,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.87,
+      "final_score": 0.772,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "subtotal": {
+      "source_ocr": 0.833,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.914,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "svr_chrg": {
+      "source_ocr": 0.832,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.913,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "7_gst": {
+      "source_ocr": 0.817,
+      "format_match": 1.0,
+      "multi_pass_agreement": 0.35,
+      "input_quality": 0.87,
+      "final_score": 0.777,
+      "is_uncertain": false,
+      "reason": "multi-pass disagreement (0.35)"
+    },
+    "total": {
+      "source_ocr": 0.836,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.915,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "email": {
+      "source_ocr": 0.897,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.939,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "store_name": {
+      "source_ocr": 0.877,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.931,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "date": {
+      "source_ocr": 0.865,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.927,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "time": {
+      "source_ocr": 0.865,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.927,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "server": {
+      "source_ocr": 0.811,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.905,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "rcpt_a16000000737": {
+      "source_ocr": 0.867,
+      "format_match": 0.9,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.902,
+      "is_uncertain": false,
+      "reason": "strong measurable signals"
+    },
+    "tax": {
+      "source_ocr": 0.837,
+      "format_match": 0.2,
+      "multi_pass_agreement": 0.2,
+      "input_quality": 0.87,
+      "final_score": 0.555,
+      "is_uncertain": true,
+      "reason": "weak format match (0.20); multi-pass disagreement (0.20)"
+    },
+    "store_address": {
+      "source_ocr": 0.694,
+      "format_match": 1.0,
+      "multi_pass_agreement": 1.0,
+      "input_quality": 0.87,
+      "final_score": 0.858,
+      "is_uncertain": false,
+      "reason": "low OCR score (0.69)"
+    }
+  },
+  "uncertain_fields": [
+    "tax"
+  ],
+  "validation": {
+    "status": "WARNING",
+    "math_check": "service_charge_present",
+    "calculation": {
+      "lines": [
+        {
+          "label": "Subtotal",
+          "amount": 185.5
+        }
+      ],
+      "expected": 185.5,
+      "printed": 218.33,
+      "difference": 32.83,
+      "status": "service_charge_present"
+    },
+    "failed_rules": [],
+    "warnings": [
+      "total_includes_service_charge",
+      "items_sum_differs_from_subtotal"
+    ],
+    "messages": [
+      "Total 218.33 differs from the printed parts (service charge detected).",
+      "Item sum 133.50 differs from subtotal 185.50."
+    ]
+  },
+  "conflicts": [
+    {
+      "type": "cross_attempt",
+      "field": "pos",
+      "explanation": "pos differs between baseline_raw ('POS0O1') and adaptive_preprocessed ('POSO01').",
+      "values": {
+        "baseline_raw": "POS0O1",
+        "adaptive_preprocessed": "POSO01"
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "POS Title:Cashier POS:POS0O1",
+          "raw_label": "POS",
+          "extraction_method": "inline_kv"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "POS Title:Cashier POS : POSO01",
+          "raw_label": "POS",
+          "extraction_method": "inline_kv"
+        }
+      }
+    },
+    {
+      "type": "cross_attempt",
+      "field": "total",
+      "explanation": "total differs between baseline_raw (218.33) and adaptive_preprocessed ('$218. 33').",
+      "values": {
+        "baseline_raw": 218.33,
+        "adaptive_preprocessed": "$218. 33"
+      },
+      "evidence": {
+        "baseline_raw": {
+          "source_text": "TOTAL $218.33",
+          "raw_label": "TOTAL",
+          "extraction_method": "spatial_columns"
+        },
+        "adaptive_preprocessed": {
+          "source_text": "TOTAL $218. 33",
+          "raw_label": "TOTAL",
+          "extraction_method": "spatial_columns"
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "singapore": {
+      "source_text": "Singapore 579078",
+      "raw_label": "Singapore",
+      "extraction_method": "label_trailing_value"
+    },
+    "phone": {
+      "source_text": "Phone:+65 63533995",
+      "raw_label": "Phone",
+      "extraction_method": "inline_kv"
+    },
+    "table": {
+      "source_text": "TABLE:14",
+      "raw_label": "TABLE",
+      "extraction_method": "inline_kv"
+    },
+    "pax": {
+      "source_text": "Pax:3 OP:Xiao Wei Fabio",
+      "raw_label": "Pax",
+      "extraction_method": "inline_kv"
+    },
+    "op": {
+      "source_text": "Pax:3 OP:Xiao Wei Fabio",
+      "raw_label": "OP",
+      "extraction_method": "inline_kv"
+    },
+    "pos_title": {
+      "source_text": "POS Title:Cashier POS:POS0O1",
+      "raw_label": "POS Title",
+      "extraction_method": "inline_kv"
+    },
+    "pos": {
+      "source_text": "POS Title:Cashier POS:POS0O1",
+      "raw_label": "POS",
+      "extraction_method": "inline_kv"
+    },
+    "rcpt": {
+      "source_text": "Rcpt#：A16000000737 01/04/2016 19:25",
+      "raw_label": "Rcpt",
+      "extraction_method": "inline_kv"
+    },
+    "subtotal": {
+      "source_text": "SUBTOTAL $185.50",
+      "raw_label": "SUBTOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "svr_chrg": {
+      "source_text": "10% Svr Chrg $18.55",
+      "raw_label": "10% Svr Chrg",
+      "extraction_method": "spatial_columns"
+    },
+    "7_gst": {
+      "source_text": "7%GST $14.28",
+      "raw_label": "7%GST",
+      "extraction_method": "spatial_columns"
+    },
+    "total": {
+      "source_text": "TOTAL $218.33",
+      "raw_label": "TOTAL",
+      "extraction_method": "spatial_columns"
+    },
+    "email": {
+      "source_text": "Email:info@follia.asia",
+      "raw_label": "Email",
+      "extraction_method": "inline_kv"
+    },
+    "store_name": {
+      "source_text": "follia",
+      "extraction_method": "position_pattern"
+    },
+    "date": {
+      "source_text": "01/04/2016",
+      "extraction_method": "pattern"
+    },
+    "time": {
+      "source_text": "19:25",
+      "extraction_method": "pattern"
+    },
+    "server": {
+      "source_text": "Xiao Wei Fabio",
+      "extraction_method": "pattern"
+    },
+    "items": {
+      "source_text": "5 rows",
+      "extraction_method": "dynamic_table"
+    },
+    "rcpt_a16000000737": {
+      "source_text": "Rcpt#:A16000000737 01/04/2016 19:25",
+      "raw_label": "Rcpt#:A16000000737",
+      "extraction_method": "spatial_columns"
+    },
+    "tax": {
+      "source_text": "7% GST $14. 28",
+      "raw_label": "7% GST",
+      "extraction_method": "spatial_columns"
+    },
+    "store_address": {
+      "source_text": "GS/ 3 CloverWay, Singapore 579078",
+      "extraction_method": "position_pattern"
+    }
+  },
+  "pass_comparison": {
+    "selected_pass": "baseline_raw",
+    "selection_margin": 0.5,
+    "primary": {
+      "mode": "adaptive_preprocessed",
+      "score": 9.16,
+      "breakdown": {
+        "ocr_confidence": 1.66,
+        "field_completeness": 9.0,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": -5.0,
+        "warning_penalty": 0.0,
+        "total": 9.16,
+        "non_null_fields": 18,
+        "priced_items": 5,
+        "math_check_status": "not_applicable",
+        "failed_rules": 2,
+        "warnings": 0,
+        "date_valid": true
+      },
+      "fields": {
+        "singapore": {
+          "value": "579078",
+          "type": "id",
+          "raw_label": "Singapore",
+          "confidence": 0.899
+        },
+        "phone": {
+          "value": "+65 6353 3995",
+          "type": "phone",
+          "raw_label": "Phone",
+          "confidence": 0.922
+        },
+        "table": {
+          "value": "14",
+          "type": "id",
+          "raw_label": "TABLE",
+          "confidence": 0.761
+        },
+        "pax": {
+          "value": 3,
+          "type": "number",
+          "raw_label": "Pax",
+          "confidence": 0.802
+        },
+        "op": {
+          "value": "Xiao Wei Fabio",
+          "type": "string",
+          "raw_label": "OP",
+          "confidence": 0.802
+        },
+        "pos_title": {
+          "value": "Cashier",
+          "type": "string",
+          "raw_label": "POS Title",
+          "confidence": 0.799
+        },
+        "pos": {
+          "value": "POSO01",
+          "type": "id",
+          "raw_label": "POS",
+          "confidence": 0.799
+        },
+        "rcpt_a16000000737": {
+          "value": "01/04/2016 19:25",
+          "type": "string",
+          "raw_label": "Rcpt#:A16000000737",
+          "confidence": 0.867
+        },
+        "subtotal": {
+          "value": 185.5,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.857
+        },
+        "svr_chrg": {
+          "value": "$18. 55",
+          "type": "string",
+          "raw_label": "10% Svr Chrg",
+          "confidence": 0.845
+        },
+        "tax": {
+          "value": "$14. 28",
+          "type": "string",
+          "raw_label": "7% GST",
+          "confidence": 0.837
+        },
+        "total": {
+          "value": "$218. 33",
+          "type": "string",
+          "raw_label": "TOTAL",
+          "confidence": 0.766
+        },
+        "email": {
+          "value": "info@follia.asia",
+          "type": "string",
+          "raw_label": "Email",
+          "confidence": 0.894
+        },
+        "store_address": {
+          "value": "GS/ 3 Clover Way, Singapore 579078",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.694
+        },
+        "store_name": {
+          "value": "follia",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.868
+        },
+        "date": {
+          "value": "01/04/2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.867
+        },
+        "time": {
+          "value": "19:25",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.867
+        },
+        "server": {
+          "value": "Xiao Wei Fabio",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.802
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Cannona $76",
+              "price": 76.0
+            },
+            {
+              "qty": 1,
+              "name": "P. Pizza all aglio Panna cotta $12. 50 $12",
+              "price": 12.5
+            },
+            {
+              "qty": 1,
+              "name": "Pollo Diavola",
+              "price": 25.0
+            },
+            {
+              "qty": 1,
+              "name": "Risotto Mushroom $21. 50 $25"
+            },
+            {
+              "qty": 1,
+              "name": "S. 0. Meat Balls",
+              "price": 9.0
+            },
+            {
+              "qty": 1,
+              "name": "Vongole Soup Tiramisu",
+              "price": 14.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.829,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mode": "baseline_raw",
+      "score": 12.628,
+      "breakdown": {
+        "ocr_confidence": 1.628,
+        "field_completeness": 8.5,
+        "line_items": 3.0,
+        "math_check": 0.0,
+        "date_validity": 0.5,
+        "failed_rule_penalty": 0.0,
+        "warning_penalty": -1.0,
+        "total": 12.628,
+        "non_null_fields": 17,
+        "priced_items": 5,
+        "math_check_status": "service_charge_present",
+        "failed_rules": 0,
+        "warnings": 2,
+        "date_valid": true
+      },
+      "fields": {
+        "singapore": {
+          "value": "579078",
+          "type": "id",
+          "raw_label": "Singapore",
+          "confidence": 0.852
+        },
+        "phone": {
+          "value": "+65 63533995",
+          "type": "phone",
+          "raw_label": "Phone",
+          "confidence": 0.885
+        },
+        "table": {
+          "value": "14",
+          "type": "id",
+          "raw_label": "TABLE",
+          "confidence": 0.706
+        },
+        "pax": {
+          "value": 3,
+          "type": "number",
+          "raw_label": "Pax",
+          "confidence": 0.811
+        },
+        "op": {
+          "value": "Xiao Wei Fabio",
+          "type": "string",
+          "raw_label": "OP",
+          "confidence": 0.811
+        },
+        "pos_title": {
+          "value": "Cashier",
+          "type": "string",
+          "raw_label": "POS Title",
+          "confidence": 0.81
+        },
+        "pos": {
+          "value": "POS0O1",
+          "type": "id",
+          "raw_label": "POS",
+          "confidence": 0.81
+        },
+        "rcpt": {
+          "value": "：A16000000737 01/04/2016",
+          "type": "string",
+          "raw_label": "Rcpt",
+          "confidence": 0.865
+        },
+        "subtotal": {
+          "value": 185.5,
+          "type": "money",
+          "raw_label": "SUBTOTAL",
+          "confidence": 0.833
+        },
+        "svr_chrg": {
+          "value": 18.55,
+          "type": "money",
+          "raw_label": "10% Svr Chrg",
+          "confidence": 0.832
+        },
+        "7_gst": {
+          "value": 14.28,
+          "type": "money",
+          "raw_label": "7%GST",
+          "confidence": 0.817
+        },
+        "total": {
+          "value": 218.33,
+          "type": "money",
+          "raw_label": "TOTAL",
+          "confidence": 0.836
+        },
+        "email": {
+          "value": "info@follia.asia",
+          "type": "string",
+          "raw_label": "Email",
+          "confidence": 0.897
+        },
+        "store_name": {
+          "value": "follia",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.877
+        },
+        "date": {
+          "value": "01/04/2016",
+          "type": "date",
+          "raw_label": null,
+          "confidence": 0.865
+        },
+        "time": {
+          "value": "19:25",
+          "type": "time",
+          "raw_label": null,
+          "confidence": 0.865
+        },
+        "server": {
+          "value": "Xiao Wei Fabio",
+          "type": "string",
+          "raw_label": null,
+          "confidence": 0.811
+        },
+        "items": {
+          "value": [
+            {
+              "qty": 1,
+              "name": "Cannona",
+              "price": 76.0
+            },
+            {
+              "qty": 1,
+              "name": "P.Pizzaall aglio Panna cotta $12:50",
+              "price": 12.5
+            },
+            {
+              "qty": 1,
+              "name": "Risotto Mushroom Pollo Diavola $25:00",
+              "price": 21.5
+            },
+            {
+              "qty": 1,
+              "name": "S.0.Meat Balls",
+              "price": 9.0
+            },
+            {
+              "qty": 1,
+              "name": "Vongole Soup j Tiramisu",
+              "price": 14.5
+            }
+          ],
+          "type": "table",
+          "raw_label": null,
+          "confidence": 0.805,
+          "columns": {
+            "qty": "number",
+            "name": "string",
+            "price": "money"
+          }
+        }
+      }
+    },
+    "reason": "Raw pass scored 12.628 vs preprocessed 9.16 (margin 3.468 > 0.5): more usable line items, higher OCR confidence and/or a passing math check.",
+    "merged_fields": [
+      "rcpt_a16000000737",
+      "tax",
+      "store_address"
+    ]
+  },
+  "extraction_confidence": 0.871,
+  "ocr_confidence": 0.814
+}

@@ -1,0 +1,184 @@
+{
+  "total": [
+    "total",
+    "grand total",
+    "net total",
+    "amount due",
+    "amt due",
+    "amt payable",
+    "amount payable",
+    "net payable",
+    "balance due",
+    "total amount",
+    "invoice total",
+    "bill total",
+    "total payable",
+    "total due",
+    "total sale",
+    "final total",
+    "net amount",
+    "total eat in",
+    "total take out",
+    "eat in total",
+    "take out total"
+  ],
+  "subtotal": [
+    "subtotal",
+    "sub total",
+    "sub-total",
+    "taxable value",
+    "taxable amount",
+    "before tax",
+    "net sales",
+    "food total",
+    "merchandise total",
+    "items total",
+    "gross amount"
+  ],
+  "tax": [
+    "tax",
+    "sales tax",
+    "total tax",
+    "tax total",
+    "tax amount",
+    "vat",
+    "vat amount",
+    "gst",
+    "cgst",
+    "sgst",
+    "igst",
+    "utgst",
+    "hst",
+    "hst amount",
+    "service tax",
+    "cess",
+    "food tax",
+    "alcohol tax",
+    "liquor tax",
+    "pst",
+    "qst",
+    "total taxes",
+    "s.tax",
+    "s tax"
+  ],
+  "tips": [
+    "tips",
+    "tip",
+    "gratuity",
+    "service charge",
+    "svc charge",
+    "s.charge"
+  ],
+  "discount": [
+    "discount",
+    "disc",
+    "less discount",
+    "coupon",
+    "promo",
+    "rebate",
+    "savings",
+    "voucher",
+    "discount amount"
+  ],
+  "date": [
+    "date",
+    "dated",
+    "bill date",
+    "invoice date",
+    "order date",
+    "trans date",
+    "tx date"
+  ],
+  "time": [
+    "time",
+    "timing",
+    "order time",
+    "bill time"
+  ],
+  "phone": [
+    "phone",
+    "telephone",
+    "tel",
+    "tel no",
+    "phone no",
+    "mobile",
+    "mob",
+    "contact",
+    "fax"
+  ],
+  "store_name": [
+    "store name",
+    "merchant",
+    "business name",
+    "shop name",
+    "restaurant"
+  ],
+  "store_address": [
+    "address",
+    "store address",
+    "location",
+    "branch address"
+  ],
+  "server": [
+    "server",
+    "served by",
+    "cashier",
+    "waiter",
+    "waitress",
+    "staff",
+    "operator",
+    "attendant",
+    "clerk"
+  ],
+  "table": [
+    "table",
+    "table no",
+    "tbl",
+    "tbl no",
+    "booth"
+  ],
+  "receipt_no": [
+    "receipt no",
+    "receipt number",
+    "receipt #",
+    "invoice no",
+    "invoice number",
+    "inv no",
+    "bill no",
+    "bill number",
+    "check no",
+    "chk no",
+    "order no",
+    "order #",
+    "reference no",
+    "ref no"
+  ],
+  "payment_mode": [
+    "payment mode",
+    "mode of payment",
+    "paid by",
+    "payment method",
+    "tender",
+    "pay mode"
+  ],
+  "change": [
+    "change",
+    "change due",
+    "balance returned"
+  ],
+  "cash_tendered": [
+    "cash",
+    "cash tendered",
+    "tendered",
+    "amount tendered"
+  ],
+  "gstin": [
+    "gstin",
+    "gst no",
+    "gst number",
+    "gst id",
+    "vat no",
+    "tax id",
+    "tin"
+  ]
+}

@@ -185,6 +185,7 @@ def parse_receipt_date(
                 year = a if year_first else c
                 other1, other2 = (b, c) if year_first else (a, b)
             else:
+                year_first = False
                 year = _expand_year(m.group("c"))
                 other1, other2 = a, b
             if year_first:
