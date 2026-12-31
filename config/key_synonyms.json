@@ -55,6 +55,10 @@
     "food tax",
     "alcohol tax",
     "liquor tax",
+    "liquor sales tax",
+    "tax and surcharge",
+    "tax and sfsurcharge",
+    "tox",
     "pst",
     "qst",
     "total taxes",
@@ -67,6 +71,9 @@
     "gratuity",
     "service charge",
     "svc charge",
+    "svr chrg",
+    "svc chrg",
+    "serv chrg",
     "s.charge"
   ],
   "discount": [

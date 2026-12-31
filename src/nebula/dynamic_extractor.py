@@ -67,8 +67,10 @@ def _split_header_tokens(text: str) -> list[str]:
 
 
 def _is_table_header_row(row: LayoutRow) -> bool:
-    tokens = [t.lower().strip(".:#-") for t in _split_header_tokens(row.text)]
-    hits = sum(1 for t in tokens if t in _TABLE_HEADER_TOKENS)
+    if ":" in row.text:
+        return False
+    tokens = {t.lower().strip(".:#-") for t in _split_header_tokens(row.text)}
+    hits = len(tokens & _TABLE_HEADER_TOKENS)
     if hits >= 2:
         return True
     if len(row.cells) >= 3 and hits >= 1:
@@ -261,15 +263,26 @@ def _extract_kv_pairs(
     ocr_scores: dict[str, float | None] = {}
 
     def _record(raw_label: str, raw_value: str, row: LayoutRow, method: str) -> None:
+        raw_value = str(raw_value or "").lstrip("：:").strip()
         # Ignore blank/fill-in-the-blank lines like "TIP: $____" or "TOTAL: ____"
-        if re.fullmatch(r"[$€£₹_\-\s.]+", str(raw_value or "").strip()):
+        if not raw_value or re.fullmatch(r"[$€£₹_\-\s.]+", raw_value):
             return
         canon = normalize_key(raw_label)
+        if canon in ("total", "subtotal", "tax", "tips", "discount") and re.fullmatch(
+            r"(?:not\s+included|included|n/?a|none|tbd|nil)", raw_value, re.I
+        ):
+            return
         tval, ttype = detect_value_type(raw_value, key_hint=canon)
         if tval == "" or tval is None:
             return
         if canon == "date" and ttype != "date":
             return
+        if canon == "tax" and (
+            ttype == "id"
+            or (isinstance(tval, (int, float)) and not re.search(r"[.,$€£₹]", raw_value) and abs(float(tval)) >= 100000)
+        ):
+            canon = "tax_id"
+            ttype = "id"
         # Accumulate multiple tax lines (e.g. CGST + SGST) into total tax
         if canon == "tax" and canon in fields and isinstance(tval, (int, float)) and isinstance(fields[canon].get("value"), (int, float)):
             fields[canon]["value"] = round(float(fields[canon]["value"]) + float(tval), 2)

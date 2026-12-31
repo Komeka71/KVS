@@ -142,7 +142,9 @@ def validate_receipt(fields: dict[str, Any], *, has_service_charge: bool = False
                           expected="a numeric amount",
                           explanation=f"{f} is not a number: {val!r}.",
                           severity="high")
-        elif val < 0 and f not in ("discount", "rounding"):
+        elif val < 0 and f not in ("discount", "rounding") and not any(
+            tok in f for tok in ("saving", "cpn", "coupon", "disc", "rebate", "promo", "voucher")
+        ):
             failed.append(f"{f}_negative")
             messages.append(f"{f} is negative ({val}).")
             _record_issue(issues, rule=f"{f}_negative", field=f, value=val,

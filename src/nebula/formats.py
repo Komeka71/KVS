@@ -176,6 +176,20 @@ def parse_receipt_date(
             except ValueError:
                 return None  # structurally matched but not a real calendar date
 
+    # Compact month-day-year like "Aug21-16" or "Aug21/2016"
+    m_cmp = re.search(
+        r"\b(?P<month>jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\s*(?P<day>\d{1,2})\s*[-/,\s']+\s*(?P<year>\d{2,4})\b",
+        s,
+        re.I,
+    )
+    if m_cmp:
+        month = _MONTHS.get(m_cmp.group("month").lower().rstrip("."))
+        if month is not None:
+            try:
+                return datetime(_expand_year(m_cmp.group("year")), month, int(m_cmp.group("day")))
+            except ValueError:
+                return None
+
     m = DATE_NUMERIC_RE.search(s)
     if m:
         a, b, c = int(m.group("a")), int(m.group("b")), int(m.group("c"))

@@ -38,7 +38,8 @@ def to_snake_case(label: str) -> str:
 
 def _clean_label(label: str) -> str:
     s = str(label or "").lower().strip()
-    s = re.sub(r"^\d+(?:[.,]\d+)?\s*%?\s+(?=[a-z])", "", s)
+    s = re.sub(r"^\d+(?:[.,]\d+)?\s*%\s*(?=[a-z])", "", s)
+    s = re.sub(r"^\d+(?:[.,]\d+)?\s+(?=[a-z])", "", s)
     s = re.sub(r"\(\s*\d+(?:[.,]\d+)?\s*%?\s*\)", "", s)
     s = re.sub(r"@\s*\d+(?:[.,]\d+)?\s*%?", "", s)
     s = re.sub(r"[:#\-\.\*]+$", "", s).strip()

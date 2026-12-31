@@ -8,9 +8,9 @@ from __future__ import annotations
 import re
 from typing import Any
 
-_CURRENCY_PREFIX_RE = re.compile(r"^(?:₹|Rs\.?|INR|USD|EUR|GBP|AUD|CAD|CHF|\$|€|£)\s*", re.I)
+_CURRENCY_PREFIX_RE = re.compile(r"^(?:(?:USD|CAD|AUD|EUR|GBP|INR|ZAR|SGD|ECS|EC|CA|AU|US|NZ)\s*\$?|₹|Rs\.?|R|\$|€|£)\s*", re.I)
 _MONEY_STRICT_RE = re.compile(
-    r"^(?P<neg>-)?\s*(?:₹|Rs\.?|INR|USD|EUR|GBP|\$|€|£)\s*(?P<num>(?:\d{1,3}(?:,\d{2,3})+|\d{1,7})(?:[.,]\d{1,2})?)\s*(?:/-)?$"
+    r"^(?P<neg>-)?\s*(?:(?:USD|CAD|AUD|EUR|GBP|INR|ZAR|SGD|ECS|EC|CA|AU|US|NZ)\s*\$?|₹|Rs\.?|R|\$|€|£)\s*(?P<num>(?:\d{1,3}(?:,\d{2,3})+|\d{1,7})(?:[.,]\d{1,2})?)\s*(?:/-)?$"
     r"|^(?P<neg2>-)?\s*(?P<num2>(?:\d{1,3}(?:,\d{3})+|\d{1,7})\.\d{2})\s*(?:₹|Rs\.?|\$|€|£)?$"
     r"|^(?P<num3>\d{1,7}[.,]\d{2})\s*(?P<neg3>-)$",
     re.I,
@@ -120,14 +120,23 @@ def detect_value_type(raw: Any, *, key_hint: str | None = None) -> tuple[Any, st
             num = float(s)
             return (int(num) if num.is_integer() else num), "number"
 
-    # Hint-aware integer money (e.g. "TOTAL: 500", "Subtotal 120", or "2.5% ₹75")
+    # Hint-aware integer/decimal money (e.g. "TOTAL: 500", "Subtotal 120", "13-00", "43. 80", "$1.99 $0.14")
     if key_hint and key_hint in (
         "total", "subtotal", "tax", "tips", "discount", "change", "cash_tendered",
         "price", "rate", "amount", "mrp", "total_amount", "fee_sum",
     ):
         cleaned = re.sub(r"^\d+(?:[.,]\d+)?\s*%\s*", "", s)
         cleaned = _CURRENCY_PREFIX_RE.sub("", cleaned).replace(",", "").strip()
-        if re.fullmatch(r"-?\d{1,7}(?:\.\d{1,2})?", cleaned):
+        # Collapse OCR spaces around decimal point: "43. 80" / "25 .20" -> "43.80" / "25.20"
+        cleaned = re.sub(r"(?<=\d)\s*\.\s*(?=\d)", ".", cleaned)
+        # If multiple space-separated tokens remain (e.g. "1.99 $0.14"), take the first numeric amount
+        parts = cleaned.split()
+        if len(parts) >= 2 and re.fullmatch(r"-?\d{1,7}(?:\.\d{1,3})?", parts[0]):
+            cleaned = parts[0]
+        m_hyph = re.fullmatch(r"(-?\d{1,7})-(\d{2})", cleaned)
+        if m_hyph:
+            cleaned = f"{m_hyph.group(1)}.{m_hyph.group(2)}"
+        if re.fullmatch(r"-?\d{1,7}(?:\.\d{1,3})?", cleaned):
             try:
                 return round(float(cleaned), 2), "money"
             except ValueError:
