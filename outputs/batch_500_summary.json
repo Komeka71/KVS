@@ -1,0 +1,68 @@
+{
+  "input_dir": "dataset\\batch_500",
+  "db_path": "C:\\Users\\Vishesh\\OneDrive\\coding\\nebula\\outputs\\nebula.db",
+  "engine": "pipeline.process_file (fallback routing adapter)",
+  "workers": 4,
+  "interrupted": false,
+  "total_seconds": 1101.79,
+  "this_run": {
+    "accepted": 431,
+    "human_review": 44,
+    "failed": 5,
+    "duplicates_skipped": 20,
+    "already_done_skipped": 0,
+    "previously_failed_skipped": 0,
+    "failures": [
+      {
+        "file": "fee_049.pdf",
+        "reason": "ValueError: Invalid PDF file signature: fee_049.pdf"
+      },
+      {
+        "file": "fee_115.pdf",
+        "reason": "ValueError: Invalid PDF file signature: fee_115.pdf"
+      },
+      {
+        "file": "fee_199.pdf",
+        "reason": "ValueError: Invalid PDF file signature: fee_199.pdf"
+      },
+      {
+        "file": "fee_240.pdf",
+        "reason": "ValueError: Empty input file: fee_240.pdf"
+      },
+      {
+        "file": "retail_031.png",
+        "reason": "ValueError: Corrupted, unsupported or non-image file: retail_031.png"
+      }
+    ]
+  },
+  "cumulative": {
+    "total_in_db": 500,
+    "queued": 0,
+    "accepted": 431,
+    "human_review": 44,
+    "duplicates": 20,
+    "failed": 5
+  },
+  "failures": [
+    {
+      "file": "fee_049.pdf",
+      "reason": "ValueError: Invalid PDF file signature: fee_049.pdf"
+    },
+    {
+      "file": "fee_115.pdf",
+      "reason": "ValueError: Invalid PDF file signature: fee_115.pdf"
+    },
+    {
+      "file": "fee_199.pdf",
+      "reason": "ValueError: Invalid PDF file signature: fee_199.pdf"
+    },
+    {
+      "file": "fee_240.pdf",
+      "reason": "ValueError: Empty input file: fee_240.pdf"
+    },
+    {
+      "file": "retail_031.png",
+      "reason": "ValueError: Corrupted, unsupported or non-image file: retail_031.png"
+    }
+  ]
+}

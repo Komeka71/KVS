@@ -10,6 +10,12 @@ __pycache__/
 # Pytest cache
 .pytest_cache/
 
+# Generated batch data & local SQLite DB (Week 3)
+dataset/batch_500/
+outputs/*.db
+outputs/*.db-wal
+outputs/*.db-shm
+
 # Local env / OS junk
 .env
 .DS_Store

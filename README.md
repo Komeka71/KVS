@@ -174,3 +174,54 @@ See [OCR_IMPROVEMENTS.md](OCR_IMPROVEMENTS.md) for details on adaptive preproces
 ## Total check
 
 Each result carries `validation.calculation` (lines, expected, printed, difference), shown in the web app as "Total check". Tolerance is 0.05. Negative printed discounts are subtracted, and a discount that was read but not deducted raises `discount_not_reflected_in_total`.
+
+## Week 3 — Batch Processing (`batch.py`)
+
+See [docs/architecture.md](docs/architecture.md) for the updated Week 3 architecture diagram (batch input, templates, Week 2 pipeline, routing, SQLite, and the human-review path).
+
+### Commands
+
+```powershell
+# Generate 500 fictional B&W official-style documents (300 fee PDFs + 200 retail PNGs)
+py -3.14 scripts/generate_500.py
+
+# Run sequentially first (or cap with --limit to simulate an interruption)
+py -3.14 batch.py dataset/batch_500 --workers 1 --limit 10
+
+# Resume remaining QUEUED files concurrently (single SQLite writer on main thread)
+py -3.14 batch.py dataset/batch_500 --workers 4 --summary-out outputs/batch_500_summary.json
+
+# Retry only previously FAILED files
+py -3.14 batch.py dataset/batch_500 --retry-failed
+
+# Run batch unit tests
+py -3.14 -m pytest tests/test_batch.py -v
+```
+
+### Verified 500-Document Batch Summary (300 PDFs + 200 PNGs)
+
+Generated across 10 official monochrome fee-receipt PDF layouts and 10 official monochrome retail POS PNG layouts with varied optional fields (reference fields + realistic official additions: `server`/`table`/`phone`/`time`/`tax_id`/`bill_no`/`discount`/`tax`/`gratuity` on PNGs; `roll_number`/`academic_year`/`course`/`payment_mode`/`adm_no`/`division`/`category`/`bank_ref` and 3–8 fee heads on PDFs).
+
+- **Resume check (`--workers 1 --limit 10` on prior run):** `7 accepted, 3 sent to review, 0 failed, 490 queued` in **`2.67s`**.
+- **Fresh full run (`--workers 4`, all 500 files):**
+
+```text
+Batch summary: 500 files: 431 accepted, 44 sent to review, 5 failed, 20 duplicates skipped, 0 queued. Total time: 18m 21.8s.
+Engine: pipeline.process_file (fallback routing adapter) | Workers: 4 | DB: outputs/nebula.db
+Failures:
+  - fee_049.pdf: ValueError: Invalid PDF file signature: fee_049.pdf
+  - fee_115.pdf: ValueError: Invalid PDF file signature: fee_115.pdf
+  - fee_199.pdf: ValueError: Invalid PDF file signature: fee_199.pdf
+  - fee_240.pdf: ValueError: Empty input file: fee_240.pdf
+  - retail_031.png: ValueError: Corrupted, unsupported or non-image file: retail_031.png
+```
+
+Breakdown from `outputs/nebula.db`:
+- **PDFs (300):** `270 AUTO_ACCEPT` (270/270 valid), `15 HUMAN_REVIEW` (10/10 `total_matches_fee_sum` + 5/5 `student_name_missing`), `11 DUPLICATE`, `4 FAILED` (avg **`52.5 ms/doc`**)
+- **PNGs (200):** `161 AUTO_ACCEPT`, `29 HUMAN_REVIEW` (12/12 `total_matches_subtotal_plus_tax` + 17 real OCR/cross-pass checks on varied `discount`/`gratuity`/`tax` layouts), `9 DUPLICATE`, `1 FAILED` (avg **`23.1 s/doc`**, RapidOCR)
+- **Real findings worth noting (and fixed post-audit):**
+  - All `17/17` real content duplicates were skipped without reprocessing.
+  - In the run above, 3 zero-byte empty files (`fee_250.pdf`, `retail_022.png`, `retail_152.png`) shared the same empty SHA-256 hash (`e3b0c442...`) as `fee_240.pdf`, and `validation_rule` conflicts logged `conflict: None` because `conflicts.py` omits `reason_code`. Both are now **fixed in `batch.py`** (0-byte files always route to processing so each fails with `Empty input file`; conflict reasons fall back to `<type>: <field>` and deduplicate `validation_rule` entries).
+  - Unit tests: `tests/test_batch.py` — **`27 passed in 2.91s`**.
+
+*(Note: `batch.py` automatically switches from its fallback routing adapter to `pipeline.process_record()` once Person 1's routing module is merged.)*

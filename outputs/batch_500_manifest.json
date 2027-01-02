@@ -1,0 +1,9344 @@
+{
+  "out_dir": "dataset\\batch_500",
+  "seed": 2027,
+  "total_files": 500,
+  "pdf_count": 300,
+  "img_count": 200,
+  "by_kind": {
+    "pdf": {
+      "valid": 270,
+      "wrong_total": 10,
+      "missing_student_name": 5,
+      "duplicate": 10,
+      "corrupted": 5
+    },
+    "png": {
+      "valid": 178,
+      "wrong_total": 12,
+      "duplicate": 7,
+      "corrupted": 3
+    }
+  },
+  "files": [
+    {
+      "file": "fee_001.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_002.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_003.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "missing_student_name",
+      "fields": [
+        "college",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_004.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_005.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_006.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_007.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_008.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_009.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_010.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_011.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_012.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_013.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_014.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_015.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_016.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_017.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_018.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_019.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_020.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_021.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_022.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_023.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_024.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_025.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_026.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_027.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_028.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_029.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_030.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_031.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_032.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_033.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_034.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_035.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_036.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_037.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_038.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_039.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_040.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_041.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_042.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_043.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_044.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_045.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_046.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_047.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_048.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_049.pdf",
+      "type": "pdf",
+      "layout": "corrupted",
+      "kind": "corrupted",
+      "reason": "invalid_pdf_signature"
+    },
+    {
+      "file": "fee_050.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_051.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_052.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_053.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_054.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_055.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_056.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_057.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_006.pdf"
+    },
+    {
+      "file": "fee_058.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_059.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_060.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_061.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_062.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_063.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_064.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_065.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_066.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_067.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_068.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_069.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_070.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_071.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_072.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_073.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_074.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_075.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_076.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_077.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_078.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_079.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_080.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_081.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_082.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_083.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_084.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_046.pdf"
+    },
+    {
+      "file": "fee_085.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_086.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_087.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_088.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_089.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_090.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_091.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_092.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_093.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_094.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_095.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_052.pdf"
+    },
+    {
+      "file": "fee_096.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_097.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_098.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_099.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "missing_student_name",
+      "fields": [
+        "college",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_100.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_101.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_102.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_103.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_104.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_105.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_106.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_107.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_108.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_109.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_110.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_111.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_112.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_113.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_114.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_115.pdf",
+      "type": "pdf",
+      "layout": "corrupted",
+      "kind": "corrupted",
+      "reason": "invalid_pdf_signature"
+    },
+    {
+      "file": "fee_116.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_117.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_118.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_119.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_120.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_121.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_122.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_123.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_124.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_125.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_126.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_127.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "missing_student_name",
+      "fields": [
+        "college",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_128.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_129.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_130.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "payment_mode",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_131.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_132.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_133.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_134.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_135.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_136.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_137.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_138.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_139.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_140.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_141.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_142.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_009.pdf"
+    },
+    {
+      "file": "fee_143.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_144.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_145.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_146.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "payment_mode",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_147.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_148.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_149.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_150.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_151.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_152.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_153.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_118.pdf"
+    },
+    {
+      "file": "fee_154.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "wrong_total",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_155.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_156.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_157.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_158.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_159.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_160.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_161.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course"
+      ]
+    },
+    {
+      "file": "fee_162.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_163.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_098.pdf"
+    },
+    {
+      "file": "fee_164.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_165.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_166.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_167.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_168.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_169.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_170.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_171.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_119.pdf"
+    },
+    {
+      "file": "fee_172.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_173.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_174.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_175.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_176.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "missing_student_name",
+      "fields": [
+        "college",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_177.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_178.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_179.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_180.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_181.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_182.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_183.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_184.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_185.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_186.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_187.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_188.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_189.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_097.pdf"
+    },
+    {
+      "file": "fee_190.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_191.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_130.pdf"
+    },
+    {
+      "file": "fee_192.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_193.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_194.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_195.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_196.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_197.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_198.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_199.pdf",
+      "type": "pdf",
+      "layout": "corrupted",
+      "kind": "corrupted",
+      "reason": "invalid_pdf_signature"
+    },
+    {
+      "file": "fee_200.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_201.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_202.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_203.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_204.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_205.pdf",
+      "type": "pdf",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "fee_186.pdf"
+    },
+    {
+      "file": "fee_206.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_207.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_208.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_209.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_210.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_211.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_212.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_213.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_214.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_215.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_216.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_217.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_218.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_219.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_220.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_221.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_222.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_223.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_224.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_225.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_226.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_227.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_228.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_229.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_230.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_231.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_232.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_233.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_234.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course"
+      ]
+    },
+    {
+      "file": "fee_235.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_236.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_237.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_238.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_239.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_240.pdf",
+      "type": "pdf",
+      "layout": "corrupted",
+      "kind": "corrupted",
+      "reason": "empty_file"
+    },
+    {
+      "file": "fee_241.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_242.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_243.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_244.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_245.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_246.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_247.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_248.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_249.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_250.pdf",
+      "type": "pdf",
+      "layout": "corrupted",
+      "kind": "corrupted",
+      "reason": "empty_file"
+    },
+    {
+      "file": "fee_251.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_252.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_253.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course"
+      ]
+    },
+    {
+      "file": "fee_254.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_255.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_256.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_257.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_258.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_259.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_260.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_261.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_262.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_263.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_264.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year"
+      ]
+    },
+    {
+      "file": "fee_265.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course"
+      ]
+    },
+    {
+      "file": "fee_266.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_267.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_268.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode"
+      ]
+    },
+    {
+      "file": "fee_269.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_270.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_271.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_272.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_273.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_274.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_275.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_276.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_277.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_278.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_279.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_280.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "course",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_281.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_282.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "missing_student_name",
+      "fields": [
+        "college",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_283.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_284.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_285.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_286.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_287.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_288.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_289.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_290.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no"
+      ]
+    },
+    {
+      "file": "fee_291.pdf",
+      "type": "pdf",
+      "layout": "layout_0_accounts",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_292.pdf",
+      "type": "pdf",
+      "layout": "layout_a_erp",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "adm_no",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_293.pdf",
+      "type": "pdf",
+      "layout": "layout_b_institute",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "adm_no",
+        "division"
+      ]
+    },
+    {
+      "file": "fee_294.pdf",
+      "type": "pdf",
+      "layout": "layout_c_portal",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_295.pdf",
+      "type": "pdf",
+      "layout": "layout_d_challan",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_296.pdf",
+      "type": "pdf",
+      "layout": "layout_e_register",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "payment_mode",
+        "division",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_297.pdf",
+      "type": "pdf",
+      "layout": "layout_f_statement",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "course",
+        "adm_no",
+        "division",
+        "category"
+      ]
+    },
+    {
+      "file": "fee_298.pdf",
+      "type": "pdf",
+      "layout": "layout_g_hostel",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "academic_year",
+        "payment_mode",
+        "adm_no",
+        "category",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_299.pdf",
+      "type": "pdf",
+      "layout": "layout_h_exam",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "payment_mode",
+        "division",
+        "bank_ref"
+      ]
+    },
+    {
+      "file": "fee_300.pdf",
+      "type": "pdf",
+      "layout": "layout_i_autonomous",
+      "kind": "valid",
+      "fields": [
+        "college",
+        "student_name",
+        "receipt_no",
+        "date",
+        "fee_items",
+        "total",
+        "roll_number",
+        "course",
+        "division"
+      ]
+    },
+    {
+      "file": "retail_001.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_002.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_003.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_004.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_005.png",
+      "type": "png",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "retail_004.png"
+    },
+    {
+      "file": "retail_006.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_007.png",
+      "type": "png",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "retail_004.png"
+    },
+    {
+      "file": "retail_008.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_009.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_010.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_011.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_012.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_013.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_014.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server"
+      ]
+    },
+    {
+      "file": "retail_015.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_016.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_017.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_018.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_019.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_020.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_021.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_022.png",
+      "type": "png",
+      "layout": "corrupted",
+      "kind": "corrupted",
+      "reason": "empty_file"
+    },
+    {
+      "file": "retail_023.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_024.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_025.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_026.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_027.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "table",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_028.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_029.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_030.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_031.png",
+      "type": "png",
+      "layout": "corrupted",
+      "kind": "corrupted",
+      "reason": "invalid_image_bytes"
+    },
+    {
+      "file": "retail_032.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_033.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_034.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_035.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_036.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_037.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_038.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_039.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_040.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_041.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_042.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_043.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_044.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_045.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_046.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "tax_id",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_047.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_048.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_049.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_050.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "server",
+        "tax_id",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_051.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_052.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_053.png",
+      "type": "png",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "retail_042.png"
+    },
+    {
+      "file": "retail_054.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_055.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_056.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_057.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_058.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_059.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_060.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_061.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_062.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_063.png",
+      "type": "png",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "retail_034.png"
+    },
+    {
+      "file": "retail_064.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "tax_id",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_065.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_066.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_067.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_068.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_069.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_070.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_071.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "tax_id"
+      ]
+    },
+    {
+      "file": "retail_072.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_073.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "table",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_074.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_075.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_076.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_077.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_078.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_079.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_080.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "table",
+        "tax_id",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_081.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_082.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_083.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_084.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_085.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "table",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_086.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_087.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_088.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_089.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_090.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_091.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_092.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_093.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "tax_id",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_094.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_095.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_096.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_097.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_098.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_099.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_100.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_101.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_102.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_103.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_104.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_105.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_106.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_107.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_108.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_109.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_110.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_111.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_112.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_113.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_114.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_115.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_116.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_117.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_118.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "server",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_119.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_120.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_121.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_122.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_123.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_124.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_125.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_126.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_127.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_128.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_129.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_130.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_131.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_132.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_133.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_134.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_135.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_136.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_137.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_138.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_139.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_140.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_141.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_142.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_143.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_144.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_145.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_146.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "table",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_147.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_148.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "server",
+        "table",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_149.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_150.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_151.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_152.png",
+      "type": "png",
+      "layout": "corrupted",
+      "kind": "corrupted",
+      "reason": "empty_file"
+    },
+    {
+      "file": "retail_153.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "bill_no",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_154.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_155.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_156.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_157.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_158.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_159.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_160.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_161.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "tax_id"
+      ]
+    },
+    {
+      "file": "retail_162.png",
+      "type": "png",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "retail_004.png"
+    },
+    {
+      "file": "retail_163.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "table",
+        "bill_no",
+        "discount"
+      ]
+    },
+    {
+      "file": "retail_164.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_165.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "server",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_166.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "tax_id",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_167.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_168.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time"
+      ]
+    },
+    {
+      "file": "retail_169.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_170.png",
+      "type": "png",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "retail_013.png"
+    },
+    {
+      "file": "retail_171.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_172.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_173.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_174.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_175.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_176.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_177.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_178.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_179.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_180.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_181.png",
+      "type": "png",
+      "layout": "retail_0_table_statement",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_182.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "wrong_total",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_183.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_184.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_185.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_186.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_187.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_188.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "tax_id",
+        "bill_no",
+        "discount",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_189.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_190.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_191.png",
+      "type": "png",
+      "layout": "copy",
+      "kind": "duplicate",
+      "duplicate_of": "retail_133.png"
+    },
+    {
+      "file": "retail_192.png",
+      "type": "png",
+      "layout": "retail_1_diner_pos",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_193.png",
+      "type": "png",
+      "layout": "retail_2_cafe_gst",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "bill_no",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_194.png",
+      "type": "png",
+      "layout": "retail_3_supermarket_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "server",
+        "table",
+        "tax_id",
+        "bill_no"
+      ]
+    },
+    {
+      "file": "retail_195.png",
+      "type": "png",
+      "layout": "retail_4_boutique_check",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "tax_id",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_196.png",
+      "type": "png",
+      "layout": "retail_5_qsr_ticket",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "table",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_197.png",
+      "type": "png",
+      "layout": "retail_6_bistro_slip",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "time",
+        "server",
+        "tax_id",
+        "bill_no",
+        "tax",
+        "gratuity"
+      ]
+    },
+    {
+      "file": "retail_198.png",
+      "type": "png",
+      "layout": "retail_7_pharmacy_memo",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "table",
+        "tax_id",
+        "bill_no",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_199.png",
+      "type": "png",
+      "layout": "retail_8_bakery_thermal",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "phone",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    },
+    {
+      "file": "retail_200.png",
+      "type": "png",
+      "layout": "retail_9_department_invoice",
+      "kind": "valid",
+      "fields": [
+        "store_name",
+        "address",
+        "date",
+        "items",
+        "subtotal",
+        "total",
+        "time",
+        "server",
+        "bill_no",
+        "discount",
+        "tax"
+      ]
+    }
+  ]
+}
